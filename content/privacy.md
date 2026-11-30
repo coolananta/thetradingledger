@@ -22,7 +22,7 @@ If you leave a comment on a post, it is handled by giscus, which stores comments
 
 ## Your choices
 
-You can unsubscribe from journal emails at any time by replying to any email you receive, or by emailing [ganon298@gmail.com](mailto:ganon298@gmail.com) directly with an unsubscribe request. To request deletion of any data submitted through the contact form, email the same address.
+You can unsubscribe from journal emails at any time by replying to any email you receive, or by emailing [desk@thetradingledger.net](mailto:desk@thetradingledger.net) directly with an unsubscribe request. To request deletion of any data submitted through the contact form, email the same address.
 
 ## Changes to this policy
 

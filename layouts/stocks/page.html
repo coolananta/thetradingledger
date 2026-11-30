@@ -1,0 +1,39 @@
+{{ define "main" }}
+<article>
+<div class="page-title-block"><p><a href="/stocks/">Stock research</a> / {{ .Params.ticker }}</p><h1 class="title">{{ .Title }}</h1>{{ with .Params.sec }}<p>{{ .company }} · SEC snapshot {{ substr .checked_at 0 10 }}</p>{{ end }}</div>
+{{ with .Params.sec }}<p class="desk-actions"><a href="/tools/dilution/?ticker={{ $.Params.ticker }}">Dilution intelligence →</a> · <a href="/tools/catalysts/?ticker={{ $.Params.ticker }}">Catalyst intelligence →</a></p>{{ end }}
+{{ $css := resources.Get "css/profile-research.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+{{ partial "profile-summary.html" . }}
+{{ with .Params.reviewed_financing }}
+<section class="profile-block" id="financing-reference"><h2>Reviewed financing terms</h2><p class="profile-muted">Dated terms, not live selling pressure. Quantities may overlap; do not sum them. Prices use the stated reporting basis.</p>
+<div class="research-table"><table><thead><tr><th>Reference price</th><th>Disclosure and status</th><th>Source</th></tr></thead><tbody>
+{{ range . }}<tr><td>{{ if isset . "price" }}<strong>${{ lang.FormatNumber 2 .price }}</strong>{{ else }}—{{ end }}</td><td><span class="profile-tag">{{ .status | humanize }} · {{ .asof }}</span><p>{{ .label }}</p><small>{{ .basis }}</small></td><td><a href="{{ .source }}">SEC filing</a></td></tr>{{ end }}
+</tbody></table></div></section>
+{{ else }}<p class="research-notice">Financing terms have not yet been source-reviewed for this issuer. Registration and disclosure evidence below should not be interpreted as available share supply.</p>{{ end }}
+{{ with .Params.reviewed_context }}
+<section class="profile-block"><h2>Reviewed corporate developments</h2>{{ range . }}<div class="profile-event"><strong>{{ .date }} · {{ .category }}</strong><p>{{ .detail }} <a href="{{ .source }}">Original disclosure</a></p></div>{{ end }}</section>
+{{ end }}
+{{ with .Params.sec.shares_history }}
+<section class="profile-block"><h2>Reported share-count history</h2><p class="profile-muted">Raw reported observations; splits and reporting-basis changes may affect comparisons. Not tradable float.</p>
+{{ $max := 1 }}{{ range . }}{{ if gt .shares $max }}{{ $max = .shares }}{{ end }}{{ end }}
+<div class="share-chart">{{ range . }}<div class="share-row"><span>{{ .asof }}</span><div class="share-track"><div class="share-fill" style="width:{{ mul (div (float .shares) (float $max)) 100 }}%"></div></div><a href="{{ .url }}">{{ lang.FormatNumber 0 .shares }}</a></div>{{ end }}</div></section>
+{{ end }}
+{{ with .Params.registration_timelines }}
+<section class="profile-block"><h2>Registration lifecycle</h2><p class="profile-muted">Exact SEC registration numbers; effectiveness does not establish remaining capacity or issuance.</p>
+<div class="lifecycle-list">{{ range . }}<details class="lifecycle-record"><summary><strong>{{ .file_number }}</strong> · {{ .status }} <span class="small-note">({{ .latest_date }})</span></summary><ol>{{ range .events }}<li>{{ .filed }} · <a href="{{ .url }}">{{ .form }}</a></li>{{ end }}</ol></details>{{ end }}</div></section>
+{{ end }}
+{{ partial "profile-research.html" . }}
+{{ with .Params.journal_posts }}
+{{ $related := slice }}{{ range . }}{{ with site.GetPage . }}{{ if ne .RelPermalink $.Params.source_post }}{{ $related = $related | append . }}{{ end }}{{ end }}{{ end }}
+{{ with $related }}<section class="profile-block"><h2>Related journal case studies</h2><ul>{{ range . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a> · {{ .Date.Format "Jan 2, 2006" }}</li>{{ end }}</ul></section>{{ end }}
+{{ end }}
+{{ with .Params.source_post }}
+<details class="profile-block"><summary><strong>Historical trading case study</strong> · {{ $.Date.Format "Jan 2, 2006" }}</summary>
+<p>Historical estimated float: {{ lang.FormatNumber 0 $.Params.float_estimate }} shares (journal estimate, not current).</p><p>{{ $.Params.catalyst }}</p><ul>{{ range $.Params.observations }}<li>{{ . }}</li>{{ end }}</ul><p><a href="{{ . }}">Original trading journal case study</a></p></details>
+{{ end }}
+{{ with .Params.sec.filings }}
+<details class="profile-block"><summary><strong>Original SEC filing archive ({{ len . }})</strong></summary><div class="research-table"><table><thead><tr><th>Filed</th><th>Form</th><th>File number</th><th>Source</th></tr></thead><tbody>{{ range . }}<tr><td>{{ .filed }}</td><td>{{ .form }}</td><td>{{ .file_number }}</td><td><a href="{{ .url }}">SEC filing</a></td></tr>{{ end }}</tbody></table></div></details>
+{{ end }}
+<p class="profile-muted">SEC data is dated and does not show live selling activity. <a href="/methodology/">Methodology &amp; limitations</a> · <a href="/disclaimer/">Disclaimer</a> · <a href="/stocks/">Browse stocks</a></p>
+</article>
+{{ end }}

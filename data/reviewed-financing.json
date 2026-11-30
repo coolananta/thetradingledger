@@ -1,0 +1,155 @@
+{
+  "NXL": [
+    {
+      "id": "nxl-rdo-20260819",
+      "kind": "registered direct offering",
+      "status": "issued",
+      "asof": "2026-08-19",
+      "label": "August registered direct offering closed; 80,645 shares issued at $9.30",
+      "price": 9.3,
+      "shares": 80645,
+      "basis": "Post-August 2026 1-for-30 split basis; historical issuance",
+      "source": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626012319/nexalintechno_10q.htm",
+      "reviewed_by": "Trading Ledger build: directly reviewed November 2026 10-Q text"
+    },
+    {
+      "id": "nxl-warrant-20260819",
+      "kind": "warrant",
+      "status": "potentially_issuable",
+      "asof": "2026-09-30",
+      "label": "40,323 warrants outstanding and unexercised at September 30; $15 strike; 9.99% ownership cap; one-year expiry from issuance",
+      "price": 15,
+      "shares": 40323,
+      "basis": "Post-August 2026 split basis; outstanding at report date, not verified today",
+      "source": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626012319/nexalintechno_10q.htm",
+      "reviewed_by": "Trading Ledger build: directly reviewed November 2026 10-Q text"
+    },
+    {
+      "id": "nxl-atm-subseq-20261112",
+      "kind": "ATM sales",
+      "status": "issued",
+      "asof": "2026-11-12",
+      "label": "219,593 shares sold after September 30, reported in November 10-Q; approximately $1.9M gross proceeds",
+      "shares": 219593,
+      "basis": "Post-August 2026 split basis; historical subsequent-event disclosure",
+      "source": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626012319/nexalintechno_10q.htm",
+      "reviewed_by": "Trading Ledger build: directly reviewed November 2026 10-Q text"
+    },
+    {
+      "id": "nxl-ampa-20260819",
+      "kind": "equity purchase agreement",
+      "status": "historical",
+      "asof": "2026-11-12",
+      "label": "AMPA original $15M commitment; purchase-price alternatives include 92% of lowest daily VWAP over three prior business days or 97% of lowest traded price on preceding business day; conditions apply",
+      "basis": "Original commitment, not remaining capacity or shares issued",
+      "source": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626012319/nexalintechno_10q.htm",
+      "reviewed_by": "Trading Ledger build: directly reviewed November 2026 10-Q text"
+    }
+  ],
+  "AKAN": [
+    {
+      "id": "akan-proposed-preferred-20261120",
+      "kind": "proposed convertible preferred offering",
+      "status": "proposed",
+      "asof": "2026-11-20",
+      "label": "F-1/A proposes 10,000 Series A convertible preferred shares at assumed $1,000 each; up to 5,740,528 underlying common shares at assumed $1.742 conversion price",
+      "price": 1.742,
+      "shares": 5740528,
+      "basis": "Assumed conversion terms in preliminary registration; not firm price or proof of issuance",
+      "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026122719/ea0312840-f1a3_akanda.htm",
+      "reviewed_by": "Trading Ledger build: direct review of F-1/A"
+    }
+  ],
+  "CLRO": [
+    {
+      "id": "clro-unit-offering-20261124",
+      "kind": "proposed unit offering",
+      "status": "proposed",
+      "asof": "2026-11-24",
+      "label": "Best-efforts offering proposes 2,409,639–3,614,457 units at $4.15 per unit, each comprising one common share and one warrant; stockholder approval required",
+      "price": 4.15,
+      "shares": 3614457,
+      "basis": "Proposed maximum common shares on initial exercise-free unit issuance; excludes warrant shares; unit price, not standalone stock price",
+      "source": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002234/MainDocument.htm",
+      "reviewed_by": "Trading Ledger build: direct review of S-1/A"
+    }
+  ],
+  "FCUV": [
+    {
+      "id": "fcuv-warrant-exercise-20260908",
+      "kind": "warrant exercise",
+      "status": "issued",
+      "asof": "2026-09-08",
+      "label": "279,330 common shares issued on warrant exercise; outstanding shares following issuance reported as 982,012; approximately $3.7M cash proceeds",
+      "shares": 279330,
+      "basis": "Historical completed issuance, as reported in Item 8.01; not evidence of current selling",
+      "source": "https://www.sec.gov/Archives/edgar/data/1590418/000168316826007008/focus_8k.htm",
+      "reviewed_by": "Trading Ledger build: direct review of 8-K"
+    }
+  ],
+  "VEEA": [
+    {
+      "id": "veea-assumed-warrants-20260930",
+      "kind": "assumed warrants",
+      "status": "potentially_issuable",
+      "asof": "2026-09-30",
+      "label": "7,965 Assumed Warrants outstanding at September 30; $203.80 exercise price, exercisable until September 28, 2028.",
+      "basis": "November 10-Q states amounts retrospectively adjusted where applicable for August 28, 2026 one-for-20 split; outstanding at report date only.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026118215/ea0311070-10q_veea.htm",
+      "reviewed_by": "Trading Ledger v6: direct review of cached SEC primary filing text",
+      "price": 203.8,
+      "shares": 7965
+    },
+    {
+      "id": "veea-2025-investor-warrants",
+      "kind": "investor warrants",
+      "status": "historical",
+      "asof": "2026-09-30",
+      "label": "August 2025 offering originally included warrants to purchase up to 459,455 common shares at $22.00 per share as described in November 2026 report; five-year expiry from issue, ownership limits and cashless conditions.",
+      "basis": "Original issuance quantity on reported split-adjusted basis, NOT outstanding quantity; exercise terms subject to adjustment.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026118215/ea0311070-10q_veea.htm",
+      "reviewed_by": "Trading Ledger v6: direct review of cached SEC primary filing text",
+      "price": 22,
+      "shares": 459455
+    }
+  ],
+  "VEEE": [
+    {
+      "id": "veee-feb-2026",
+      "kind": "best-efforts public offering",
+      "status": "issued",
+      "asof": "2026-02-23",
+      "label": "February 2026 offering closed on February 23; 172,513 common shares at $17.39 per share; reported net proceeds approximately $2,427,605.",
+      "basis": "Note 11 retrospectively adjusts shares and prices for May 4, 2026 one-for-37 and April 7, 2025 one-for-10 splits.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001404/e8039_10q.htm",
+      "reviewed_by": "Trading Ledger v6: direct review of cached SEC primary filing text",
+      "price": 17.39,
+      "shares": 172513
+    },
+    {
+      "id": "veee-mar-2026-b",
+      "kind": "best-efforts public offering",
+      "status": "issued",
+      "asof": "2026-03-24",
+      "label": "March 2026 Offering B closed March 24; 175,457 common shares at $14.21 per share; net proceeds approximately $2,058,559.",
+      "basis": "Note 11 split-adjusted historical issuance, not new supply today.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001404/e8039_10q.htm",
+      "reviewed_by": "Trading Ledger v6: direct review of cached SEC primary filing text",
+      "price": 14.21,
+      "shares": 175457
+    }
+  ],
+  "WHLR": [
+    {
+      "id": "whlr-series-b-resale-20261124",
+      "kind": "preferred stock resale registration",
+      "status": "registered",
+      "asof": "2026-11-24",
+      "label": "Prospectus supplement relates to resale of up to 710,466 Series B Preferred Stock shares by selling stockholders.",
+      "basis": "Preferred shares, not common shares; registered resale maximum, not evidence of issuance or selling; do not add to common share counts.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000475/areversestocksplitnovember.htm",
+      "reviewed_by": "Trading Ledger v6: direct review of cached SEC primary filing text",
+      "shares": 710466
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "ticker": "POM",
+  "company": "POMDOCTOR Ltd",
+  "cik": 1877971,
+  "checked_at": "2026-11-29T17:37:00+00:00",
+  "shares_history": [],
+  "filings": [
+    {
+      "form": "6-K",
+      "filed": "2026-11-06",
+      "accession": "0001213900-26-116902",
+      "file_number": "001-42749",
+      "url": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026116902/0001213900-26-116902-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026116902/ea0311269-6k_pomdoctor.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-11-04",
+      "accession": "0001213900-26-116021",
+      "file_number": "001-42749",
+      "url": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026116021/0001213900-26-116021-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026116021/ea0310863-6k_pomdoctor.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-11-02",
+      "accession": "0001213900-26-114970",
+      "file_number": "001-42749",
+      "url": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026114970/0001213900-26-114970-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026114970/ea0310295-6k_pomdoctor.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-10-19",
+      "accession": "0001213900-26-110501",
+      "file_number": "001-42749",
+      "url": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026110501/0001213900-26-110501-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026110501/ea0308609-6k_pomdoctor.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-10-09",
+      "accession": "0001213900-26-108499",
+      "file_number": "001-42749",
+      "url": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026108499/0001213900-26-108499-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026108499/ea0308146-6k_pomdoctor.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-10-02",
+      "accession": "0001213900-26-106373",
+      "file_number": "001-42749",
+      "url": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026106373/0001213900-26-106373-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026106373/ea0307400-6k_pomdoc.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-09-30",
+      "accession": "0001213900-26-104915",
+      "file_number": "001-42749",
+      "url": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026104915/0001213900-26-104915-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026104915/ea0306987-6k_pomdoctor.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-09-29",
+      "accession": "0001213900-26-104640",
+      "file_number": "001-42749",
+      "url": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026104640/0001213900-26-104640-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026104640/ea0306388-6k_pomdoctor.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-09-24",
+      "accession": "0001213900-26-102849",
+      "file_number": "001-42749",
+      "url": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026102849/0001213900-26-102849-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026102849/ea0306542-6k_pomdoctor.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-09-10",
+      "accession": "0001213900-26-098583",
+      "file_number": "001-42749",
+      "url": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026098583/0001213900-26-098583-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026098583/ea0305094-6k_pomdoctor.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-09-04",
+      "accession": "0001213900-26-097663",
+      "file_number": "001-42749",
+      "url": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026097663/0001213900-26-097663-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026097663/ea0304269-6k_pomdoctor.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-08-27",
+      "accession": "0001213900-26-094130",
+      "file_number": "001-42749",
+      "url": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026094130/0001213900-26-094130-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026094130/ea0303594-6k_pomdoctor.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-08-10",
+      "accession": "0001213900-26-086955",
+      "file_number": "001-42749",
+      "url": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026086955/0001213900-26-086955-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026086955/ea0301321-6k_pomdoctor.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-08-03",
+      "accession": "0001213900-26-084260",
+      "file_number": "001-42749",
+      "url": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026084260/0001213900-26-084260-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026084260/ea0299159-6k_pomdoctor.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-07-15",
+      "accession": "0001213900-26-078131",
+      "file_number": "001-42749",
+      "url": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026078131/0001213900-26-078131-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026078131/ea0297956-6k_pomdoctor.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-07-13",
+      "accession": "0001213900-26-077368",
+      "file_number": "001-42749",
+      "url": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026077368/0001213900-26-077368-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026077368/ea0297796-6k_pomdoctor.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-07-09",
+      "accession": "0001213900-26-076538",
+      "file_number": "001-42749",
+      "url": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026076538/0001213900-26-076538-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026076538/ea0297497-6k_pomdoctor.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-07-02",
+      "accession": "0001213900-26-074595",
+      "file_number": "001-42749",
+      "url": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026074595/0001213900-26-074595-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026074595/ea0296869-6k_pomdoctor.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-06-17",
+      "accession": "0001213900-26-069411",
+      "file_number": "001-42749",
+      "url": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026069411/0001213900-26-069411-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026069411/ea0294744-6k_pomdoc.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-05-28",
+      "accession": "0001213900-26-061763",
+      "file_number": "001-42749",
+      "url": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026061763/0001213900-26-061763-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026061763/ea0292286-6k_pomdoc.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-05-14",
+      "accession": "0001213900-26-056781",
+      "file_number": "001-42749",
+      "url": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026056781/0001213900-26-056781-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026056781/ea0290817-6k_pomdoc.htm"
+    },
+    {
+      "form": "20-F",
+      "filed": "2026-05-14",
+      "accession": "0001213900-26-056576",
+      "file_number": "001-42749",
+      "url": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026056576/0001213900-26-056576-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026056576/ea0286069-20f_pomdoc.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-04-20",
+      "accession": "0001213900-26-045579",
+      "file_number": "001-42749",
+      "url": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026045579/0001213900-26-045579-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026045579/ea0286934-6k_pomdoctor.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-04-08",
+      "accession": "0001213900-26-041300",
+      "file_number": "001-42749",
+      "url": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026041300/0001213900-26-041300-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026041300/ea0285557-6k_pomdoctor.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-02-04",
+      "accession": "0001213900-26-011829",
+      "file_number": "001-42749",
+      "url": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026011829/0001213900-26-011829-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026011829/ea0275541-6k_pomdoctor.htm"
+    }
+  ],
+  "financials": {
+    "cash": {
+      "value": 1369974,
+      "end": "2025-12-31",
+      "filed": "2026-05-14",
+      "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+      "url": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026056576/0001213900-26-056576-index.html"
+    },
+    "operating_cash_flow": {
+      "value": -21232309,
+      "end": "2025-12-31",
+      "filed": "2026-05-14",
+      "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+      "url": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026056576/0001213900-26-056576-index.html",
+      "start": "2025-01-01",
+      "days": 365
+    },
+    "runway_months": 0.8
+  },
+  "registrations": [],
+  "filing_items": {
+    "0001213900-26-116902": [],
+    "0001213900-26-116021": [],
+    "0001213900-26-114970": [],
+    "0001213900-26-110501": [],
+    "0001213900-26-108499": [],
+    "0001213900-26-106373": [],
+    "0001213900-26-104915": [],
+    "0001213900-26-104640": [],
+    "0001213900-26-102849": [],
+    "0001213900-26-098583": [],
+    "0001213900-26-097663": [],
+    "0001213900-26-094130": [],
+    "0001213900-26-086955": [],
+    "0001213900-26-084260": [],
+    "0001213900-26-078131": [],
+    "0001213900-26-077368": [],
+    "0001213900-26-076538": [],
+    "0001213900-26-074595": [],
+    "0001213900-26-069411": [],
+    "0001213900-26-061763": [],
+    "0001213900-26-056781": [],
+    "0001213900-26-056576": [],
+    "0001213900-26-045579": [],
+    "0001213900-26-041300": [],
+    "0001213900-26-011829": []
+  },
+  "reviewed": [],
+  "documents": [],
+  "document_failures": [],
+  "eligible_documents": 25,
+  "coverage": "Primary documents only; no exhibit or live news coverage."
+}

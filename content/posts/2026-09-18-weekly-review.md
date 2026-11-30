@@ -3,7 +3,8 @@ title: "This Week Cost Me $92.76. The Setups I Found Were Worth Over $1,800."
 subtitle: "A tabulated look back at Sept 14–18 — ELMT, FTFT, VEEA, MEDS, RETO, KXIN, AEMD, DAIC, and IMCC"
 description: "Weekly review, Sept 14-18, 2026: equity fell from $1,880.11 to $1,787.35 while at least $1,800 in correctly-identified setups went uncaptured — including MEDS and RETO, a Wednesday I never even journaled until now."
 date: 2026-09-18
-categories: [weekly-review, psychology, risk-management, trading-journal]
+categories: [journal, risk-management, psychology]
+topics: [weekly-review, psychology, risk-management, trading-journal]
 ---
 
 <div class="stat-row">

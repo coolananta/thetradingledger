@@ -4,3 +4,7 @@ resources/
 
 /.quarto/
 **/*.quarto_ipynb
+
+.sec-cache/
+.sec-review/
+__pycache__/

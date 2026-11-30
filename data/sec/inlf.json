@@ -1,0 +1,226 @@
+{
+  "ticker": "INLF",
+  "cik": 1991592,
+  "company": "INLIF Ltd",
+  "checked_at": "2026-11-29T17:36:22+00:00",
+  "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001991592.json",
+  "shares_history": [
+    {
+      "asof": "2024-12-31",
+      "filed": "2025-04-28",
+      "shares": 12500000,
+      "accession": "0001213900-25-036061",
+      "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390025036061/0001213900-25-036061-index.html"
+    },
+    {
+      "asof": "2025-12-31",
+      "filed": "2026-03-06",
+      "shares": 6400000,
+      "accession": "0001213900-26-024760",
+      "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026024760/0001213900-26-024760-index.html"
+    }
+  ],
+  "filings": [
+    {
+      "form": "6-K",
+      "filed": "2026-11-20",
+      "accession": "0001213900-26-122372",
+      "file_number": "001-42456",
+      "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026122372/0001213900-26-122372-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026122372/ea0313070-6k_inlif.htm"
+    },
+    {
+      "form": "424B5",
+      "filed": "2026-11-19",
+      "accession": "0001213900-26-121997",
+      "file_number": "333-292580",
+      "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026121997/0001213900-26-121997-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026121997/ea0312889-424b5_inlif.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-11-18",
+      "accession": "0001213900-26-121787",
+      "file_number": "001-42456",
+      "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026121787/0001213900-26-121787-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026121787/ea0312805-6k_inlif.htm"
+    },
+    {
+      "form": "EFFECT",
+      "filed": "2026-11-16",
+      "accession": "9999999995-26-003547",
+      "file_number": "333-292580",
+      "url": "https://www.sec.gov/Archives/edgar/data/1991592/999999999526003547/9999999995-26-003547-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1991592/999999999526003547/xslEFFECTX01%2Fprimary_doc.xml"
+    },
+    {
+      "form": "POS AM",
+      "filed": "2026-11-12",
+      "accession": "0001213900-26-118384",
+      "file_number": "333-292580",
+      "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026118384/0001213900-26-118384-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026118384/ea0311641-posam1_inlif.htm"
+    },
+    {
+      "form": "6-K/A",
+      "filed": "2026-11-06",
+      "accession": "0001213900-26-116623",
+      "file_number": "001-42456",
+      "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026116623/0001213900-26-116623-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026116623/ea0311188-6ka1_inlif.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-11-04",
+      "accession": "0001213900-26-115967",
+      "file_number": "001-42456",
+      "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026115967/0001213900-26-115967-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026115967/ea0310813-6k_inlif.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-10-21",
+      "accession": "0001213900-26-111362",
+      "file_number": "001-42456",
+      "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026111362/0001213900-26-111362-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026111362/ea0309124-6k_inlif.htm"
+    },
+    {
+      "form": "424B5",
+      "filed": "2026-10-20",
+      "accession": "0001213900-26-110849",
+      "file_number": "333-292580",
+      "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026110849/0001213900-26-110849-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026110849/ea0307139-424b5_inlif.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-09-28",
+      "accession": "0001213900-26-103744",
+      "file_number": "001-42456",
+      "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026103744/0001213900-26-103744-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026103744/ea0306475-6k_inlif.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-09-25",
+      "accession": "0001213900-26-103139",
+      "file_number": "001-42456",
+      "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026103139/0001213900-26-103139-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026103139/ea0306361-6k_inlif.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-09-24",
+      "accession": "0001213900-26-103110",
+      "file_number": "001-42456",
+      "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026103110/0001213900-26-103110-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026103110/ea0306333-6k_inlif.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-09-17",
+      "accession": "0001213900-26-100980",
+      "file_number": "001-42456",
+      "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026100980/0001213900-26-100980-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026100980/ea0305617-6k_inlif.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-09-09",
+      "accession": "0001213900-26-098399",
+      "file_number": "001-42456",
+      "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026098399/0001213900-26-098399-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026098399/ea0304868-6k_inlif.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-08-14",
+      "accession": "0001213900-26-090222",
+      "file_number": "001-42456",
+      "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026090222/0001213900-26-090222-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026090222/ea0302044-6k_inlif.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-07-29",
+      "accession": "0001213900-26-082882",
+      "file_number": "001-42456",
+      "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026082882/0001213900-26-082882-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026082882/ea0299579-6k_inlif.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-07-24",
+      "accession": "0001213900-26-081410",
+      "file_number": "001-42456",
+      "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026081410/0001213900-26-081410-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026081410/ea0299063-6k_inlif.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-07-07",
+      "accession": "0001213900-26-075671",
+      "file_number": "001-42456",
+      "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026075671/0001213900-26-075671-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026075671/ea0296491-6k_inlif.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-06-18",
+      "accession": "0001213900-26-070155",
+      "file_number": "001-42456",
+      "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026070155/0001213900-26-070155-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026070155/ea0295269-6k_inlif.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-04-07",
+      "accession": "0001213900-26-041067",
+      "file_number": "001-42456",
+      "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026041067/0001213900-26-041067-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026041067/ea0285299-6k_inlif.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-03-13",
+      "accession": "0001213900-26-027704",
+      "file_number": "001-42456",
+      "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026027704/0001213900-26-027704-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026027704/ea0281454-6k_inlif.htm"
+    },
+    {
+      "form": "424B5",
+      "filed": "2026-03-13",
+      "accession": "0001213900-26-027703",
+      "file_number": "333-292580",
+      "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026027703/0001213900-26-027703-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026027703/ea0280367-424b5_inlif.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-03-06",
+      "accession": "0001213900-26-024785",
+      "file_number": "001-42456",
+      "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026024785/0001213900-26-024785-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026024785/ea0280306-6k_inlif.htm"
+    },
+    {
+      "form": "20-F",
+      "filed": "2026-03-06",
+      "accession": "0001213900-26-024760",
+      "file_number": "001-42456",
+      "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026024760/0001213900-26-024760-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026024760/ea0278051-20f_inlifltd.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-02-10",
+      "accession": "0001213900-26-014425",
+      "file_number": "001-42456",
+      "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026014425/0001213900-26-014425-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026014425/ea0276223-6k_inlif.htm"
+    }
+  ],
+  "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
+}

@@ -3,7 +3,8 @@ title: "Why Missing the First Entry Sometimes Means No Trade at All"
 subtitle: "GRML, VEEE, and the expected-value math behind letting two textbook setups go untraded"
 description: "A Monday with zero trades despite two real, high-probability setups on GRML and VEEE — and the expected-value reasoning for why chasing a missed entry on a low-float stock is usually the wrong trade, not just the scarier one."
 date: 2026-09-21
-categories: [risk-management, expected-value, psychology, trading-journal]
+categories: [risk-management, psychology]
+topics: [risk-management, expected-value, psychology, trading-journal]
 format: hugo-md
 engine: knitr
 execute:

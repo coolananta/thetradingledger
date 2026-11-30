@@ -1,0 +1,61 @@
+name: Refresh SEC disclosures
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "content/posts/**"
+      - "data/watchlist.json"
+      - "data/discovery-config.json"
+  schedule:
+    - cron: '15 12 * * 1-5'
+permissions:
+  contents: write
+concurrency:
+  group: sec-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Refresh snapshots
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+        run: |
+          python engine/sec.py --expand --documents 3 --allow-partial --selection .sec-cache/refreshed.json
+          python scripts/review_queue.py
+          python -m engine.intelligence --online --documents 6 --selection .sec-cache/refreshed.json
+          python -m engine.profile --online --selection .sec-cache/refreshed.json
+      - name: Validate
+        run: |
+          python -m unittest discover -s tests -v
+          python scripts/generate_stocks.py
+          node scripts/test_trader_tools.cjs
+          node scripts/test_intelligence_dom.cjs
+      - name: Build Hugo
+        run: |
+          curl -fsSL https://github.com/gohugoio/hugo/releases/download/v0.170.1/hugo_extended_0.170.1_linux-amd64.tar.gz | tar -xz hugo
+          ./hugo --gc --minify --cleanDestinationDir --panicOnWarning
+          python scripts/check_site.py public
+          node scripts/check_interactions.cjs public
+          node scripts/test_market_research.cjs public
+      - name: Save reviewed-source metadata and generated pages
+        run: |
+          git config user.name "Trading Ledger SEC refresh"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/journal-universe.json data/discovery-state.json data/sec data/profile-research.json content/stocks static/intelligence
+          git diff --cached --quiet || git commit -m "Refresh SEC disclosure snapshots"
+          git push
+      - name: Preserve private review queue
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sec-financing-review
+          path: .sec-review/
+          if-no-files-found: ignore
+          retention-days: 7

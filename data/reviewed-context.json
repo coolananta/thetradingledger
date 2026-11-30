@@ -1,0 +1,17 @@
+{
+  "VEEA": [
+    {"date":"2026-08-28","category":"Reverse split","detail":"November 10-Q states a one-for-20 reverse split became effective August 28, 2026; its financial statement figures were retroactively adjusted where applicable.","source":"https://www.sec.gov/Archives/edgar/data/1840317/000121390026118215/ea0311070-10q_veea.htm"}
+  ],
+  "VEEE": [
+    {"date":"2026-05-04","category":"Reverse split","detail":"November 10-Q Note 11 states a one-for-37 reverse split effective May 4, 2026 and one-for-ten reverse split effective April 7, 2025; Note 11 shares and exercise prices are retrospectively adjusted.","source":"https://www.sec.gov/Archives/edgar/data/1855509/000173112226001404/e8039_10q.htm"}
+  ],
+  "WHLR": [
+    {"date":"2026-11-24","category":"Reverse split announced","detail":"Charter amendments filed November 24 specify a one-for-four common-stock reverse split effective November 27, 2026 at 5 p.m. ET. Completion not independently checked after the announcement.","source":"https://www.sec.gov/Archives/edgar/data/1527541/000152754126000473/areversestocksplitnovember.htm"}
+  ],
+  "GRML": [
+    {"date":"2026-11-20","category":"Preferred-share repurchase agreement","detail":"Issuer reported agreements with ten holders from November 16–20 to repurchase 7,045 Series C preferred shares for $1,276.62 per preferred share; aggregate price $8,993,787.90. Shares are to be cancelled upon completion. Completion unverified; not common-share issuance or a common-share reference price.","source":"https://www.sec.gov/Archives/edgar/data/1907223/000121390026122744/ea0313126-8k_greenland.htm"}
+  ],
+  "AMIX": [
+    {"date":"2026-11-20","category":"Updated investor presentation","detail":"The 8-K reports posting an updated corporate presentation under Item 7.01 (Regulation FD). The presentation is Exhibit 99.1; exhibit content was not reviewed.","source":"https://www.sec.gov/Archives/edgar/data/1617867/000143774926037802/amix20261119_8k.htm"}
+  ]
+}

@@ -1,0 +1,81 @@
+{{ define "main" }}
+{{ $stocks := where site.RegularPages "Section" "stocks" }}
+{{ $financial := slice }}{{ $terms := slice }}{{ $events := slice }}
+{{ $runwayCount := 0 }}{{ $shortRunway := 0 }}{{ $wcCount := 0 }}{{ $deficit := 0 }}{{ $proceedsCount := 0 }}{{ $positiveProceeds := 0 }}
+{{ range $stocks }}
+  {{ $stock := . }}{{ $ticker := .Params.ticker }}
+  {{ with .Params.profile }}
+    {{ $f := .financial }}{{ $m := .metrics }}
+    {{ if or $f.cash $m.runway $m.working_capital $f.common_proceeds $f.operating }}
+      {{ $financial = $financial | append (dict "ticker" $ticker "url" $stock.RelPermalink "financial" $f "metrics" $m) }}
+    {{ end }}
+    {{ with $m.runway }}{{ $runwayCount = add $runwayCount 1 }}{{ if le .value 3 }}{{ $shortRunway = add $shortRunway 1 }}{{ end }}{{ end }}
+    {{ with $m.working_capital }}{{ $wcCount = add $wcCount 1 }}{{ if lt .value 0 }}{{ $deficit = add $deficit 1 }}{{ end }}{{ end }}
+    {{ with $f.common_proceeds.latest }}{{ $proceedsCount = add $proceedsCount 1 }}{{ if gt .value 0 }}{{ $positiveProceeds = add $positiveProceeds 1 }}{{ end }}{{ end }}
+    {{ range .events }}
+      {{ $event := . }}{{ $labels := slice }}
+      {{ range .items }}{{ if not (in (slice "7.01" "8.01" "9.01") .code) }}{{ $labels = $labels | append .label }}{{ end }}{{ end }}
+      {{ if $labels }}{{ $events = $events | append (dict "ticker" $ticker "profile" $stock.RelPermalink "date" .filed "category" "SEC item" "detail" (delimit $labels "; ") "source" .url "kind" "Classified filing") }}{{ end }}
+    {{ end }}
+  {{ end }}
+  {{ range .Params.reviewed_financing }}
+    {{ $terms = $terms | append (merge . (dict "ticker" $ticker "profile" $stock.RelPermalink)) }}
+  {{ end }}
+  {{ range .Params.reviewed_context }}
+    {{ $events = $events | append (dict "ticker" $ticker "profile" $stock.RelPermalink "date" .date "category" .category "detail" .detail "source" .source "kind" "Source reviewed") }}
+  {{ end }}
+  {{ range .Params.registration_timelines }}
+    {{ $number := .file_number }}
+    {{ range .events }}
+      {{ if in (slice "EFFECT" "RW" "S-1" "S-3" "F-1" "F-3" "S-1/A" "S-3/A" "F-1/A" "F-3/A") .form }}
+        {{ $events = $events | append (dict "ticker" $ticker "profile" $stock.RelPermalink "date" .filed "category" "Registration" "detail" (printf "%s filing; registration number %s" .form $number) "source" .url "kind" "Registration metadata") }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+<div class="page-title-block"><p class="eyebrow">CROSS-STOCK INTELLIGENCE</p><h1>{{ .Title }}</h1>{{ .Content }}</div>
+<nav class="market-nav" aria-label="Research sections"><a href="#financial-pressure">Financial pressure</a><a href="#financing">Financing terms</a><a href="#events">Corporate events</a><a href="#universe-study">Universe study</a></nav>
+<p class="market-note">Dated SEC snapshots across {{ len $stocks }} covered stock profiles. Not a real-time scanner or representative sample of all US stocks.</p>
+<section class="market-panel" id="financial-pressure">
+<h2>Financial pressure screener</h2>
+<p class="market-note">Compare reported cash, historical operating-burn runway, working capital and equity proceeds. Each value has its own reporting period; missing values are not zero.</p>
+<div class="market-controls" data-controls="financial">
+<label>Ticker<input data-role="search" type="search" placeholder="NXL, VEEA…"></label>
+<label>Filter<select data-role="filter"><option value="all">All with financial facts</option><option value="runway">Estimated runway ≤ 3 months</option><option value="deficit">Working capital deficit</option><option value="proceeds">Positive common-stock proceeds</option></select></label>
+<label>Sort<select data-role="sort"><option value="runway:asc">Shortest runway</option><option value="ticker:asc">Ticker A–Z</option><option value="working:asc">Lowest working capital</option><option value="cash:asc">Lowest cash</option><option value="proceeds:desc">Largest reported equity proceeds</option></select></label>
+</div><p class="market-count" data-count="financial" aria-live="polite">{{ len $financial }} issuers</p>
+<div class="market-table"><table><thead><tr><th>Ticker</th><th>Cash (USD)</th><th>Runway (months)</th><th>Working capital (USD)</th><th>Common-stock proceeds (USD)</th></tr></thead><tbody data-body="financial">
+{{ range sort $financial "ticker" }}{{ $f := .financial }}{{ $m := .metrics }}
+<tr data-ticker="{{ .ticker }}" data-cash="{{ with $f.cash.latest }}{{ .value }}{{ end }}" data-runway="{{ with $m.runway }}{{ .value }}{{ end }}" data-working="{{ with $m.working_capital }}{{ .value }}{{ end }}" data-proceeds="{{ with $f.common_proceeds.latest }}{{ .value }}{{ end }}">
+<td><a href="{{ .url }}"><strong>{{ .ticker }}</strong></a></td>
+<td>{{ with $f.cash.latest }}<a href="{{ .url }}">{{ lang.FormatNumber 0 .value }}</a><small>{{ .end }}</small>{{ else }}<span class="market-muted">—</span>{{ end }}</td>
+<td>{{ with $m.runway }}<strong>{{ .value }}</strong><small>{{ .asof }} · {{ range .sources }}<a href="{{ . }}">Source</a>{{ end }}</small>{{ else }}<span class="market-muted">—</span>{{ end }}</td>
+<td>{{ with $m.working_capital }}<strong>{{ lang.FormatNumber 0 .value }}</strong><small>{{ .asof }} · {{ range .sources }}<a href="{{ . }}">Source</a>{{ end }}</small>{{ else }}<span class="market-muted">—</span>{{ end }}</td>
+<td>{{ with $f.common_proceeds.latest }}<a href="{{ .url }}">{{ lang.FormatNumber 0 .value }}</a><small>{{ .start }} – {{ .end }}</small>{{ else }}<span class="market-muted">—</span>{{ end }}</td></tr>
+{{ end }}
+</tbody></table></div><p data-empty="financial" hidden>No matching issuers.</p>
+</section>
+<section class="market-panel" id="financing">
+<h2>Reviewed financing screener</h2><p class="market-note">Only source-reviewed terms; historical, proposed and registered deals are not interchangeable with actively issuable shares. No aggregate quantities or price-based trading signals.</p>
+<div class="market-controls" data-controls="financing"><label>Ticker or instrument<input data-role="search" type="search" placeholder="Warrants, FCUV…"></label><label>Disclosure status<select data-role="filter"><option value="all">All statuses</option>{{ range sort (uniq (apply $terms "index" "." "status")) }}<option value="{{ . }}">{{ . | humanize }}</option>{{ end }}</select></label><label>Sort<select data-role="sort"><option value="date:desc">Latest disclosure date</option><option value="ticker:asc">Ticker A–Z</option><option value="price:asc">Lowest disclosed price</option></select></label></div>
+<p class="market-count" data-count="financing" aria-live="polite">{{ len $terms }} reviewed records</p>
+<div class="market-table"><table><thead><tr><th>Ticker</th><th>As of / status</th><th>Disclosed term</th><th>Price (USD)</th></tr></thead><tbody data-body="financing">
+{{ range sort $terms "asof" "desc" }}<tr data-ticker="{{ .ticker }}" data-search="{{ .ticker }} {{ .kind }} {{ .label }}" data-date="{{ .asof }}" data-filter="{{ .status }}" data-price="{{ with .price }}{{ . }}{{ end }}"><td><a href="{{ .profile }}"><strong>{{ .ticker }}</strong></a></td><td>{{ .asof }}<small>{{ .status | humanize }}</small></td><td><strong>{{ .kind | humanize }}</strong><p>{{ .label }}</p><small>{{ .basis }} · <a href="{{ .source }}">Original filing</a></small></td><td>{{ with .price }}${{ lang.FormatNumber 2 . }}{{ else }}—{{ end }}</td></tr>{{ end }}
+</tbody></table></div><p data-empty="financing" hidden>No matching financing records.</p>
+</section>
+<section class="market-panel" id="events"><h2>Corporate event radar</h2><p class="market-note">Review substantive SEC item classifications, registrations and source-reviewed developments. Filing metadata shows the subject of a disclosure, not verified business outcomes. Dates refer to filed or reviewed events, not live news.</p>
+<div class="market-controls" data-controls="events"><label>Ticker or keyword<input data-role="search" type="search" placeholder="Reverse split, agreement…"></label><label>Evidence type<select data-role="filter"><option value="all">All evidence</option><option value="Source reviewed">Source reviewed</option><option value="Classified filing">Classified filing</option><option value="Registration metadata">Registration metadata</option></select></label><label>Filed / event date from<input data-role="date" type="date"></label><label>Sort<select data-role="sort"><option value="date:desc">Newest first</option><option value="date:asc">Oldest first</option><option value="ticker:asc">Ticker A–Z</option></select></label></div>
+<p class="market-count" data-count="events" aria-live="polite">{{ len $events }} disclosure records</p><div class="market-table"><table><thead><tr><th>Date</th><th>Ticker</th><th>Evidence</th><th>Disclosure</th></tr></thead><tbody data-body="events">
+{{ range sort $events "date" "desc" }}<tr data-ticker="{{ .ticker }}" data-search="{{ .ticker }} {{ .category }} {{ .detail }}" data-date="{{ .date }}" data-filter="{{ .kind }}"><td>{{ .date }}</td><td><a href="{{ .profile }}"><strong>{{ .ticker }}</strong></a></td><td>{{ .kind }}</td><td>{{ .detail }} · <a href="{{ .source }}">SEC source</a></td></tr>{{ end }}
+</tbody></table></div><p data-empty="events" hidden>No matching events.</p>
+<button type="button" class="market-more" data-more="events" hidden>Show more results</button>
+</section>
+<section class="market-panel" id="universe-study"><h2>Covered-universe financial study</h2><p class="market-note">Descriptive snapshot of available issuer facts, with explicit denominators. Reporting dates differ; this is not a market-wide sample or performance study.</p>
+<div class="market-study">
+{{ range slice (dict "title" "Estimated runway ≤ 3 months" "n" $shortRunway "total" $runwayCount) (dict "title" "Working capital deficit" "n" $deficit "total" $wcCount) (dict "title" "Positive common-stock issuance proceeds" "n" $positiveProceeds "total" $proceedsCount) }}
+<div><strong>{{ .title }}</strong><p>{{ .n }} / {{ .total }} issuers with applicable data{{ if .total }} · {{ lang.FormatNumber 1 (mul (div (float .n) (float .total)) 100) }}%{{ end }}</p>{{ if .total }}<div class="market-track"><span style="width:{{ mul (div (float .n) (float .total)) 100 }}%"></span></div>{{ end }}</div>
+{{ end }}
+</div><p><a href="/methodology/">Financial calculation methodology</a> · {{ range .RegularPages.ByTitle }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}</p></section>
+{{ $css := resources.Get "css/market-research.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+{{ $js := resources.Get "js/market-research.js" | minify | fingerprint }}<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+{{ end }}

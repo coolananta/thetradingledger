@@ -1,0 +1,9 @@
+{{ $p := .Params.profile }}
+<div class="profile-grid">
+{{ with .Params.sec.shares_history }}{{ $s := index . (sub (len .) 1) }}<div class="profile-metric"><span>Reported shares outstanding</span><strong>{{ lang.FormatNumber 0 $s.shares }}</strong><small>{{ $s.asof }} · <a href="{{ $s.url }}">SEC source</a></small></div>{{ end }}
+{{ with $p.financial.cash.latest }}<div class="profile-metric"><span>Cash &amp; equivalents</span><strong>${{ lang.FormatNumber 0 .value }}</strong><small>{{ .end }} · <a href="{{ .url }}">SEC source</a></small></div>{{ end }}
+{{ with $p.metrics.runway }}<div class="profile-metric"><span>Estimated cash runway</span><strong>{{ .value }} mo.</strong><small>{{ .asof }} · historical burn</small>{{ range .sources }}<small><a href="{{ . }}">SEC source</a></small>{{ end }}</div>{{ end }}
+{{ with $p.financial.operating.latest }}<div class="profile-metric"><span>Net operating cash flow</span><strong>${{ lang.FormatNumber 0 .value }}</strong><small>{{ .start }} – {{ .end }} · <a href="{{ .url }}">SEC source</a></small></div>{{ end }}
+{{ with $p.financial.common_proceeds.latest }}<div class="profile-metric"><span>Common-stock issuance proceeds</span><strong>${{ lang.FormatNumber 0 .value }}</strong><small>{{ .start }} – {{ .end }} · <a href="{{ .url }}">SEC source</a></small></div>{{ end }}
+{{ with $p.metrics.working_capital }}{{ if lt .value 0 }}<div class="profile-metric"><span>Working capital deficit</span><strong>${{ lang.FormatNumber 0 .value }}</strong><small>{{ .asof }} · {{ range .sources }}<a href="{{ . }}">SEC source</a> {{ end }}</small></div>{{ end }}{{ end }}
+</div>

@@ -1,0 +1,565 @@
+{
+  "ticker": "IBRX",
+  "company": "ImmunityBio, Inc.",
+  "cik": 1326110,
+  "checked_at": "2026-11-29T17:35:30+00:00",
+  "shares_history": [
+    {
+      "asof": "2024-03-14",
+      "filed": "2024-03-19",
+      "shares": 673952278,
+      "accession": "0001326110-24-000037",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611024000037/0001326110-24-000037-index.html"
+    },
+    {
+      "asof": "2024-05-03",
+      "filed": "2024-05-09",
+      "shares": 691567961,
+      "accession": "0001326110-24-000064",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611024000064/0001326110-24-000064-index.html"
+    },
+    {
+      "asof": "2024-08-07",
+      "filed": "2024-08-12",
+      "shares": 696533418,
+      "accession": "0001326110-24-000103",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611024000103/0001326110-24-000103-index.html"
+    },
+    {
+      "asof": "2024-11-08",
+      "filed": "2024-11-12",
+      "shares": 696831296,
+      "accession": "0001326110-24-000111",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611024000111/0001326110-24-000111-index.html"
+    },
+    {
+      "asof": "2025-02-27",
+      "filed": "2025-03-03",
+      "shares": 853442137,
+      "accession": "0001326110-25-000033",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611025000033/0001326110-25-000033-index.html"
+    },
+    {
+      "asof": "2025-05-08",
+      "filed": "2025-05-12",
+      "shares": 882620409,
+      "accession": "0001326110-25-000071",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611025000071/0001326110-25-000071-index.html"
+    },
+    {
+      "asof": "2025-07-31",
+      "filed": "2025-08-05",
+      "shares": 945254685,
+      "accession": "0001326110-25-000114",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611025000114/0001326110-25-000114-index.html"
+    },
+    {
+      "asof": "2025-10-30",
+      "filed": "2025-11-05",
+      "shares": 984965179,
+      "accession": "0001326110-25-000139",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611025000139/0001326110-25-000139-index.html"
+    },
+    {
+      "asof": "2026-02-19",
+      "filed": "2026-02-23",
+      "shares": 1028111456,
+      "accession": "0001326110-26-000030",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000030/0001326110-26-000030-index.html"
+    },
+    {
+      "asof": "2026-05-05",
+      "filed": "2026-05-07",
+      "shares": 1047353977,
+      "accession": "0001326110-26-000059",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000059/0001326110-26-000059-index.html"
+    },
+    {
+      "asof": "2026-07-31",
+      "filed": "2026-08-04",
+      "shares": 1059836273,
+      "accession": "0001326110-26-000079",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000079/0001326110-26-000079-index.html"
+    },
+    {
+      "asof": "2026-11-03",
+      "filed": "2026-11-09",
+      "shares": 1063826073,
+      "accession": "0001326110-26-000099",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000099/0001326110-26-000099-index.html"
+    }
+  ],
+  "filings": [
+    {
+      "form": "424B5",
+      "filed": "2026-11-23",
+      "accession": "0001193125-26-471020",
+      "file_number": "333-278770",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526471020/0001193125-26-471020-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526471020/d206985d424b5.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-11-23",
+      "accession": "0001193125-26-470955",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526470955/0001193125-26-470955-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526470955/d286740d8k.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-11-09",
+      "accession": "0001326110-26-000099",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000099/0001326110-26-000099-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000099/ibrx-20260930.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-11-09",
+      "accession": "0001326110-26-000097",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000097/0001326110-26-000097-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000097/ibrx-20261109.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-11-09",
+      "accession": "0001326110-26-000091",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000091/0001326110-26-000091-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000091/ibrx-20261109.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-10-14",
+      "accession": "0001193125-26-421820",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526421820/0001193125-26-421820-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526421820/d188887d8k.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-08-04",
+      "accession": "0001326110-26-000079",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000079/0001326110-26-000079-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000079/ibrx-20260630.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-08-04",
+      "accession": "0001326110-26-000077",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000077/0001326110-26-000077-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000077/ibrx-20260804.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-07-30",
+      "accession": "0001326110-26-000071",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000071/0001326110-26-000071-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000071/ibrx-20260729.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-06-10",
+      "accession": "0001326110-26-000064",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000064/0001326110-26-000064-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000064/ibrx-20260609.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-05-18",
+      "accession": "0001193125-26-229153",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526229153/0001193125-26-229153-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526229153/d75270d8k.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-05-07",
+      "accession": "0001326110-26-000059",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000059/0001326110-26-000059-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000059/ibrx-20260331.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-05-07",
+      "accession": "0001326110-26-000057",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000057/0001326110-26-000057-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000057/ibrx-20260507.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-04-09",
+      "accession": "0001326110-26-000036",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000036/0001326110-26-000036-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000036/ibrx-20260409.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-04-06",
+      "accession": "0001193125-26-142932",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526142932/0001193125-26-142932-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526142932/d70606d8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-03-31",
+      "accession": "0001193125-26-133363",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526133363/0001193125-26-133363-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526133363/d139829d8k.htm"
+    },
+    {
+      "form": "10-K",
+      "filed": "2026-02-23",
+      "accession": "0001326110-26-000030",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000030/0001326110-26-000030-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000030/ibrx-20251231.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-02-23",
+      "accession": "0001326110-26-000025",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000025/0001326110-26-000025-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000025/ibrx-20260223.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-02-18",
+      "accession": "0001326110-26-000018",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000018/0001326110-26-000018-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000018/ibrx-20260218.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-01-26",
+      "accession": "0001326110-26-000014",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000014/0001326110-26-000014-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000014/ibrx-20260123.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-01-15",
+      "accession": "0001326110-26-000008",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000008/0001326110-26-000008-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000008/ibrx-20260115.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-01-14",
+      "accession": "0001326110-26-000004",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000004/0001326110-26-000004-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000004/ibrx-20260114.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2025-12-29",
+      "accession": "0001193125-25-331244",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312525331244/0001193125-25-331244-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000119312525331244/d61833d8k.htm"
+    },
+    {
+      "form": "424B5",
+      "filed": "2025-12-29",
+      "accession": "0001193125-25-331242",
+      "file_number": "333-278770",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312525331242/0001193125-25-331242-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000119312525331242/d19212d424b5.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2025-12-15",
+      "accession": "0001326110-25-000146",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611025000146/0001326110-25-000146-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000132611025000146/ibrx-20251210.htm"
+    }
+  ],
+  "financials": {
+    "cash": {
+      "value": 45082000,
+      "end": "2026-09-30",
+      "filed": "2026-11-09",
+      "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000099/0001326110-26-000099-index.html"
+    },
+    "operating_cash_flow": {
+      "value": -217186000,
+      "end": "2026-09-30",
+      "filed": "2026-11-09",
+      "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000099/0001326110-26-000099-index.html",
+      "start": "2026-01-01",
+      "days": 273
+    },
+    "runway_months": 1.9
+  },
+  "registrations": [
+    {
+      "file_number": "333-278770",
+      "status": "No registration or effectiveness notice in captured window",
+      "latest_date": "2026-11-23",
+      "events": [
+        {
+          "form": "424B5",
+          "filed": "2025-12-29",
+          "accession": "0001193125-25-331242",
+          "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312525331242/0001193125-25-331242-index.html"
+        },
+        {
+          "form": "424B5",
+          "filed": "2026-11-23",
+          "accession": "0001193125-26-471020",
+          "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526471020/0001193125-26-471020-index.html"
+        }
+      ]
+    }
+  ],
+  "filing_items": {
+    "0001193125-26-471020": [],
+    "0001193125-26-470955": [
+      {
+        "code": "1.01",
+        "label": "Entry into a material definitive agreement"
+      },
+      {
+        "code": "2.03",
+        "label": "Creation of direct financial obligation"
+      },
+      {
+        "code": "8.01",
+        "label": "Other events"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001326110-26-000099": [],
+    "0001326110-26-000097": [
+      {
+        "code": "2.02",
+        "label": "Results of operations and financial condition"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001326110-26-000091": [
+      {
+        "code": "7.01",
+        "label": "Regulation FD disclosure"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001193125-26-421820": [
+      {
+        "code": "7.01",
+        "label": "Regulation FD disclosure"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001326110-26-000079": [],
+    "0001326110-26-000077": [
+      {
+        "code": "2.02",
+        "label": "Results of operations and financial condition"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001326110-26-000071": [
+      {
+        "code": "7.01",
+        "label": "Regulation FD disclosure"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001326110-26-000064": [
+      {
+        "code": "5.07",
+        "label": "Submission of matters to vote"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001193125-26-229153": [
+      {
+        "code": "1.01",
+        "label": "Entry into a material definitive agreement"
+      },
+      {
+        "code": "7.01",
+        "label": "Regulation FD disclosure"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001326110-26-000059": [],
+    "0001326110-26-000057": [
+      {
+        "code": "2.02",
+        "label": "Results of operations and financial condition"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001326110-26-000036": [
+      {
+        "code": "2.02",
+        "label": "Results of operations and financial condition"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001193125-26-142932": [
+      {
+        "code": "7.01",
+        "label": "Regulation FD disclosure"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001193125-26-133363": [
+      {
+        "code": "1.01",
+        "label": "Entry into a material definitive agreement"
+      },
+      {
+        "code": "2.03",
+        "label": "Creation of direct financial obligation"
+      },
+      {
+        "code": "7.01",
+        "label": "Regulation FD disclosure"
+      },
+      {
+        "code": "8.01",
+        "label": "Other events"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001326110-26-000030": [],
+    "0001326110-26-000025": [
+      {
+        "code": "2.02",
+        "label": "Results of operations and financial condition"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001326110-26-000018": [
+      {
+        "code": "8.01",
+        "label": "Other events"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001326110-26-000014": [
+      {
+        "code": "1.01",
+        "label": "Entry into a material definitive agreement"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001326110-26-000008": [
+      {
+        "code": "2.02",
+        "label": "Results of operations and financial condition"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001326110-26-000004": [
+      {
+        "code": "8.01",
+        "label": "Other events"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001193125-25-331244": [
+      {
+        "code": "1.01",
+        "label": "Entry into a material definitive agreement"
+      },
+      {
+        "code": "8.01",
+        "label": "Other events"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001193125-25-331242": [],
+    "0001326110-25-000146": [
+      {
+        "code": "5.02",
+        "label": "Departure or appointment of directors/officers"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ]
+  },
+  "reviewed": [],
+  "documents": [],
+  "document_failures": [],
+  "eligible_documents": 25,
+  "coverage": "Primary documents only; no exhibit or live news coverage."
+}

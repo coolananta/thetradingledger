@@ -1,0 +1,287 @@
+{
+  "ticker": "LGHL",
+  "company": "Lion Group Holding Ltd",
+  "cik": 1806524,
+  "checked_at": "2026-11-29T17:32:24+00:00",
+  "shares_history": [],
+  "filings": [
+    {
+      "form": "6-K",
+      "filed": "2026-09-30",
+      "accession": "0001213900-26-104925",
+      "file_number": "001-39301",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026104925/0001213900-26-104925-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026104925/ea0307175-6k_lion.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-09-29",
+      "accession": "0001213900-26-104356",
+      "file_number": "001-39301",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026104356/0001213900-26-104356-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026104356/ea0306667-6k_liongroup.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-09-24",
+      "accession": "0001213900-26-102774",
+      "file_number": "001-39301",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026102774/0001213900-26-102774-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026102774/ea0306185-6k_lion.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-09-21",
+      "accession": "0001213900-26-101676",
+      "file_number": "001-39301",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026101676/0001213900-26-101676-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026101676/ea0306083-6k_lion.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-09-03",
+      "accession": "0001213900-26-096917",
+      "file_number": "001-39301",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026096917/0001213900-26-096917-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026096917/ea0304517-6k_lion.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-08-24",
+      "accession": "0001213900-26-092835",
+      "file_number": "001-39301",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026092835/0001213900-26-092835-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026092835/ea0303141-6k_lion.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-08-18",
+      "accession": "0001213900-26-090989",
+      "file_number": "001-39301",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026090989/0001213900-26-090989-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026090989/ea0302341-6k_lion.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-07-20",
+      "accession": "0001213900-26-079405",
+      "file_number": "001-39301",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026079405/0001213900-26-079405-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026079405/ea0298510-6k_lion.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-06-22",
+      "accession": "0001213900-26-070608",
+      "file_number": "001-39301",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026070608/0001213900-26-070608-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026070608/ea0295416-6k_lion.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-06-22",
+      "accession": "0001213900-26-070405",
+      "file_number": "001-39301",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026070405/0001213900-26-070405-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026070405/ea0295428-6k_lion.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-06-18",
+      "accession": "0001213900-26-069909",
+      "file_number": "001-39301",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026069909/0001213900-26-069909-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026069909/ea0295243-6k_lion.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-05-28",
+      "accession": "0001213900-26-061812",
+      "file_number": "001-39301",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026061812/0001213900-26-061812-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026061812/ea0292489-6k_liongroup.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-05-26",
+      "accession": "0001213900-26-060805",
+      "file_number": "001-39301",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026060805/0001213900-26-060805-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026060805/ea0292132-6k_liongroup.htm"
+    },
+    {
+      "form": "20-F",
+      "filed": "2026-04-30",
+      "accession": "0001213900-26-050410",
+      "file_number": "001-39301",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026050410/0001213900-26-050410-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026050410/ea0288087-20f_lion.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-04-14",
+      "accession": "0001213900-26-043255",
+      "file_number": "001-39301",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026043255/0001213900-26-043255-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026043255/ea0286239-6k_liongroup.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-01-20",
+      "accession": "0001213900-26-005647",
+      "file_number": "001-39301",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026005647/0001213900-26-005647-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026005647/ea0273338-6k_lion.htm"
+    },
+    {
+      "form": "424B3",
+      "filed": "2025-12-11",
+      "accession": "0001213900-25-120660",
+      "file_number": "333-289794",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390025120660/0001213900-25-120660-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390025120660/ea0268747-424b3_lion.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2025-12-11",
+      "accession": "0001213900-25-120390",
+      "file_number": "001-39301",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390025120390/0001213900-25-120390-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390025120390/ea0269112-6k_lion.htm"
+    },
+    {
+      "form": "424B3",
+      "filed": "2025-12-10",
+      "accession": "0001213900-25-119891",
+      "file_number": "333-289794",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390025119891/0001213900-25-119891-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390025119891/ea0268741-424b3_liongroup.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2025-12-04",
+      "accession": "0001213900-25-118087",
+      "file_number": "001-39301",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390025118087/0001213900-25-118087-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390025118087/ea0268464-6k_lion.htm"
+    },
+    {
+      "form": "F-3/A",
+      "filed": "2025-11-12",
+      "accession": "0001213900-25-109172",
+      "file_number": "333-289794",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390025109172/0001213900-25-109172-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390025109172/ea0259849-f3a1_liongroup.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2025-10-31",
+      "accession": "0001213900-25-104703",
+      "file_number": "001-39301",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390025104703/0001213900-25-104703-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390025104703/ea0262913-6k_lion.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2025-10-01",
+      "accession": "0001213900-25-094689",
+      "file_number": "001-39301",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390025094689/0001213900-25-094689-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390025094689/ea0259567-6k_lion.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2025-09-26",
+      "accession": "0001213900-25-092312",
+      "file_number": "001-39301",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390025092312/0001213900-25-092312-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390025092312/ea0258915-6k_lion.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2025-09-11",
+      "accession": "0001213900-25-086681",
+      "file_number": "001-39301",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390025086681/0001213900-25-086681-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390025086681/ea0256948-6k_liongroup.htm"
+    }
+  ],
+  "financials": {
+    "cash": {
+      "value": 20124296,
+      "end": "2025-12-31",
+      "filed": "2026-04-30",
+      "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026050410/0001213900-26-050410-index.html"
+    },
+    "operating_cash_flow": {
+      "value": -3523695,
+      "end": "2025-12-31",
+      "filed": "2026-04-30",
+      "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026050410/0001213900-26-050410-index.html",
+      "start": "2025-01-01",
+      "days": 365
+    },
+    "runway_months": 68.5
+  },
+  "registrations": [
+    {
+      "file_number": "333-289794",
+      "status": "Registration filing observed; effectiveness not established",
+      "latest_date": "2025-12-11",
+      "events": [
+        {
+          "form": "F-3/A",
+          "filed": "2025-11-12",
+          "accession": "0001213900-25-109172",
+          "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390025109172/0001213900-25-109172-index.html"
+        },
+        {
+          "form": "424B3",
+          "filed": "2025-12-10",
+          "accession": "0001213900-25-119891",
+          "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390025119891/0001213900-25-119891-index.html"
+        },
+        {
+          "form": "424B3",
+          "filed": "2025-12-11",
+          "accession": "0001213900-25-120660",
+          "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390025120660/0001213900-25-120660-index.html"
+        }
+      ]
+    }
+  ],
+  "filing_items": {
+    "0001213900-26-104925": [],
+    "0001213900-26-104356": [],
+    "0001213900-26-102774": [],
+    "0001213900-26-101676": [],
+    "0001213900-26-096917": [],
+    "0001213900-26-092835": [],
+    "0001213900-26-090989": [],
+    "0001213900-26-079405": [],
+    "0001213900-26-070608": [],
+    "0001213900-26-070405": [],
+    "0001213900-26-069909": [],
+    "0001213900-26-061812": [],
+    "0001213900-26-060805": [],
+    "0001213900-26-050410": [],
+    "0001213900-26-043255": [],
+    "0001213900-26-005647": [],
+    "0001213900-25-120660": [],
+    "0001213900-25-120390": [],
+    "0001213900-25-119891": [],
+    "0001213900-25-118087": [],
+    "0001213900-25-109172": [],
+    "0001213900-25-104703": [],
+    "0001213900-25-094689": [],
+    "0001213900-25-092312": [],
+    "0001213900-25-086681": []
+  },
+  "reviewed": [],
+  "documents": [],
+  "document_failures": [],
+  "eligible_documents": 25,
+  "coverage": "Primary documents only; no exhibit or live news coverage."
+}

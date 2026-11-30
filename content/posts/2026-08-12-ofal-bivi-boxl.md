@@ -5,12 +5,8 @@ description: A 22-fill overtrading day on OFAL and BIVI that somehow finished +$
   — and why walking away from BOXL's 97.79% run, and not chasing it out of fatigue,
   might have been the best decision of the whole session.
 date: 2026-08-12
-categories:
-- overtrading
-- psychology
-- reverse-split
-- biotech
-- trading-journal
+categories: [psychology, catalysts]
+topics: [overtrading, psychology, reverse-split, biotech, trading-journal]
 ---
 
 <div class="stat-row">

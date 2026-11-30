@@ -1,4 +1,4 @@
-baseURL = "https://thetradingledger.net"
+baseURL = "https://thetradingledger.net/"
 locale = "en-us"
 title = "The Trading Ledger"
 copyright = "© 2026 Anonymous. All rights reserved."
@@ -14,7 +14,7 @@ enableRobotsTXT = false
   priority = 0.5
   filename = 'sitemap.xml'
 
-ignoreFiles = ["\\.qmd$", "\\.ipynb$"]
+ignoreFiles = ["\\.qmd$", "\\.ipynb$", "\\.Rhistory$"]
 [params]
   description = "A candid, numbers-first trading journal — real trades, real mistakes, real math."
   email = "ganon298@gmail.com"
@@ -34,17 +34,25 @@ ignoreFiles = ["\\.qmd$", "\\.ipynb$"]
 
 [menu]
   [[menu.main]]
-    name = "Welcome"
+    name = "Home"
     url = "/"
     weight = 1
   [[menu.main]]
-    name = "Journal"
-    url = "/posts/"
+    name = "Stock Intelligence"
+    url = "/stocks/"
     weight = 2
   [[menu.main]]
-    name = "About"
-    url = "/about/"
+    name = "Research"
+    url = "/research/"
     weight = 3
+  [[menu.main]]
+    name = "Journal"
+    url = "/posts/"
+    weight = 4
+  [[menu.main]]
+    name = "Tools"
+    url = "/tools/"
+    weight = 5
 
 [taxonomies]
   category = "categories"

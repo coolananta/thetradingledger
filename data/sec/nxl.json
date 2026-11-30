@@ -1,0 +1,298 @@
+{
+  "ticker": "NXL",
+  "cik": 1527352,
+  "company": "Nexalin Technology, Inc.",
+  "checked_at": "2026-11-29T17:35:11+00:00",
+  "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001527352.json",
+  "shares_history": [
+    {
+      "asof": "2024-05-09",
+      "filed": "2024-05-10",
+      "shares": 7436562,
+      "accession": "0001829126-24-003241",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912624003241/0001829126-24-003241-index.html"
+    },
+    {
+      "asof": "2024-08-06",
+      "filed": "2024-08-08",
+      "shares": 10586562,
+      "accession": "0001829126-24-005306",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912624005306/0001829126-24-005306-index.html"
+    },
+    {
+      "asof": "2024-11-06",
+      "filed": "2024-11-08",
+      "shares": 12861605,
+      "accession": "0001829126-24-007369",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912624007369/0001829126-24-007369-index.html"
+    },
+    {
+      "asof": "2025-03-12",
+      "filed": "2025-04-15",
+      "shares": 13303523,
+      "accession": "0001829126-25-002649",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912625002649/0001829126-25-002649-index.html"
+    },
+    {
+      "asof": "2025-05-12",
+      "filed": "2025-05-13",
+      "shares": 17177929,
+      "accession": "0001829126-25-003612",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912625003612/0001829126-25-003612-index.html"
+    },
+    {
+      "asof": "2025-08-05",
+      "filed": "2025-08-06",
+      "shares": 17417929,
+      "accession": "0001829126-25-005851",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912625005851/0001829126-25-005851-index.html"
+    },
+    {
+      "asof": "2025-09-22",
+      "filed": "2025-09-23",
+      "shares": 17647130,
+      "accession": "0001829126-25-007610",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912625007610/0001829126-25-007610-index.html"
+    },
+    {
+      "asof": "2025-11-13",
+      "filed": "2025-11-14",
+      "shares": 18651939,
+      "accession": "0001829126-25-009159",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912625009159/0001829126-25-009159-index.html"
+    },
+    {
+      "asof": "2026-03-23",
+      "filed": "2026-03-25",
+      "shares": 20581646,
+      "accession": "0001829126-26-002673",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626002673/0001829126-26-002673-index.html"
+    },
+    {
+      "asof": "2026-05-07",
+      "filed": "2026-05-08",
+      "shares": 20581646,
+      "accession": "0001829126-26-004854",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626004854/0001829126-26-004854-index.html"
+    },
+    {
+      "asof": "2026-08-10",
+      "filed": "2026-08-12",
+      "shares": 22036402,
+      "accession": "0001829126-26-008709",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626008709/0001829126-26-008709-index.html"
+    },
+    {
+      "asof": "2026-11-10",
+      "filed": "2026-11-12",
+      "shares": 1236560,
+      "accession": "0001829126-26-012319",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626012319/0001829126-26-012319-index.html"
+    }
+  ],
+  "filings": [
+    {
+      "form": "10-Q",
+      "filed": "2026-11-12",
+      "accession": "0001829126-26-012319",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626012319/0001829126-26-012319-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626012319/nexalintechno_10q.htm"
+    },
+    {
+      "form": "EFFECT",
+      "filed": "2026-10-15",
+      "accession": "9999999995-26-003253",
+      "file_number": "333-298744",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/999999999526003253/9999999995-26-003253-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/999999999526003253/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+      "form": "S-1/A",
+      "filed": "2026-10-08",
+      "accession": "0001829126-26-010913",
+      "file_number": "333-298744",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626010913/0001829126-26-010913-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626010913/nexalintech_s1a.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/1527352/999999999526003253/9999999995-26-003253-index.html"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-10-01",
+      "accession": "0001829126-26-010686",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626010686/0001829126-26-010686-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626010686/nexalintec_8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-10-01",
+      "accession": "0001829126-26-010685",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626010685/0001829126-26-010685-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626010685/nexalintec_8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-09-28",
+      "accession": "0001829126-26-010495",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626010495/0001829126-26-010495-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626010495/nexalintec_8k.htm"
+    },
+    {
+      "form": "S-1",
+      "filed": "2026-09-03",
+      "accession": "0001829126-26-009723",
+      "file_number": "333-298744",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626009723/0001829126-26-009723-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626009723/nexalintech_s1.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/1527352/999999999526003253/9999999995-26-003253-index.html"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-09-02",
+      "accession": "0001829126-26-009659",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626009659/0001829126-26-009659-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626009659/nexalintec_8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-08-27",
+      "accession": "0001829126-26-009387",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626009387/0001829126-26-009387-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626009387/nexalintec_8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-08-21",
+      "accession": "0001829126-26-009226",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626009226/0001829126-26-009226-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626009226/nexalintec_8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-08-20",
+      "accession": "0001829126-26-009173",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626009173/0001829126-26-009173-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626009173/nexalintec_8k.htm"
+    },
+    {
+      "form": "424B5",
+      "filed": "2026-08-20",
+      "accession": "0001829126-26-009171",
+      "file_number": "333-286711",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626009171/0001829126-26-009171-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626009171/nexalintech_424b5.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-08-17",
+      "accession": "0001829126-26-008934",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626008934/0001829126-26-008934-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626008934/nexalintec_8k.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-08-12",
+      "accession": "0001829126-26-008709",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626008709/0001829126-26-008709-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626008709/nexalintechno_10q.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-08-11",
+      "accession": "0001829126-26-008621",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626008621/0001829126-26-008621-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626008621/nexalintec_8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-07-29",
+      "accession": "0001829126-26-008047",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626008047/0001829126-26-008047-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626008047/nexalintec_8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-07-27",
+      "accession": "0001829126-26-007891",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626007891/0001829126-26-007891-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626007891/nexalintec_8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-06-17",
+      "accession": "0001829126-26-006624",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626006624/0001829126-26-006624-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626006624/nexalintec_8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-05-19",
+      "accession": "0001829126-26-005453",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626005453/0001829126-26-005453-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626005453/nexalintec_8k.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-05-08",
+      "accession": "0001829126-26-004854",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626004854/0001829126-26-004854-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626004854/nexalintechno_10q.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-04-22",
+      "accession": "0001829126-26-003765",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626003765/0001829126-26-003765-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626003765/nexalintec_8k.htm"
+    },
+    {
+      "form": "10-K",
+      "filed": "2026-03-25",
+      "accession": "0001829126-26-002673",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626002673/0001829126-26-002673-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626002673/nexalintech_10k.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-02-25",
+      "accession": "0001829126-26-001634",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626001634/0001829126-26-001634-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626001634/nexalintec_8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-01-23",
+      "accession": "0001829126-26-000513",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626000513/0001829126-26-000513-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626000513/nexalintech_8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2025-12-05",
+      "accession": "0001829126-25-009755",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912625009755/0001829126-25-009755-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912625009755/nexalintech_8k.htm"
+    }
+  ],
+  "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
+}

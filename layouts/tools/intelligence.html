@@ -1,0 +1,14 @@
+{{ define "main" }}
+<div class="intel" data-mode="{{ .Params.mode }}" id="intel">
+<nav class="intel-nav"><a href="/tools/">Intelligence desk</a> <span> / </span> <a href="/tools/dilution/">Dilution</a> <span> / </span> <a href="/tools/catalysts/">Catalysts</a></nav>
+<div class="page-title-block"><p class="eyebrow">THE TRADING LEDGER · SEC INTELLIGENCE</p><h1>{{ .Title }}</h1>
+{{ if eq .Params.mode "dilution" }}<p>Investigate financing instruments, potential share supply and balance-sheet pressure before researching a trade.</p>{{ else }}<p>Investigate disclosed events and their terms. Distinguish reported developments from conditional or promotional wording.</p>{{ end }}</div>
+<form id="intel-form" class="intel-search"><label for="intel-ticker">Ticker or company</label><div><input id="intel-ticker" list="intel-symbols" placeholder="NXL, FCUV, AKAN…" autocomplete="off" required><datalist id="intel-symbols"></datalist><button type="submit">Analyze</button></div><div id="intel-suggestions" class="intel-quick"></div></form>
+<p id="intel-status" role="status" aria-live="polite">Loading coverage…</p>
+<div id="intel-output"></div>
+<noscript>JavaScript is required to load a ticker dashboard. <a href="/stocks/">Browse static stock profiles instead.</a></noscript>
+<section class="research-notice"><strong>Data boundaries:</strong> Dated SEC disclosures, not a live market feed. Financing terms do not establish current selling or remaining capacity; automated matches require verification.</section>
+</div>
+{{ $css := resources.Get "css/intelligence.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+{{ $js := resources.Get "js/intelligence.js" | minify | fingerprint }}<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+{{ end }}

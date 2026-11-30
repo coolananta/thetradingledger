@@ -1,5 +1,4 @@
 ---
-title: "Welcome"
-description: "A candid, numbers-first trading journal — written and kept anonymously, one session at a time."
+title: "Home"
+description: "Independent stock intelligence: SEC filings, dated share supply research, quantitative studies and trading tools."
 ---
-

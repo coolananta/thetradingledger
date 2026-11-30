@@ -1,0 +1,19 @@
+{{ define "main" }}
+<article>
+  <div class="page-title-block">
+    <h1 class="title">{{ .Title }}</h1>
+    {{ with .Params.subtitle }}<p class="page-subtitle">{{ . }}</p>{{ end }}
+  </div>
+  {{ .Content }}
+  {{ if eq .Section "posts" }}
+    {{ $post := . }}{{ $related := slice }}
+    {{ range where site.RegularPages "Section" "stocks" }}
+      {{ $stock := . }}{{ $matches := false }}
+      {{ range .Params.journal_posts }}{{ with site.GetPage . }}{{ if eq .RelPermalink $post.RelPermalink }}{{ $matches = true }}{{ end }}{{ end }}{{ end }}
+      {{ if eq .Params.source_post $post.RelPermalink }}{{ $matches = true }}{{ end }}
+      {{ if $matches }}{{ $related = $related | append $stock }}{{ end }}
+    {{ end }}
+    {{ with $related }}<section class="research-notice"><strong>Related stock intelligence:</strong> {{ range . }}<a href="{{ .RelPermalink }}">{{ .Params.ticker }}</a> {{ end }}<p>Source-linked SEC research; historical journal observations are not current market data.</p></section>{{ end }}
+  {{ end }}
+</article>
+{{ end }}

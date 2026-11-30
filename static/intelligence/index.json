@@ -1,0 +1,415 @@
+[
+  {
+    "ticker": "AEMD",
+    "company": "AETHLON MEDICAL INC",
+    "checked_at": "2026-11-29T17:33:43+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "AKAN",
+    "company": "AKANDA CORP.",
+    "checked_at": "2026-11-29T17:35:26+00:00",
+    "documents": 2,
+    "reviewed": 1
+  },
+  {
+    "ticker": "AMIX",
+    "company": "Autonomix Medical, Inc.",
+    "checked_at": "2026-11-29T17:30:40+00:00",
+    "documents": 1,
+    "reviewed": 0
+  },
+  {
+    "ticker": "APVO",
+    "company": "Aptevo Therapeutics Inc.",
+    "checked_at": "2026-11-29T17:37:09+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "BFRG",
+    "company": "BullFrog AI Holdings, Inc.",
+    "checked_at": "2026-11-29T17:35:39+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "BIAF",
+    "company": "bioAffinity Technologies, Inc.",
+    "checked_at": "2026-11-29T17:38:05+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "BIVI",
+    "company": "BIOVIE INC.",
+    "checked_at": "2026-11-29T17:35:00+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "BNAI",
+    "company": "Brand Engagement Network Inc.",
+    "checked_at": "2026-11-29T17:34:20+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "BNGO",
+    "company": "Bionano Genomics, Inc.",
+    "checked_at": "2026-11-29T17:37:39+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "BOXL",
+    "company": "Boxlight Corp",
+    "checked_at": "2026-11-29T17:35:11+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "CETX",
+    "company": "CEMTREX INC",
+    "checked_at": "2026-11-29T17:34:51+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "CLRO",
+    "company": "CLEARONE INC",
+    "checked_at": "2026-11-29T17:35:55+00:00",
+    "documents": 3,
+    "reviewed": 1
+  },
+  {
+    "ticker": "DAIC",
+    "company": "CID Holdco, Inc.",
+    "checked_at": "2026-11-29T17:33:32+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "DARE",
+    "company": "Dare Bioscience, Inc.",
+    "checked_at": "2026-11-29T17:37:49+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "DCOY",
+    "company": "Decoy Therapeutics Inc.",
+    "checked_at": "2026-11-29T17:36:33+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "DKI",
+    "company": "DarkIris Inc.",
+    "checked_at": "2026-11-29T17:34:06+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "ELMT",
+    "company": "Elmet Group Co.",
+    "checked_at": "2026-11-29T17:35:21+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "FCUV",
+    "company": "FOCUS UNIVERSAL INC.",
+    "checked_at": "2026-11-29T17:36:09+00:00",
+    "documents": 3,
+    "reviewed": 1
+  },
+  {
+    "ticker": "FTFT",
+    "company": "Future FinTech Group Inc.",
+    "checked_at": "2026-11-29T17:35:32+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "GNS",
+    "company": "Genius Group Ltd",
+    "checked_at": "2026-11-29T17:35:01+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "GOVX",
+    "company": "GeoVax Labs, Inc.",
+    "checked_at": "2026-11-29T17:36:07+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "GRML",
+    "company": "Greenland Mines Ltd",
+    "checked_at": "2026-11-29T17:31:12+00:00",
+    "documents": 1,
+    "reviewed": 0
+  },
+  {
+    "ticker": "HCTI",
+    "company": "Healthcare Triangle, Inc.",
+    "checked_at": "2026-11-29T17:34:40+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "IBRX",
+    "company": "ImmunityBio, Inc.",
+    "checked_at": "2026-11-29T17:35:30+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "IMCC",
+    "company": "IM Cannabis Corp.",
+    "checked_at": "2026-11-29T17:33:22+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "INAB",
+    "company": "IN8BIO, INC.",
+    "checked_at": "2026-11-29T17:36:29+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "INLF",
+    "company": "INLIF Ltd",
+    "checked_at": "2026-11-29T17:36:22+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "JWEL",
+    "company": "Jowell Global Ltd.",
+    "checked_at": "2026-11-29T17:34:17+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "KXIN",
+    "company": "Kaixin Holdings",
+    "checked_at": "2026-11-29T17:33:54+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "LASE",
+    "company": "LASE Corp.",
+    "checked_at": "2026-11-29T17:36:59+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "LGHL",
+    "company": "Lion Group Holding Ltd",
+    "checked_at": "2026-11-29T17:32:24+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "LPCN",
+    "company": "Lipocine Inc.",
+    "checked_at": "2026-11-29T17:32:59+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "LUCY",
+    "company": "Innovative Eyewear Inc",
+    "checked_at": "2026-11-29T17:36:49+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "MEDS",
+    "company": "DataMeds AI, Inc.",
+    "checked_at": "2026-11-29T17:35:42+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "NRSN",
+    "company": "NeuroSense Therapeutics Ltd.",
+    "checked_at": "2026-11-29T17:37:21+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "NXL",
+    "company": "Nexalin Technology, Inc.",
+    "checked_at": "2026-11-29T17:35:11+00:00",
+    "documents": 2,
+    "reviewed": 4
+  },
+  {
+    "ticker": "OFAL",
+    "company": "OFA Group",
+    "checked_at": "2026-11-29T17:34:50+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "OMH",
+    "company": "Ohmyswift Ltd",
+    "checked_at": "2026-11-29T17:37:10+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "OPTT",
+    "company": "Ocean Power Technologies, Inc.",
+    "checked_at": "2026-11-29T17:37:28+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "PAVS",
+    "company": "Paranovus Entertainment Technology Ltd.",
+    "checked_at": "2026-11-29T17:36:03+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "PCLA",
+    "company": "PicoCELA Inc.",
+    "checked_at": "2026-11-29T17:33:11+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "PLAG",
+    "company": "Planet Green Holdings Corp.",
+    "checked_at": "2026-11-29T17:34:41+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "POM",
+    "company": "POMDOCTOR Ltd",
+    "checked_at": "2026-11-29T17:37:00+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "QNRX",
+    "company": "Quoin Pharmaceuticals Ltd.",
+    "checked_at": "2026-11-29T17:34:29+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "RETO",
+    "company": "ReTo Eco-Solutions, Inc.",
+    "checked_at": "2026-11-29T17:35:55+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "SBFM",
+    "company": "Sunshine Biopharma Inc.",
+    "checked_at": "2026-11-29T17:37:18+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "SDEV",
+    "company": "Stablecoin Development Corp",
+    "checked_at": "2026-11-29T17:36:52+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "SEAT",
+    "company": "Vivid Seats Inc.",
+    "checked_at": "2026-11-29T17:37:32+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "SLS",
+    "company": "SELLAS Life Sciences Group, Inc.",
+    "checked_at": "2026-11-29T17:35:20+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "SNTI",
+    "company": "Senti Biosciences Holdings, Inc.",
+    "checked_at": "2026-11-29T17:34:08+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "TOVX",
+    "company": "Theriva Biologics, Inc.",
+    "checked_at": "2026-11-29T17:36:37+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "VEEA",
+    "company": "VEEA INC.",
+    "checked_at": "2026-11-29T17:30:55+00:00",
+    "documents": 1,
+    "reviewed": 2
+  },
+  {
+    "ticker": "VEEE",
+    "company": "Twin Vee PowerCats, Co.",
+    "checked_at": "2026-11-29T17:31:29+00:00",
+    "documents": 1,
+    "reviewed": 2
+  },
+  {
+    "ticker": "WFF",
+    "company": "WF Holding Ltd",
+    "checked_at": "2026-11-29T17:36:43+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "WHLR",
+    "company": "Wheeler Real Estate Investment Trust, Inc.",
+    "checked_at": "2026-11-29T17:35:40+00:00",
+    "documents": 3,
+    "reviewed": 1
+  },
+  {
+    "ticker": "WXM",
+    "company": "WF International Ltd.",
+    "checked_at": "2026-11-29T17:34:29+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "XBIO",
+    "company": "Xenetic Biosciences, Inc.",
+    "checked_at": "2026-11-29T17:36:18+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "XCUR",
+    "company": "EXICURE, INC.",
+    "checked_at": "2026-11-29T17:35:12+00:00",
+    "documents": 0,
+    "reviewed": 0
+  },
+  {
+    "ticker": "YXT",
+    "company": "YXT.COM GROUP HOLDING Ltd",
+    "checked_at": "2026-11-29T17:36:13+00:00",
+    "documents": 0,
+    "reviewed": 0
+  }
+]

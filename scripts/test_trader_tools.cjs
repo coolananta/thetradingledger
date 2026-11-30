@@ -1,0 +1,10 @@
+const assert=require('node:assert/strict'),t=require('../assets/js/trader-tools.js');
+const approx=(a,b)=>assert(Math.abs(a-b)<1e-7,a+' != '+b);
+const s=t.scan(t.csv('ticker,previous_close,price,volume,float,same_time_avg_volume,bid,ask,catalyst\nABC,2,3,1200000,300000,200000,2.99,3.01,"a,b"'))[0];
+approx(s.gap,50);approx(s.turnover,4);approx(s.rvol,6);approx(s.spread,2/3);assert.equal(s.catalyst,'a,b');
+const unknown=t.scan(t.csv('ticker,previous_close,price,volume\nABC,2,3,100'))[0];assert.equal(unknown.float,null);assert.equal(unknown.rvol,null);assert.equal(unknown.spread,null);
+assert.throws(()=>t.scan(t.csv('ticker,previous_close,price,volume\nABC,0,3,100')));assert.throws(()=>t.csv('a,b\n"broken,2'));assert.throws(()=>t.scan(t.csv('ticker,previous_close,price,volume\nABC,2,3,100\nABC,2,3,100')));
+const p={side:'long',entry:3,stop:2.9,target:3.5,risk:50,buying_power:1500,slippage:.02,fees:.01,fixed:1};let r=t.plan(p);assert.equal(r.shares,376);approx(r.loss,49.88);approx(r.profit,175.72);assert.equal(t.plan({...p,buying_power:300}).shares,100);assert.equal(t.plan({...p,risk:1}).shares,0);assert.throws(()=>t.plan({...p,stop:3.1}));assert.equal(t.plan({...p,side:'short',stop:3.1,target:2.5}).shares,376);
+const q=t.trades(t.csv('ticker,side,entry,exit,quantity,fees,planned_risk,setup\nABC,long,3,3.5,100,2,25,VWAP\nABC,short,3,3.2,100,2,25,__proto__'));approx(q.net,26);approx(q.winRate,50);approx(q.drawdown,22);approx(q.expectancy,13);assert.equal(q.groups.length,2);
+const bars=t.csv('timestamp,open,high,low,close,volume\n2026-01-01T09:30:00-05:00,3,4,2,3,100\n2026-01-01T09:31:00-05:00,3,5,3,4,300');const b=t.intraday(bars);approx(b.vwap,3.75);assert.equal(b.volume,400);assert.equal(b.high,5);assert.equal(b.zones[0].volume,300);assert.throws(()=>t.intraday([...bars].reverse()));assert.throws(()=>t.intraday([{...bars[0],high:1},bars[1]]));
+console.log('PASS: CSV, scanner metrics, missing fields, duplicate ticker, long/short risk sizing and caps, closed trades, drawdown, intraday VWAP, validation and error paths.');

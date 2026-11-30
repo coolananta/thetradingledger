@@ -1,0 +1,296 @@
+{
+  "ticker": "BIVI",
+  "cik": 1580149,
+  "company": "BIOVIE INC.",
+  "checked_at": "2026-11-29T17:35:00+00:00",
+  "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001580149.json",
+  "shares_history": [
+    {
+      "asof": "2024-02-07",
+      "filed": "2024-02-13",
+      "shares": 39871098,
+      "accession": "0001520138-24-000069",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013824000069/0001520138-24-000069-index.html"
+    },
+    {
+      "asof": "2024-05-10",
+      "filed": "2024-05-14",
+      "shares": 61018606,
+      "accession": "0001520138-24-000204",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013824000204/0001520138-24-000204-index.html"
+    },
+    {
+      "asof": "2024-09-25",
+      "filed": "2024-09-30",
+      "shares": 7956660,
+      "accession": "0001520138-24-000324",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013824000324/0001520138-24-000324-index.html"
+    },
+    {
+      "asof": "2024-11-07",
+      "filed": "2024-11-13",
+      "shares": 17768174,
+      "accession": "0001520138-24-000425",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013824000425/0001520138-24-000425-index.html"
+    },
+    {
+      "asof": "2025-02-07",
+      "filed": "2025-02-11",
+      "shares": 18451981,
+      "accession": "0001520138-25-000056",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013825000056/0001520138-25-000056-index.html"
+    },
+    {
+      "asof": "2025-05-05",
+      "filed": "2025-05-12",
+      "shares": 18562376,
+      "accession": "0001520138-25-000144",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013825000144/0001520138-25-000144-index.html"
+    },
+    {
+      "asof": "2025-08-15",
+      "filed": "2025-08-15",
+      "shares": 7534225,
+      "accession": "0001520138-25-000268",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013825000268/0001520138-25-000268-index.html"
+    },
+    {
+      "asof": "2025-11-07",
+      "filed": "2025-11-10",
+      "shares": 7540316,
+      "accession": "0001520138-25-000343",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013825000343/0001520138-25-000343-index.html"
+    },
+    {
+      "asof": "2026-02-05",
+      "filed": "2026-02-06",
+      "shares": 7543571,
+      "accession": "0001520138-26-000052",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000052/0001520138-26-000052-index.html"
+    },
+    {
+      "asof": "2026-05-11",
+      "filed": "2026-05-11",
+      "shares": 7541839,
+      "accession": "0001520138-26-000154",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000154/0001520138-26-000154-index.html"
+    },
+    {
+      "asof": "2026-08-10",
+      "filed": "2026-08-13",
+      "shares": 7542638,
+      "accession": "0001520138-26-000332",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000332/0001520138-26-000332-index.html"
+    },
+    {
+      "asof": "2026-11-05",
+      "filed": "2026-11-06",
+      "shares": 10724724,
+      "accession": "0001520138-26-000461",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000461/0001520138-26-000461-index.html"
+    }
+  ],
+  "filings": [
+    {
+      "form": "S-1",
+      "filed": "2026-11-24",
+      "accession": "0001520138-26-000524",
+      "file_number": "333-300263",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000524/0001520138-26-000524-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000524/bivi_s1.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-11-10",
+      "accession": "0001520138-26-000471",
+      "file_number": "001-39015",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000471/0001520138-26-000471-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000471/bivi-20261110_8k.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-11-06",
+      "accession": "0001520138-26-000461",
+      "file_number": "001-39015",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000461/0001520138-26-000461-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000461/bivi-20260930_10q.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-11-06",
+      "accession": "0001520138-26-000460",
+      "file_number": "001-39015",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000460/0001520138-26-000460-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000460/bivi-20261105_8k.htm"
+    },
+    {
+      "form": "424B5",
+      "filed": "2026-11-05",
+      "accession": "0001520138-26-000457",
+      "file_number": "333-296924",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000457/0001520138-26-000457-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000457/bivi-424b5.htm"
+    },
+    {
+      "form": "424B5",
+      "filed": "2026-11-05",
+      "accession": "0001520138-26-000454",
+      "file_number": "333-296924",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000454/0001520138-26-000454-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000454/bivi-424b5.htm"
+    },
+    {
+      "form": "424B5",
+      "filed": "2026-11-04",
+      "accession": "0001520138-26-000450",
+      "file_number": "333-296924",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000450/0001520138-26-000450-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000450/bivi-424b5.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-09-14",
+      "accession": "0001520138-26-000391",
+      "file_number": "001-39015",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000391/0001520138-26-000391-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000391/bivi-20260911_8k.htm"
+    },
+    {
+      "form": "424B5",
+      "filed": "2026-09-14",
+      "accession": "0001520138-26-000389",
+      "file_number": "333-296924",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000389/0001520138-26-000389-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000389/bivi-424b5.htm"
+    },
+    {
+      "form": "S-1/A",
+      "filed": "2026-08-14",
+      "accession": "0001520138-26-000350",
+      "file_number": "333-297552",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000350/0001520138-26-000350-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000350/bivi_s1a3-3.htm"
+    },
+    {
+      "form": "10-K",
+      "filed": "2026-08-13",
+      "accession": "0001520138-26-000332",
+      "file_number": "001-39015",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000332/0001520138-26-000332-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000332/bivi-20260630_10kv8.htm"
+    },
+    {
+      "form": "S-1/A",
+      "filed": "2026-08-06",
+      "accession": "0001520138-26-000313",
+      "file_number": "333-297552",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000313/0001520138-26-000313-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000313/bivi_s1a2.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-08-06",
+      "accession": "0001520138-26-000312",
+      "file_number": "001-39015",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000312/0001520138-26-000312-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000312/bivi-20260806_8k.htm"
+    },
+    {
+      "form": "S-1/A",
+      "filed": "2026-07-31",
+      "accession": "0001520138-26-000299",
+      "file_number": "333-297552",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000299/0001520138-26-000299-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000299/bivi_s1a1.htm"
+    },
+    {
+      "form": "S-1",
+      "filed": "2026-07-17",
+      "accession": "0001520138-26-000276",
+      "file_number": "333-297552",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000276/0001520138-26-000276-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000276/bivi_s1.htm"
+    },
+    {
+      "form": "EFFECT",
+      "filed": "2026-06-29",
+      "accession": "9999999995-26-002154",
+      "file_number": "333-296924",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/999999999526002154/9999999995-26-002154-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/999999999526002154/xslEFFECTX01%2Fprimary_doc.xml"
+    },
+    {
+      "form": "S-3",
+      "filed": "2026-06-18",
+      "accession": "0001520138-26-000244",
+      "file_number": "333-296924",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000244/0001520138-26-000244-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000244/bivi_s3.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-05-11",
+      "accession": "0001520138-26-000154",
+      "file_number": "001-39015",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000154/0001520138-26-000154-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000154/bivi-20260331_10q.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-02-06",
+      "accession": "0001520138-26-000052",
+      "file_number": "001-39015",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000052/0001520138-26-000052-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000052/bivi-20251231_10q.htm"
+    },
+    {
+      "form": "EFFECT",
+      "filed": "2025-11-18",
+      "accession": "9999999995-25-003311",
+      "file_number": "333-288525",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/999999999525003311/9999999995-25-003311-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/999999999525003311/xslEFFECTX01%2Fprimary_doc.xml"
+    },
+    {
+      "form": "8-K",
+      "filed": "2025-11-13",
+      "accession": "0001520138-25-000352",
+      "file_number": "001-39015",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013825000352/0001520138-25-000352-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013825000352/bivi-20251113_8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2025-11-12",
+      "accession": "0001520138-25-000347",
+      "file_number": "001-39015",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013825000347/0001520138-25-000347-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013825000347/bivi-20251110_8k.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2025-11-10",
+      "accession": "0001520138-25-000343",
+      "file_number": "001-39015",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013825000343/0001520138-25-000343-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013825000343/bivi-20250930_10q.htm"
+    },
+    {
+      "form": "POS AM",
+      "filed": "2025-10-06",
+      "accession": "0001520138-25-000294",
+      "file_number": "333-288525",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013825000294/0001520138-25-000294-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013825000294/bivi_posam.htm"
+    },
+    {
+      "form": "424B3",
+      "filed": "2025-10-06",
+      "accession": "0001520138-25-000292",
+      "file_number": "333-288525",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013825000292/0001520138-25-000292-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013825000292/bivi_424b3.htm"
+    }
+  ],
+  "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
+}

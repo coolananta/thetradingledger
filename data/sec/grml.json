@@ -1,0 +1,297 @@
+{
+  "ticker": "GRML",
+  "cik": 1907223,
+  "company": "Greenland Mines Ltd",
+  "checked_at": "2026-11-29T17:31:12+00:00",
+  "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001907223.json",
+  "shares_history": [
+    {
+      "asof": "2024-04-16",
+      "filed": "2024-04-17",
+      "shares": 1760194,
+      "accession": "0001213900-24-033573",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390024033573/0001213900-24-033573-index.html"
+    },
+    {
+      "asof": "2024-05-22",
+      "filed": "2024-05-23",
+      "shares": 5165194,
+      "accession": "0001213900-24-046038",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390024046038/0001213900-24-046038-index.html"
+    },
+    {
+      "asof": "2024-08-16",
+      "filed": "2024-08-19",
+      "shares": 17229515,
+      "accession": "0001213900-24-070786",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390024070786/0001213900-24-070786-index.html"
+    },
+    {
+      "asof": "2024-11-19",
+      "filed": "2024-11-19",
+      "shares": 21263515,
+      "accession": "0001213900-24-100218",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390024100218/0001213900-24-100218-index.html"
+    },
+    {
+      "asof": "2025-03-31",
+      "filed": "2025-03-31",
+      "shares": 28510632,
+      "accession": "0001213900-25-026372",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390025026372/0001213900-25-026372-index.html"
+    },
+    {
+      "asof": "2025-05-14",
+      "filed": "2025-05-15",
+      "shares": 32494389,
+      "accession": "0001213900-25-043529",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390025043529/0001213900-25-043529-index.html"
+    },
+    {
+      "asof": "2025-08-15",
+      "filed": "2025-08-18",
+      "shares": 61374435,
+      "accession": "0001213900-25-077684",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390025077684/0001213900-25-077684-index.html"
+    },
+    {
+      "asof": "2025-11-13",
+      "filed": "2025-11-13",
+      "shares": 72536722,
+      "accession": "0001213900-25-109920",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390025109920/0001213900-25-109920-index.html"
+    },
+    {
+      "asof": "2026-03-31",
+      "filed": "2026-08-14",
+      "shares": 121238660,
+      "accession": "0001213900-26-090213",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026090213/0001213900-26-090213-index.html"
+    },
+    {
+      "asof": "2026-05-20",
+      "filed": "2026-08-14",
+      "shares": 121238660,
+      "accession": "0001213900-26-090289",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026090289/0001213900-26-090289-index.html"
+    },
+    {
+      "asof": "2026-08-17",
+      "filed": "2026-08-17",
+      "shares": 158850637,
+      "accession": "0001213900-26-090821",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026090821/0001213900-26-090821-index.html"
+    },
+    {
+      "asof": "2026-11-12",
+      "filed": "2026-11-16",
+      "shares": 14819209,
+      "accession": "0001628280-26-074054",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000162828026074054/0001628280-26-074054-index.html"
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filed": "2026-11-20",
+      "accession": "0001213900-26-122744",
+      "file_number": "001-41340",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026122744/0001213900-26-122744-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026122744/ea0313126-8k_greenland.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-11-16",
+      "accession": "0001628280-26-074054",
+      "file_number": "001-41340",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000162828026074054/0001628280-26-074054-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000162828026074054/grml-20260930.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-11-12",
+      "accession": "0001213900-26-119002",
+      "file_number": "001-41340",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026119002/0001213900-26-119002-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026119002/ea0312080-8k_greenland.htm"
+    },
+    {
+      "form": "EFFECT",
+      "filed": "2026-11-03",
+      "accession": "9999999995-26-003424",
+      "file_number": "333-299645",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/999999999526003424/9999999995-26-003424-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/999999999526003424/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+      "form": "S-1",
+      "filed": "2026-10-26",
+      "accession": "0001213900-26-112563",
+      "file_number": "333-299645",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026112563/0001213900-26-112563-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026112563/ea0309329-s1_greenland.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/1907223/999999999526003424/9999999995-26-003424-index.html"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-10-02",
+      "accession": "0001213900-26-106394",
+      "file_number": "001-41340",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026106394/0001213900-26-106394-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026106394/ea0307566-8k_greenland.htm"
+    },
+    {
+      "form": "424B5",
+      "filed": "2026-09-28",
+      "accession": "0001213900-26-104114",
+      "file_number": "333-288533",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026104114/0001213900-26-104114-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026104114/ea0306753-424b5_green.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-09-28",
+      "accession": "0001213900-26-104099",
+      "file_number": "001-41340",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026104099/0001213900-26-104099-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026104099/ea0306751-8k_greenland.htm"
+    },
+    {
+      "form": "424B5",
+      "filed": "2026-09-23",
+      "accession": "0001213900-26-102710",
+      "file_number": "333-288533",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026102710/0001213900-26-102710-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026102710/ea0306362-424b5_green.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-09-23",
+      "accession": "0001213900-26-102691",
+      "file_number": "001-41340",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026102691/0001213900-26-102691-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026102691/ea0306408-8k_greenland.htm"
+    },
+    {
+      "form": "424B5",
+      "filed": "2026-09-23",
+      "accession": "0001213900-26-102411",
+      "file_number": "333-288533",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026102411/0001213900-26-102411-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026102411/ea0306359-424b5_greenland.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-09-11",
+      "accession": "0001213900-26-099294",
+      "file_number": "001-41340",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026099294/0001213900-26-099294-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026099294/ea0305282-8k_greenland.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-09-04",
+      "accession": "0001213900-26-097770",
+      "file_number": "001-41340",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026097770/0001213900-26-097770-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026097770/ea0304732-8k_greenland.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-08-27",
+      "accession": "0001213900-26-094429",
+      "file_number": "001-41340",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026094429/0001213900-26-094429-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026094429/ea0303537-8k_greenland.htm"
+    },
+    {
+      "form": "424B5",
+      "filed": "2026-08-27",
+      "accession": "0001213900-26-094216",
+      "file_number": "333-288533",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026094216/0001213900-26-094216-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026094216/ea0303562-424b5_green.htm"
+    },
+    {
+      "form": "424B5",
+      "filed": "2026-08-25",
+      "accession": "0001213900-26-093597",
+      "file_number": "333-288533",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026093597/0001213900-26-093597-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026093597/ea0303382-424b5_green.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-08-24",
+      "accession": "0001213900-26-093122",
+      "file_number": "001-41340",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026093122/0001213900-26-093122-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026093122/ea0303162-8k_greenland.htm"
+    },
+    {
+      "form": "424B5",
+      "filed": "2026-08-24",
+      "accession": "0001213900-26-093106",
+      "file_number": "333-288533",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026093106/0001213900-26-093106-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026093106/ea0303090-424b5_greenland.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-08-17",
+      "accession": "0001213900-26-090821",
+      "file_number": "001-41340",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026090821/0001213900-26-090821-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026090821/ea0298606-10q_greenland.htm"
+    },
+    {
+      "form": "10-Q/A",
+      "filed": "2026-08-14",
+      "accession": "0001213900-26-090289",
+      "file_number": "001-41340",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026090289/0001213900-26-090289-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026090289/ea0301759-10qa1_greenland.htm"
+    },
+    {
+      "form": "10-K/A",
+      "filed": "2026-08-14",
+      "accession": "0001213900-26-090213",
+      "file_number": "001-41340",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026090213/0001213900-26-090213-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026090213/ea0301758-10ka1_greenland.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-08-10",
+      "accession": "0001213900-26-087103",
+      "file_number": "001-41340",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026087103/0001213900-26-087103-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026087103/ea0301192-8k_greenland.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-07-23",
+      "accession": "0001213900-26-080649",
+      "file_number": "001-41340",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026080649/0001213900-26-080649-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026080649/ea0298948-8k_greenland.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-07-21",
+      "accession": "0001213900-26-080040",
+      "file_number": "001-41340",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026080040/0001213900-26-080040-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026080040/ea0298725-8k_greenland.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-07-20",
+      "accession": "0001213900-26-079638",
+      "file_number": "001-41340",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026079638/0001213900-26-079638-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026079638/ea0298432-8k_greenland.htm"
+    }
+  ],
+  "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
+}

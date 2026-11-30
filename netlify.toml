@@ -1,11 +1,12 @@
 [build]
-  command = "hugo --gc --minify"
+  command = "python3 scripts/generate_stocks.py && hugo --gc --minify --cleanDestinationDir --panicOnWarning && python3 scripts/check_site.py public"
   publish = "public"
 
 [build.environment]
-  HUGO_VERSION = "0.166.0"
+  HUGO_VERSION = "0.170.1"
   HUGO_EXTENDED = "true"
   HUGO_ENV = "production"
+  PYTHON_VERSION = "3.12"
 
 # Long-lived caching for static, hashed assets keeps repeat visits fast.
 # Hugo Pipes fingerprints the compiled CSS (a content hash in the filename),
@@ -31,3 +32,123 @@
     X-Frame-Options = "DENY"
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
+
+[[redirects]]
+  from = "/categories/micro-cap/"
+  to = "/categories/low-float/"
+  status = 301
+
+[[redirects]]
+  from = "/categories/low-float-stocks/"
+  to = "/categories/low-float/"
+  status = 301
+
+[[redirects]]
+  from = "/categories/momentum/"
+  to = "/categories/setups/"
+  status = 301
+
+[[redirects]]
+  from = "/categories/float-rotation/"
+  to = "/categories/low-float/"
+  status = 301
+
+[[redirects]]
+  from = "/categories/case-study/"
+  to = "/categories/low-float/"
+  status = 301
+
+[[redirects]]
+  from = "/categories/china-adr/"
+  to = "/categories/low-float/"
+  status = 301
+
+[[redirects]]
+  from = "/categories/pre-market/"
+  to = "/categories/setups/"
+  status = 301
+
+[[redirects]]
+  from = "/categories/merger-arbitrage/"
+  to = "/categories/catalysts/"
+  status = 301
+
+[[redirects]]
+  from = "/categories/hong-kong/"
+  to = "/categories/low-float/"
+  status = 301
+
+[[redirects]]
+  from = "/categories/vwap/"
+  to = "/categories/setups/"
+  status = 301
+
+[[redirects]]
+  from = "/categories/trading-psychology/"
+  to = "/categories/psychology/"
+  status = 301
+
+[[redirects]]
+  from = "/categories/trading-journal/"
+  to = "/posts/"
+  status = 301
+
+[[redirects]]
+  from = "/categories/overtrading/"
+  to = "/categories/psychology/"
+  status = 301
+
+[[redirects]]
+  from = "/categories/reverse-split/"
+  to = "/categories/catalysts/"
+  status = 301
+
+[[redirects]]
+  from = "/categories/biotech/"
+  to = "/categories/catalysts/"
+  status = 301
+
+[[redirects]]
+  from = "/categories/exit-strategy/"
+  to = "/categories/risk-management/"
+  status = 301
+
+[[redirects]]
+  from = "/categories/short-squeeze/"
+  to = "/categories/setups/"
+  status = 301
+
+[[redirects]]
+  from = "/categories/execution/"
+  to = "/categories/risk-management/"
+  status = 301
+
+[[redirects]]
+  from = "/categories/weekly-review/"
+  to = "/categories/journal/"
+  status = 301
+
+[[redirects]]
+  from = "/categories/expected-value/"
+  to = "/categories/risk-management/"
+  status = 301
+
+[[redirects]]
+  from = "/categories/dilution/"
+  to = "/categories/catalysts/"
+  status = 301
+
+[[redirects]]
+  from = "/categories/technical-analysis/"
+  to = "/categories/setups/"
+  status = 301
+
+[[redirects]]
+  from = "/posts/2026-09-21-why-missing-the-first-entry-sometimes-means-no-trade-at-all/"
+  to = "/posts/2026-09-21-grml-veee/"
+  status = 301
+
+[[headers]]
+  for = "/intelligence/*"
+  [headers.values]
+    Cache-Control = "public, max-age=300, must-revalidate"

@@ -1,0 +1,29 @@
+{{ define "main" }}
+{{ $stocks := where site.RegularPages "Section" "stocks" }}
+{{ $filings := 0 }}{{ $shares := 0 }}{{ $reviewed := 0 }}
+{{ range $stocks }}{{ with .Params.sec }}{{ $filings = add $filings (len .filings) }}{{ $shares = add $shares (len .shares_history) }}{{ end }}{{ with .Params.reviewed_financing }}{{ $reviewed = add $reviewed (len .) }}{{ end }}{{ end }}
+<section class="product-hero">
+  <p class="eyebrow">INDEPENDENT STOCK INTELLIGENCE</p>
+  <h1>Understand the stock beyond its chart.</h1>
+  <p class="hero-copy">Source-linked SEC disclosures, share-count history and financing research for active US equity traders.</p>
+  <form class="hero-search" action="/stocks/" method="get">
+    <label for="home-ticker">Find a stock or company</label>
+    <div><input id="home-ticker" name="q" type="search" placeholder="NXL, AKAN, CLRO…" autocomplete="off"><button type="submit">Search stocks</button></div>
+  </form>
+  <a class="hero-link" href="/stocks/">Explore the stock intelligence directory →</a>
+</section>
+<div class="product-metrics" aria-label="Current research coverage">
+  <div><strong>{{ len $stocks }}</strong><span>Stock profiles</span></div>
+  <div><strong>{{ lang.FormatNumber 0 $filings }}</strong><span>Filing references</span></div>
+  <div><strong>{{ lang.FormatNumber 0 $shares }}</strong><span>Share observations</span></div>
+  <div><strong>{{ $reviewed }}</strong><span>Reviewed financing facts</span></div>
+</div>
+<h2>Research with a clearer view of supply</h2>
+<div class="product-grid">
+  <a class="product-card" href="/stocks/"><span class="product-kicker">01 · STOCK INTELLIGENCE</span><h3>Financing and share supply</h3><p>Explore SEC filings, reported outstanding shares, financing references and dated registration records.</p><span class="product-link">Find a stock →</span></a>
+  <a class="product-card" href="/research/"><span class="product-kicker">02 · RESEARCH</span><h3>Compare stocks and disclosures</h3><p>Screen financial pressure, reviewed financing terms and dated corporate events across our covered issuers.</p><span class="product-link">Explore research →</span></a>
+  <a class="product-card" href="/tools/"><span class="product-kicker">03 · TOOLS</span><h3>Intelligence desk</h3><p>Investigate dilution, potential supply and disclosed catalysts with an automated ticker lookup.</p><span class="product-link">Open tools →</span></a>
+  <a class="product-card" href="/posts/"><span class="product-kicker">04 · JOURNAL</span><h3>Real trading case studies</h3><p>Read the original journal by setup, catalysts, risk management or trading psychology.</p><span class="product-link">Browse journal →</span></a>
+</div>
+<section class="research-notice"><strong>Transparent by design.</strong> All SEC observations are dated. Reported outstanding shares are not float; historical financing terms are not live selling pressure. <a href="/methodology/">Read the methodology</a>.</section>
+{{ end }}

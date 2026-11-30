@@ -1,0 +1,563 @@
+{
+  "ticker": "AEMD",
+  "company": "AETHLON MEDICAL INC",
+  "cik": 882291,
+  "checked_at": "2026-11-29T17:33:43+00:00",
+  "shares_history": [
+    {
+      "asof": "2024-02-09",
+      "filed": "2024-02-14",
+      "shares": 2620399,
+      "accession": "0001683168-24-000993",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316824000993/0001683168-24-000993-index.html"
+    },
+    {
+      "asof": "2024-06-25",
+      "filed": "2024-06-27",
+      "shares": 13899725,
+      "accession": "0001683168-24-004530",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316824004530/0001683168-24-004530-index.html"
+    },
+    {
+      "asof": "2024-08-14",
+      "filed": "2024-08-14",
+      "shares": 13937327,
+      "accession": "0001683168-24-005708",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316824005708/0001683168-24-005708-index.html"
+    },
+    {
+      "asof": "2024-11-06",
+      "filed": "2024-11-13",
+      "shares": 13961998,
+      "accession": "0001683168-24-007984",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316824007984/0001683168-24-007984-index.html"
+    },
+    {
+      "asof": "2025-02-10",
+      "filed": "2025-02-12",
+      "shares": 14457096,
+      "accession": "0001683168-25-000960",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316825000960/0001683168-25-000960-index.html"
+    },
+    {
+      "asof": "2025-06-24",
+      "filed": "2025-06-26",
+      "shares": 2585316,
+      "accession": "0001683168-25-004780",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316825004780/0001683168-25-004780-index.html"
+    },
+    {
+      "asof": "2025-08-13",
+      "filed": "2025-08-13",
+      "shares": 2598711,
+      "accession": "0001683168-25-006049",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316825006049/0001683168-25-006049-index.html"
+    },
+    {
+      "asof": "2025-11-10",
+      "filed": "2025-11-12",
+      "shares": 761318,
+      "accession": "0001683168-25-008271",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316825008271/0001683168-25-008271-index.html"
+    },
+    {
+      "asof": "2026-02-11",
+      "filed": "2026-02-12",
+      "shares": 1315110,
+      "accession": "0001683168-26-000964",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826000964/0001683168-26-000964-index.html"
+    },
+    {
+      "asof": "2026-06-08",
+      "filed": "2026-06-10",
+      "shares": 2370560,
+      "accession": "0001683168-26-004710",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826004710/0001683168-26-004710-index.html"
+    },
+    {
+      "asof": "2026-08-10",
+      "filed": "2026-08-13",
+      "shares": 711136,
+      "accession": "0001683168-26-006347",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826006347/0001683168-26-006347-index.html"
+    },
+    {
+      "asof": "2026-11-12",
+      "filed": "2026-11-12",
+      "shares": 1607367,
+      "accession": "0001683168-26-008623",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008623/0001683168-26-008623-index.html"
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filed": "2026-11-16",
+      "accession": "0001683168-26-008860",
+      "file_number": "001-37487",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008860/0001683168-26-008860-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008860/aethlon_8k.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-11-12",
+      "accession": "0001683168-26-008623",
+      "file_number": "001-37487",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008623/0001683168-26-008623-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008623/aethlon_i10q-093026.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-11-12",
+      "accession": "0001683168-26-008622",
+      "file_number": "001-37487",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008622/0001683168-26-008622-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008622/aethlon_8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-10-09",
+      "accession": "0001683168-26-007749",
+      "file_number": "001-37487",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826007749/0001683168-26-007749-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826007749/aethlon_8k.htm"
+    },
+    {
+      "form": "8-K/A",
+      "filed": "2026-10-05",
+      "accession": "0001683168-26-007613",
+      "file_number": "001-37487",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826007613/0001683168-26-007613-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826007613/aethlon_8ka1.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-10-01",
+      "accession": "0001683168-26-007542",
+      "file_number": "001-37487",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826007542/0001683168-26-007542-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826007542/aethlon_8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-09-17",
+      "accession": "0001683168-26-007206",
+      "file_number": "001-37487",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826007206/0001683168-26-007206-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826007206/aethlon_8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-09-15",
+      "accession": "0001683168-26-007126",
+      "file_number": "001-37487",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826007126/0001683168-26-007126-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826007126/aethlon_8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-08-31",
+      "accession": "0001683168-26-006815",
+      "file_number": "001-37487",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826006815/0001683168-26-006815-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826006815/aethlon_8k.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-08-13",
+      "accession": "0001683168-26-006347",
+      "file_number": "001-37487",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826006347/0001683168-26-006347-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826006347/aethlon_i10q-063026.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-08-13",
+      "accession": "0001683168-26-006344",
+      "file_number": "001-37487",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826006344/0001683168-26-006344-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826006344/aethlon_8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-07-31",
+      "accession": "0001683168-26-005850",
+      "file_number": "001-37487",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826005850/0001683168-26-005850-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826005850/aethlon_8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-07-08",
+      "accession": "0001683168-26-005338",
+      "file_number": "001-37487",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826005338/0001683168-26-005338-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826005338/aethlon_8k.htm"
+    },
+    {
+      "form": "424B3",
+      "filed": "2026-07-07",
+      "accession": "0001683168-26-005322",
+      "file_number": "333-296933",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826005322/0001683168-26-005322-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826005322/aethlon_424b3.htm"
+    },
+    {
+      "form": "EFFECT",
+      "filed": "2026-07-06",
+      "accession": "9999999995-26-002203",
+      "file_number": "333-296933",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/999999999526002203/9999999995-26-002203-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/999999999526002203/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+      "form": "S-1/A",
+      "filed": "2026-07-01",
+      "accession": "0001683168-26-005219",
+      "file_number": "333-296933",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826005219/0001683168-26-005219-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826005219/aethlon_s1a2.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/882291/999999999526002203/9999999995-26-002203-index.html"
+    },
+    {
+      "form": "S-1/A",
+      "filed": "2026-07-01",
+      "accession": "0001683168-26-005203",
+      "file_number": "333-296933",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826005203/0001683168-26-005203-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826005203/aethlon_s1a1.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/882291/999999999526002203/9999999995-26-002203-index.html"
+    },
+    {
+      "form": "S-1",
+      "filed": "2026-06-22",
+      "accession": "0001683168-26-005003",
+      "file_number": "333-296933",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826005003/0001683168-26-005003-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826005003/aethlon_s1.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/882291/999999999526002203/9999999995-26-002203-index.html"
+    },
+    {
+      "form": "10-K",
+      "filed": "2026-06-10",
+      "accession": "0001683168-26-004710",
+      "file_number": "001-37487",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826004710/0001683168-26-004710-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826004710/aethlon_i10k-033126.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-06-10",
+      "accession": "0001683168-26-004707",
+      "file_number": "001-37487",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826004707/0001683168-26-004707-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826004707/aethlon_8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-06-04",
+      "accession": "0001683168-26-004540",
+      "file_number": "001-37487",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826004540/0001683168-26-004540-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826004540/aethlon_8k.htm"
+    },
+    {
+      "form": "424B5",
+      "filed": "2026-06-04",
+      "accession": "0001683168-26-004539",
+      "file_number": "333-292405",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826004539/0001683168-26-004539-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826004539/aethlon_424b5.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-03-17",
+      "accession": "0001683168-26-001887",
+      "file_number": "001-37487",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826001887/0001683168-26-001887-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826001887/aethlon_8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-02-23",
+      "accession": "0001683168-26-001259",
+      "file_number": "001-37487",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826001259/0001683168-26-001259-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826001259/aethlon_8k.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-02-12",
+      "accession": "0001683168-26-000964",
+      "file_number": "001-37487",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826000964/0001683168-26-000964-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826000964/aethlon_i10q-123125.htm"
+    }
+  ],
+  "financials": {
+    "cash": {
+      "value": 6486639,
+      "end": "2026-09-30",
+      "filed": "2026-11-12",
+      "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008623/0001683168-26-008623-index.html"
+    },
+    "operating_cash_flow": {
+      "value": -3632991,
+      "end": "2026-09-30",
+      "filed": "2026-11-12",
+      "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008623/0001683168-26-008623-index.html",
+      "start": "2026-04-01",
+      "days": 183
+    },
+    "runway_months": 10.7
+  },
+  "registrations": [
+    {
+      "file_number": "333-296933",
+      "status": "Effectiveness notice observed; current applicability unverified",
+      "latest_date": "2026-07-07",
+      "events": [
+        {
+          "form": "S-1",
+          "filed": "2026-06-22",
+          "accession": "0001683168-26-005003",
+          "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826005003/0001683168-26-005003-index.html"
+        },
+        {
+          "form": "S-1/A",
+          "filed": "2026-07-01",
+          "accession": "0001683168-26-005203",
+          "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826005203/0001683168-26-005203-index.html"
+        },
+        {
+          "form": "S-1/A",
+          "filed": "2026-07-01",
+          "accession": "0001683168-26-005219",
+          "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826005219/0001683168-26-005219-index.html"
+        },
+        {
+          "form": "EFFECT",
+          "filed": "2026-07-06",
+          "accession": "9999999995-26-002203",
+          "url": "https://www.sec.gov/Archives/edgar/data/882291/999999999526002203/9999999995-26-002203-index.html"
+        },
+        {
+          "form": "424B3",
+          "filed": "2026-07-07",
+          "accession": "0001683168-26-005322",
+          "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826005322/0001683168-26-005322-index.html"
+        }
+      ]
+    },
+    {
+      "file_number": "333-292405",
+      "status": "No registration or effectiveness notice in captured window",
+      "latest_date": "2026-06-04",
+      "events": [
+        {
+          "form": "424B5",
+          "filed": "2026-06-04",
+          "accession": "0001683168-26-004539",
+          "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826004539/0001683168-26-004539-index.html"
+        }
+      ]
+    }
+  ],
+  "filing_items": {
+    "0001683168-26-008860": [
+      {
+        "code": "7.01",
+        "label": "Regulation FD disclosure"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001683168-26-008623": [],
+    "0001683168-26-008622": [
+      {
+        "code": "2.02",
+        "label": "Results of operations and financial condition"
+      },
+      {
+        "code": "7.01",
+        "label": "Regulation FD disclosure"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001683168-26-007749": [
+      {
+        "code": "5.03",
+        "label": "Amendments to charter or bylaws"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001683168-26-007613": [
+      {
+        "code": "5.07",
+        "label": "Submission of matters to vote"
+      }
+    ],
+    "0001683168-26-007542": [
+      {
+        "code": "5.02",
+        "label": "Departure or appointment of directors/officers"
+      },
+      {
+        "code": "5.07",
+        "label": "Submission of matters to vote"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001683168-26-007206": [
+      {
+        "code": "1.01",
+        "label": "Entry into a material definitive agreement"
+      },
+      {
+        "code": "5.01",
+        "label": "Changes in control"
+      },
+      {
+        "code": "7.01",
+        "label": "Regulation FD disclosure"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001683168-26-007126": [
+      {
+        "code": "5.02",
+        "label": "Departure or appointment of directors/officers"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001683168-26-006815": [
+      {
+        "code": "8.01",
+        "label": "Other events"
+      }
+    ],
+    "0001683168-26-006347": [],
+    "0001683168-26-006344": [
+      {
+        "code": "2.02",
+        "label": "Results of operations and financial condition"
+      },
+      {
+        "code": "7.01",
+        "label": "Regulation FD disclosure"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001683168-26-005850": [
+      {
+        "code": "3.03",
+        "label": "Material modification of security-holder rights"
+      },
+      {
+        "code": "5.03",
+        "label": "Amendments to charter or bylaws"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001683168-26-005338": [
+      {
+        "code": "1.01",
+        "label": "Entry into a material definitive agreement"
+      },
+      {
+        "code": "8.01",
+        "label": "Other events"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001683168-26-005322": [],
+    "9999999995-26-002203": [],
+    "0001683168-26-005219": [],
+    "0001683168-26-005203": [],
+    "0001683168-26-005003": [],
+    "0001683168-26-004710": [],
+    "0001683168-26-004707": [
+      {
+        "code": "2.02",
+        "label": "Results of operations and financial condition"
+      },
+      {
+        "code": "7.01",
+        "label": "Regulation FD disclosure"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001683168-26-004540": [
+      {
+        "code": "8.01",
+        "label": "Other events"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001683168-26-004539": [],
+    "0001683168-26-001887": [
+      {
+        "code": "8.01",
+        "label": "Other events"
+      }
+    ],
+    "0001683168-26-001259": [
+      {
+        "code": "5.02",
+        "label": "Departure or appointment of directors/officers"
+      },
+      {
+        "code": "5.03",
+        "label": "Amendments to charter or bylaws"
+      },
+      {
+        "code": "5.07",
+        "label": "Submission of matters to vote"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001683168-26-000964": []
+  },
+  "reviewed": [],
+  "documents": [],
+  "document_failures": [],
+  "eligible_documents": 24,
+  "coverage": "Primary documents only; no exhibit or live news coverage."
+}

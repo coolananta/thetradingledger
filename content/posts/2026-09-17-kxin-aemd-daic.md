@@ -3,7 +3,8 @@ title: "I Had DAIC on My Watchlist. I Still Missed It."
 subtitle: "KXIN, AEMD, and a stock that was fighting delisting the day before it exploded higher"
 description: "A $4 day trading KXIN and AEMD, and the real reason DAIC's Envoy Technologies squeeze got away from me despite every signal screaming buy — plus the backdoor-listing pattern connecting today's two biggest movers, and why DAIC was one bad panel ruling from losing its Nasdaq listing."
 date: 2026-09-17
-categories: [short-squeeze, merger-arbitrage, psychology, trading-journal]
+categories: [setups, catalysts, psychology]
+topics: [short-squeeze, merger-arbitrage, psychology, trading-journal]
 ---
 
 Net result today: **-$4**. That number is almost a rounding error, and it's also the least interesting thing that happened. Three stocks handed out real, catalyst-driven squeezes today. Here's the full picture, side by side, before the breakdown of each one.

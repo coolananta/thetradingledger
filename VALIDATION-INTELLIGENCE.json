@@ -1,0 +1,20 @@
+{
+  "candidates": 62,
+  "snapshots": 59,
+  "eligible": 55,
+  "filing_references": 1473,
+  "share_observations": 520,
+  "reviewed_instruments": 7,
+  "reviewed_issuers": 4,
+  "not_retrieved": [
+    "HOTH",
+    "MLEC",
+    "TNFA"
+  ],
+  "insufficient_share_data": [
+    "DKI",
+    "LGHL",
+    "POM",
+    "YXT"
+  ]
+}

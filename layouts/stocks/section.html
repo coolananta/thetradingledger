@@ -1,0 +1,24 @@
+{{ define "main" }}
+<div class="page-title-block"><h1 class="title">{{ .Title }}</h1>{{ .Content }}</div>
+<label for="stock-search">Find a ticker</label>
+<input id="stock-search" type="search" placeholder="e.g. NXL" autocomplete="off">
+<p><strong>{{ len .RegularPages }}</strong> research profiles. Search ticker or issuer name.</p>
+<div id="stock-list">
+{{ range .RegularPages.ByTitle }}
+<a class="post-card" href="{{ .RelPermalink }}" data-ticker="{{ .Params.ticker }} {{ with .Params.sec }}{{ .company | upper }}{{ end }}"><span class="post-card-title">{{ .Params.ticker }}</span><span class="post-card-date">{{ with .Params.sec }}SEC snapshot · {{ substr .checked_at 0 10 }}{{ else }}{{ .Date.Format "Jan 2, 2006" }} · Historical research{{ end }}</span><p>{{ with .Params.sec }}{{ .company }} — {{ len .shares_history }} share disclosures, {{ len .filings }} recent filings.{{ else }}{{ .Params.catalyst }}{{ end }}</p></a>
+{{ end }}
+</div>
+<p id="stock-empty" hidden>No matching ticker.</p>
+<script>
+const field=document.getElementById('stock-search');
+function filterStocks() {
+  let n = 0; const q = field.value.trim().toUpperCase();
+  document.querySelectorAll('#stock-list [data-ticker]').forEach(card => {
+    card.hidden = !card.dataset.ticker.includes(q);
+    if (!card.hidden) n++;
+  });
+  document.getElementById('stock-empty').hidden = n > 0;
+}
+field.addEventListener('input',filterStocks);field.value=new URLSearchParams(location.search).get('q')||'';filterStocks();
+</script>
+{{ end }}

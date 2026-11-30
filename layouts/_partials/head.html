@@ -1,0 +1,33 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+{{- $pageTitle := .Title }}
+{{- if .IsHome }}{{ $pageTitle = .Site.Title }}{{ end }}
+<title>{{ $pageTitle }}{{ if not .IsHome }} · {{ .Site.Title }}{{ end }}</title>
+
+{{- $desc := .Params.description | default .Params.subtitle | default .Site.Params.description }}
+{{ if eq .Kind "term" }}{{ $desc = printf "Trading Ledger journal entries about %s." (.Title | humanize) }}{{ end }}
+{{ if eq .Kind "taxonomy" }}{{ $desc = "Browse Trading Ledger journal entries by trading theme." }}{{ end }}
+<meta name="description" content="{{ $desc }}">
+<link rel="canonical" href="{{ .Permalink }}">
+{{ if .Params.seo_noindex }}<meta name="robots" content="noindex, follow">{{ end }}
+
+<!-- Open Graph / social preview -->
+<meta property="og:title" content="{{ $pageTitle }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
+<meta property="og:site_name" content="{{ .Site.Title }}">
+
+<!-- RSS -->
+{{ with .OutputFormats.Get "rss" }}
+<link rel="alternate" type="application/rss+xml" title="{{ $.Site.Title }}" href="{{ .Permalink }}">
+{{ end }}
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+
+{{/* CSS: use checked-in compiled CSS so Hugo 0.170+ needs no external Sass compiler. */}}
+{{ $style := resources.Get "css/main.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $style.RelPermalink }}" integrity="{{ $style.Data.Integrity }}">
+
+{{ partial "analytics.html" . }}

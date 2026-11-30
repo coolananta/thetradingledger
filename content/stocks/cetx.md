@@ -1,0 +1,1126 @@
+{
+  "title": "CETX stock research: SEC filings and reported shares outstanding",
+  "description": "CEMTREX INC (CETX): dated SEC share-count disclosures and recent financing-related filings.",
+  "ticker": "CETX",
+  "date": "2026-08-12",
+  "sec": {
+    "ticker": "CETX",
+    "cik": 1435064,
+    "company": "CEMTREX INC",
+    "checked_at": "2026-11-29T17:34:51+00:00",
+    "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001435064.json",
+    "shares_history": [
+      {
+        "asof": "2023-12-26",
+        "filed": "2023-12-28",
+        "shares": 1055636,
+        "accession": "0001493152-23-046365",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315223046365/0001493152-23-046365-index.html"
+      },
+      {
+        "asof": "2024-02-09",
+        "filed": "2024-02-14",
+        "shares": 1055636,
+        "accession": "0001493152-24-006268",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315224006268/0001493152-24-006268-index.html"
+      },
+      {
+        "asof": "2024-05-10",
+        "filed": "2024-05-14",
+        "shares": 10652287,
+        "accession": "0001493152-24-019239",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315224019239/0001493152-24-019239-index.html"
+      },
+      {
+        "asof": "2024-08-09",
+        "filed": "2024-08-14",
+        "shares": 17437456,
+        "accession": "0001493152-24-032245",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315224032245/0001493152-24-032245-index.html"
+      },
+      {
+        "asof": "2024-12-23",
+        "filed": "2025-04-11",
+        "shares": 1724162,
+        "accession": "0001641172-25-003774",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000164117225003774/0001641172-25-003774-index.html"
+      },
+      {
+        "asof": "2025-02-07",
+        "filed": "2025-02-14",
+        "shares": 1784575,
+        "accession": "0001493152-25-006882",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225006882/0001493152-25-006882-index.html"
+      },
+      {
+        "asof": "2025-05-12",
+        "filed": "2025-05-15",
+        "shares": 1784581,
+        "accession": "0001641172-25-010564",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000164117225010564/0001641172-25-010564-index.html"
+      },
+      {
+        "asof": "2025-08-12",
+        "filed": "2025-08-14",
+        "shares": 5678183,
+        "accession": "0001493152-25-011969",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225011969/0001493152-25-011969-index.html"
+      },
+      {
+        "asof": "2025-12-22",
+        "filed": "2026-01-16",
+        "shares": 6911663,
+        "accession": "0001493152-26-002503",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226002503/0001493152-26-002503-index.html"
+      },
+      {
+        "asof": "2026-02-13",
+        "filed": "2026-02-17",
+        "shares": 10078089,
+        "accession": "0001493152-26-007122",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226007122/0001493152-26-007122-index.html"
+      },
+      {
+        "asof": "2026-05-13",
+        "filed": "2026-05-15",
+        "shares": 11121834,
+        "accession": "0001493152-26-023803",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226023803/0001493152-26-023803-index.html"
+      },
+      {
+        "asof": "2026-08-12",
+        "filed": "2026-08-14",
+        "shares": 1721141,
+        "accession": "0001493152-26-038337",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/0001493152-26-038337-index.html"
+      }
+    ],
+    "filings": [
+      {
+        "form": "8-K",
+        "filed": "2026-10-09",
+        "accession": "0001437749-26-032398",
+        "file_number": "001-37464",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000143774926032398/0001437749-26-032398-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1435064/000143774926032398/cetx20261007_8k.htm"
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-09-18",
+        "accession": "0001493152-26-043330",
+        "file_number": "001-37464",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226043330/0001493152-26-043330-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226043330/form8-k.htm"
+      },
+      {
+        "form": "8-K/A",
+        "filed": "2026-09-16",
+        "accession": "0001493152-26-042895",
+        "file_number": "001-37464",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226042895/0001493152-26-042895-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226042895/form8-ka.htm"
+      },
+      {
+        "form": "10-Q",
+        "filed": "2026-08-14",
+        "accession": "0001493152-26-038337",
+        "file_number": "001-37464",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/0001493152-26-038337-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/form10-q.htm"
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-07-06",
+        "accession": "0001493152-26-032187",
+        "file_number": "001-37464",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226032187/0001493152-26-032187-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226032187/form8-k.htm"
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-06-02",
+        "accession": "0001493152-26-026874",
+        "file_number": "001-37464",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226026874/0001493152-26-026874-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226026874/form8-k.htm"
+      },
+      {
+        "form": "10-Q",
+        "filed": "2026-05-15",
+        "accession": "0001493152-26-023803",
+        "file_number": "001-37464",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226023803/0001493152-26-023803-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226023803/form10-q.htm"
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-05-15",
+        "accession": "0001493152-26-023702",
+        "file_number": "001-37464",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226023702/0001493152-26-023702-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226023702/form8-k.htm"
+      },
+      {
+        "form": "8-K/A",
+        "filed": "2026-03-24",
+        "accession": "0001493152-26-012363",
+        "file_number": "001-37464",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226012363/0001493152-26-012363-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226012363/form8-ka.htm"
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-03-19",
+        "accession": "0001493152-26-011623",
+        "file_number": "001-37464",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226011623/0001493152-26-011623-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226011623/form8-k.htm"
+      },
+      {
+        "form": "10-Q",
+        "filed": "2026-02-17",
+        "accession": "0001493152-26-007122",
+        "file_number": "001-37464",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226007122/0001493152-26-007122-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226007122/form10-q.htm"
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-02-11",
+        "accession": "0001493152-26-006116",
+        "file_number": "001-37464",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226006116/0001493152-26-006116-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226006116/form8-k.htm"
+      },
+      {
+        "form": "10-K/A",
+        "filed": "2026-01-16",
+        "accession": "0001493152-26-002503",
+        "file_number": "001-37464",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226002503/0001493152-26-002503-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226002503/form10-ka.htm"
+      },
+      {
+        "form": "424B5",
+        "filed": "2026-01-09",
+        "accession": "0001493152-26-001104",
+        "file_number": "333-283995",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226001104/0001493152-26-001104-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226001104/form424b5.htm"
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-01-09",
+        "accession": "0001493152-26-001101",
+        "file_number": "001-37464",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226001101/0001493152-26-001101-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226001101/form8-k.htm"
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-01-08",
+        "accession": "0001493152-26-000973",
+        "file_number": "001-37464",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226000973/0001493152-26-000973-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226000973/form8-k.htm"
+      },
+      {
+        "form": "424B5",
+        "filed": "2025-12-30",
+        "accession": "0001493152-25-029649",
+        "file_number": "333-283995",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225029649/0001493152-25-029649-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225029649/form424b5.htm"
+      },
+      {
+        "form": "8-K",
+        "filed": "2025-12-30",
+        "accession": "0001493152-25-029643",
+        "file_number": "001-37464",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225029643/0001493152-25-029643-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225029643/form8-k.htm"
+      },
+      {
+        "form": "10-K",
+        "filed": "2025-12-29",
+        "accession": "0001493152-25-029383",
+        "file_number": "001-37464",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225029383/0001493152-25-029383-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225029383/form10-k.htm"
+      },
+      {
+        "form": "424B5",
+        "filed": "2025-12-23",
+        "accession": "0001493152-25-028991",
+        "file_number": "333-283995",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225028991/0001493152-25-028991-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225028991/form424b5.htm"
+      },
+      {
+        "form": "8-K",
+        "filed": "2025-12-23",
+        "accession": "0001493152-25-028988",
+        "file_number": "001-37464",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225028988/0001493152-25-028988-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225028988/form8-k.htm"
+      },
+      {
+        "form": "8-K",
+        "filed": "2025-12-11",
+        "accession": "0001493152-25-027260",
+        "file_number": "001-37464",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225027260/0001493152-25-027260-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225027260/form8-k.htm"
+      },
+      {
+        "form": "424B5",
+        "filed": "2025-12-11",
+        "accession": "0001493152-25-027205",
+        "file_number": "333-283995",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225027205/0001493152-25-027205-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225027205/form424b5.htm"
+      },
+      {
+        "form": "8-K",
+        "filed": "2025-12-11",
+        "accession": "0001493152-25-027163",
+        "file_number": "001-37464",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225027163/0001493152-25-027163-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225027163/form8-k.htm"
+      },
+      {
+        "form": "8-K",
+        "filed": "2025-11-19",
+        "accession": "0001493152-25-024257",
+        "file_number": "001-37464",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225024257/0001493152-25-024257-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225024257/form8-k.htm"
+      }
+    ],
+    "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
+  },
+  "editorial_status": "SEC disclosure snapshot; not live data or a verified active financing inventory.",
+  "reviewed_financing": [],
+  "registration_timelines": [
+    {
+      "file_number": "333-283995",
+      "status": "No registration or effectiveness notice in captured window",
+      "latest_date": "2026-01-09",
+      "events": [
+        {
+          "form": "424B5",
+          "filed": "2025-12-11",
+          "accession": "0001493152-25-027205",
+          "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225027205/0001493152-25-027205-index.html"
+        },
+        {
+          "form": "424B5",
+          "filed": "2025-12-23",
+          "accession": "0001493152-25-028991",
+          "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225028991/0001493152-25-028991-index.html"
+        },
+        {
+          "form": "424B5",
+          "filed": "2025-12-30",
+          "accession": "0001493152-25-029649",
+          "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225029649/0001493152-25-029649-index.html"
+        },
+        {
+          "form": "424B5",
+          "filed": "2026-01-09",
+          "accession": "0001493152-26-001104",
+          "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226001104/0001493152-26-001104-index.html"
+        }
+      ]
+    }
+  ],
+  "reference_prices": [],
+  "profile": {
+    "cik": 1435064,
+    "checked_at": "2026-11-29T17:34:51+00:00",
+    "financial": {
+      "cash": {
+        "label": "Cash and equivalents",
+        "flow": false,
+        "latest": {
+          "value": 7972128,
+          "end": "2026-06-30",
+          "filed": "2026-08-14",
+          "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+          "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/0001493152-26-038337-index.html"
+        },
+        "history": [
+          {
+            "value": 3897511,
+            "end": "2024-09-30",
+            "filed": "2025-12-29",
+            "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225029383/0001493152-25-029383-index.html"
+          },
+          {
+            "value": 4224130,
+            "end": "2024-12-31",
+            "filed": "2026-02-17",
+            "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226007122/0001493152-26-007122-index.html"
+          },
+          {
+            "value": 4538405,
+            "end": "2025-03-31",
+            "filed": "2026-05-15",
+            "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226023803/0001493152-26-023803-index.html"
+          },
+          {
+            "value": 7032530,
+            "end": "2025-06-30",
+            "filed": "2026-08-14",
+            "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/0001493152-26-038337-index.html"
+          },
+          {
+            "value": 4974303,
+            "end": "2025-09-30",
+            "filed": "2026-08-14",
+            "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/0001493152-26-038337-index.html"
+          },
+          {
+            "value": 20505781,
+            "end": "2025-12-31",
+            "filed": "2026-02-17",
+            "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226007122/0001493152-26-007122-index.html"
+          },
+          {
+            "value": 6567030,
+            "end": "2026-03-31",
+            "filed": "2026-05-15",
+            "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226023803/0001493152-26-023803-index.html"
+          },
+          {
+            "value": 7972128,
+            "end": "2026-06-30",
+            "filed": "2026-08-14",
+            "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/0001493152-26-038337-index.html"
+          }
+        ]
+      },
+      "assets": {
+        "label": "Current assets",
+        "flow": false,
+        "latest": {
+          "value": 37502624,
+          "end": "2026-06-30",
+          "filed": "2026-08-14",
+          "tag": "us-gaap:AssetsCurrent",
+          "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/0001493152-26-038337-index.html"
+        },
+        "history": [
+          {
+            "value": 26696279,
+            "end": "2024-09-30",
+            "filed": "2025-12-29",
+            "tag": "us-gaap:AssetsCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225029383/0001493152-25-029383-index.html"
+          },
+          {
+            "value": 29043696,
+            "end": "2024-12-31",
+            "filed": "2025-02-14",
+            "tag": "us-gaap:AssetsCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225006882/0001493152-25-006882-index.html"
+          },
+          {
+            "value": 28612111,
+            "end": "2025-03-31",
+            "filed": "2025-05-15",
+            "tag": "us-gaap:AssetsCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000164117225010564/0001641172-25-010564-index.html"
+          },
+          {
+            "value": 29317607,
+            "end": "2025-06-30",
+            "filed": "2025-08-14",
+            "tag": "us-gaap:AssetsCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225011969/0001493152-25-011969-index.html"
+          },
+          {
+            "value": 29007498,
+            "end": "2025-09-30",
+            "filed": "2026-08-14",
+            "tag": "us-gaap:AssetsCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/0001493152-26-038337-index.html"
+          },
+          {
+            "value": 42712959,
+            "end": "2025-12-31",
+            "filed": "2026-02-17",
+            "tag": "us-gaap:AssetsCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226007122/0001493152-26-007122-index.html"
+          },
+          {
+            "value": 37931036,
+            "end": "2026-03-31",
+            "filed": "2026-05-15",
+            "tag": "us-gaap:AssetsCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226023803/0001493152-26-023803-index.html"
+          },
+          {
+            "value": 37502624,
+            "end": "2026-06-30",
+            "filed": "2026-08-14",
+            "tag": "us-gaap:AssetsCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/0001493152-26-038337-index.html"
+          }
+        ]
+      },
+      "liabilities": {
+        "label": "Current liabilities",
+        "flow": false,
+        "latest": {
+          "value": 24347235,
+          "end": "2026-06-30",
+          "filed": "2026-08-14",
+          "tag": "us-gaap:LiabilitiesCurrent",
+          "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/0001493152-26-038337-index.html"
+        },
+        "history": [
+          {
+            "value": 18592822,
+            "end": "2024-09-30",
+            "filed": "2025-12-29",
+            "tag": "us-gaap:LiabilitiesCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225029383/0001493152-25-029383-index.html"
+          },
+          {
+            "value": 24913303,
+            "end": "2024-12-31",
+            "filed": "2025-02-14",
+            "tag": "us-gaap:LiabilitiesCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225006882/0001493152-25-006882-index.html"
+          },
+          {
+            "value": 23574981,
+            "end": "2025-03-31",
+            "filed": "2025-05-15",
+            "tag": "us-gaap:LiabilitiesCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000164117225010564/0001641172-25-010564-index.html"
+          },
+          {
+            "value": 24400983,
+            "end": "2025-06-30",
+            "filed": "2025-08-14",
+            "tag": "us-gaap:LiabilitiesCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225011969/0001493152-25-011969-index.html"
+          },
+          {
+            "value": 23823159,
+            "end": "2025-09-30",
+            "filed": "2026-08-14",
+            "tag": "us-gaap:LiabilitiesCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/0001493152-26-038337-index.html"
+          },
+          {
+            "value": 17964415,
+            "end": "2025-12-31",
+            "filed": "2026-02-17",
+            "tag": "us-gaap:LiabilitiesCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226007122/0001493152-26-007122-index.html"
+          },
+          {
+            "value": 24224465,
+            "end": "2026-03-31",
+            "filed": "2026-05-15",
+            "tag": "us-gaap:LiabilitiesCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226023803/0001493152-26-023803-index.html"
+          },
+          {
+            "value": 24347235,
+            "end": "2026-06-30",
+            "filed": "2026-08-14",
+            "tag": "us-gaap:LiabilitiesCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/0001493152-26-038337-index.html"
+          }
+        ]
+      },
+      "operating": {
+        "label": "Net operating cash flow",
+        "flow": true,
+        "latest": {
+          "value": -4900015,
+          "end": "2026-06-30",
+          "filed": "2026-08-14",
+          "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/0001493152-26-038337-index.html",
+          "start": "2025-10-01",
+          "days": 273
+        },
+        "history": [
+          {
+            "value": 3361482,
+            "end": "2019-06-30",
+            "filed": "2020-08-14",
+            "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315220015585/0001493152-20-015585-index.html",
+            "start": "2018-10-01",
+            "days": 273
+          },
+          {
+            "value": -3385727,
+            "end": "2020-06-30",
+            "filed": "2021-08-16",
+            "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315221020201/0001493152-21-020201-index.html",
+            "start": "2019-10-01",
+            "days": 274
+          },
+          {
+            "value": -6178550,
+            "end": "2021-06-30",
+            "filed": "2022-08-15",
+            "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315222022960/0001493152-22-022960-index.html",
+            "start": "2020-10-01",
+            "days": 273
+          },
+          {
+            "value": -10628365,
+            "end": "2022-06-30",
+            "filed": "2023-08-10",
+            "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315223027572/0001493152-23-027572-index.html",
+            "start": "2021-10-01",
+            "days": 273
+          },
+          {
+            "value": -2919185,
+            "end": "2023-06-30",
+            "filed": "2024-08-14",
+            "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315224032245/0001493152-24-032245-index.html",
+            "start": "2022-10-01",
+            "days": 273
+          },
+          {
+            "value": -2076477,
+            "end": "2024-06-30",
+            "filed": "2025-08-14",
+            "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225011969/0001493152-25-011969-index.html",
+            "start": "2023-10-01",
+            "days": 274
+          },
+          {
+            "value": 3410782,
+            "end": "2025-06-30",
+            "filed": "2026-08-14",
+            "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/0001493152-26-038337-index.html",
+            "start": "2024-10-01",
+            "days": 273
+          },
+          {
+            "value": -4900015,
+            "end": "2026-06-30",
+            "filed": "2026-08-14",
+            "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/0001493152-26-038337-index.html",
+            "start": "2025-10-01",
+            "days": 273
+          }
+        ]
+      },
+      "financing": {
+        "label": "Net financing cash flow",
+        "flow": true,
+        "latest": {
+          "value": 21151864,
+          "end": "2026-06-30",
+          "filed": "2026-08-14",
+          "tag": "us-gaap:NetCashProvidedByUsedInFinancingActivities",
+          "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/0001493152-26-038337-index.html",
+          "start": "2025-10-01",
+          "days": 273
+        },
+        "history": [
+          {
+            "value": 81739,
+            "end": "2019-06-30",
+            "filed": "2020-08-14",
+            "tag": "us-gaap:NetCashProvidedByUsedInFinancingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315220015585/0001493152-20-015585-index.html",
+            "start": "2018-10-01",
+            "days": 273
+          },
+          {
+            "value": 20663535,
+            "end": "2020-06-30",
+            "filed": "2021-08-16",
+            "tag": "us-gaap:NetCashProvidedByUsedInFinancingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315221020201/0001493152-21-020201-index.html",
+            "start": "2019-10-01",
+            "days": 274
+          },
+          {
+            "value": -180219,
+            "end": "2021-06-30",
+            "filed": "2022-08-15",
+            "tag": "us-gaap:NetCashProvidedByUsedInFinancingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315222022960/0001493152-22-022960-index.html",
+            "start": "2020-10-01",
+            "days": 273
+          },
+          {
+            "value": 5902298,
+            "end": "2022-06-30",
+            "filed": "2023-08-10",
+            "tag": "us-gaap:NetCashProvidedByUsedInFinancingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315223027572/0001493152-23-027572-index.html",
+            "start": "2021-10-01",
+            "days": 273
+          },
+          {
+            "value": -1280991,
+            "end": "2023-06-30",
+            "filed": "2024-08-14",
+            "tag": "us-gaap:NetCashProvidedByUsedInFinancingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315224032245/0001493152-24-032245-index.html",
+            "start": "2022-10-01",
+            "days": 273
+          },
+          {
+            "value": 3867544,
+            "end": "2024-06-30",
+            "filed": "2025-08-14",
+            "tag": "us-gaap:NetCashProvidedByUsedInFinancingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225011969/0001493152-25-011969-index.html",
+            "start": "2023-10-01",
+            "days": 274
+          },
+          {
+            "value": 1117811,
+            "end": "2025-06-30",
+            "filed": "2026-08-14",
+            "tag": "us-gaap:NetCashProvidedByUsedInFinancingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/0001493152-26-038337-index.html",
+            "start": "2024-10-01",
+            "days": 273
+          },
+          {
+            "value": 21151864,
+            "end": "2026-06-30",
+            "filed": "2026-08-14",
+            "tag": "us-gaap:NetCashProvidedByUsedInFinancingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/0001493152-26-038337-index.html",
+            "start": "2025-10-01",
+            "days": 273
+          }
+        ]
+      },
+      "common_proceeds": {
+        "label": "Proceeds from common-stock issuance",
+        "flow": true,
+        "latest": {
+          "value": 0,
+          "end": "2013-09-30",
+          "filed": "2014-06-13",
+          "tag": "us-gaap:ProceedsFromIssuanceOfCommonStock",
+          "url": "https://www.sec.gov/Archives/edgar/data/1435064/000114420414037665/0001144204-14-037665-index.html",
+          "start": "2012-10-01",
+          "days": 365
+        },
+        "history": [
+          {
+            "value": 0,
+            "end": "2011-09-30",
+            "filed": "2012-12-26",
+            "tag": "us-gaap:ProceedsFromIssuanceOfCommonStock",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000114420412069693/0001144204-12-069693-index.html",
+            "start": "2010-10-01",
+            "days": 365
+          },
+          {
+            "value": 100000,
+            "end": "2012-09-30",
+            "filed": "2014-06-13",
+            "tag": "us-gaap:ProceedsFromIssuanceOfCommonStock",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000114420414037665/0001144204-14-037665-index.html",
+            "start": "2011-10-01",
+            "days": 366
+          },
+          {
+            "value": 0,
+            "end": "2013-09-30",
+            "filed": "2014-06-13",
+            "tag": "us-gaap:ProceedsFromIssuanceOfCommonStock",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000114420414037665/0001144204-14-037665-index.html",
+            "start": "2012-10-01",
+            "days": 365
+          }
+        ]
+      },
+      "warrant_proceeds": {
+        "label": "Proceeds from warrant exercise",
+        "flow": true,
+        "latest": {
+          "value": 5787831,
+          "end": "2026-06-30",
+          "filed": "2026-08-14",
+          "tag": "us-gaap:ProceedsFromWarrantExercises",
+          "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/0001493152-26-038337-index.html",
+          "start": "2025-10-01",
+          "days": 273
+        },
+        "history": [
+          {
+            "value": 1307354,
+            "end": "2025-06-30",
+            "filed": "2025-08-14",
+            "tag": "us-gaap:ProceedsFromWarrantExercises",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225011969/0001493152-25-011969-index.html",
+            "start": "2024-10-01",
+            "days": 273
+          },
+          {
+            "value": 5787831,
+            "end": "2026-06-30",
+            "filed": "2026-08-14",
+            "tag": "us-gaap:ProceedsFromWarrantExercises",
+            "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/0001493152-26-038337-index.html",
+            "start": "2025-10-01",
+            "days": 273
+          }
+        ]
+      }
+    },
+    "metrics": {
+      "runway": {
+        "value": 14.6,
+        "asof": "2026-06-30",
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/0001493152-26-038337-index.html",
+          "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/0001493152-26-038337-index.html"
+        ],
+        "days": 273
+      },
+      "cash_liability_ratio": {
+        "value": 0.33,
+        "asof": "2026-06-30",
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/0001493152-26-038337-index.html",
+          "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/0001493152-26-038337-index.html"
+        ]
+      },
+      "working_capital": {
+        "value": 13155389,
+        "asof": "2026-06-30",
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/0001493152-26-038337-index.html",
+          "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/0001493152-26-038337-index.html"
+        ]
+      }
+    },
+    "events": [
+      {
+        "filed": "2026-10-09",
+        "form": "8-K",
+        "accession": "0001437749-26-032398",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000143774926032398/cetx20261007_8k.htm",
+        "items": [
+          {
+            "code": "3.03",
+            "label": "Material modification of security-holder rights"
+          },
+          {
+            "code": "5.03",
+            "label": "Amendments to charter or bylaws"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
+        "filed": "2026-09-18",
+        "form": "8-K",
+        "accession": "0001493152-26-043330",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226043330/form8-k.htm",
+        "items": [
+          {
+            "code": "3.02",
+            "label": "Unregistered sales of equity securities"
+          }
+        ]
+      },
+      {
+        "filed": "2026-09-16",
+        "form": "8-K/A",
+        "accession": "0001493152-26-042895",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226042895/form8-ka.htm",
+        "items": [
+          {
+            "code": "1.01",
+            "label": "Entry into a material definitive agreement"
+          },
+          {
+            "code": "2.01",
+            "label": "Completion of acquisition or disposition"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
+        "filed": "2026-07-06",
+        "form": "8-K",
+        "accession": "0001493152-26-032187",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226032187/form8-k.htm",
+        "items": [
+          {
+            "code": "2.01",
+            "label": "Completion of acquisition or disposition"
+          },
+          {
+            "code": "3.02",
+            "label": "Unregistered sales of equity securities"
+          },
+          {
+            "code": "8.01",
+            "label": "Other events"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
+        "filed": "2026-06-02",
+        "form": "8-K",
+        "accession": "0001493152-26-026874",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226026874/form8-k.htm",
+        "items": [
+          {
+            "code": "3.03",
+            "label": "Material modification of security-holder rights"
+          },
+          {
+            "code": "5.03",
+            "label": "Amendments to charter or bylaws"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
+        "filed": "2026-05-15",
+        "form": "8-K",
+        "accession": "0001493152-26-023702",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226023702/form8-k.htm",
+        "items": [
+          {
+            "code": "5.07",
+            "label": "Submission of matters to vote"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
+        "filed": "2026-03-24",
+        "form": "8-K/A",
+        "accession": "0001493152-26-012363",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226012363/form8-ka.htm",
+        "items": [
+          {
+            "code": "1.01",
+            "label": "Entry into a material definitive agreement"
+          },
+          {
+            "code": "2.01",
+            "label": "Completion of acquisition or disposition"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
+        "filed": "2026-03-19",
+        "form": "8-K",
+        "accession": "0001493152-26-011623",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226011623/form8-k.htm",
+        "items": [
+          {
+            "code": "3.02",
+            "label": "Unregistered sales of equity securities"
+          }
+        ]
+      },
+      {
+        "filed": "2026-02-11",
+        "form": "8-K",
+        "accession": "0001493152-26-006116",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226006116/form8-k.htm",
+        "items": [
+          {
+            "code": "2.01",
+            "label": "Completion of acquisition or disposition"
+          },
+          {
+            "code": "8.01",
+            "label": "Other events"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
+        "filed": "2026-01-09",
+        "form": "8-K",
+        "accession": "0001493152-26-001101",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226001101/form8-k.htm",
+        "items": [
+          {
+            "code": "1.01",
+            "label": "Entry into a material definitive agreement"
+          },
+          {
+            "code": "8.01",
+            "label": "Other events"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
+        "filed": "2026-01-08",
+        "form": "8-K",
+        "accession": "0001493152-26-000973",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226000973/form8-k.htm",
+        "items": [
+          {
+            "code": "2.01",
+            "label": "Completion of acquisition or disposition"
+          },
+          {
+            "code": "8.01",
+            "label": "Other events"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
+        "filed": "2025-12-30",
+        "form": "8-K",
+        "accession": "0001493152-25-029643",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225029643/form8-k.htm",
+        "items": [
+          {
+            "code": "1.01",
+            "label": "Entry into a material definitive agreement"
+          },
+          {
+            "code": "8.01",
+            "label": "Other events"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
+        "filed": "2025-12-23",
+        "form": "8-K",
+        "accession": "0001493152-25-028988",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225028988/form8-k.htm",
+        "items": [
+          {
+            "code": "1.01",
+            "label": "Entry into a material definitive agreement"
+          },
+          {
+            "code": "8.01",
+            "label": "Other events"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
+        "filed": "2025-12-11",
+        "form": "8-K",
+        "accession": "0001493152-25-027260",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225027260/form8-k.htm",
+        "items": [
+          {
+            "code": "1.01",
+            "label": "Entry into a material definitive agreement"
+          },
+          {
+            "code": "8.01",
+            "label": "Other events"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
+        "filed": "2025-12-11",
+        "form": "8-K",
+        "accession": "0001493152-25-027163",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225027163/form8-k.htm",
+        "items": [
+          {
+            "code": "3.02",
+            "label": "Unregistered sales of equity securities"
+          }
+        ]
+      },
+      {
+        "filed": "2025-11-19",
+        "form": "8-K",
+        "accession": "0001493152-25-024257",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225024257/form8-k.htm",
+        "items": [
+          {
+            "code": "1.01",
+            "label": "Entry into a material definitive agreement"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      }
+    ],
+    "evidence": [],
+    "document_count": 0
+  },
+  "reviewed_context": [],
+  "seo_noindex": true
+}
+

@@ -1,0 +1,19 @@
+{{ define "main" }}
+<div class="page-title-block"><p><a href="/tools/">Trading Desk</a> / Risk</p><h1>{{ .Title }}</h1><p>Compare a proposed entry, stop and target against your own dollar-risk and notional limits. No orders are submitted.</p></div>
+<div class="tool-grid"><section class="tool-panel"><form id="risk-form">
+<label>Direction<select name="side"><option value="long">Long</option><option value="short">Short</option></select></label>
+<label>Planned entry ($)<input name="entry" type="number" min="0.000001" step="any" required></label>
+<label>Invalidation / stop ($)<input name="stop" type="number" min="0.000001" step="any" required></label>
+<label>Target ($)<input name="target" type="number" min="0.000001" step="any" required></label>
+<label>Maximum modeled loss ($)<input name="risk" type="number" min="0.01" step="any" required></label>
+<label>Maximum position notional ($)<input name="buying_power" type="number" min="0.01" step="any" required></label>
+<label>Total adverse entry + exit slippage per share ($)<input name="slippage" type="number" min="0" step="any" value="0" required></label>
+<label>Estimated round-trip variable cost per share ($)<input name="fees" type="number" min="0" step="any" value="0" required></label>
+<label>Estimated fixed round-trip costs ($)<input name="fixed" type="number" min="0" step="any" value="0" required></label>
+<button class="btn btn-gold" type="submit">Evaluate scenario</button></form><p id="risk-error" role="alert"></p></section>
+<section class="tool-panel"><h2>Scenario output</h2><div class="desk-stats" id="risk-results" aria-live="polite"><p>Enter the trade assumptions.</p></div><p class="small-note">Stop execution is not guaranteed; gaps, halts, liquidity, borrow availability and broker margin can cause losses beyond this model. The notional cap is not an estimate of broker margin or short availability. Costs are your estimates, not live quotes.</p></section></div>
+{{ partial "tools-script.html" . }}
+<script>
+(()=>{const f=document.getElementById('risk-form'),o=document.getElementById('risk-results'),e=document.getElementById('risk-error'),fmt=x=>x==null?'—':x.toLocaleString(undefined,{maximumFractionDigits:2});f.addEventListener('submit',ev=>{ev.preventDefault();o.replaceChildren();try{const r=LedgerTools.plan(Object.fromEntries(new FormData(f)));e.textContent='';for(const [k,v] of [['Modeled maximum whole shares',fmt(r.shares)],['Modeled stop loss','$'+fmt(r.loss)],['Modeled target net P&L','$'+fmt(r.profit)],['Position notional','$'+fmt(r.notional)],['Net reward / risk',fmt(r.rr)],['Break-even win rate',r.breakEven==null?'—':fmt(r.breakEven)+'%'],['Binding constraint',r.limit]]){const d=document.createElement('div'),a=document.createElement('span'),b=document.createElement('strong');a.textContent=k;b.textContent=v;d.append(a,b);o.append(d)}}catch(ex){e.textContent=ex.message}})})();
+</script>
+{{ end }}

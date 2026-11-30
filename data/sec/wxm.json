@@ -1,0 +1,226 @@
+{
+  "ticker": "WXM",
+  "cik": 1979610,
+  "company": "WF International Ltd.",
+  "checked_at": "2026-11-29T17:34:29+00:00",
+  "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001979610.json",
+  "shares_history": [
+    {
+      "asof": "2024-09-30",
+      "filed": "2025-02-18",
+      "shares": 5500000,
+      "accession": "0001731122-25-000239",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112225000239/0001731122-25-000239-index.html"
+    },
+    {
+      "asof": "2025-09-30",
+      "filed": "2026-01-30",
+      "shares": 6900000,
+      "accession": "0001731122-26-000158",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000158/0001731122-26-000158-index.html"
+    }
+  ],
+  "filings": [
+    {
+      "form": "6-K",
+      "filed": "2026-09-11",
+      "accession": "0001731122-26-001226",
+      "file_number": "001-42452",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001226/0001731122-26-001226-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001226/e7935_6k.htm"
+    },
+    {
+      "form": "424B5",
+      "filed": "2026-09-11",
+      "accession": "0001731122-26-001223",
+      "file_number": "333-295778",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001223/0001731122-26-001223-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001223/e7933_424b5.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-09-11",
+      "accession": "0001731122-26-001221",
+      "file_number": "001-42452",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001221/0001731122-26-001221-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001221/e7934_6-k.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-08-20",
+      "accession": "0001731122-26-001112",
+      "file_number": "001-42452",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001112/0001731122-26-001112-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001112/e7877_6-k.htm"
+    },
+    {
+      "form": "424B5",
+      "filed": "2026-08-20",
+      "accession": "0001731122-26-001111",
+      "file_number": "333-295778",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001111/0001731122-26-001111-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001111/e7872_424b5.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-08-19",
+      "accession": "0001731122-26-001104",
+      "file_number": "001-42452",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001104/0001731122-26-001104-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001104/e7874_6k.htm"
+    },
+    {
+      "form": "6-K/A",
+      "filed": "2026-08-17",
+      "accession": "0001731122-26-001087",
+      "file_number": "001-42452",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001087/0001731122-26-001087-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001087/e7854_6ka.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-08-10",
+      "accession": "0001731122-26-001034",
+      "file_number": "001-42452",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001034/0001731122-26-001034-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001034/e7826_6-k.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-06-26",
+      "accession": "0001731122-26-000892",
+      "file_number": "001-42452",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000892/0001731122-26-000892-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000892/e7742_6-k.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-06-25",
+      "accession": "0001731122-26-000887",
+      "file_number": "001-42452",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000887/0001731122-26-000887-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000887/e7741_6-k.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-06-01",
+      "accession": "0001731122-26-000801",
+      "file_number": "001-42452",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000801/0001731122-26-000801-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000801/e7680_6k.htm"
+    },
+    {
+      "form": "EFFECT",
+      "filed": "2026-05-27",
+      "accession": "9999999995-26-001770",
+      "file_number": "333-295778",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/999999999526001770/9999999995-26-001770-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/999999999526001770/xslEFFECTX01%2Fprimary_doc.xml"
+    },
+    {
+      "form": "EFFECT",
+      "filed": "2026-05-27",
+      "accession": "9999999995-26-001766",
+      "file_number": "333-290595",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/999999999526001766/9999999995-26-001766-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/999999999526001766/xslEFFECTX01%2Fprimary_doc.xml"
+    },
+    {
+      "form": "POS AM",
+      "filed": "2026-05-12",
+      "accession": "0001731122-26-000707",
+      "file_number": "333-290595",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000707/0001731122-26-000707-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000707/e7617_posam.htm"
+    },
+    {
+      "form": "F-3",
+      "filed": "2026-05-11",
+      "accession": "0001731122-26-000704",
+      "file_number": "333-295778",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000704/0001731122-26-000704-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000704/e7618_f3.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-05-05",
+      "accession": "0001731122-26-000673",
+      "file_number": "001-42452",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000673/0001731122-26-000673-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000673/e7606_6k.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-04-02",
+      "accession": "0001731122-26-000520",
+      "file_number": "001-42452",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000520/0001731122-26-000520-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000520/e7509_6k.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-03-24",
+      "accession": "0001731122-26-000476",
+      "file_number": "001-42452",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000476/0001731122-26-000476-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000476/e7485_6k.htm"
+    },
+    {
+      "form": "20-F",
+      "filed": "2026-01-30",
+      "accession": "0001731122-26-000158",
+      "file_number": "001-42452",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000158/0001731122-26-000158-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000158/e7256_20-f.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2025-12-30",
+      "accession": "0001731122-25-001747",
+      "file_number": "001-42452",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112225001747/0001731122-25-001747-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112225001747/e7172_6-k.htm"
+    },
+    {
+      "form": "424B3",
+      "filed": "2025-11-12",
+      "accession": "0001731122-25-001519",
+      "file_number": "333-290595",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112225001519/0001731122-25-001519-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112225001519/e7029_424b3.htm"
+    },
+    {
+      "form": "6-K",
+      "filed": "2025-11-10",
+      "accession": "0001731122-25-001503",
+      "file_number": "001-42452",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112225001503/0001731122-25-001503-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112225001503/e7020_6-k.htm"
+    },
+    {
+      "form": "424B4",
+      "filed": "2025-11-05",
+      "accession": "0001731122-25-001482",
+      "file_number": "333-290595",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112225001482/0001731122-25-001482-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112225001482/e7002_424b4.htm"
+    },
+    {
+      "form": "F-1/A",
+      "filed": "2025-10-15",
+      "accession": "0001731122-25-001389",
+      "file_number": "333-290595",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112225001389/0001731122-25-001389-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112225001389/e6951_f1a2.htm"
+    },
+    {
+      "form": "F-1/A",
+      "filed": "2025-09-30",
+      "accession": "0001731122-25-001329",
+      "file_number": "333-290595",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112225001329/0001731122-25-001329-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112225001329/e6890_f1a.htm"
+    }
+  ],
+  "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
+}

@@ -1,0 +1,247 @@
+{
+  "entries": {
+    "AEMD": {
+      "cik": 882291,
+      "status": "validated",
+      "reason": "",
+      "posts": [
+        {
+          "post": "/posts/2026-09-17-kxin-aemd-daic",
+          "method": "ticker filename"
+        }
+      ]
+    },
+    "AMIX": {
+      "cik": 1617867,
+      "status": "validated",
+      "reason": "",
+      "posts": [
+        {
+          "post": "/posts/2026-08-04-amix",
+          "method": "ticker filename"
+        }
+      ]
+    },
+    "BIVI": {
+      "cik": 1580149,
+      "status": "validated",
+      "reason": "",
+      "posts": [
+        {
+          "post": "/posts/2026-08-12-ofal-bivi-boxl",
+          "method": "ticker filename"
+        }
+      ]
+    },
+    "BOXL": {
+      "cik": 1624512,
+      "status": "validated",
+      "reason": "",
+      "posts": [
+        {
+          "post": "/posts/2026-08-12-ofal-bivi-boxl",
+          "method": "ticker filename"
+        }
+      ]
+    },
+    "CLRO": {
+      "cik": 840715,
+      "status": "validated",
+      "reason": "",
+      "posts": [
+        {
+          "post": "/posts/2026-08-06-pavs-clro",
+          "method": "ticker filename"
+        }
+      ]
+    },
+    "DAIC": {
+      "cik": 2033770,
+      "status": "validated",
+      "reason": "",
+      "posts": [
+        {
+          "post": "/posts/2026-09-17-kxin-aemd-daic",
+          "method": "ticker filename"
+        }
+      ]
+    },
+    "DKI": {
+      "cik": 2058584,
+      "status": "validated",
+      "reason": "",
+      "posts": [
+        {
+          "post": "/posts/2026-08-10-dki-jwel",
+          "method": "ticker filename"
+        }
+      ]
+    },
+    "ELMT": {
+      "cik": 2101698,
+      "status": "validated",
+      "reason": "",
+      "posts": [
+        {
+          "post": "/posts/2026-09-14-elmt-ftft",
+          "method": "ticker filename"
+        }
+      ]
+    },
+    "FTFT": {
+      "cik": 1066923,
+      "status": "validated",
+      "reason": "",
+      "posts": [
+        {
+          "post": "/posts/2026-09-14-elmt-ftft",
+          "method": "ticker filename"
+        }
+      ]
+    },
+    "GRML": {
+      "cik": 1907223,
+      "status": "validated",
+      "reason": "",
+      "posts": [
+        {
+          "post": "/posts/2026-09-21-grml-veee",
+          "method": "ticker filename"
+        }
+      ]
+    },
+    "IMCC": {
+      "cik": 1792030,
+      "status": "validated",
+      "reason": "",
+      "posts": [
+        {
+          "post": "/posts/2026-09-18-imcc",
+          "method": "ticker filename"
+        }
+      ]
+    },
+    "INLF": {
+      "cik": 1991592,
+      "status": "validated",
+      "reason": "",
+      "posts": [
+        {
+          "post": "/posts/2026-08-05-yxt-inlf",
+          "method": "ticker filename"
+        }
+      ]
+    },
+    "JWEL": {
+      "cik": 1805594,
+      "status": "validated",
+      "reason": "",
+      "posts": [
+        {
+          "post": "/posts/2026-08-10-dki-jwel",
+          "method": "ticker filename"
+        }
+      ]
+    },
+    "KXIN": {
+      "cik": 1713539,
+      "status": "validated",
+      "reason": "",
+      "posts": [
+        {
+          "post": "/posts/2026-09-17-kxin-aemd-daic",
+          "method": "ticker filename"
+        }
+      ]
+    },
+    "NXL": {
+      "cik": 1527352,
+      "status": "validated",
+      "reason": "",
+      "posts": [
+        {
+          "post": "/posts/2026-10-01-nxl",
+          "method": "ticker filename"
+        }
+      ]
+    },
+    "OFAL": {
+      "cik": 2036307,
+      "status": "validated",
+      "reason": "",
+      "posts": [
+        {
+          "post": "/posts/2026-08-12-ofal-bivi-boxl",
+          "method": "ticker filename"
+        }
+      ]
+    },
+    "PAVS": {
+      "cik": 1751876,
+      "status": "validated",
+      "reason": "",
+      "posts": [
+        {
+          "post": "/posts/2026-08-06-pavs-clro",
+          "method": "ticker filename"
+        }
+      ]
+    },
+    "PLAG": {
+      "cik": 1117057,
+      "status": "validated",
+      "reason": "",
+      "posts": [
+        {
+          "post": "/posts/2026-08-11-wxm-plag",
+          "method": "ticker filename"
+        }
+      ]
+    },
+    "VEEA": {
+      "cik": 1840317,
+      "status": "validated",
+      "reason": "",
+      "posts": [
+        {
+          "post": "/posts/2026-09-15-veea",
+          "method": "ticker filename"
+        }
+      ]
+    },
+    "VEEE": {
+      "cik": 1855509,
+      "status": "validated",
+      "reason": "",
+      "posts": [
+        {
+          "post": "/posts/2026-09-21-grml-veee",
+          "method": "ticker filename"
+        }
+      ]
+    },
+    "WXM": {
+      "cik": 1979610,
+      "status": "validated",
+      "reason": "",
+      "posts": [
+        {
+          "post": "/posts/2026-08-11-wxm-plag",
+          "method": "ticker filename"
+        }
+      ]
+    },
+    "YXT": {
+      "cik": 1872090,
+      "status": "validated",
+      "reason": "",
+      "posts": [
+        {
+          "post": "/posts/2026-08-05-yxt-inlf",
+          "method": "ticker filename"
+        }
+      ]
+    }
+  },
+  "issues": []
+}

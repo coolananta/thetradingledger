@@ -1,0 +1,296 @@
+{
+  "ticker": "PLAG",
+  "cik": 1117057,
+  "company": "Planet Green Holdings Corp.",
+  "checked_at": "2026-11-29T17:34:41+00:00",
+  "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001117057.json",
+  "shares_history": [
+    {
+      "asof": "2024-05-15",
+      "filed": "2024-05-15",
+      "shares": 72081930,
+      "accession": "0001213900-24-043456",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390024043456/0001213900-24-043456-index.html"
+    },
+    {
+      "asof": "2024-08-14",
+      "filed": "2024-08-14",
+      "shares": 7282714,
+      "accession": "0001213900-24-068899",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390024068899/0001213900-24-068899-index.html"
+    },
+    {
+      "asof": "2024-09-30",
+      "filed": "2024-09-30",
+      "shares": 7282714,
+      "accession": "0001213900-24-082956",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390024082956/0001213900-24-082956-index.html"
+    },
+    {
+      "asof": "2024-11-14",
+      "filed": "2024-11-15",
+      "shares": 7282714,
+      "accession": "0001213900-24-098608",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390024098608/0001213900-24-098608-index.html"
+    },
+    {
+      "asof": "2025-03-31",
+      "filed": "2025-04-11",
+      "shares": 7282714,
+      "accession": "0001213900-25-031064",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390025031064/0001213900-25-031064-index.html"
+    },
+    {
+      "asof": "2025-05-15",
+      "filed": "2025-05-15",
+      "shares": 7282714,
+      "accession": "0001213900-25-044144",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390025044144/0001213900-25-044144-index.html"
+    },
+    {
+      "asof": "2025-08-14",
+      "filed": "2025-08-14",
+      "shares": 7282714,
+      "accession": "0001213900-25-076667",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390025076667/0001213900-25-076667-index.html"
+    },
+    {
+      "asof": "2025-11-14",
+      "filed": "2025-11-14",
+      "shares": 9382714,
+      "accession": "0001213900-25-110485",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390025110485/0001213900-25-110485-index.html"
+    },
+    {
+      "asof": "2026-03-31",
+      "filed": "2026-03-31",
+      "shares": 14232714,
+      "accession": "0001213900-26-037637",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026037637/0001213900-26-037637-index.html"
+    },
+    {
+      "asof": "2026-05-15",
+      "filed": "2026-05-15",
+      "shares": 14232714,
+      "accession": "0001213900-26-057744",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026057744/0001213900-26-057744-index.html"
+    },
+    {
+      "asof": "2026-08-14",
+      "filed": "2026-08-14",
+      "shares": 14232714,
+      "accession": "0001213900-26-090079",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026090079/0001213900-26-090079-index.html"
+    },
+    {
+      "asof": "2026-11-13",
+      "filed": "2026-11-13",
+      "shares": 14266722,
+      "accession": "0001213900-26-119663",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026119663/0001213900-26-119663-index.html"
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filed": "2026-11-25",
+      "accession": "0001213900-26-123863",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026123863/0001213900-26-123863-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026123863/ea0313365-8k_planet.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-11-19",
+      "accession": "0001213900-26-121944",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026121944/0001213900-26-121944-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026121944/ea0312604-8k_planet.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-11-13",
+      "accession": "0001213900-26-119663",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026119663/0001213900-26-119663-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026119663/ea0310469-10q_planet.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-11-06",
+      "accession": "0001213900-26-116582",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026116582/0001213900-26-116582-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026116582/ea0311030-8k_planet.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-10-20",
+      "accession": "0001213900-26-111017",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026111017/0001213900-26-111017-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026111017/ea0309165-8k_planet.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-10-02",
+      "accession": "0001213900-26-106521",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026106521/0001213900-26-106521-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026106521/ea0307441-8k_planet.htm"
+    },
+    {
+      "form": "424B5",
+      "filed": "2026-10-02",
+      "accession": "0001213900-26-106502",
+      "file_number": "333-294386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026106502/0001213900-26-106502-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026106502/ea0307339-424b5_planet.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-08-21",
+      "accession": "0001213900-26-092606",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026092606/0001213900-26-092606-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026092606/ea0302999-8k_planet.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-08-14",
+      "accession": "0001213900-26-090079",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026090079/0001213900-26-090079-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026090079/ea0301291-10q_planet.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-08-13",
+      "accession": "0001213900-26-089212",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026089212/0001213900-26-089212-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026089212/ea0301637-8k_planet.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-07-21",
+      "accession": "0001213900-26-079811",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026079811/0001213900-26-079811-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026079811/ea0298612-8k_planet.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-07-14",
+      "accession": "0001213900-26-077736",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026077736/0001213900-26-077736-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026077736/ea0297814-8k_planet.htm"
+    },
+    {
+      "form": "424B5",
+      "filed": "2026-07-14",
+      "accession": "0001213900-26-077727",
+      "file_number": "333-294386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026077727/0001213900-26-077727-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026077727/ea0294608-424b5_planet.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-06-17",
+      "accession": "0001213900-26-069626",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026069626/0001213900-26-069626-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026069626/ea0293990-8k_planet.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-05-28",
+      "accession": "0001213900-26-062108",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026062108/0001213900-26-062108-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026062108/ea0292477-8k_planet.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-05-15",
+      "accession": "0001213900-26-057744",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026057744/0001213900-26-057744-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026057744/ea0290523-10q_planet.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-05-11",
+      "accession": "0001213900-26-054587",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026054587/0001213900-26-054587-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026054587/ea0290206-8k_planet.htm"
+    },
+    {
+      "form": "EFFECT",
+      "filed": "2026-04-13",
+      "accession": "9999999995-26-001171",
+      "file_number": "333-294386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/999999999526001171/9999999995-26-001171-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/999999999526001171/xslEFFECTX01%2Fprimary_doc.xml"
+    },
+    {
+      "form": "S-3/A",
+      "filed": "2026-04-02",
+      "accession": "0001213900-26-039497",
+      "file_number": "333-294386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026039497/0001213900-26-039497-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026039497/ea0284782-s3a1_planet.htm"
+    },
+    {
+      "form": "10-K",
+      "filed": "2026-03-31",
+      "accession": "0001213900-26-037637",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026037637/0001213900-26-037637-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026037637/ea0283176-10k_planet.htm"
+    },
+    {
+      "form": "S-3",
+      "filed": "2026-03-17",
+      "accession": "0001213900-26-029188",
+      "file_number": "333-294386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026029188/0001213900-26-029188-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026029188/ea0279233-s3_planet.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-02-19",
+      "accession": "0001213900-26-018410",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026018410/0001213900-26-018410-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026018410/ea0277714-8k_planet.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-02-02",
+      "accession": "0001213900-26-010509",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026010509/0001213900-26-010509-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026010509/ea0274968-8k_planet.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2025-12-09",
+      "accession": "0001213900-25-119572",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390025119572/0001213900-25-119572-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390025119572/ea0268911-8k_planet.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2025-12-01",
+      "accession": "0001213900-25-116289",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390025116289/0001213900-25-116289-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390025116289/ea0267832-8k_planet.htm"
+    }
+  ],
+  "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
+}

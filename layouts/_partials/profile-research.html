@@ -1,0 +1,23 @@
+{{ with .Params.profile }}
+{{ $p := . }}
+{{ $material := slice }}
+{{ range .events }}
+{{ $items := slice }}
+{{ range .items }}{{ if not (in (slice "7.01" "8.01" "9.01") .code) }}{{ $items = $items | append . }}{{ end }}{{ end }}
+{{ if $items }}{{ $material = $material | append (dict "filed" .filed "form" .form "url" .url "items" $items) }}{{ end }}
+{{ end }}
+{{ with $material }}<section class="profile-block"><h2>Recent classified corporate events</h2><p class="profile-muted">SEC item headings describe the reported subject, not independently verified outcomes.</p>
+{{ range first 6 . }}<div class="profile-event"><strong>{{ .filed }}</strong> · <a href="{{ .url }}">{{ .form }}</a>{{ range .items }}<span class="profile-tag">{{ .label }}</span>{{ end }}</div>{{ end }}</section>{{ end }}
+{{ with .financial }}
+<details class="profile-block"><summary><strong>Liquidity and financing history</strong></summary><p class="profile-muted">USD. Cash-flow periods are approximately comparable in duration. Do not add overlapping proceeds and financing flows. Runway uses historical operating burn and excludes future financing, investing and debt obligations.</p>
+{{ range $key := slice "cash" "operating" "common_proceeds" "warrant_proceeds" "financing" "assets" "liabilities" }}
+{{ with index $p.financial $key }}
+<div class="profile-series"><h3>{{ .label }}</h3>
+{{ $max := 1.0 }}{{ range .history }}{{ $v := math.Abs (float .value) }}{{ if gt $v $max }}{{ $max = $v }}{{ end }}{{ end }}
+{{ range .history }}<div class="profile-chart-row"><a href="{{ .url }}" title="{{ with .start }}{{ . }} – {{ end }}{{ .end }} · SEC filing">{{ .end }}</a><div class="profile-track"><span class="profile-bar {{ if lt .value 0 }}negative{{ end }}" style="width:{{ mul (div (math.Abs (float .value)) $max) 100 }}%"></span></div><span>${{ lang.FormatNumber 0 .value }}</span></div>{{ end }}
+<small>{{ .latest.tag }} · latest filed {{ .latest.filed }}</small></div>
+{{ end }}{{ end }}
+</details>{{ end }}
+{{ with .evidence }}<details class="profile-block"><summary><strong>Primary-document research leads ({{ len . }})</strong></summary><p class="profile-muted">Unreviewed text matches, not verified instrument terms or new catalysts.</p>
+{{ range . }}<details class="profile-event"><summary>{{ .filed }} · {{ .form }} · {{ .category }}</summary>{{ range .hits }}<blockquote>{{ .excerpt }}</blockquote>{{ end }}<a href="{{ .url }}">Original filing</a></details>{{ end }}</details>{{ end }}
+{{ end }}

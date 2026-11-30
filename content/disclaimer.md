@@ -21,7 +21,7 @@ Readers are solely responsible for their own investment decisions. Before acting
 
 ## Contact
 
-Questions about this disclaimer can be sent to [ganon298@gmail.com](mailto:ganon298@gmail.com).
+Questions about this disclaimer can be sent to [desk@thetradingledger.net](mailto:desk@thetradingledger.net).
 
 *Last updated: 2026.*
 

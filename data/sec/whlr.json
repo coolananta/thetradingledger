@@ -1,0 +1,296 @@
+{
+  "ticker": "WHLR",
+  "cik": 1527541,
+  "company": "Wheeler Real Estate Investment Trust, Inc.",
+  "checked_at": "2026-11-29T17:35:40+00:00",
+  "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001527541.json",
+  "shares_history": [
+    {
+      "asof": "2024-03-01",
+      "filed": "2024-03-05",
+      "shares": 68023718,
+      "accession": "0001527541-24-000026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754124000026/0001527541-24-000026-index.html"
+    },
+    {
+      "asof": "2024-05-02",
+      "filed": "2024-05-06",
+      "shares": 68023718,
+      "accession": "0001527541-24-000055",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754124000055/0001527541-24-000055-index.html"
+    },
+    {
+      "asof": "2024-08-02",
+      "filed": "2024-08-06",
+      "shares": 566814,
+      "accession": "0001527541-24-000152",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754124000152/0001527541-24-000152-index.html"
+    },
+    {
+      "asof": "2024-11-06",
+      "filed": "2024-11-07",
+      "shares": 1294310,
+      "accession": "0001527541-24-000214",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754124000214/0001527541-24-000214-index.html"
+    },
+    {
+      "asof": "2025-02-28",
+      "filed": "2025-03-04",
+      "shares": 1166433,
+      "accession": "0001527541-25-000038",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754125000038/0001527541-25-000038-index.html"
+    },
+    {
+      "asof": "2025-05-02",
+      "filed": "2025-05-06",
+      "shares": 3071015,
+      "accession": "0001527541-25-000109",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754125000109/0001527541-25-000109-index.html"
+    },
+    {
+      "asof": "2025-08-01",
+      "filed": "2025-08-05",
+      "shares": 1280584,
+      "accession": "0001527541-25-000194",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754125000194/0001527541-25-000194-index.html"
+    },
+    {
+      "asof": "2025-11-04",
+      "filed": "2025-11-06",
+      "shares": 1227937,
+      "accession": "0001527541-25-000267",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754125000267/0001527541-25-000267-index.html"
+    },
+    {
+      "asof": "2026-03-02",
+      "filed": "2026-03-05",
+      "shares": 1290069,
+      "accession": "0001527541-26-000050",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000050/0001527541-26-000050-index.html"
+    },
+    {
+      "asof": "2026-05-06",
+      "filed": "2026-05-08",
+      "shares": 1042613,
+      "accession": "0001527541-26-000128",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000128/0001527541-26-000128-index.html"
+    },
+    {
+      "asof": "2026-08-04",
+      "filed": "2026-08-06",
+      "shares": 1931568,
+      "accession": "0001527541-26-000251",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000251/0001527541-26-000251-index.html"
+    },
+    {
+      "asof": "2026-11-03",
+      "filed": "2026-11-05",
+      "shares": 1788532,
+      "accession": "0001527541-26-000418",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000418/0001527541-26-000418-index.html"
+    }
+  ],
+  "filings": [
+    {
+      "form": "424B3",
+      "filed": "2026-11-24",
+      "accession": "0001527541-26-000475",
+      "file_number": "333-298634",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000475/0001527541-26-000475-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000475/areversestocksplitnovember.htm"
+    },
+    {
+      "form": "424B3",
+      "filed": "2026-11-24",
+      "accession": "0001527541-26-000473",
+      "file_number": "333-299965",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000473/0001527541-26-000473-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000473/areversestocksplitnovember.htm"
+    },
+    {
+      "form": "424B3",
+      "filed": "2026-11-24",
+      "accession": "0001527541-26-000471",
+      "file_number": "333-256699",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000471/0001527541-26-000471-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000471/areversestocksplitnovember.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-11-24",
+      "accession": "0001527541-26-000469",
+      "file_number": "001-35713",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000469/0001527541-26-000469-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000469/whlr-20261124.htm"
+    },
+    {
+      "form": "424B3",
+      "filed": "2026-11-20",
+      "accession": "0001527541-26-000467",
+      "file_number": "333-298634",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000467/0001527541-26-000467-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000467/a8-kmicnotesnovember202026.htm"
+    },
+    {
+      "form": "424B3",
+      "filed": "2026-11-20",
+      "accession": "0001527541-26-000465",
+      "file_number": "333-299965",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000465/0001527541-26-000465-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000465/a8-kmicnotesnovember202026.htm"
+    },
+    {
+      "form": "424B3",
+      "filed": "2026-11-20",
+      "accession": "0001527541-26-000463",
+      "file_number": "333-256699",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000463/0001527541-26-000463-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000463/a8-kmicnotesnovember202026.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-11-20",
+      "accession": "0001527541-26-000461",
+      "file_number": "001-35713",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000461/0001527541-26-000461-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000461/whlr-20261120.htm"
+    },
+    {
+      "form": "424B3",
+      "filed": "2026-11-19",
+      "accession": "0001527541-26-000458",
+      "file_number": "333-298634",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000458/0001527541-26-000458-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000458/awhlrlinterestpaymentq42026.htm"
+    },
+    {
+      "form": "424B3",
+      "filed": "2026-11-19",
+      "accession": "0001527541-26-000456",
+      "file_number": "333-299965",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000456/0001527541-26-000456-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000456/awhlrlinterestpaymentq42026.htm"
+    },
+    {
+      "form": "424B3",
+      "filed": "2026-11-19",
+      "accession": "0001527541-26-000454",
+      "file_number": "333-256699",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000454/0001527541-26-000454-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000454/awhlrlinterestpaymentq42026.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-11-19",
+      "accession": "0001527541-26-000452",
+      "file_number": "001-35713",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000452/0001527541-26-000452-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000452/whlr-20261118.htm"
+    },
+    {
+      "form": "EFFECT",
+      "filed": "2026-11-18",
+      "accession": "9999999995-26-003577",
+      "file_number": "333-299965",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/999999999526003577/9999999995-26-003577-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/999999999526003577/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+      "form": "424B3",
+      "filed": "2026-11-18",
+      "accession": "0001527541-26-000450",
+      "file_number": "333-298634",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000450/0001527541-26-000450-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000450/a8-kmicnotes.htm"
+    },
+    {
+      "form": "424B3",
+      "filed": "2026-11-18",
+      "accession": "0001527541-26-000448",
+      "file_number": "333-296944",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000448/0001527541-26-000448-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000448/a8-kmicnotes.htm"
+    },
+    {
+      "form": "424B3",
+      "filed": "2026-11-18",
+      "accession": "0001527541-26-000446",
+      "file_number": "333-256699",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000446/0001527541-26-000446-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000446/a8-kmicnotes.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-11-18",
+      "accession": "0001527541-26-000444",
+      "file_number": "001-35713",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000444/0001527541-26-000444-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000444/whlr-20261117.htm"
+    },
+    {
+      "form": "424B3",
+      "filed": "2026-11-18",
+      "accession": "0001213900-26-121755",
+      "file_number": "333-299965",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000121390026121755/0001213900-26-121755-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000121390026121755/ea0312718-424b3_wheeler.htm"
+    },
+    {
+      "form": "424B3",
+      "filed": "2026-11-09",
+      "accession": "0001527541-26-000441",
+      "file_number": "333-298634",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000441/0001527541-26-000441-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000441/a8-kexchangenovember32026.htm"
+    },
+    {
+      "form": "424B3",
+      "filed": "2026-11-09",
+      "accession": "0001527541-26-000439",
+      "file_number": "333-296944",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000439/0001527541-26-000439-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000439/a8-kexchangenovember32026.htm"
+    },
+    {
+      "form": "424B3",
+      "filed": "2026-11-09",
+      "accession": "0001527541-26-000437",
+      "file_number": "333-256699",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000437/0001527541-26-000437-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000437/a8-kexchangenovember32026.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-11-09",
+      "accession": "0001527541-26-000435",
+      "file_number": "001-35713",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000435/0001527541-26-000435-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000435/whlr-20261103.htm"
+    },
+    {
+      "form": "424B3",
+      "filed": "2026-11-06",
+      "accession": "0001527541-26-000433",
+      "file_number": "333-298634",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000433/0001527541-26-000433-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000433/aredemptionupdatenovember5.htm"
+    },
+    {
+      "form": "424B3",
+      "filed": "2026-11-06",
+      "accession": "0001527541-26-000431",
+      "file_number": "333-296944",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000431/0001527541-26-000431-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000431/aredemptionupdatenovember5.htm"
+    },
+    {
+      "form": "424B3",
+      "filed": "2026-11-06",
+      "accession": "0001527541-26-000429",
+      "file_number": "333-256699",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000429/0001527541-26-000429-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000429/aredemptionupdatenovember5.htm"
+    }
+  ],
+  "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
+}

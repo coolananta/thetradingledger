@@ -1,0 +1,27 @@
+{{ define "main" }}
+<article>
+  <div class="page-title-block">
+    <h1 class="title">{{ .Title }}</h1>
+    {{ with .Params.subtitle }}<p class="page-subtitle">{{ . }}</p>{{ end }}
+    <p class="page-meta">
+      {{ .Date.Format "Monday, January 2, 2006" }}
+      {{ range .GetTerms "categories" }} · <a href="{{ .RelPermalink }}">{{ .Title | humanize }}</a>{{ end }}
+      · {{ .ReadingTime }} min read
+    </p>
+  </div>
+
+  {{ if ge (len .TableOfContents) 40 }}
+  <details class="post-toc">
+    <summary>Jump to a section</summary>
+    {{ .TableOfContents }}
+  </details>
+  {{ end }}
+
+  {{ .Content }}
+  {{ $path := .RelPermalink }}
+  {{ $related := where (where site.RegularPages "Section" "stocks") "Params.source_post" $path }}
+  {{ with $related }}<h2>Related stock research</h2><ul>{{ range . }}<li><a href="{{ .RelPermalink }}">{{ .Params.ticker }} stock research</a></li>{{ end }}</ul>{{ end }}
+</article>
+
+{{ partial "giscus.html" . }}
+{{ end }}

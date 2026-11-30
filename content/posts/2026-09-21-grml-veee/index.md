@@ -8,11 +8,8 @@ description: >-
   and VEEE — and the expected-value reasoning for why chasing a missed entry on
   a low-float stock is usually the wrong trade, not just the scarier one.
 date: 2026-09-21T00:00:00.000Z
-categories:
-  - risk-management
-  - expected-value
-  - psychology
-  - trading-journal
+categories: [risk-management, psychology]
+topics: [risk-management, expected-value, psychology, trading-journal]
 format: hugo-md
 engine: knitr
 execute:
@@ -127,6 +124,6 @@ Both setups were real. Both were missed at the first entry through ordinary, for
 
 ------------------------------------------------------------------------
 
-*Related reading: [I Had DAIC on My Watchlist. I Still Missed It.](../../../posts/2026-09-17-kxin-aemd-daic/) --- the same backdoor-listing structure behind VEEE's pivot · [This Week Cost Me \$92.76](../../../posts/2026-09-18-weekly-review/) --- last week's tally of correctly-identified, uncaptured setups.*
+*Related reading: [I Had DAIC on My Watchlist. I Still Missed It.](/posts/2026-09-17-kxin-aemd-daic/) --- the same backdoor-listing structure behind VEEE's pivot · [This Week Cost Me \$92.76](/posts/2026-09-18-weekly-review/) --- last week's tally of correctly-identified, uncaptured setups.*
 
-*Nothing in this post is financial advice --- see the [Disclaimer](../../../disclaimer/) for the full statement.*
+*Nothing in this post is financial advice --- see the [Disclaimer](/disclaimer/) for the full statement.*
