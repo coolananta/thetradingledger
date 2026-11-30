@@ -2,7 +2,7 @@
   "ticker": "DAIC",
   "company": "CID Holdco, Inc.",
   "cik": 2033770,
-  "checked_at": "2026-11-29T17:33:32+00:00",
+  "checked_at": "2026-11-30T05:45:08+00:00",
   "shares_history": [
     {
       "asof": "2025-08-19",
@@ -592,7 +592,306 @@
     "0001213900-26-047154": []
   },
   "reviewed": [],
-  "documents": [],
+  "documents": [
+    {
+      "form": "10-Q",
+      "filed": "2026-11-23",
+      "accession": "0001213900-26-123252",
+      "file_number": "001-42711",
+      "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026123252/0001213900-26-123252-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026123252/ea0312526-10q_cidholdco.htm",
+      "financing": [
+        {
+          "category": "Warrants",
+          "excerpt": ": Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, par value of $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share DAICW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant (1) has filed all reports required to be filed by Section 1",
+          "qualifiers": []
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "ation - - 1,611 - 1,611 Share issuance for cash 329,898 33 640,159 - 640,192 Share issuance for debt conversion 360,165 36 895,119 - 895,155 Share issuance for warrant exercises 65,596 7 158,736 - 158,743 Share issuance for commitment fee 25,052 3 119,997 - 120,000 Net loss - - - ( 3,770,873 ) ( 3,770,873 ) Balances as of June 30, 2026 1,966,042 197 63,639,477 ( 69,687,375 ) ( 6,047,701 ) Stock",
+          "qualifiers": []
+        },
+        {
+          "category": "Convertible securities",
+          "excerpt": "ther income (expense): Interest expense ( 215,258 ) - ( 1,324,449 ) ( 328,763 ) Change in fair value of SAFE notes - - - ( 17,368,415 ) Change in fair value of convertible note payable and derivative liabilities ( 4,907,186 ) - ( 4,925,050 ) - Other income (expense), net - - - ( 2,726,183 ) Loss on extinguishment of debt ( 2,851,371 ) - ( 2,851,371 ) ( 5,728,295 ) Loss on issuance of convertible note pa",
+          "qualifiers": []
+        },
+        {
+          "category": "Convertible securities",
+          "excerpt": "( 4,925,050 ) - Other income (expense), net - - - ( 2,726,183 ) Loss on extinguishment of debt ( 2,851,371 ) - ( 2,851,371 ) ( 5,728,295 ) Loss on issuance of convertible note payable ( 500,000 ) - ( 500,000 ) - Loss on issuance of shares ( 21,258 ) - ( 1,856 ) - Total other income (expense) ( 8,495,073 ) - ( 9,602,726 ) ( 26,151,656 ) Loss before income taxes ( 13,351,105 ) ( 4,216,555 ) ( 21,587,146",
+          "qualifiers": []
+        },
+        {
+          "category": "Equity line",
+          "excerpt": "lated disclosures. 6 Derivative Financial Instruments The Company evaluates its financial instruments and agreements, including warrants, convertible notes and equity purchase agreements, to determine whether they are, or contain features that qualify as, derivatives or embedded derivatives under ASC 815. Derivative financial instruments that are accounted for as liabilities are initially recorded at fair value",
+          "qualifiers": []
+        },
+        {
+          "category": "Equity line",
+          "excerpt": "alue of zero because the landlord terminated Dot Works’ right of possession as of August 15, 2026, so the facility can no longer be used or subleased. Note 9 – Equity Line of Credit (“ELOC”) New Circle ELOC As part of its funding efforts, on June 18, 2025, the Company entered into a Standby Equity Purchase Agreement (“SEPA”) with New Circle Principal Investment LLC (“New Circle”), pursuant to which",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Offering",
+          "excerpt": "hase Agreement”) with White Lion Capital LLC (“White Lion”), an accredited investor, pursuant to which the Company agreed to issue and sell to White Lion, in a private placement (the “Private Placement”), an aggregate of $300,000 of shares (the “Shares”) of the Company’s common stock, par value $0.0001 per share (the “Common Stock”), and/or pre-funded warrants to purchase shares of Common Stock (the “Pre",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "ite Lion Capital LLC (“White Lion”), an accredited investor, pursuant to which the Company agreed to issue and sell to White Lion, in a private placement (the “Private Placement”), an aggregate of $300,000 of shares (the “Shares”) of the Company’s common stock, par value $0.0001 per share (the “Common Stock”), and/or pre-funded warrants to purchase shares of Common Stock (the “Pre-Funded Warrants” and, t",
+          "qualifiers": []
+        },
+        {
+          "category": "Resale",
+          "excerpt": "hares is less than the amounts owed. Amounts that arise after the agreements are not affected. The Company agreed to file a registration statement covering the resale of the shares by November 30, 2026 and to pay the registration expenses. The shares are subject to a lock-up through April 15, 2027. Nasdaq Listing On October 28, 2026, the Nasdaq Hearings Panel granted the Company’s request for con",
+          "qualifiers": []
+        },
+        {
+          "category": "Reverse split",
+          "excerpt": "quity $ 551,805 $ 10,697,684 (a) All share information, common stock balances, and additional paid-in capital balances have been adjusted to reflect a 1-for-25 reverse stock split effective May 29, 2026. The accompanying notes are an integral part of these condensed consolidated financial statements. 1 CID HOLDCO, INC. CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS (UNAUDITED) For the Three Months Ended S",
+          "qualifiers": []
+        },
+        {
+          "category": "Reverse split",
+          "excerpt": "erage number of shares Basic and diluted 2,669,392 1,105,801 1,756,175 725,864 (a) All share and per share information have been adjusted to reflect a 1-for-25 reverse stock split effective May 29, 2026. The accompanying notes are an integral part of these condensed consolidated financial statements. 2 CID HOLDCO, INC. CONDENSED CONSOLIDATED STATEMENTS OF SHAREHOLDERS’ EQUITY (DEFICIT) (UNAUDITED) Total Co",
+          "qualifiers": []
+        },
+        {
+          "category": "Liquidity warning",
+          "excerpt": "tion of Financial Statements — Going Concern , which requires that management evaluate whether there are relevant conditions and events that in aggregate raise substantial doubt about an entity’s ability to continue as a going concern and to meet its obligations as they become due within one year after the date that the condensed consolidated financial statements are issued. Under the guidance, the Company must first evaluate whether there are conditions and e",
+          "qualifiers": []
+        },
+        {
+          "category": "Liquidity warning",
+          "excerpt": "condensed consolidated financial statements are issued. Under the guidance, the Company must first evaluate whether there are conditions and events that raise substantial doubt about the entity’s ability to continue as a going concern (step 1). If the Company concludes substantial doubt is raised, management also is required to consider whether its plans alleviate that doubt (step 2). The Company has a limited operating history, has incurred significant operat",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Commercial agreement",
+          "excerpt": "nologies LLC is owned by a former member of the Company’s Board of Directors who resigned in March 2026. In August 2024, the Company entered into a $ 1,500,000 purchase order with Pope Technologies LLC for certain products, hardware, installation, programming, subscription, and training services. As of December 31, 2024, $ 750,000 had been received and recorded as deferred revenue in the accompanying",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Acquisition / strategic transaction",
+          "excerpt": "ket on or before November 2, 2026. In its decision, the Panel noted that the Company had filed its delinquent Form 10-Q for the quarter ended June 30, 2026 and completed the acquisition of Envoy. The Company submitted the application by November 2, 2026. White Lion PIPE Investment On November 19, 2026, the Company’s Board of Directors approved, and on November 20, 2026, the Company entered into, a securities pur",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Financing",
+          "excerpt": "proceeding is not known or probable at this time; accordingly, no amounts have been accrued for a potential loss. On July 22, 2026, the Company entered into a Securities Purchase Agreement under which investors agreed to purchase 400,000 shares of Series AA Convertible Non-Redeemable Preferred Stock for $ 2.0 million and 800,000 shares of Series B Convertible Preferred Stock for $ 4.0 million. On July 27, 2026, the",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Listing / capital structure",
+          "excerpt": "quity $ 551,805 $ 10,697,684 (a) All share information, common stock balances, and additional paid-in capital balances have been adjusted to reflect a 1-for-25 reverse stock split effective May 29, 2026. The accompanying notes are an integral part of these condensed consolidated financial statements. 1 CID HOLDCO, INC. CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS (UNAUDITED) For the Three Months Ended S",
+          "qualifiers": []
+        }
+      ]
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-10-29",
+      "accession": "0001213900-26-113813",
+      "file_number": "001-42711",
+      "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026113813/0001213900-26-113813-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026113813/ea0310124-8k_cidhold.htm",
+      "financing": [
+        {
+          "category": "Warrants",
+          "excerpt": "Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, par value $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share DAICW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Acquisition / strategic transaction",
+          "excerpt": "Nasdaq’s continued listing requirements, noting that the Company has filed its delinquent Quarterly Report on Form 10-Q for the quarter ended June 30, 2026 and completed the acquisition of Envoy. On October 29, 2026, the Company issued a press release announcing the Panel’s determination to grant the Company’s request for continued listing on Nasdaq. A copy of the press release is filed herewith as Exhibit 99.1.",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Financing",
+          "excerpt": "Exchange Commission (the “SEC”) on October 13, 2026, on October 9, 2026 (the “Closing Date”), the Company closed the transactions contemplated by that certain Securities Purchase Agreement, dated as of September 25, 2026 (the “Original Purchase Agreement”), with BladeRanger Ltd. (TASE: BLRN), a company organized under the laws of the State of Israel (“BladeRanger”), and Envoy Technologies, Inc., a Delaware corporat",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        }
+      ]
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-10-16",
+      "accession": "0001213900-26-110296",
+      "file_number": "001-42711",
+      "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026110296/0001213900-26-110296-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026110296/ea0308918-8k_cidhold.htm",
+      "financing": [
+        {
+          "category": "Warrants",
+          "excerpt": "Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, par value $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share DAICW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the",
+          "qualifiers": []
+        },
+        {
+          "category": "Resale",
+          "excerpt": "with the termination of the Executive Loans described above. Under each Settlement Agreement, the Company agreed to file a registration statement covering the resale of the Settlement Shares on or before November 30, 2026, to use commercially reasonable efforts to have the registration statement declared effective by the Securities and Exchange Commission (the “SEC”) as soon as practicable, and",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": []
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-10-13",
+      "accession": "0001213900-26-109108",
+      "file_number": "001-42711",
+      "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026109108/0001213900-26-109108-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026109108/ea0308419-8k_cidhold.htm",
+      "financing": [
+        {
+          "category": "Warrants",
+          "excerpt": ": Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, par value of $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share DAICW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the",
+          "qualifiers": []
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "rtible into Common Stock, the Company may not issue, or enter into any agreement to issue, any equity or equity-linked securities (including convertible notes, warrants and options) without the prior written consent of the Requisite Holders, other than Exempt Issuances, and without limiting BladeRanger’s consent rights under the Purchase Agreement. Director Designation Right. BladeRanger has the",
+          "qualifiers": []
+        },
+        {
+          "category": "Convertible securities",
+          "excerpt": "Blink is the holder of a convertible promissory note issued by Envoy to Blink, dated July 22, 2026, in the original principal amount of $12,500,000 (the “Envoy Convertible Note”), which was issued in connection with BladeRanger’s acquisition of Envoy pursuant to a Stock Purchase Agreement, dated as of June 5, 2026, between Envoy Mobility Inc., BladeRanger and Blink. As described in the Signing 8-K, the",
+          "qualifiers": []
+        },
+        {
+          "category": "Convertible securities",
+          "excerpt": "June 5, 2026, between Envoy Mobility Inc., BladeRanger and Blink. As described in the Signing 8-K, the Original Purchase Agreement contemplated that the Envoy Convertible Note would convert into shares of Envoy common stock representing 20% of Envoy’s outstanding common stock immediately prior to the Closing and that Blink would execute a joinder to the Original Purchase Agreement to sell its shares of",
+          "qualifiers": []
+        },
+        {
+          "category": "Equity line",
+          "excerpt": "rsion of the Series C Preferred Stock into shares of Common Stock, (ii) the conversion of the H Capital Convertible Note, (iii) any issuances under the standby equity purchase agreement contemplated by the Purchase Agreement requiring stockholder approval under applicable Nasdaq rules, (iv) the change of control and other stockholder approvals required under Nasdaq Listing Rules 5635(a), (b) and (d), and (v) any",
+          "qualifiers": []
+        },
+        {
+          "category": "Resale",
+          "excerpt": "the same leak-out restrictions applicable to BladeRanger under the Purchase Agreement. The Company has agreed to cause the registration statement to cover the resale of the Blink Conversion Shares by the initial recipients thereof, to use its reasonable best efforts to maintain the effectiveness of such registration statement, and to cooperate with Blink and its distribution agent in effecting t",
+          "qualifiers": []
+        },
+        {
+          "category": "Resale",
+          "excerpt": "required by Rule 3-05 of Regulation S-X (the “Filing Deadline”), a registration statement on Form S-3 or, if Form S-3 is not available, Form S-1, covering the resale of all Registrable Securities, subject to SEC limitations under Rule 415 and related pro rata “cutback” provisions, and, if filed on Form S-1, to file a registration statement on Form S-3 within forty-five (45) days after becoming e",
+          "qualifiers": []
+        },
+        {
+          "category": "Reverse split",
+          "excerpt": "under applicable Nasdaq rules, (iv) the change of control and other stockholder approvals required under Nasdaq Listing Rules 5635(a), (b) and (d), and (v) any reverse stock split necessary to achieve a $4.00 initial listing bid price, and against any action that would reasonably be expected to impede, interfere with, frustrate, delay or postpone the Stockholder Approval, result in a material breach of the",
+          "qualifiers": []
+        },
+        {
+          "category": "Reverse split",
+          "excerpt": "greement, including the conversion of the Series C Preferred Stock, the conversion of the H Capital Convertible Note, any issuances pursuant to an ELOC and any reverse stock split necessary to achieve a $4.00 initial listing bid price. In no event will the Series C Preferred Stock convert into Common Stock prior to receipt of Stockholder Approval or in excess of the “Maximum Number of Conversion Shares,” w",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Acquisition / strategic transaction",
+          "excerpt": "ition of Assets. The information set forth in Item 1.01 of this Current Report on Form 8-K is incorporated herein by reference. On October 9, 2026, the Company completed the Acquisition pursuant to the Purchase Agreement, and Envoy became a wholly owned subsidiary of the Company. At the Closing, the Company acquired from BladeRanger all 135 outstanding shares of Envoy common stock in exchange for 233,543 shares",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Financing",
+          "excerpt": "new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 1.01. Entry into a Material Definitive Agreement. Securities Purchase Agreement As previously reported in the Current Report on Form 8-K filed by CID HoldCo, Inc., a Delaware corporation (the “Company”), with the Securities and Exchange Commission (the “SEC”) on September 29, 2026 (the “Signing 8-K”), on Sep",
+          "qualifiers": []
+        },
+        {
+          "category": "Listing / capital structure",
+          "excerpt": "under applicable Nasdaq rules, (iv) the change of control and other stockholder approvals required under Nasdaq Listing Rules 5635(a), (b) and (d), and (v) any reverse stock split necessary to achieve a $4.00 initial listing bid price, and against any action that would reasonably be expected to impede, interfere with, frustrate, delay or postpone the Stockholder Approval, result in a material breach of the",
+          "qualifiers": []
+        }
+      ]
+    },
+    {
+      "form": "10-Q/A",
+      "filed": "2026-10-02",
+      "accession": "0001213900-26-106414",
+      "file_number": "001-42711",
+      "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026106414/0001213900-26-106414-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026106414/ea0307584-10qa1_cidhold.htm",
+      "financing": [
+        {
+          "category": "Warrants",
+          "excerpt": ": Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, par value of $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.5 per share DAICW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant (1) has filed all reports required to be filed by Section 13",
+          "qualifiers": []
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "erence to Exhibit 4.5 of CID Holdco, Inc.’s Registration Statement on Form S-4, filed with the SEC on January 15, 2025). Incorporated by reference 4.3 Specimen Warrant Certificate (incorporated by reference to Exhibit 4.6 of CID Holdco, Inc.’s Registration Statement on Form S-4, filed with the SEC on January 15, 2025). Incorporated by reference 4.4 Existing Warrant Agreement, dated November 16,",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": []
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-09-29",
+      "accession": "0001213900-26-104296",
+      "file_number": "001-42711",
+      "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026104296/0001213900-26-104296-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026104296/ea0306797-8k_cidhold.htm",
+      "financing": [
+        {
+          "category": "Warrants",
+          "excerpt": ": Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, par value of $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share DAICW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the",
+          "qualifiers": []
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "ollowing stockholder approval, the Company shall not, without BladeRanger’s prior written consent, issue or sell any capital stock, equity securities, options, warrants, convertible or exchangeable securities or other rights to acquire capital stock, or enter into any financing or transaction that would dilute BladeRanger’s ownership interest, subject to certain permitted issuances and other exc",
+          "qualifiers": []
+        },
+        {
+          "category": "Convertible securities",
+          "excerpt": "3 shares of Common Stock to BladeRanger, which represent 9.99% of shares outstanding immediately prior to Closing; and (ii) shares of newly authorized Series C Convertible Preferred Stock (the “Series C Preferred” ), of which 8,433,123 shares will be issued to BladeRanger . As discussed in more detail below, the holder (the “ Envoy Convertible Noteholder ”) of a $12.5 million convertible promissory note issu",
+          "qualifiers": []
+        },
+        {
+          "category": "Convertible securities",
+          "excerpt": "eferred Stock (the “Series C Preferred” ), of which 8,433,123 shares will be issued to BladeRanger . As discussed in more detail below, the holder (the “ Envoy Convertible Noteholder ”) of a $12.5 million convertible promissory note issued by Envoy (the “Envoy Convertible Note” ) will be entitled to receive 2,166,667 shares of Series C Preferred, subject to Envoy Convertible Noteholder’s execution of a",
+          "qualifiers": []
+        },
+        {
+          "category": "Equity line",
+          "excerpt": "templated change of control and prior to issuance of shares of Common Stock upon conversion of the Series C Preferred or the H Capital Note, or pursuant to any equity line of credit entered into in connection with Closing, to the extent such issuances exceed applicable Nasdaq limitations. Stockholder approval is not a condition to Closing, and the parties are required to use reasonable best efforts",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Financing",
+          "excerpt": "new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 1.01. Entry into a Material Definitive Agreement. Securities Purchase Agreement On September 25, 2026, CID HoldCo, Inc., a Delaware corporation (the “Company” ), entered into a Securities Purchase Agreement (the “Purchase Agreement” ) with BladeRanger Ltd. (TASE: BLRN) ( “BladeRanger” ) and Envoy Technologie",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        }
+      ]
+    }
+  ],
   "document_failures": [],
   "eligible_documents": 23,
   "coverage": "Primary documents only; no exhibit or live news coverage."

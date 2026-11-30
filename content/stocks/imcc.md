@@ -7,7 +7,7 @@
     "ticker": "IMCC",
     "cik": 1792030,
     "company": "IM Cannabis Corp.",
-    "checked_at": "2026-11-29T17:33:22+00:00",
+    "checked_at": "2026-11-30T05:45:06+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001792030.json",
     "shares_history": [
       {
@@ -330,7 +330,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1792030,
-    "checked_at": "2026-11-29T17:33:22+00:00",
+    "checked_at": "2026-11-30T05:45:06+00:00",
     "financial": {},
     "metrics": {},
     "events": [
@@ -468,8 +468,356 @@
         "items": []
       }
     ],
-    "evidence": [],
-    "document_count": 0
+    "evidence": [
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-10",
+        "form": "F-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005120/zk2636369.htm",
+        "accession": "0001178913-26-005120",
+        "file_number": "333-299963",
+        "hits": [
+          {
+            "excerpt": "ote (as defined below), based on a conversion price of US$0.1449, and (ii) up to 16,567,721 Common Shares issuable upon the exercise of a common share purchase warrant accompanying the Initial Promissory Note, or the Warrant, based on the Floor Price (as defined below). The Common Shares underlying the Initial Promissory Note and the Warrant are referred to herein as “Note Shares” and “Warrant",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "$0.1449, and (ii) up to 16,567,721 Common Shares issuable upon the exercise of a common share purchase warrant accompanying the Initial Promissory Note, or the Warrant, based on the Floor Price (as defined below). The Common Shares underlying the Initial Promissory Note and the Warrant are referred to herein as “Note Shares” and “Warrant Shares”, respectively. On November 4, 2026, we entered in",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-10",
+        "form": "F-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005120/zk2636369.htm",
+        "accession": "0001178913-26-005120",
+        "file_number": "333-299963",
+        "hits": [
+          {
+            "excerpt": "esources on our retained Israeli medical cannabis operations while continuing to evaluate additional opportunities. 1 Recent Financing Activities November 2026 Private Placement On November 4, 2026, we entered into the November 2026 Purchase Agreement with the Selling Shareholder, pursuant to which we issued and sold to the Selling Shareholder in a private placement, or the November 2026 Private Placemen",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          },
+          {
+            "excerpt": ", 2026, we entered into the November 2026 Purchase Agreement with the Selling Shareholder, pursuant to which we issued and sold to the Selling Shareholder in a private placement, or the November 2026 Private Placement (i) the Initial Promissory Note in the Subscription Amount of US$1,200,000, which is convertible into Common Shares, with an original discount of 15%, and (ii) the accompanying Warrant to p",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-11-10",
+        "form": "F-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005120/zk2636369.htm",
+        "accession": "0001178913-26-005120",
+        "file_number": "333-299963",
+        "hits": [
+          {
+            "excerpt": "roximately 1,375% in the number of outstanding Common Shares . Accordingly, shareholders will experience significant dilution of their ownership interests. The resale of these additional Common Shares could also further cause the trading price of our Common Shares to decline. In addition, we may issue additional Common Shares or other equity securities in the future in connection with, among othe",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "cit) (5,539 ) (828 ) 4,199 Non-controlling interests (90 ) (90 ) (90 ) Total equity (deficit) (5,629 ) (918 ) 4,109 Total Capitalization 24,692 17,588 20,940 9 SELLING SHAREHOLDERS On November 4, 2026, we entered into the November 2026 Purchase Agreement with the Selling Shareholder, pursuant to which we issued and sold to the Selling Shareholder: (i) the Initial Promissory Note, in the Subscription Amount",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-11-10",
+        "form": "F-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005120/zk2636369.htm",
+        "accession": "0001178913-26-005120",
+        "file_number": "333-299963",
+        "hits": [
+          {
+            "excerpt": "raise equity capital. 4 The Warrant does not provide for any adjustment to the exercise price or the number of shares issuable upon exercise in the event of a reverse share split (or similar consolidation), and the Warrant includes a “ratchet” provision that may reduce the exercise price in certain circumstances, each of which could adversely affect our shareholders. The Warrant provides for the purchase",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ant provides for the purchase of our Common Shares at a stated exercise price and for a stated number of shares. Under the terms of the Warrant, if we effect a reverse share split (or similar consolidation) of our outstanding Common Shares, the exercise price of the Warrant will not be reduced and the number of Common Shares issuable upon exercise of the Warrant will not be increased to reflect the reverse",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-11-10",
+        "form": "F-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005120/zk2636369.htm",
+        "accession": "0001178913-26-005120",
+        "file_number": "333-299963",
+        "hits": [
+          {
+            "excerpt": ", independent registered public accounting firm, as set forth in their report thereon (which contains an explanatory paragraph describing conditions that raise substantial doubt about the Company's ability to continue as a going concern as described in Note 1 to the consolidated financial statements), incorporated by reference therein, and incorporated herein by reference. Such consolidated financial statements are incorporated herein by reference in reliance up",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-11-10",
+        "form": "F-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005120/zk2636369.htm",
+        "accession": "0001178913-26-005120",
+        "file_number": "333-299963",
+        "hits": [
+          {
+            "excerpt": "rate home-delivery services and an online retail platform under the name “Pharm Yarok”, which includes a customer service center. On April 9, 2024, Pharm Yarok entered into a strategic distribution agreement with Vessel Brand Inc., a subsidiary of Flora Growth Corp., a global consumer-packaged goods leader and pharmaceutical distributor, headquartered in Carlsbad, CA, pursuant to which certain cannabis accessory products are offered",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-10",
+        "form": "F-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005120/zk2636369.htm",
+        "accession": "0001178913-26-005120",
+        "file_number": "333-299963",
+        "hits": [
+          {
+            "excerpt": "the Initial Promissory Note and the Warrant are referred to herein as “Note Shares” and “Warrant Shares”, respectively. On November 4, 2026, we entered into a securities purchase agreement, or the November 2026 Purchase Agreement, with the Selling Shareholder. Pursuant to the November 2026 Purchase Agreement, we may issue and sell to the Selling Shareholder, from time to time, convertible promissory notes, or the P",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-11-10",
+        "form": "F-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005120/zk2636369.htm",
+        "accession": "0001178913-26-005120",
+        "file_number": "333-299963",
+        "hits": [
+          {
+            "excerpt": "raise equity capital. 4 The Warrant does not provide for any adjustment to the exercise price or the number of shares issuable upon exercise in the event of a reverse share split (or similar consolidation), and the Warrant includes a “ratchet” provision that may reduce the exercise price in certain circumstances, each of which could adversely affect our shareholders. The Warrant provides for the purchase",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-04",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005019/zk2636339.htm",
+        "accession": "0001178913-26-005019",
+        "file_number": "001-40065",
+        "hits": [
+          {
+            "excerpt": "or will file annual reports under cover Form 20-F or Form 40-F. Form 20-F ☒ Form 40-F ☐ CONTENTS Securities Purchase Agreement, Convertible Promissory Note and Warrant On November 4, 2026, IM Cannabis Corp. (the “ Company ”) entered into a Securities Purchase Agreement (the “ Purchase Agreement ”) with an institutional investor (the “ Investor ”), pursuant to which the Company issued to the Inv",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          },
+          {
+            "excerpt": "”), which is convertible into the Company’s common shares, no par value per share (the “ Common Shares ”), with an original issuance discount of 15%; and (B) a warrant to purchase up to 3,936,330 Common Shares (the “ Warrant ”), equal to a number of Common Shares determined by two hundred percent (200%) of the Principal Amount divided by an exercise price of US$0.610 per Common Share (the “ Off",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-04",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005019/zk2636339.htm",
+        "accession": "0001178913-26-005019",
+        "file_number": "001-40065",
+        "hits": [
+          {
+            "excerpt": "e Issuer on Form 6-K. Press Release On November 4, 2026, the Company issued a press release titled: “IM Cannabis Corp. Raises US$1,200,000 of Gross Proceeds in Convertible Note Financing”. A copy of this press release is furnished herewith as Exhibit 99.1 Incorporation by Reference This Report of Foreign Private Issuer on Form 6-K is incorporated by reference into the Company’s Registration Statements o",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "Cannabis Corp. and the investor party signatory thereto 99.1 Press Release dated November 4, 2026, titled “IM Cannabis Raises US$1,200,000 of Gross Proceeds in Convertible Note Financing”. SIGNATURE Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned, thereunto duly authorized. IM CANNABIS CORP. (Re",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-04",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005019/zk2636339.htm",
+        "accession": "0001178913-26-005019",
+        "file_number": "001-40065",
+        "hits": [
+          {
+            "excerpt": "e offices) Indicate by check mark whether the registrant files or will file annual reports under cover Form 20-F or Form 40-F. Form 20-F ☒ Form 40-F ☐ CONTENTS Securities Purchase Agreement, Convertible Promissory Note and Warrant On November 4, 2026, IM Cannabis Corp. (the “ Company ”) entered into a Securities Purchase Agreement (the “ Purchase Agreement ”) with an institutional investor (the “ Investor ”), pursua",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-10-08",
+        "form": "F-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004744/zk2636210.htm",
+        "accession": "0001178913-26-004744",
+        "file_number": "333-299370",
+        "hits": [
+          {
+            "excerpt": ", and the maximum accrued interest on the September 2026 Promissory Note, (iv) up to 49,446 Common Shares issuable upon the exercise of a common share purchase warrant accompanying the July 2026 Promissory Note, or the July 2026 Warrant, (v) up to 68,418 Common Shares issuable upon the exercise of a common share purchase warrant accompanying the August 2026 Promissory Note, or the August 2026 W",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ote, (iv) up to 49,446 Common Shares issuable upon the exercise of a common share purchase warrant accompanying the July 2026 Promissory Note, or the July 2026 Warrant, (v) up to 68,418 Common Shares issuable upon the exercise of a common share purchase warrant accompanying the August 2026 Promissory Note, or the August 2026 Warrant, (vi) up to 77,855 Common Shares issuable upon the exercise of",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-10-08",
+        "form": "F-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004744/zk2636210.htm",
+        "accession": "0001178913-26-004744",
+        "file_number": "333-299370",
+        "hits": [
+          {
+            "excerpt": "3 Common Warrant (incorporated herein by reference to Exhibit 4.2 to Report of Foreign Private Issuer on Form 6-K filed with the SEC on September 2, 2026). 4.4 Convertible Note (incorporated herein by reference to Exhibit 4.1 to Report of Foreign Private Issuer on Form 6-K filed with the SEC on July 1, 2026) 4.5 Convertible Note (incorporated herein by reference to Exhibit 4.1 to Report of Foreign Priva",
+            "qualifiers": []
+          },
+          {
+            "excerpt": ". 4.4 Convertible Note (incorporated herein by reference to Exhibit 4.1 to Report of Foreign Private Issuer on Form 6-K filed with the SEC on July 1, 2026) 4.5 Convertible Note (incorporated herein by reference to Exhibit 4.1 to Report of Foreign Private Issuer on Form 6-K filed with the SEC on August 7, 2026) 4.6 Convertible Note (incorporated herein by reference to Exhibit 4.1 to Report of Foreign Pri",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-10-08",
+        "form": "F-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004744/zk2636210.htm",
+        "accession": "0001178913-26-004744",
+        "file_number": "333-299370",
+        "hits": [
+          {
+            "excerpt": "its resources on its retained Israeli medical cannabis operations while continuing to evaluate additional opportunities. Recent Financing Activities July 2026 Private Placement On July 1, 2026, we entered into the July 2026 Purchase Agreement with the PIPE Investor, pursuant to which we issued and sold to the PIPE Investor in a private placement, or the July 2026 Private Placement (i) the July 2026 Prom",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          },
+          {
+            "excerpt": "cement On July 1, 2026, we entered into the July 2026 Purchase Agreement with the PIPE Investor, pursuant to which we issued and sold to the PIPE Investor in a private placement, or the July 2026 Private Placement (i) the July 2026 Promissory Note in the July 2026 Principal Amount of US$225,000 for a purchase price of US$202,500, representing 90% of the July 2026 Principal Amount, and (ii) the July 2026",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-10-08",
+        "form": "F-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004744/zk2636210.htm",
+        "accession": "0001178913-26-004744",
+        "file_number": "333-299370",
+        "hits": [
+          {
+            "excerpt": "rities and Exchange Commission, acting pursuant to said Section 8(a), may determine. The information in this prospectus is not complete and may be changed. The selling shareholders may not sell these securities until the registration statement filed with the Securities and Exchange Commission is effective. This preliminary prospectus is not an offer to sell these securities and is not soliciting an offer to",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ermitted. Subject to Completion, dated October 8, 2026 PROSPECTUS IM CANNABIS CORP. Up to 2,799,276 Common Shares This prospectus relates to the resale, by the selling shareholders identified in the table on page 12 of this prospectus, or the Selling Shareholders, or its permitted assigns, of up to 2,799,276 common shares, no par value per share, or Common Shares, of IM Cannabis Corp, or the Company, consis",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-10-08",
+        "form": "F-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004744/zk2636210.htm",
+        "accession": "0001178913-26-004744",
+        "file_number": "333-299370",
+        "hits": [
+          {
+            "excerpt": ", independent registered public accounting firm, as set forth in their report thereon (which contains an explanatory paragraph describing conditions that raise substantial doubt about the Company's ability to continue as a going concern as described in Note 1 to the consolidated financial statements), incorporated by reference therein, and incorporated herein by reference. Such consolidated financial statements are incorporated herein by reference in reliance up",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-10-08",
+        "form": "F-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004744/zk2636210.htm",
+        "accession": "0001178913-26-004744",
+        "file_number": "333-299370",
+        "hits": [
+          {
+            "excerpt": "rate home-delivery services and an online retail platform under the name “Pharm Yarok”, which includes a customer service center. On April 9, 2024, Pharm Yarok entered into a strategic distribution agreement with Vessel Brand Inc., a subsidiary of Flora Growth Corp., a global consumer-packaged goods leader and pharmaceutical distributor, headquartered in Carlsbad, CA, pursuant to which certain cannabis accessory products are offered",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-10-08",
+        "form": "F-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004744/zk2636210.htm",
+        "accession": "0001178913-26-004744",
+        "file_number": "333-299370",
+        "hits": [
+          {
+            "excerpt": "its resources on its retained Israeli medical cannabis operations while continuing to evaluate additional opportunities. Recent Financing Activities July 2026 Private Placement On July 1, 2026, we entered into the July 2026 Purchase Agreement with the PIPE Investor, pursuant to which we issued and sold to the PIPE Investor in a private placement, or the July 2026 Private Placement (i) the July 2026 Prom",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-10-08",
+        "form": "F-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004744/zk2636210.htm",
+        "accession": "0001178913-26-004744",
+        "file_number": "333-299370",
+        "hits": [
+          {
+            "excerpt": "n April 9, 2026, we received a deficiency letter from the Listing Qualifications Department of The Nasdaq, notifying us that we were not in compliance with the minimum bid price requirement for continued listing set forth in Nasdaq Listing Rule 5550(a)(2), which requires listed securities to maintain a minimum bid price of US$1.00 per share. Under Nasdaq Listing Rule 5810(c)(3)(A), we were granted a period of 180 ca",
+            "qualifiers": []
+          }
+        ]
+      }
+    ],
+    "document_count": 6
   },
   "reviewed_context": [],
   "journal_posts": [

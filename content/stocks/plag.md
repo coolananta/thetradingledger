@@ -7,7 +7,7 @@
     "ticker": "PLAG",
     "cik": 1117057,
     "company": "Planet Green Holdings Corp.",
-    "checked_at": "2026-11-29T17:34:41+00:00",
+    "checked_at": "2026-11-30T05:45:29+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001117057.json",
     "shares_history": [
       {
@@ -238,7 +238,7 @@
         "accession": "9999999995-26-001171",
         "file_number": "333-294386",
         "url": "https://www.sec.gov/Archives/edgar/data/1117057/999999999526001171/9999999995-26-001171-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1117057/999999999526001171/xslEFFECTX01%2Fprimary_doc.xml"
+        "document": "https://www.sec.gov/Archives/edgar/data/1117057/999999999526001171/xslEFFECTX01/primary_doc.xml"
       },
       {
         "form": "S-3/A",
@@ -246,7 +246,8 @@
         "accession": "0001213900-26-039497",
         "file_number": "333-294386",
         "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026039497/0001213900-26-039497-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026039497/ea0284782-s3a1_planet.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026039497/ea0284782-s3a1_planet.htm",
+        "effect_notice": "https://www.sec.gov/Archives/edgar/data/1117057/999999999526001171/9999999995-26-001171-index.html"
       },
       {
         "form": "10-K",
@@ -262,7 +263,8 @@
         "accession": "0001213900-26-029188",
         "file_number": "333-294386",
         "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026029188/0001213900-26-029188-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026029188/ea0279233-s3_planet.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026029188/ea0279233-s3_planet.htm",
+        "effect_notice": "https://www.sec.gov/Archives/edgar/data/1117057/999999999526001171/9999999995-26-001171-index.html"
       },
       {
         "form": "8-K",
@@ -343,7 +345,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1117057,
-    "checked_at": "2026-11-29T17:34:41+00:00",
+    "checked_at": "2026-11-30T05:45:29+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -1086,8 +1088,141 @@
         ]
       }
     ],
-    "evidence": [],
-    "document_count": 0
+    "evidence": [
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-25",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026123863/ea0313365-8k_planet.htm",
+        "accession": "0001213900-26-123863",
+        "file_number": "001-34449",
+        "hits": [
+          {
+            "excerpt": "ation under the Securities Act of 1933, as amended (the “Securities Act”), pursuant to Section 4(a)(2) thereof, as a transaction by an issuer not involving any public offering. The Lender has represented that he is acquiring the Conversion Shares for his own account and not with a view to or for resale in connection with any distribution in violation of the Securities Act, and has acknowledged that the",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-13",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026119663/ea0310469-10q_planet.htm",
+        "accession": "0001213900-26-119663",
+        "file_number": "001-34449",
+        "hits": [
+          {
+            "excerpt": "period. Diluted EPS presents the dilutive effect on a per-share basis from the potential conversion of convertible securities or the exercise of options and or warrants; the dilutive impacts of potentially convertible securities are calculated using the as-if method; the potentially dilutive effect of options or warrants are computed using the treasury stock method. Potentially anti-dilutive sec",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "nd or warrants; the dilutive impacts of potentially convertible securities are calculated using the as-if method; the potentially dilutive effect of options or warrants are computed using the treasury stock method. Potentially anti-dilutive securities (i.e., those that increase income per share or decrease loss per share) are excluded from diluted EPS calculation. 14 Fair Value Measurements of F",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-13",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026119663/ea0310469-10q_planet.htm",
+        "accession": "0001213900-26-119663",
+        "file_number": "001-34449",
+        "hits": [
+          {
+            "excerpt": "ce is dependent upon management’s ability to execute the business plan and generate additional profit. Additionally, Management may need to continue to rely on private placements or other financing transactions or certain related parties to provide funding for investment, for working capital and general corporate purposes. If management is unable to execute its plan, the Company may become insolvent. 8 2",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "e is dependent upon management’s ability to execute its business plan and generate additional profits, Additionally, Management may need to continue to rely on private placements or other capital raising transactions or certain related parties to provide funding for investment, for working capital and general corporate purposes. If management is unable to execute its plan, the Company may become insolven",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-11-13",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026119663/ea0310469-10q_planet.htm",
+        "accession": "0001213900-26-119663",
+        "file_number": "001-34449",
+        "hits": [
+          {
+            "excerpt": "29,316 . As of September 30, 2026, the Company had an accumulated deficit of $ 176,077,537 , and a working capital deficit of $ 6,457,436 . These factors raise substantial doubt on the Company’s ability to continue as a going concern. The accompanying unaudited condensed consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. The Company has recently expanded its sales and marketing efforts by e",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "was $129,316. The Company had an accumulated deficit of $176,077,537 and a working capital deficit of $6,457,436 as of September 30, 2026. These factors raise substantial doubt on the Company’s ability to continue as a going concern. The accompanying unaudited condensed consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. The Company has recently expanded its sales and marketing efforts by e",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-11-13",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026119663/ea0310469-10q_planet.htm",
+        "accession": "0001213900-26-119663",
+        "file_number": "001-34449",
+        "hits": [
+          {
+            "excerpt": "e the required tea products to its customers without a right of return. The Company shall deliver the ordered tea products within seven days after receiving of purchase order, and the delivery expense is borne by the customers. The customer shall inspect the quantity and quality of the products received timely and notify any noncompliance to the Company on the day of receipt, and no return will be gra",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-13",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026119663/ea0310469-10q_planet.htm",
+        "accession": "0001213900-26-119663",
+        "file_number": "001-34449",
+        "hits": [
+          {
+            "excerpt": "ce is dependent upon management’s ability to execute the business plan and generate additional profit. Additionally, Management may need to continue to rely on private placements or other financing transactions or certain related parties to provide funding for investment, for working capital and general corporate purposes. If management is unable to execute its plan, the Company may become insolvent. 8 2",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-10-02",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026106521/ea0307441-8k_planet.htm",
+        "accession": "0001213900-26-106521",
+        "file_number": "001-34449",
+        "hits": [
+          {
+            "excerpt": "common equity as of a date within 60 days prior to the date of sale. Sales of the Shares, if any, will be made by any method permitted by law deemed to be an “at the market offering” as defined in Rule 415 of the Securities Act of 1933, as amended, including sales made directly on the NYSE American LLC or such other sales as agreed upon by the Company and the Agent. The Agent will use commercially reasonable",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-10-02",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026106521/ea0307441-8k_planet.htm",
+        "accession": "0001213900-26-106521",
+        "file_number": "001-34449",
+        "hits": [
+          {
+            "excerpt": "common equity as of a date within 60 days prior to the date of sale. Sales of the Shares, if any, will be made by any method permitted by law deemed to be an “at the market offering” as defined in Rule 415 of the Securities Act of 1933, as amended, including sales made directly on the NYSE American LLC or such other sales as agreed upon by the Company and the Agent. The Agent will use commercially reasonable",
+            "qualifiers": []
+          }
+        ]
+      }
+    ],
+    "document_count": 6
   },
   "reviewed_context": [],
   "journal_posts": [

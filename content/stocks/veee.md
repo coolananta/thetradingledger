@@ -16,7 +16,7 @@
     "ticker": "VEEE",
     "cik": 1855509,
     "company": "Twin Vee PowerCats, Co.",
-    "checked_at": "2026-11-29T17:31:29+00:00",
+    "checked_at": "2026-11-30T05:44:59+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001855509.json",
     "shares_history": [
       {
@@ -406,7 +406,7 @@
   ],
   "profile": {
     "cik": 1855509,
-    "checked_at": "2026-11-29T17:31:29+00:00",
+    "checked_at": "2026-11-30T05:44:59+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -1234,9 +1234,204 @@
             "qualifiers": []
           }
         ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-10-08",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001330/e7999_8-k.htm",
+        "accession": "0001731122-26-001330",
+        "file_number": "001-40623",
+        "hits": [
+          {
+            "excerpt": "accelerated and fully vested, and converted into the right to receive a pro rata portion of the Company Consideration Shares and (b) each Company Common Stock Warrant (as defined in the A&R Merger Agreement) shall be assumed by the Surviving Company and shall become a corresponding warrant of Pubco. The Company is subject to customary restrictions on its ability to solicit alternative acquisit",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "s and (b) each Company Common Stock Warrant (as defined in the A&R Merger Agreement) shall be assumed by the Surviving Company and shall become a corresponding warrant of Pubco. The Company is subject to customary restrictions on its ability to solicit alternative acquisition proposals from third parties and to provide information to, and enter into discussions or negotiations with, third parti",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-09-09",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001209/e7927_8k.htm",
+        "accession": "0001731122-26-001209",
+        "file_number": "001-40623",
+        "hits": [
+          {
+            "excerpt": "ined below), the Company filed with the DE Secretary of State a Certificate of Validation of Certificate of Amendment (the “Certificate”) to give effect to the Reverse Stock Split (as defined below). The Certificate was deemed to have become effective as of May 4, 2026 at 12:01 a.m., Eastern Time. A copy of the Certificate is attached hereto as Exhibit 3.1 and is incorporated herein by reference. Item 5.03",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "th below. Proposal 1 - to ratify and approve, in accordance with Section 204 of the General Corporation Law of the State of Delaware (the “DGCL”), the 1-for-37 reverse stock split (the “Reverse Stock Split”) of the Common Stock, effective as of 12:01 a.m. Eastern Time on May 4, 2026, in the State of Delaware and the corresponding Certificate of Validation to give effect to an amendment to the Company’s cer",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-09-09",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001209/e7927_8k.htm",
+        "accession": "0001731122-26-001209",
+        "file_number": "001-40623",
+        "hits": [
+          {
+            "excerpt": "ined below), the Company filed with the DE Secretary of State a Certificate of Validation of Certificate of Amendment (the “Certificate”) to give effect to the Reverse Stock Split (as defined below). The Certificate was deemed to have become effective as of May 4, 2026 at 12:01 a.m., Eastern Time. A copy of the Certificate is attached hereto as Exhibit 3.1 and is incorporated herein by reference. Item 5.03",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-08-06",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001024/e7829_10q.htm",
+        "accession": "0001731122-26-001024",
+        "file_number": "001-40623",
+        "hits": [
+          {
+            "excerpt": "verted into an option to purchase 0.611666275 shares of Twin Vee Common Stock for each share of Forza Common Stock covered by such option, (c) each outstanding warrant to purchase shares of Forza Common Stock was assumed by Twin Vee and converted into a warrant to purchase 0.611666275 shares of Twin Vee Common Stock for each share of Forza Common Stock for which such warrant was exercisable for",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "f Forza Common Stock covered by such option, (c) each outstanding warrant to purchase shares of Forza Common Stock was assumed by Twin Vee and converted into a warrant to purchase 0.611666275 shares of Twin Vee Common Stock for each share of Forza Common Stock for which such warrant was exercisable for prior to the effective time of the Merger, and (d) the 7,000,000 shares of Forza Common Stock",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-08-06",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001024/e7829_10q.htm",
+        "accession": "0001731122-26-001024",
+        "file_number": "001-40623",
+        "hits": [
+          {
+            "excerpt": "a’s incorporation on October 15, 2021, the electric boat business was operated as the Company’s Electra Power Sports™ Division. Following the Company’s initial public offering that closed on July 23, 2021 (the “IPO”), it determined in October 2021 that for several reasons, it would market the Company’s new independent line of electric boats under a new brand name (and new subsidiary). On November 26, 2",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "t agency agreement with ThinkEquity LLC, as sole placement agent, pursuant to which we agreed to issue and sell directly to various investors in a best efforts public offering (the “February 2026 Offering”) an aggregate of 172,513 shares of our common stock at a public offering price of $ 17.39 per share. The shares were sold pursuant to a registration statement on Form S-1 (File No. 333-292661) filed",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-08-06",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001024/e7829_10q.htm",
+        "accession": "0001731122-26-001024",
+        "file_number": "001-40623",
+        "hits": [
+          {
+            "excerpt": "405,556 13,467,811 Total Liabilities and Stockholders’ Equity $ 20,651,788 $ 16,234,369 All share numbers have been retrospectively adjusted for the one-for-37 reverse stock split effective May 4, 2026 and the one-for-ten reverse stock split effective April 7, 2025. The accompanying notes are an integral part of these unaudited condensed consolidated financial statements 4 TWIN VEE POWERCATS CO. AND SUBSID",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "$ 20,651,788 $ 16,234,369 All share numbers have been retrospectively adjusted for the one-for-37 reverse stock split effective May 4, 2026 and the one-for-ten reverse stock split effective April 7, 2025. The accompanying notes are an integral part of these unaudited condensed consolidated financial statements 4 TWIN VEE POWERCATS CO. AND SUBSIDIARIES CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS (Unaudi",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-08-06",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001024/e7829_10q.htm",
+        "accession": "0001731122-26-001024",
+        "file_number": "001-40623",
+        "hits": [
+          {
+            "excerpt": "pect our revenues will not increase sufficiently nor our expenses to decline sufficiently to achieve cash-flow breakeven in the short-term. These factors raise substantial doubt about our ability to continue as a going concern for one year after the condensed consolidated financial statements included in this Quarterly Report are issued. For the year ended December 31, 2025, we incurred a loss from operations of $ 8,781,299 and a net loss of $ 8,607,27",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "eport are filed with the SEC, and there is uncertainty regarding our ability to maintain liquidity sufficient to operate our business effectively, which raises substantial doubt about our ability to continue as a going concern. If we are unable to generate sufficient revenue from operations and/or raise capital when needed or on attractive terms, we may be forced to delay, reduce or eliminate efforts to expand our dealer network or develop new models a",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-08-06",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001024/e7829_10q.htm",
+        "accession": "0001731122-26-001024",
+        "file_number": "001-40623",
+        "hits": [
+          {
+            "excerpt": "in connection with its plan to lease the AQUASPORT™ boat brand and manufacturing facility in White Bluff, Tennessee. On May 5, 2023, Twin Vee and AquaSport Co. entered into an agreement (the “Agreement”) with Ebbtide Corporation (“Ebbtide”) providing AquaSport Co. with the right to acquire assets, AQUASPORT™ boat brand, trademarks, 150,000-square-foot manufacturing facility situated on 18.5 acres in White Bluff",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-08-06",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001024/e7829_10q.htm",
+        "accession": "0001731122-26-001024",
+        "file_number": "001-40623",
+        "hits": [
+          {
+            "excerpt": "405,556 13,467,811 Total Liabilities and Stockholders’ Equity $ 20,651,788 $ 16,234,369 All share numbers have been retrospectively adjusted for the one-for-37 reverse stock split effective May 4, 2026 and the one-for-ten reverse stock split effective April 7, 2025. The accompanying notes are an integral part of these unaudited condensed consolidated financial statements 4 TWIN VEE POWERCATS CO. AND SUBSID",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-08-05",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001019/e7832_8-k.htm",
+        "accession": "0001731122-26-001019",
+        "file_number": "001-40623",
+        "hits": [
+          {
+            "excerpt": "pursuant to which, among other things, the Company announced that it is seeking stockholder approval for the ratification of the previously announced 1-for-37 reverse stock split, under Section 204 of the Delaware General Corporation Law, in light of the Company’s recent discovery that its purported reincorporation to Nevada announced in April 2026 was invalid due to a failure to obtain the requisite stoc",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "tockholder approval required under Delaware law. Subsequent to the defective reincorporation transaction, on April 30, 2026, the Company purported to execute a reverse stock split with only Board approval, which was permitted under Nevada law but not under Delaware law. As described more fully under “Proposal 1 – Ratification Proposal – Background” in the preliminary proxy statement filed with the SEC on A",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-08-05",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001019/e7832_8-k.htm",
+        "accession": "0001731122-26-001019",
+        "file_number": "001-40623",
+        "hits": [
+          {
+            "excerpt": "pursuant to which, among other things, the Company announced that it is seeking stockholder approval for the ratification of the previously announced 1-for-37 reverse stock split, under Section 204 of the Delaware General Corporation Law, in light of the Company’s recent discovery that its purported reincorporation to Nevada announced in April 2026 was invalid due to a failure to obtain the requisite stoc",
+            "qualifiers": []
+          }
+        ]
       }
     ],
-    "document_count": 1
+    "document_count": 6
   },
   "reviewed_context": [
     {

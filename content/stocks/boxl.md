@@ -7,7 +7,7 @@
     "ticker": "BOXL",
     "cik": 1624512,
     "company": "Boxlight Corp",
-    "checked_at": "2026-11-29T17:35:11+00:00",
+    "checked_at": "2026-11-30T05:45:38+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001624512.json",
     "shares_history": [
       {
@@ -118,7 +118,7 @@
         "accession": "9999999995-26-003570",
         "file_number": "333-299084",
         "url": "https://www.sec.gov/Archives/edgar/data/1624512/999999999526003570/9999999995-26-003570-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1624512/999999999526003570/xslEFFECTX01%2Fprimary_doc.xml"
+        "document": "https://www.sec.gov/Archives/edgar/data/1624512/999999999526003570/xslEFFECTX01/primary_doc.xml"
       },
       {
         "form": "8-K",
@@ -134,7 +134,8 @@
         "accession": "0001213900-26-121027",
         "file_number": "333-299084",
         "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026121027/0001213900-26-121027-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026121027/ea0312355-s1a3_boxlight.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026121027/ea0312355-s1a3_boxlight.htm",
+        "effect_notice": "https://www.sec.gov/Archives/edgar/data/1624512/999999999526003570/9999999995-26-003570-index.html"
       },
       {
         "form": "10-Q",
@@ -158,7 +159,8 @@
         "accession": "0001213900-26-117784",
         "file_number": "333-299084",
         "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026117784/0001213900-26-117784-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026117784/ea0311610-s1a2_boxlight.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026117784/ea0311610-s1a2_boxlight.htm",
+        "effect_notice": "https://www.sec.gov/Archives/edgar/data/1624512/999999999526003570/9999999995-26-003570-index.html"
       },
       {
         "form": "S-1/A",
@@ -166,7 +168,8 @@
         "accession": "0001213900-26-111803",
         "file_number": "333-299084",
         "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026111803/0001213900-26-111803-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026111803/ea0307649-s1a1_boxlight.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026111803/ea0307649-s1a1_boxlight.htm",
+        "effect_notice": "https://www.sec.gov/Archives/edgar/data/1624512/999999999526003570/9999999995-26-003570-index.html"
       },
       {
         "form": "8-K/A",
@@ -190,7 +193,8 @@
         "accession": "0001213900-26-102276",
         "file_number": "333-299084",
         "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026102276/0001213900-26-102276-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026102276/ea0306150-s1_boxlight.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026102276/ea0306150-s1_boxlight.htm",
+        "effect_notice": "https://www.sec.gov/Archives/edgar/data/1624512/999999999526003570/9999999995-26-003570-index.html"
       },
       {
         "form": "8-K",
@@ -349,7 +353,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1624512,
-    "checked_at": "2026-11-29T17:35:11+00:00",
+    "checked_at": "2026-11-30T05:45:38+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -1169,8 +1173,711 @@
         ]
       }
     ],
-    "evidence": [],
-    "document_count": 0
+    "evidence": [
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-20",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026122783/ea0313154-424b3_boxlight.htm",
+        "accession": "0001213900-26-122783",
+        "file_number": "333-299084",
+        "hits": [
+          {
+            "excerpt": "hase Agreement, we agreed to pay a commitment fee consisting of shares of our Common Stock (the “Commitment Shares”) or, at the Investor’s election, pre-funded warrants exercisable at $0.0001 per share, in two components. First, upon execution of the Equity Purchase Agreement, we became obligated to issue 48,702 Commitment Shares to the Investor (or, at the Investor’s election, pre-funded warran",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "n execution of the Equity Purchase Agreement, we became obligated to issue 48,702 Commitment Shares to the Investor (or, at the Investor’s election, pre-funded warrants covering 48,702 shares of Common Stock issuable upon exercise thereof (the “Warrant Shares”)), representing the initial commitment shares component of the commitment fee. As of the date of this prospectus, no Commitment Shares or",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-20",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026122783/ea0313154-424b3_boxlight.htm",
+        "accession": "0001213900-26-122783",
+        "file_number": "333-299084",
+        "hits": [
+          {
+            "excerpt": "(i) 30,438,310 shares of Common Stock issuable, representing 200% of the shares currently issuable, upon conversion of 937,500 shares of the Company’s Series D Convertible Preferred Stock, par value $0.0001 per share (the “Preferred Stock”), assuming conversion at the Adjusted Floor Price (as defined in the Certificate of Designation of Series D Convertible Preferred Stock) as of August 31, 2026, issued in a",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "par value $0.0001 per share (the “Preferred Stock”), assuming conversion at the Adjusted Floor Price (as defined in the Certificate of Designation of Series D Convertible Preferred Stock) as of August 31, 2026, issued in a private placement to certain accredited investors pursuant to a securities purchase agreement dated August 5, 2026 (the “Securities Purchase Agreement”); (ii) 15,243,507 shares of Common",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Equity line",
+        "filed": "2026-11-20",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026122783/ea0313154-424b3_boxlight.htm",
+        "accession": "0001213900-26-122783",
+        "file_number": "333-299084",
+        "hits": [
+          {
+            "excerpt": "dated August 5, 2026 (the “Securities Purchase Agreement”); (ii) 15,243,507 shares of Common Stock issued or issuable to Secure Net Capital LLC pursuant to an equity purchase agreement dated August 5, 2026 (the “Equity Purchase Agreement”), providing for purchases of up to $15,000,000 of Common Stock over a 36-month commitment period, including commitment fee shares and any true-up shares (the “True-Up Commitme",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ment”); (ii) 15,243,507 shares of Common Stock issued or issuable to Secure Net Capital LLC pursuant to an equity purchase agreement dated August 5, 2026 (the “Equity Purchase Agreement”), providing for purchases of up to $15,000,000 of Common Stock over a 36-month commitment period, including commitment fee shares and any true-up shares (the “True-Up Commitment Shares”) issuable thereunder; and (iii) 1,784,796",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-20",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026122783/ea0313154-424b3_boxlight.htm",
+        "accession": "0001213900-26-122783",
+        "file_number": "333-299084",
+        "hits": [
+          {
+            "excerpt": "onversion at the Adjusted Floor Price (as defined in the Certificate of Designation of Series D Convertible Preferred Stock) as of August 31, 2026, issued in a private placement to certain accredited investors pursuant to a securities purchase agreement dated August 5, 2026 (the “Securities Purchase Agreement”); (ii) 15,243,507 shares of Common Stock issued or issuable to Secure Net Capital LLC pursuant",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "boxlight.com. Information on or accessed through our website is not incorporated into this prospectus and is not a part of this prospectus. RECENT DEVELOPMENTS Private Placement of Series D Convertible Preferred Stock; Equity Purchase Agreement Securities Purchase Agreement On August 5, 2026, we entered into a Securities Purchase Agreement (the “Securities Purchase Agreement”) with certain purchasers ide",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-11-20",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026122783/ea0313154-424b3_boxlight.htm",
+        "accession": "0001213900-26-122783",
+        "file_number": "333-299084",
+        "hits": [
+          {
+            "excerpt": "ht.htm PROSPECTUS Filed Pursuant to Rule 424(b)(3) Registration No. 333-299084 PROSPECTUS BOXLIGHT CORPORATION 47,466,613 Shares of Common Stock offered by the Selling Stockholders This prospectus relates to the offering and resale by the selling stockholders identified herein (the “Selling Stockholders”) of up to 47,466,613 shares of Class A common stock, $0.0001 par value per share (the “Common Stock”), o",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "PROSPECTUS BOXLIGHT CORPORATION 47,466,613 Shares of Common Stock offered by the Selling Stockholders This prospectus relates to the offering and resale by the selling stockholders identified herein (the “Selling Stockholders”) of up to 47,466,613 shares of Class A common stock, $0.0001 par value per share (the “Common Stock”), of Boxlight Corporation (the “Company”), consisting of: (i) 30,438,310 shares of",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-11-20",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026122783/ea0313154-424b3_boxlight.htm",
+        "accession": "0001213900-26-122783",
+        "file_number": "333-299084",
+        "hits": [
+          {
+            "excerpt": "er of (x) 180 days after the Release Date (as defined therein) and (y) the date on which no shares of Series E Preferred Stock remain outstanding, except for a reverse stock split of up to 1-for-500 or as required to meet applicable listing standards. Accordingly, although our stockholders have authorized reverse stock splits at a ratio of up to 1-for-1,000, any reverse stock split at a ratio greater than",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "except for a reverse stock split of up to 1-for-500 or as required to meet applicable listing standards. Accordingly, although our stockholders have authorized reverse stock splits at a ratio of up to 1-for-1,000, any reverse stock split at a ratio greater than 1-for-500 during that period would require such consent unless required to meet applicable listing standards. The Series E Registration Rights Agre",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-11-20",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026122783/ea0313154-424b3_boxlight.htm",
+        "accession": "0001213900-26-122783",
+        "file_number": "333-299084",
+        "hits": [
+          {
+            "excerpt": "report given on the authority of such firm as experts in accounting and auditing. The report of Forvis Mazars, LLP, contains an explanatory paragraph regarding substantial doubt about the Company’s ability to continue as a going concern. INCORPORATION OF CERTAIN DOCUMENTS BY REFERENCE The SEC allows us to “incorporate by reference” information that we file with it into this prospectus, which means that we can disclose important information to you by referring yo",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-11-20",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026122783/ea0313154-424b3_boxlight.htm",
+        "accession": "0001213900-26-122783",
+        "file_number": "333-299084",
+        "hits": [
+          {
+            "excerpt": "above. Our Series A Preferred Stock remains outstanding and accrues dividends; see “Dividend Policy.” Series B Preferred Stock On October 1, 2025, the Company entered into an agreement to modify the terms of the Series B Preferred Stock as set forth in an Amendment to the Certificate of Designation filed with the Nevada Secretary of State on October 2, 2025. The amended terms, among other things, eliminated the",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-20",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026122783/ea0313154-424b3_boxlight.htm",
+        "accession": "0001213900-26-122783",
+        "file_number": "333-299084",
+        "hits": [
+          {
+            "excerpt": "onversion at the Adjusted Floor Price (as defined in the Certificate of Designation of Series D Convertible Preferred Stock) as of August 31, 2026, issued in a private placement to certain accredited investors pursuant to a securities purchase agreement dated August 5, 2026 (the “Securities Purchase Agreement”); (ii) 15,243,507 shares of Common Stock issued or issuable to Secure Net Capital LLC pursuant",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-11-20",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026122783/ea0313154-424b3_boxlight.htm",
+        "accession": "0001213900-26-122783",
+        "file_number": "333-299084",
+        "hits": [
+          {
+            "excerpt": "er of (x) 180 days after the Release Date (as defined therein) and (y) the date on which no shares of Series E Preferred Stock remain outstanding, except for a reverse stock split of up to 1-for-500 or as required to meet applicable listing standards. Accordingly, although our stockholders have authorized reverse stock splits at a ratio of up to 1-for-1,000, any reverse stock split at a ratio greater than",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Equity line",
+        "filed": "2026-11-20",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026122576/ea0313090-8k_boxlight.htm",
+        "accession": "0001213900-26-122576",
+        "file_number": "001-37564",
+        "hits": [
+          {
+            "excerpt": "pliance with the Stockholders’ Equity Requirement, including the anticipated proceeds from the second tranche of its Series D Preferred Stock financing and its equity line of credit described under Item 8.01 below. There can be no assurance that the Panel will grant the Company’s request for continued listing, that any extension granted by the Panel will be sufficient for the Company to regain comp",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "tatement of up to 47,466,613 shares of the Company’s Class A common stock, including shares issuable under the Company’s Series D Preferred Stock and under its equity line of credit. The effectiveness of the Registration Statement satisfies a key condition to the funding of the second tranche of the Company’s Series D Preferred Stock financing and to the Company’s use of its equity line of credit o",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-11-20",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026122576/ea0313090-8k_boxlight.htm",
+        "accession": "0001213900-26-122576",
+        "file_number": "001-37564",
+        "hits": [
+          {
+            "excerpt": "he SEC declared effective the Company’s registration statement on Form S-1 (File No. 333-299084) (the “Registration Statement”), which covers the resale by the selling stockholders named in the prospectus included in the Registration Statement of up to 47,466,613 shares of the Company’s Class A common stock, including shares issuable under the Company’s Series D Preferred Stock and under its equity line of",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ts senior credit facility with WhiteHawk Finance LLC and for working capital and general corporate purposes. The Company will not receive any proceeds from the resale of shares of Class A common stock by the selling stockholders under the Registration Statement. 1 On November 20, 2026, the Company issued a press release announcing the effectiveness of the Registration Statement and its receipt of",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-11-20",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026122576/ea0313090-8k_boxlight.htm",
+        "accession": "0001213900-26-122576",
+        "file_number": "001-37564",
+        "hits": [
+          {
+            "excerpt": "nded transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 18, 2026, Boxlight Corporation (the “Company”) received a letter (the “Staff Determination”) from the Listing Qualifications Department",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-17",
+        "form": "S-1/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026121027/ea0312355-s1a3_boxlight.htm",
+        "accession": "0001213900-26-121027",
+        "file_number": "333-299084",
+        "hits": [
+          {
+            "excerpt": "hase Agreement, we agreed to pay a commitment fee consisting of shares of our Common Stock (the “Commitment Shares”) or, at the Investor’s election, pre-funded warrants exercisable at $0.0001 per share, in two components. First, upon execution of the Equity Purchase Agreement, we became obligated to issue 48,702 Commitment Shares to the Investor (or, at the Investor’s election, pre-funded warran",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "n execution of the Equity Purchase Agreement, we became obligated to issue 48,702 Commitment Shares to the Investor (or, at the Investor’s election, pre-funded warrants covering 48,702 shares of Common Stock issuable upon exercise thereof (the “Warrant Shares”)), representing the initial commitment shares component of the commitment fee. As of the date of this prospectus, no Commitment Shares or",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-17",
+        "form": "S-1/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026121027/ea0312355-s1a3_boxlight.htm",
+        "accession": "0001213900-26-121027",
+        "file_number": "333-299084",
+        "hits": [
+          {
+            "excerpt": "(i) 30,438,310 shares of Common Stock issuable, representing 200% of the shares currently issuable, upon conversion of 937,500 shares of the Company’s Series D Convertible Preferred Stock, par value $0.0001 per share (the “Preferred Stock”), assuming conversion at the Adjusted Floor Price (as defined in the Certificate of Designation of Series D Convertible Preferred Stock) as of August 31, 2026, issued in a",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "par value $0.0001 per share (the “Preferred Stock”), assuming conversion at the Adjusted Floor Price (as defined in the Certificate of Designation of Series D Convertible Preferred Stock) as of August 31, 2026, issued in a private placement to certain accredited investors pursuant to a securities purchase agreement dated August 5, 2026 (the “Securities Purchase Agreement”); (ii) 15,243,507 shares of Common",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Equity line",
+        "filed": "2026-11-17",
+        "form": "S-1/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026121027/ea0312355-s1a3_boxlight.htm",
+        "accession": "0001213900-26-121027",
+        "file_number": "333-299084",
+        "hits": [
+          {
+            "excerpt": "dated August 5, 2026 (the “Securities Purchase Agreement”); (ii) 15,243,507 shares of Common Stock issued or issuable to Secure Net Capital LLC pursuant to an equity purchase agreement dated August 5, 2026 (the “Equity Purchase Agreement”), providing for purchases of up to $15,000,000 of Common Stock over a 36-month commitment period, including commitment fee shares and any true-up shares (the “True-Up Commitme",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ment”); (ii) 15,243,507 shares of Common Stock issued or issuable to Secure Net Capital LLC pursuant to an equity purchase agreement dated August 5, 2026 (the “Equity Purchase Agreement”), providing for purchases of up to $15,000,000 of Common Stock over a 36-month commitment period, including commitment fee shares and any true-up shares (the “True-Up Commitment Shares”) issuable thereunder; and (iii) 1,784,796",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-17",
+        "form": "S-1/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026121027/ea0312355-s1a3_boxlight.htm",
+        "accession": "0001213900-26-121027",
+        "file_number": "333-299084",
+        "hits": [
+          {
+            "excerpt": "onversion at the Adjusted Floor Price (as defined in the Certificate of Designation of Series D Convertible Preferred Stock) as of August 31, 2026, issued in a private placement to certain accredited investors pursuant to a securities purchase agreement dated August 5, 2026 (the “Securities Purchase Agreement”); (ii) 15,243,507 shares of Common Stock issued or issuable to Secure Net Capital LLC pursuant",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "boxlight.com. Information on or accessed through our website is not incorporated into this prospectus and is not a part of this prospectus. RECENT DEVELOPMENTS Private Placement of Series D Convertible Preferred Stock; Equity Purchase Agreement Securities Purchase Agreement On August 5, 2026, we entered into a Securities Purchase Agreement (the “Securities Purchase Agreement”) with certain purchasers ide",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-11-17",
+        "form": "S-1/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026121027/ea0312355-s1a3_boxlight.htm",
+        "accession": "0001213900-26-121027",
+        "file_number": "333-299084",
+        "hits": [
+          {
+            "excerpt": "e is not permitted. SUBJECT TO COMPLETION, DATED NOVEMBER 17, 2026 PRELIMINARY PROSPECTUS BOXLIGHT CORPORATION 47,466,613 Shares of Common Stock offered by the Selling Stockholders This prospectus relates to the offering and resale by the selling stockholders identified herein (the “Selling Stockholders”) of up to 47,466,613 shares of Class A common stock, $0.0001 par value per share (the “Common Stock”), o",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "PROSPECTUS BOXLIGHT CORPORATION 47,466,613 Shares of Common Stock offered by the Selling Stockholders This prospectus relates to the offering and resale by the selling stockholders identified herein (the “Selling Stockholders”) of up to 47,466,613 shares of Class A common stock, $0.0001 par value per share (the “Common Stock”), of Boxlight Corporation (the “Company”), consisting of: (i) 30,438,310 shares of",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-11-17",
+        "form": "S-1/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026121027/ea0312355-s1a3_boxlight.htm",
+        "accession": "0001213900-26-121027",
+        "file_number": "333-299084",
+        "hits": [
+          {
+            "excerpt": "er of (x) 180 days after the Release Date (as defined therein) and (y) the date on which no shares of Series E Preferred Stock remain outstanding, except for a reverse stock split of up to 1-for-500 or as required to meet applicable listing standards. Accordingly, although our stockholders have authorized reverse stock splits at a ratio of up to 1-for-1,000, any reverse stock split at a ratio greater than",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "except for a reverse stock split of up to 1-for-500 or as required to meet applicable listing standards. Accordingly, although our stockholders have authorized reverse stock splits at a ratio of up to 1-for-1,000, any reverse stock split at a ratio greater than 1-for-500 during that period would require such consent unless required to meet applicable listing standards. The Series E Registration Rights Agre",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-11-17",
+        "form": "S-1/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026121027/ea0312355-s1a3_boxlight.htm",
+        "accession": "0001213900-26-121027",
+        "file_number": "333-299084",
+        "hits": [
+          {
+            "excerpt": "report given on the authority of such firm as experts in accounting and auditing. The report of Forvis Mazars, LLP, contains an explanatory paragraph regarding substantial doubt about the Company’s ability to continue as a going concern. INCORPORATION OF CERTAIN DOCUMENTS BY REFERENCE The SEC allows us to “incorporate by reference” information that we file with it into this prospectus, which means that we can disclose important information to you by referring yo",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-11-17",
+        "form": "S-1/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026121027/ea0312355-s1a3_boxlight.htm",
+        "accession": "0001213900-26-121027",
+        "file_number": "333-299084",
+        "hits": [
+          {
+            "excerpt": "above. Our Series A Preferred Stock remains outstanding and accrues dividends; see “Dividend Policy.” Series B Preferred Stock On October 1, 2025, the Company entered into an agreement to modify the terms of the Series B Preferred Stock as set forth in an Amendment to the Certificate of Designation filed with the Nevada Secretary of State on October 2, 2025. The amended terms, among other things, eliminated the",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-17",
+        "form": "S-1/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026121027/ea0312355-s1a3_boxlight.htm",
+        "accession": "0001213900-26-121027",
+        "file_number": "333-299084",
+        "hits": [
+          {
+            "excerpt": "onversion at the Adjusted Floor Price (as defined in the Certificate of Designation of Series D Convertible Preferred Stock) as of August 31, 2026, issued in a private placement to certain accredited investors pursuant to a securities purchase agreement dated August 5, 2026 (the “Securities Purchase Agreement”); (ii) 15,243,507 shares of Common Stock issued or issuable to Secure Net Capital LLC pursuant",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-11-17",
+        "form": "S-1/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026121027/ea0312355-s1a3_boxlight.htm",
+        "accession": "0001213900-26-121027",
+        "file_number": "333-299084",
+        "hits": [
+          {
+            "excerpt": "er of (x) 180 days after the Release Date (as defined therein) and (y) the date on which no shares of Series E Preferred Stock remain outstanding, except for a reverse stock split of up to 1-for-500 or as required to meet applicable listing standards. Accordingly, although our stockholders have authorized reverse stock splits at a ratio of up to 1-for-1,000, any reverse stock split at a ratio greater than",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926037195/boxl20260930_10q.htm",
+        "accession": "0001437749-26-037195",
+        "file_number": "001-37564",
+        "hits": [
+          {
+            "excerpt": "gross proceeds to the Company were approximately $ 4.0 million, before deducting the Placement Agent’s fees and other offering expenses payable by the Company. At-the-Market Offering ( “ ATM Program ” ) On October 16, 2025, the Company entered into a sales agreement with A.G.P./Alliance Global Partners, pursuant to which the Company could offer and sell shares of its Class A common stock, par value $ 0.0001 p",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          },
+          {
+            "excerpt": "expenses, the Company received net proceeds of approximately $ 0.66 million. As of January 21, 2026, the Company sold the remaining shares available under the “at the market offering” program (“ATM Program”). In total, the Company sold 408,276 shares of Class A Common Stock under the program for aggregate proceeds of approximately $ 4.6 million, after deducting sales agent commissions of $ 0.14 million but be",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926037195/boxl20260930_10q.htm",
+        "accession": "0001437749-26-037195",
+        "file_number": "001-37564",
+        "hits": [
+          {
+            "excerpt": "Expense - consists of interest expense associated with our debt financing arrangements, the effects of changes in the fair value of derivative liabilities and warrants. The historical trading volatility was based on historical fluctuations in stock price for Boxlight. The risk-free interest rate was determined using the applicable (six month) Treasury Bill as of the measurement date. Other Segm",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "Expense - consists of interest expense associated with our debt financing arrangements, the effects of changes in the fair value of derivative liabilities and warrants. 1,012 1,055 0.0001 0.0001 250,000 250,000 167,972 167,972 167,972 167,972 0.0001 0.0001 1,586,620 1,586,620 1,586,620 1,586,620 1,586,620 1,586,620 0.0001 0.0001 937,500 937,500 661,748 0 661,748 0 0.0001 0.0001 106,250 106,250",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926037195/boxl20260930_10q.htm",
+        "accession": "0001437749-26-037195",
+        "file_number": "001-37564",
+        "hits": [
+          {
+            "excerpt": "ferred Series B stock, $0.0001 par value, 1,586,620 shares authorized; 1,586,620 shares issued and outstanding, at September 30, 2026 and December 31, 2025 — — Convertible Preferred Series D Stock, $0.0001 par value, 937,500 shares authorized; 661,748 and no shares issued and outstanding at September 30, 2026 and December 31, 2025, respectively 3,430 — Convertible Preferred Series E Stock, $0.0001 par value,",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "k, $0.0001 par value, 937,500 shares authorized; 661,748 and no shares issued and outstanding at September 30, 2026 and December 31, 2025, respectively 3,430 — Convertible Preferred Series E Stock, $0.0001 par value, 106,250 shares authorized; 106,250 and no shares issued and outstanding at September 30, 2026 and December 31, 2025, respectively 850 — Common stock, $0.0001 par value, 55,000,000 shares authori",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Equity line",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926037195/boxl20260930_10q.htm",
+        "accession": "0001437749-26-037195",
+        "file_number": "001-37564",
+        "hits": [
+          {
+            "excerpt": "— — — — ( 1,158 ) ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ Stock financing Convertible Preferred Series E — — — — — — 106,250 850 — — — — — 850 ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ Equity line of credit commitment fee — — — — — — — — — — 150 — — 150 ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ Conversion of related-party debt to common stock — — — — — — — — 67,290 — 167 — — 167 ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ Stock compensation — — — — — —",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "— — — — ( 1,158 ) ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ Stock financing Convertible Preferred Series E — — — — — — 106,250 850 — — — — — 850 ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ Equity line of credit commitment fee — — — — — — — — — — 150 — — 150 ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ATM Program — — — — — — — — 338,616 — 3,682 — — 3,682 ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ Conversion of related-party debt to common stock — — — — — — —",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926037195/boxl20260930_10q.htm",
+        "accession": "0001437749-26-037195",
+        "file_number": "001-37564",
+        "hits": [
+          {
+            "excerpt": "​ ​ ​ Common warrants exercised — — 24,500 — 1,879 — — 1,879 ​ ​ ​ ​ ​ ​ ​ ​ Vesting of restricted share units — — 48 — — — — — ​ ​ ​ ​ ​ ​ ​ ​ September 2025 private placement — — 37,037 — 3,587 — — 3,587 ​ ​ ​ ​ ​ ​ ​ ​ Stock compensation — — — — 65 — — 65 ​ ​ ​ ​ ​ ​ ​ ​ Warrant reclassification from liabilities — — — — 2,002 — — 2,002 ​ ​ ​ ​ ​ ​ ​ ​ Foreign currency translation — — — — — 134 — 134",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ing of restricted share units — — 154 — ( 3 ) — — ( 3 ) ​ ​ ​ ​ ​ ​ ​ ​ Reverse stock split fractional adjustment — — 1 — — — — — ​ ​ ​ ​ ​ ​ ​ ​ February 2025 private placement — — 7,222 — — — — — ​ ​ ​ ​ ​ ​ ​ ​ September 2025 private placement — — 37,037 — 3,587 — — 3,587 ​ ​ ​ ​ ​ ​ ​ ​ Stock compensation — — — — 209 — — 209 ​ ​ ​ ​ ​ ​ ​ ​ Warrant reclassification from liabilities — — — — 2,002 — —",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926037195/boxl20260930_10q.htm",
+        "accession": "0001437749-26-037195",
+        "file_number": "001-37564",
+        "hits": [
+          {
+            "excerpt": "mber 22, 2026, we filed a registration statement on Form S- 1, which was amended on October 23 and November 10, 2026 ( File No. 333 - 299084 ), registering the resale of shares issuable upon conversion of the Series D Convertible Preferred Stock. The registration statement has not yet been declared effective. The Company has not obtained a written waiver of these deadlines; as of the date of this",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ce of the Series E Convertible Preferred Stock. It was also agreed and acknowledged that the Series E Convertible Preferred Stock may not be converted, and the resale of the underlying shares may not be registered, until the earlier of the time no Series D Convertible Preferred Stock remains outstanding and the effectiveness of a resale registration statement covering the Series D conversion shar",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926037195/boxl20260930_10q.htm",
+        "accession": "0001437749-26-037195",
+        "file_number": "001-37564",
+        "hits": [
+          {
+            "excerpt": "issued for: ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ Vesting of restricted share units — — — — — — — — 162 — — — — — ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ Reverse stock split fractional adjustment — — — — — — — — 292 — — — — — ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ Stock financing Convertible Preferred Series D — — — — 687,500 4,845 — — — — ( 136 ) — — 4,709 ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ Conversion of Convertible",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "​ ​ ​ ​ ​ ​ Common warrants exercised — — 24,500 — 1,879 — — 1,879 ​ ​ ​ ​ ​ ​ ​ ​ Vesting of restricted share units — — 154 — ( 3 ) — — ( 3 ) ​ ​ ​ ​ ​ ​ ​ ​ Reverse stock split fractional adjustment — — 1 — — — — — ​ ​ ​ ​ ​ ​ ​ ​ February 2025 private placement — — 7,222 — — — — — ​ ​ ​ ​ ​ ​ ​ ​ September 2025 private placement — — 37,037 — 3,587 — — 3,587 ​ ​ ​ ​ ​ ​ ​ ​ Stock compensation — — — — 20",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926037195/boxl20260930_10q.htm",
+        "accession": "0001437749-26-037195",
+        "file_number": "001-37564",
+        "hits": [
+          {
+            "excerpt": "dification (\"ASC\") 205 - 40, Going Concern , the Company’s management evaluates whether there are conditions or events, considered in the aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the financial statements are issued. The Company’s management has concluded as of September 30, 2026 , that, due to uncertainties surrounding the Company’s ability to amend or refinance its cur",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ability to amend or refinance its current debt agreements and the uncertainty as to whether it will have sufficient liquidity to fund its business activities, substantial doubt exists as to its ability to continue as a going concern within one year after the date that the financial statements are issued. The Company’s plans to alleviate the substantial doubt about its ability to continue as a going concern may not be successful, and it may be forced to limit",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926037195/boxl20260930_10q.htm",
+        "accession": "0001437749-26-037195",
+        "file_number": "001-37564",
+        "hits": [
+          {
+            "excerpt": "The Company will pay Mr. Elliott a fixed payment of $ 4 thousand per month and commissions equal to 15 % of gross profit derived by the Company based on total purchase order revenue. The agreement, unless cancelled, will automatically renew on December 31, 2026. For the three months ended September 30, 2026 and 2025 , the Company paid $ 44 thousand and $ 52 thousand under the agreement, respectively.",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926037195/boxl20260930_10q.htm",
+        "accession": "0001437749-26-037195",
+        "file_number": "001-37564",
+        "hits": [
+          {
+            "excerpt": "​ ​ ​ Common warrants exercised — — 24,500 — 1,879 — — 1,879 ​ ​ ​ ​ ​ ​ ​ ​ Vesting of restricted share units — — 48 — — — — — ​ ​ ​ ​ ​ ​ ​ ​ September 2025 private placement — — 37,037 — 3,587 — — 3,587 ​ ​ ​ ​ ​ ​ ​ ​ Stock compensation — — — — 65 — — 65 ​ ​ ​ ​ ​ ​ ​ ​ Warrant reclassification from liabilities — — — — 2,002 — — 2,002 ​ ​ ​ ​ ​ ​ ​ ​ Foreign currency translation — — — — — 134 — 134",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926037195/boxl20260930_10q.htm",
+        "accession": "0001437749-26-037195",
+        "file_number": "001-37564",
+        "hits": [
+          {
+            "excerpt": "issued for: ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ Vesting of restricted share units — — — — — — — — 162 — — — — — ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ Reverse stock split fractional adjustment — — — — — — — — 292 — — — — — ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ Stock financing Convertible Preferred Series D — — — — 687,500 4,845 — — — — ( 136 ) — — 4,709 ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ Conversion of Convertible",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-12",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026118494/ea0311802-8k_boxlight.htm",
+        "accession": "0001213900-26-118494",
+        "file_number": "001-37564",
+        "hits": [
+          {
+            "excerpt": "stockholders approved the sales or issuances of Class A Common Stock at prices below the exercise price then in effect under the existing WhiteHawk Finance LLC warrant agreement, dated as of December 31, 2021 (the “WhiteHawk Proposal”). The number of shares that voted for, against, abstained, and broker non-votes on this WhiteHawk Proposal is summarized in the table below: For Against Abstain B",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-12",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026118494/ea0311802-8k_boxlight.htm",
+        "accession": "0001213900-26-118494",
+        "file_number": "001-37564",
+        "hits": [
+          {
+            "excerpt": ", 2026, by and among the Company and the purchasers named therein (the “Securities Purchase Agreement”), (b) issuable upon conversion of the Company’s Series E Convertible Preferred Stock (the “Series E Preferred Stock”), which was issued and sold pursuant to that certain Securities Purchase Agreement, dated September 30, 2026, by and between the Company and J.J. Astor & Co. (the “Series E Securities Purchas",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Equity line",
+        "filed": "2026-11-12",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026118494/ea0311802-8k_boxlight.htm",
+        "accession": "0001213900-26-118494",
+        "file_number": "001-37564",
+        "hits": [
+          {
+            "excerpt": "rchase Agreement”) and which Series E Preferred Stock votes with the Class A Common Stock on an “as converted” basis, and (c) issuable pursuant to that certain Equity Purchase Agreement, dated August 5, 2026, by and between the Company and Secure Net Capital LLC (the “ELOC”), at prices that may be less than the “minimum price” (as defined in Nasdaq Listing Rule 5635(d)), and, with respect to the Series E Preferr",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-11-12",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026118494/ea0311802-8k_boxlight.htm",
+        "accession": "0001213900-26-118494",
+        "file_number": "001-37564",
+        "hits": [
+          {
+            "excerpt": "ny’s board of directors (the “Board”) to (i) amend the Company’s articles of incorporation, as amended (the “Articles of Incorporation”), to effect one or more reverse stock splits of all outstanding shares of the Company’s Class A Common Stock, par value $0.0001 per share (the “Common Stock”), at a ratio of up to one share of Common Stock for 1,000 outstanding shares of Common Stock, with the exact ratio",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "n Stock for 1,000 outstanding shares of Common Stock, with the exact ratio or ratios to be determined by the Board in its sole discretion, and (ii) effect such reverse stock splits, if any, within three (3) years of the date the proposal is approved by stockholders (the “Reverse Stock Splits Proposal”). The number of shares that voted for, against, abstained, and broker non-votes on this Reverse Stock Spli",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-12",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026118494/ea0311802-8k_boxlight.htm",
+        "accession": "0001213900-26-118494",
+        "file_number": "001-37564",
+        "hits": [
+          {
+            "excerpt": "ding shares of Class A Common Stock, (a) issuable upon conversion of the Company’s Series D Preferred Stock, which was issued and sold pursuant to that certain Securities Purchase Agreement, dated August 5, 2026, by and among the Company and the purchasers named therein (the “Securities Purchase Agreement”), (b) issuable upon conversion of the Company’s Series E Convertible Preferred Stock (the “Series E Preferred S",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-11-12",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026118494/ea0311802-8k_boxlight.htm",
+        "accession": "0001213900-26-118494",
+        "file_number": "001-37564",
+        "hits": [
+          {
+            "excerpt": "ny’s board of directors (the “Board”) to (i) amend the Company’s articles of incorporation, as amended (the “Articles of Incorporation”), to effect one or more reverse stock splits of all outstanding shares of the Company’s Class A Common Stock, par value $0.0001 per share (the “Common Stock”), at a ratio of up to one share of Common Stock for 1,000 outstanding shares of Common Stock, with the exact ratio",
+            "qualifiers": []
+          }
+        ]
+      }
+    ],
+    "document_count": 6
   },
   "reviewed_context": [],
   "journal_posts": [

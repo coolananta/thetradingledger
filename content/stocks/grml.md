@@ -25,7 +25,7 @@
     "ticker": "GRML",
     "cik": 1907223,
     "company": "Greenland Mines Ltd",
-    "checked_at": "2026-11-29T17:31:12+00:00",
+    "checked_at": "2026-11-30T05:44:56+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001907223.json",
     "shares_history": [
       {
@@ -395,7 +395,7 @@
   ],
   "profile": {
     "cik": 1907223,
-    "checked_at": "2026-11-29T17:31:12+00:00",
+    "checked_at": "2026-11-30T05:44:56+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -1086,9 +1086,425 @@
             "qualifiers": []
           }
         ]
+      },
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1907223/000162828026074054/grml-20260930.htm",
+        "accession": "0001628280-26-074054",
+        "file_number": "001-41340",
+        "hits": [
+          {
+            "excerpt": "fartoq ( 19,995,724 ) - Net cash used in investing activities $ ( 20,923,643 ) $ - CASH FLOWS FROM FINANCING ACTIVITIES: Proceeds from registered offerings and at-the-market sales of common stock and warrants, net of issuance costs 77,972,133 5,300 Proceeds from private placements and other issuances of equity securities, net of issuance costs 11,500,000 12,394,218 Proceeds from exercise of warrants and pr",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "er 18, 2026, and the Company recognized an expense of $ 306,304 for the remaining previously issued 107,475 common shares under the Forward Purchase Agreement. At-the-Market Sales Agreement On July 3, 2025, the Company entered into a sales agreement with A.G.P./Alliance Global Partners (“A.G.P.”) relating to the sale of newly issued shares of the Company’s common stock. In accordance with the terms of the",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1907223/000162828026074054/grml-20260930.htm",
+        "accession": "0001628280-26-074054",
+        "file_number": "001-41340",
+        "hits": [
+          {
+            "excerpt": "uant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock GRML The Nasdaq Stock Market LLC Warrants GRMLW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant (1) has filed all reports required to be filed by Section 13 or 15(d) of the Securities Exchange Act of 1934 during the preceding 12 months (or for s",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "85,345 Share-based compensation - - - - 495,500 - - 495,500 Issuance of shares for note payable conversions 29,168 3 - - 466,166 - - 466,169 Issuance of equity warrants in connection with convertible debt - - - - 679,577 - - 679,577 Termination of shares issued during merger under FPA agreement - - - - 46,100 - - 46,100 Net loss - - - - - - ( 2,116,726 ) ( 2,116,726 ) Balance, March 31, 2025 581",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1907223/000162828026074054/grml-20260930.htm",
+        "accession": "0001628280-26-074054",
+        "file_number": "001-41340",
+        "hits": [
+          {
+            "excerpt": "ion - - - - 495,500 - - 495,500 Issuance of shares for note payable conversions 29,168 3 - - 466,166 - - 466,169 Issuance of equity warrants in connection with convertible debt - - - - 679,577 - - 679,577 Termination of shares issued during merger under FPA agreement - - - - 46,100 - - 46,100 Net loss - - - - - - ( 2,116,726 ) ( 2,116,726 ) Balance, March 31, 2025 581,648 58 - - 13,435,432 - ( 12,679,52",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ured at the observable closing price of the Company’s common stock on the acquisition date, adjusted for a discount for lack of marketability, and the Series R Convertible Preferred Stock was measured using a probability-weighted analysis that also includes a discount for lack of marketability. The discounts, the probability of stockholder approval, and the expected timing of approval are unobservable inputs",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1907223/000162828026074054/grml-20260930.htm",
+        "accession": "0001628280-26-074054",
+        "file_number": "001-41340",
+        "hits": [
+          {
+            "excerpt": "NCING ACTIVITIES: Proceeds from registered offerings and at-the-market sales of common stock and warrants, net of issuance costs 77,972,133 5,300 Proceeds from private placements and other issuances of equity securities, net of issuance costs 11,500,000 12,394,218 Proceeds from exercise of warrants and pre-funded warrants 3,706,940 - Proceeds from forward purchase agreement (FPA) settlement 412,329 140,5",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "upon exercise $ ( 6,323,022 ) $ - Transfer to Level 2 $ ( 392,199 ) $ - Derivative liabilities, September 30 $ - $ 53,000 The warrants issued in the March 2026 Private Placement (the “Private Placement Warrants”) were classified in Level 3 until their exercise on September 22, 2026 because the Black-Scholes option pricing model used to determine their fair value required significant unobservable inputs,",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1907223/000162828026074054/grml-20260930.htm",
+        "accession": "0001628280-26-074054",
+        "file_number": "001-41340",
+        "hits": [
+          {
+            "excerpt": "ny's common stock outstanding as of January 1, 2025 and all share amounts through June 30, 2026 have been retroactively restated for the effect of the 1-for-50 reverse stock split effective August 24, 2026. Fractional shares were rounded up and are included in the restated share amounts See accompanying notes to the unaudited condensed consolidated financial statements 1 Table of Contents GREENLAND MINES L",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ny's common stock outstanding as of January 1, 2025 and all share amounts through June 30, 2026 have been retroactively restated for the effect of the 1-for-50 reverse stock split effective August 24, 2026. Fractional shares were rounded up and are included in the restated share amounts. See accompanying notes to the unaudited condensed consolidated financial statements. 2 Table of Contents GREENLAND MINES",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1907223/000162828026074054/grml-20260930.htm",
+        "accession": "0001628280-26-074054",
+        "file_number": "001-41340",
+        "hits": [
+          {
+            "excerpt": "d deficit of approximately $ 52.3 million. In accordance with ASC 205-40, management evaluated whether conditions or events, considered in the aggregate, raise substantial doubt about our ability to continue as a going concern within one year after the date these financial statements are issued. Based on our cash balance and our forecast of cash spend through September 30, 2027, which assumes no additional financing, management concluded that our cash",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ed deficit of approximately $52.3 million. In accordance with ASC 205-40, management evaluated whether conditions or events, considered in the aggregate, raise substantial doubt about our ability to continue as a going concern within one year after the date these financial statements are issued. Based on our cash balance and our forecast of cash spend through September 30, 2027, which assumes no additional financing, management concluded that our cash",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1907223/000162828026074054/grml-20260930.htm",
+        "accession": "0001628280-26-074054",
+        "file_number": "001-41340",
+        "hits": [
+          {
+            "excerpt": "ecognized. Effective September 17, 2024, the Company changed its legal name from ANEW Medical, Inc. to Klotho Neurosciences, Inc. On March 4, 2026, the Company entered into an Agreement and Plan of Merger with Greenland Mines Corp., pursuant to which a wholly owned merger subsidiary of the Company was merged with and into Greenland Mines, with Greenland Mines surviving the merger as a wholly owned subsidiary of",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Acquisition / strategic transaction",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1907223/000162828026074054/grml-20260930.htm",
+        "accession": "0001628280-26-074054",
+        "file_number": "001-41340",
+        "hits": [
+          {
+            "excerpt": "ares of Company’s common stock and 359,324 newly issued shares of a newly designated series of the Company’s preferred stock. On September 1, 2026, the Company completed the acquisition (the “Sarfartoq Acquisition”). At the acquisition date, Neo North Star’s assets consisted primarily of mineral rights and early-stage exploration licenses related to the Sarfartoq Project. Neo North Star did not have mineral prod",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1907223/000162828026074054/grml-20260930.htm",
+        "accession": "0001628280-26-074054",
+        "file_number": "001-41340",
+        "hits": [
+          {
+            "excerpt": "NCING ACTIVITIES: Proceeds from registered offerings and at-the-market sales of common stock and warrants, net of issuance costs 77,972,133 5,300 Proceeds from private placements and other issuances of equity securities, net of issuance costs 11,500,000 12,394,218 Proceeds from exercise of warrants and pre-funded warrants 3,706,940 - Proceeds from forward purchase agreement (FPA) settlement 412,329 140,5",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1907223/000162828026074054/grml-20260930.htm",
+        "accession": "0001628280-26-074054",
+        "file_number": "001-41340",
+        "hits": [
+          {
+            "excerpt": "ny's common stock outstanding as of January 1, 2025 and all share amounts through June 30, 2026 have been retroactively restated for the effect of the 1-for-50 reverse stock split effective August 24, 2026. Fractional shares were rounded up and are included in the restated share amounts See accompanying notes to the unaudited condensed consolidated financial statements 1 Table of Contents GREENLAND MINES L",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-12",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026119002/ea0312080-8k_greenland.htm",
+        "accession": "0001213900-26-119002",
+        "file_number": "001-41340",
+        "hits": [
+          {
+            "excerpt": "uant to Section 12(b) of the Act: Title of Each Class Trading Symbol(s) Name of Each Exchange on Which Registered Common Stock GRML The Nasdaq Stock Market LLC Warrants GRMLW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchang",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-10-26",
+        "form": "S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026112563/ea0309329-s1_greenland.htm",
+        "accession": "0001213900-26-112563",
+        "file_number": "333-299645",
+        "hits": [
+          {
+            "excerpt": "ered by this prospectus will go to the Selling Stockholders; provided that the Company will receive the exercise price paid by a holder upon an exercise of any Warrants. We expect that the Selling Stockholders will sell their Shares as described under “Plan of Distribution.” The Selling Stockholders will pay any underwriting discounts and commissions and expenses incurred by the Selling Stockhol",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "on stock beneficially owned by the Selling Stockholders, based on its ownership of the shares of common stock, as of October 23, 2026, assuming exercise of the warrants held by the applicable Selling Stockholders on that date, without regard to any limitations on conversions. The third column lists the shares of common stock being offered by the Selling Stockholders pursuant to this prospectus.",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-10-26",
+        "form": "S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026112563/ea0309329-s1_greenland.htm",
+        "accession": "0001213900-26-112563",
+        "file_number": "333-299645",
+        "hits": [
+          {
+            "excerpt": "evised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ (1) We are registering 1,400,000 shares of common stock held by selling stockholders. The registrant hereby amends this registration statement on such date or dates as may be necessary to delay its effective date until the registrant shall file a further amendment which specifically states that this registration",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "occur prior to the approval of our stockholders. This prospectus relates to the resale from time to time by the former stockholders of NNSR identified in the “Selling Stockholders” section of the 1,040,676 hares of our Common Stock issued at the closing and the 359,324 shares of Common Stock issuable upon the conversion of the Series R Preferred stock. The Selling Stockholder may offer all or part of the s",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-10-26",
+        "form": "S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026112563/ea0309329-s1_greenland.htm",
+        "accession": "0001213900-26-112563",
+        "file_number": "333-299645",
+        "hits": [
+          {
+            "excerpt": "RE THE OFFER OR SALE IS NOT PERMITTED. Preliminary Prospectus Dated October 26 , 2026 GREENLAND MINES LTD. 1,400,000 Shares of Common Stock On May 20, 2026, we entered into an Agreement and Plan of Merger (this “Amendment”) with Neo North Star Resources, Inc., a Delaware corporation (“Neo”) and the stockholders of Neo set forth on Schedule A thereto, for the acquisition of Neo (the “Agreement”). On September 1,",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-10-26",
+        "form": "S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026112563/ea0309329-s1_greenland.htm",
+        "accession": "0001213900-26-112563",
+        "file_number": "333-299645",
+        "hits": [
+          {
+            "excerpt": "issued pursuant to Rule 416 promulgated under the Securities Act of 1933, as amended (the “Securities Act”). In the event that the adjustment provisions of the securities purchase agreement require the registrant to issue more shares than are being registered in this registration statement, for reasons other than those stated in Rule 416 of the Securities Act, the registrant will file a new registration statement to",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-10-02",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026106394/ea0307566-8k_greenland.htm",
+        "accession": "0001213900-26-106394",
+        "file_number": "001-41340",
+        "hits": [
+          {
+            "excerpt": "uant to Section 12(b) of the Act: Title of Each Class Trading Symbol(s) Name of Each Exchange on Which Registered Common Stock GRML The Nasdaq Stock Market LLC Warrants GRMLW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchang",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-10-02",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026106394/ea0307566-8k_greenland.htm",
+        "accession": "0001213900-26-106394",
+        "file_number": "001-41340",
+        "hits": [
+          {
+            "excerpt": "ation/180 Life Sciences Corp.). During his tenure as Chief Executive Officer, he led a restructuring of the company and subsequently completed a US$425 million private placement in connection with the launch of its Ethereum treasury strategy. He has also served on the boards of Goldgroup Mining Inc. (NYSE American/TSXV: GORO) and Flair Airlines Ltd. At Goldgroup Mining Inc., he chaired the Compensation C",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-10-02",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026106394/ea0307566-8k_greenland.htm",
+        "accession": "0001213900-26-106394",
+        "file_number": "001-41340",
+        "hits": [
+          {
+            "excerpt": "ation/180 Life Sciences Corp.). During his tenure as Chief Executive Officer, he led a restructuring of the company and subsequently completed a US$425 million private placement in connection with the launch of its Ethereum treasury strategy. He has also served on the boards of Goldgroup Mining Inc. (NYSE American/TSXV: GORO) and Flair Airlines Ltd. At Goldgroup Mining Inc., he chaired the Compensation C",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-09-28",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026104114/ea0306753-424b5_green.htm",
+        "accession": "0001213900-26-104114",
+        "file_number": "333-288533",
+        "hits": [
+          {
+            "excerpt": "MAY OFFER 2 SPECIAL NOTE REGARDING FORWARD-LOOKING STATEMENTS 3 USE OF PROCEEDS 3 DESCRIPTION OF COMMON STOCK 4 DESCRIPTION OF PREFERRED STOCK 5 DESCRIPTION OF WARRANTS 7 DESCRIPTION OF UNITS 9 ANTI-TAKEOVER EFFECTS OF THE CHARTER AND THE BYLAWS 10 LEGAL OWNERSHIP OF SECURITIES 11 PLAN OF DISTRIBUTION 14 LEGAL MATTERS 16 EXPERTS 16 WHERE YOU CAN FIND ADDITIONAL INFORMATION 16 INCORPORATION OF CE",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ck Split became effective in accordance with the terms of the amendment at 12:01 a.m. Eastern Time on August 24, 2026. All shares of common stock, common stock warrants, restricted stock and common stock option amounts, and per share, per common stock warrant, per restricted stock and per common stock option amounts, in this prospectus supplement, have been retrospectively adjusted as appropriat",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-09-28",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026104114/ea0306753-424b5_green.htm",
+        "accession": "0001213900-26-104114",
+        "file_number": "333-288533",
+        "hits": [
+          {
+            "excerpt": "if we believe we have sufficient funds for our current or future operating plans. To the extent that additional capital is raised through the sale of equity or convertible debt securities, the issuance of these securities could result in further dilution to our stockholders. Unless otherwise indicated, all information contained in this prospectus supplement assumes: no exercise of the outstanding option",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "eges or qualifications, limitations or restrictions. Series B Preferred Stock The Board of Directors has declared a series of Preferred Stock known as Series B Convertible Preferred Stock (the “Series B Preferred). A total of 6,250,000 shares of Series B Preferred Stock are issued and outstanding. Voting The holders of the Series B Preferred Stock are entitled to on an as-converted basis, along with the hold",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-09-28",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026104114/ea0306753-424b5_green.htm",
+        "accession": "0001213900-26-104114",
+        "file_number": "333-288533",
+        "hits": [
+          {
+            "excerpt": "SUPPLEMENT (To Prospectus dated July 25, 2025) 1,320,000 Shares of Common Stock GREENLAND MINES LTD We are offering to certain investors (the “Investors”) in a registered direct offering, 1,320,000 shares of our common stock, par value $0.0001 per share (“Common Stock”), pursuant to this prospectus supplement, the accompanying base prospectus, and a securities purchase agreement, dated September 28, 2026, between",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "rket price of our common stock. You may experience immediate and substantial dilution in the book value per share of the common stock you purchase. Because the public offering price per share sold in this offering may be substantially higher than the book value per share of our common stock, you may suffer immediate and substantial dilution in the net tangible book value of the common stock you purchas",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-09-28",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026104114/ea0306753-424b5_green.htm",
+        "accession": "0001213900-26-104114",
+        "file_number": "333-288533",
+        "hits": [
+          {
+            "excerpt": "rare “orphan diseases” as well as diseases in larger patient populations. The following table describes our α-Klotho product pipeline. S- 1 Recent Developments Reverse Stock Split On August 24, 2026, we filed an amendment to our amended and restated certificate of incorporation, as amended, with the Secretary of State of the State of Delaware to effect a reverse stock split at a ratio of one-for-fifty (1:5",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "6, we filed an amendment to our amended and restated certificate of incorporation, as amended, with the Secretary of State of the State of Delaware to effect a reverse stock split at a ratio of one-for-fifty (1:50) (the “Reverse Stock Split”). The Reverse Stock Split became effective in accordance with the terms of the amendment at 12:01 a.m. Eastern Time on August 24, 2026. All shares of common stock, com",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-09-28",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026104114/ea0306753-424b5_green.htm",
+        "accession": "0001213900-26-104114",
+        "file_number": "333-288533",
+        "hits": [
+          {
+            "excerpt": "SUPPLEMENT (To Prospectus dated July 25, 2025) 1,320,000 Shares of Common Stock GREENLAND MINES LTD We are offering to certain investors (the “Investors”) in a registered direct offering, 1,320,000 shares of our common stock, par value $0.0001 per share (“Common Stock”), pursuant to this prospectus supplement, the accompanying base prospectus, and a securities purchase agreement, dated September 28, 2026, between",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-09-28",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026104114/ea0306753-424b5_green.htm",
+        "accession": "0001213900-26-104114",
+        "file_number": "333-288533",
+        "hits": [
+          {
+            "excerpt": "rare “orphan diseases” as well as diseases in larger patient populations. The following table describes our α-Klotho product pipeline. S- 1 Recent Developments Reverse Stock Split On August 24, 2026, we filed an amendment to our amended and restated certificate of incorporation, as amended, with the Secretary of State of the State of Delaware to effect a reverse stock split at a ratio of one-for-fifty (1:5",
+            "qualifiers": []
+          }
+        ]
       }
     ],
-    "document_count": 1
+    "document_count": 6
   },
   "reviewed_context": [
     {

@@ -7,7 +7,7 @@
     "ticker": "GNS",
     "cik": 1847806,
     "company": "Genius Group Ltd",
-    "checked_at": "2026-11-29T17:35:01+00:00",
+    "checked_at": "2026-11-30T05:45:36+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001847806.json",
     "shares_history": [
       {
@@ -311,7 +311,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1847806,
-    "checked_at": "2026-11-29T17:35:01+00:00",
+    "checked_at": "2026-11-30T05:45:36+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -786,8 +786,24 @@
         "items": []
       }
     ],
-    "evidence": [],
-    "document_count": 0
+    "evidence": [
+      {
+        "kind": "catalysts",
+        "category": "Results / guidance",
+        "filed": "2026-09-28",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1847806/000149315226044455/form6-k.htm",
+        "accession": "0001493152-26-044455",
+        "file_number": "001-41353",
+        "hits": [
+          {
+            "excerpt": "ase in Revenue, $6.4 Million Net Profit from Operating Units, 79% Reduction in Total Net Loss in First Half of 2026 99.2 Genius Group Limited Reports Unaudited Financial Results for H1 2026 SIGNATURES Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned, thereunto duly authorized. GENIUS GROUP LIMITED Dat",
+            "qualifiers": []
+          }
+        ]
+      }
+    ],
+    "document_count": 6
   },
   "reviewed_context": [],
   "seo_noindex": true

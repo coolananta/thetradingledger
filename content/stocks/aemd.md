@@ -7,7 +7,7 @@
     "ticker": "AEMD",
     "cik": 882291,
     "company": "AETHLON MEDICAL INC",
-    "checked_at": "2026-11-29T17:33:43+00:00",
+    "checked_at": "2026-11-30T05:45:10+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000882291.json",
     "shares_history": [
       {
@@ -359,7 +359,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 882291,
-    "checked_at": "2026-11-29T17:33:43+00:00",
+    "checked_at": "2026-11-30T05:45:10+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -1169,8 +1169,232 @@
         ]
       }
     ],
-    "evidence": [],
-    "document_count": 0
+    "evidence": [
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-16",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008860/aethlon_8k.htm",
+        "accession": "0001683168-26-008860",
+        "file_number": "001-37487",
+        "hits": [
+          {
+            "excerpt": "ny’s listing on Nasdaq after closing of the proposed Merger; expectations regarding the ownership structure of the combined company; expectations regarding the private placement and the closing thereof; the expected executive officers and directors of the combined company; the expected declaration and distribution of the CVRs and any payments that may become payable thereunder; the future operations of t",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "fs and are subject to risks and uncertainties, including risks related to the failure to obtain the required stockholder approvals, the failure to complete the private placement, the failure to satisfy other closing conditions, including Nasdaq approval of the initial listing application,delays in obtaining or adverse outcomes related to required regulatory approvals, the possibility that the Merger Agre",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-11-16",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008860/aethlon_8k.htm",
+        "accession": "0001683168-26-008860",
+        "file_number": "001-37487",
+        "hits": [
+          {
+            "excerpt": "pany (the “Second Merger Sub” and, together with First Merger Sub, the “Merger Subs”), and North Immunology, Inc., a Delaware corporation (“North Immunology”), entered into an Agreement and Plan of Merger and Reorganization (the “Merger Agreement”), pursuant to which, among other matters and subject to the satisfaction or waiver of the conditions set forth in the Merger Agreement, (i) First Merger Sub will merge",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-16",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008860/aethlon_8k.htm",
+        "accession": "0001683168-26-008860",
+        "file_number": "001-37487",
+        "hits": [
+          {
+            "excerpt": "ny’s listing on Nasdaq after closing of the proposed Merger; expectations regarding the ownership structure of the combined company; expectations regarding the private placement and the closing thereof; the expected executive officers and directors of the combined company; the expected declaration and distribution of the CVRs and any payments that may become payable thereunder; the future operations of t",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008623/aethlon_i10q-093026.htm",
+        "accession": "0001683168-26-008623",
+        "file_number": "001-37487",
+        "hits": [
+          {
+            "excerpt": "g the impact this guidance may have on its consolidated financial statements and disclosures. 5. EQUITY TRANSACTIONS IN THE SIX MONTHS ENDED SEPTEMBER 30, 2026 At-the-Market Sales During the six-months ended September 30, 2026, the Company sold shares of its common stock pursuant to its at-the-market (“ATM”) offering program, generating gross proceeds of approximately $ 1,904,000 . After deducting offering",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008623/aethlon_i10q-093026.htm",
+        "accession": "0001683168-26-008623",
+        "file_number": "001-37487",
+        "hits": [
+          {
+            "excerpt": "mber 30, 2026 and 2025, an aggregate of 1,572,027 and 147,430 potential common shares, respectively, consisting of shares underlying outstanding stock options, warrants, and restricted stock units were excluded, as their inclusion would be antidilutive. 3. RESEARCH AND DEVELOPMENT EXPENSES Our research and development costs are expensed as incurred and consist of costs associated with clinical t",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "stered Public Offering On July 7, 2026, the Company completed a registered best-efforts public offering consisting of 52,600 shares of common stock, pre-funded warrants to purchase 1,074,002 shares of common stock, and accompanying common warrants to purchase up to 1,126,602 shares of common stock. In addition, the Company issued placement agent warrants to purchase up to 45,064 shares of common",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008623/aethlon_i10q-093026.htm",
+        "accession": "0001683168-26-008623",
+        "file_number": "001-37487",
+        "hits": [
+          {
+            "excerpt": "sive loss – – – ( 5,244 ) – ( 5,244 ) BALANCE – JUNE 30, 2025 51,979 $ 52 $ 173,162,513 $ ( 22,377 ) $ ( 169,716,675 ) $ 3,423,513 Issuance of common stock for public offering, net 100,000 100 3,744,366 – – 3,744,466 Issuance of common shares upon vesting of restricted stock units and net stock option exercises 270 – ( 3,344 ) – – ( 3,344 ) Stock-based compensation expense – – 72,442 – – 72,442 Roundin",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ed company is expected to operate under the name North Immunology, Inc. As part of the proposed transaction, North Immunology has entered into agreements for a private placement expected to generate approximately $180 million in gross proceeds, including the conversion of approximately $34 million of its outstanding convertible promissory notes, accrued interest, premiums and fees. Following completion o",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008623/aethlon_i10q-093026.htm",
+        "accession": "0001683168-26-008623",
+        "file_number": "001-37487",
+        "hits": [
+          {
+            "excerpt": "30, 2026, there were no changes to our significant accounting policies as described in our Annual Report on Form 10-K for the fiscal year ended March 31, 2026. Reverse Stock Split On July 31, 2026, the Company effected a 1-for-5 reverse stock split of its issued and outstanding shares of common stock. The Company’s common stock began trading on a split-adjusted basis on the Nasdaq Capital Market on August",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "s as described in our Annual Report on Form 10-K for the fiscal year ended March 31, 2026. Reverse Stock Split On July 31, 2026, the Company effected a 1-for-5 reverse stock split of its issued and outstanding shares of common stock. The Company’s common stock began trading on a split-adjusted basis on the Nasdaq Capital Market on August 4, 2026. All share and per share amounts presented in the accompanyin",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008623/aethlon_i10q-093026.htm",
+        "accession": "0001683168-26-008623",
+        "file_number": "001-37487",
+        "hits": [
+          {
+            "excerpt": "e on acceptable terms, or at all. Based on its assessment, management concluded that there are no conditions or events, considered in the aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern for at least twelve months from the date these financial statements are issued. Restricted Cash As of September 30, 2026, we maintained a restricted cash balance of $ 99,375 in an interest-bearing money market deposit account wit",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008623/aethlon_i10q-093026.htm",
+        "accession": "0001683168-26-008623",
+        "file_number": "001-37487",
+        "hits": [
+          {
+            "excerpt": "e helped inform potential future clinical indications and the broader potential applications of the Hemopurifier platform. 8 On September 17, 2026, the Company entered into an Agreement and Plan of Merger and Reorganization (the “Merger Agreement”) with North Immunology, Inc. (“North Immunology”) and two wholly owned subsidiaries of the Company, pursuant to which the parties agreed to effect a two-step merger tr",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008623/aethlon_i10q-093026.htm",
+        "accession": "0001683168-26-008623",
+        "file_number": "001-37487",
+        "hits": [
+          {
+            "excerpt": "ed company is expected to operate under the name North Immunology, Inc. As part of the proposed transaction, North Immunology has entered into agreements for a private placement expected to generate approximately $180 million in gross proceeds, including the conversion of approximately $34 million of its outstanding convertible promissory notes, accrued interest, premiums and fees. Following completion o",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008623/aethlon_i10q-093026.htm",
+        "accession": "0001683168-26-008623",
+        "file_number": "001-37487",
+        "hits": [
+          {
+            "excerpt": "30, 2026, there were no changes to our significant accounting policies as described in our Annual Report on Form 10-K for the fiscal year ended March 31, 2026. Reverse Stock Split On July 31, 2026, the Company effected a 1-for-5 reverse stock split of its issued and outstanding shares of common stock. The Company’s common stock began trading on a split-adjusted basis on the Nasdaq Capital Market on August",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Results / guidance",
+        "filed": "2026-11-12",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008622/aethlon_8k.htm",
+        "accession": "0001683168-26-008622",
+        "file_number": "001-37487",
+        "hits": [
+          {
+            "excerpt": "rence into this Item 2.02. Item 7.01 Regulation FD Disclosure. On November 12, 2026, Aethlon Medical, Inc. (the “Company”) issued a press release regarding its financial results for the quarter ended September 30, 2026. A copy of that press release is furnished as Exhibit 99.1 hereto and incorporated herein by reference. The information set forth under Item 7.01 of this Current Report, including Exhibit 99.1",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-10-01",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826007542/aethlon_8k.htm",
+        "accession": "0001683168-26-007542",
+        "file_number": "001-37487",
+        "hits": [
+          {
+            "excerpt": "635(d), the issuance of up to an aggregate 1,126,602 shares of the Company’s common stock, par value $0.001 per share, issuable upon the exercise of the Common Warrants and Placement Agent Warrants issued pursuant to the Company’s offering in July 2026, as follows: Votes For Votes Against Abstentions Broker Non-Votes 208,774 4,449 1,982 184,547 Proposal No. 4: The Company’s stockholders approved",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "an aggregate 1,126,602 shares of the Company’s common stock, par value $0.001 per share, issuable upon the exercise of the Common Warrants and Placement Agent Warrants issued pursuant to the Company’s offering in July 2026, as follows: Votes For Votes Against Abstentions Broker Non-Votes 208,774 4,449 1,982 184,547 Proposal No. 4: The Company’s stockholders approved on an advisory basis, the co",
+            "qualifiers": []
+          }
+        ]
+      }
+    ],
+    "document_count": 6
   },
   "reviewed_context": [],
   "journal_posts": [

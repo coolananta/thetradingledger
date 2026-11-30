@@ -2,7 +2,7 @@
   "ticker": "BIVI",
   "cik": 1580149,
   "company": "BIOVIE INC.",
-  "checked_at": "2026-11-29T17:35:00+00:00",
+  "checked_at": "2026-11-30T05:45:35+00:00",
   "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001580149.json",
   "shares_history": [
     {
@@ -217,7 +217,7 @@
       "accession": "9999999995-26-002154",
       "file_number": "333-296924",
       "url": "https://www.sec.gov/Archives/edgar/data/1580149/999999999526002154/9999999995-26-002154-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1580149/999999999526002154/xslEFFECTX01%2Fprimary_doc.xml"
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/999999999526002154/xslEFFECTX01/primary_doc.xml"
     },
     {
       "form": "S-3",
@@ -225,7 +225,8 @@
       "accession": "0001520138-26-000244",
       "file_number": "333-296924",
       "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000244/0001520138-26-000244-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000244/bivi_s3.htm"
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000244/bivi_s3.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/1580149/999999999526002154/9999999995-26-002154-index.html"
     },
     {
       "form": "10-Q",
@@ -249,7 +250,7 @@
       "accession": "9999999995-25-003311",
       "file_number": "333-288525",
       "url": "https://www.sec.gov/Archives/edgar/data/1580149/999999999525003311/9999999995-25-003311-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1580149/999999999525003311/xslEFFECTX01%2Fprimary_doc.xml"
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/999999999525003311/xslEFFECTX01/primary_doc.xml"
     },
     {
       "form": "8-K",

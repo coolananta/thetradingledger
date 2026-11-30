@@ -2,7 +2,7 @@
   "ticker": "OFAL",
   "cik": 2036307,
   "company": "OFA Group",
-  "checked_at": "2026-11-29T17:34:50+00:00",
+  "checked_at": "2026-11-30T05:45:31+00:00",
   "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002036307.json",
   "shares_history": [
     {
@@ -107,7 +107,7 @@
       "accession": "9999999995-26-002109",
       "file_number": "333-296654",
       "url": "https://www.sec.gov/Archives/edgar/data/2036307/999999999526002109/9999999995-26-002109-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/2036307/999999999526002109/xslEFFECTX01%2Fprimary_doc.xml"
+      "document": "https://www.sec.gov/Archives/edgar/data/2036307/999999999526002109/xslEFFECTX01/primary_doc.xml"
     },
     {
       "form": "8-K",
@@ -131,7 +131,8 @@
       "accession": "0001493152-26-028000",
       "file_number": "333-296654",
       "url": "https://www.sec.gov/Archives/edgar/data/2036307/000149315226028000/0001493152-26-028000-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/2036307/000149315226028000/forms-1.htm"
+      "document": "https://www.sec.gov/Archives/edgar/data/2036307/000149315226028000/forms-1.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/2036307/999999999526002109/9999999995-26-002109-index.html"
     },
     {
       "form": "8-K",
@@ -195,7 +196,7 @@
       "accession": "9999999995-26-000906",
       "file_number": "333-292529",
       "url": "https://www.sec.gov/Archives/edgar/data/2036307/999999999526000906/9999999995-26-000906-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/2036307/999999999526000906/xslEFFECTX01%2Fprimary_doc.xml"
+      "document": "https://www.sec.gov/Archives/edgar/data/2036307/999999999526000906/xslEFFECTX01/primary_doc.xml"
     },
     {
       "form": "EFFECT",
@@ -203,7 +204,7 @@
       "accession": "9999999995-26-000881",
       "file_number": "333-289618",
       "url": "https://www.sec.gov/Archives/edgar/data/2036307/999999999526000881/9999999995-26-000881-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/2036307/999999999526000881/xslEFFECTX01%2Fprimary_doc.xml"
+      "document": "https://www.sec.gov/Archives/edgar/data/2036307/999999999526000881/xslEFFECTX01/primary_doc.xml"
     },
     {
       "form": "F-1/A",
@@ -211,7 +212,8 @@
       "accession": "0001493152-26-011640",
       "file_number": "333-292529",
       "url": "https://www.sec.gov/Archives/edgar/data/2036307/000149315226011640/0001493152-26-011640-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/2036307/000149315226011640/formf-1a.htm"
+      "document": "https://www.sec.gov/Archives/edgar/data/2036307/000149315226011640/formf-1a.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/2036307/999999999526000906/9999999995-26-000906-index.html"
     },
     {
       "form": "F-1/A",
@@ -219,7 +221,8 @@
       "accession": "0001493152-26-009368",
       "file_number": "333-289618",
       "url": "https://www.sec.gov/Archives/edgar/data/2036307/000149315226009368/0001493152-26-009368-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/2036307/000149315226009368/formf-1a.htm"
+      "document": "https://www.sec.gov/Archives/edgar/data/2036307/000149315226009368/formf-1a.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/2036307/999999999526000881/9999999995-26-000881-index.html"
     }
   ],
   "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."

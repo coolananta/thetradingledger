@@ -7,7 +7,7 @@
     "ticker": "QNRX",
     "cik": 1671502,
     "company": "Quoin Pharmaceuticals Ltd.",
-    "checked_at": "2026-11-29T17:34:29+00:00",
+    "checked_at": "2026-11-30T05:45:23+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001671502.json",
     "shares_history": [
       {
@@ -335,7 +335,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1671502,
-    "checked_at": "2026-11-29T17:34:29+00:00",
+    "checked_at": "2026-11-30T05:45:23+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -995,8 +995,385 @@
         ]
       }
     ],
-    "evidence": [],
-    "document_count": 0
+    "evidence": [
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-12",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926126328/tm2629687d1_8k.htm",
+        "accession": "0001104659-26-126328",
+        "file_number": "001-37846",
+        "hits": [
+          {
+            "excerpt": "ed a proposal to amend the beneficial ownership limitations imposed on each investor in the transaction documents entered into in connection with the Company’s private placement transactions consummated on October 14, 2025 and August 31, 2026, as applicable, to permit each such investor, upon written notice to the Company, to increase its applicable beneficial ownership limitations (including any corresp",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-12",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926126328/tm2629687d1_8k.htm",
+        "accession": "0001104659-26-126328",
+        "file_number": "001-37846",
+        "hits": [
+          {
+            "excerpt": "ed a proposal to amend the beneficial ownership limitations imposed on each investor in the transaction documents entered into in connection with the Company’s private placement transactions consummated on October 14, 2025 and August 31, 2026, as applicable, to permit each such investor, upon written notice to the Company, to increase its applicable beneficial ownership limitations (including any corresp",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Results / guidance",
+        "filed": "2026-11-06",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926123960/tm2629259d1_8k.htm",
+        "accession": "0001104659-26-123960",
+        "file_number": "001-37846",
+        "hits": [
+          {
+            "excerpt": "Item 2.02 Results of Operations and Financial Condition. On November 5, 2026, Quoin Pharmaceuticals Ltd. (the “Company”) issued a press release announcing its financial results for the quarter ended September 30, 2026. A copy of the press release is furnished with this Current Report on Form 8-K as Exhibit 99.1 and is incorporated herein by reference. The information set forth and incorporated by reference",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-11-05",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926123342/qnrx-20260930x10q.htm",
+        "accession": "0001104659-26-123342",
+        "file_number": "001-37846",
+        "hits": [
+          {
+            "excerpt": "nt”) with Leerink Partners, LLC, as sales agent (the “Sales Agent” or “Leerink Partners”), to sell Ordinary Shares represented by ADSs from time to time in an “at the market offering” program through Leerink Partners. The sales, if any, of ADSs made under the Sales Agreement will be made by any method deemed to be an “at the market offering” as defined in Rule 415(a)(4) promulgated under the Securities Act, i",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "at the market offering” program through Leerink Partners. The sales, if any, of ADSs made under the Sales Agreement will be made by any method deemed to be an “at the market offering” as defined in Rule 415(a)(4) promulgated under the Securities Act, including sales made directly on the Nasdaq Capital Market (“Nasdaq”) or on any other existing trading market for the Company’s ADSs (the “ATM Offering”). The AD",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-05",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926123342/qnrx-20260930x10q.htm",
+        "accession": "0001104659-26-123342",
+        "file_number": "001-37846",
+        "hits": [
+          {
+            "excerpt": "8,948,164 ​ 255,661 ​ $ 64,370,465 ​ $ ( 55,165,792 ) ​ $ — ​ $ 9,204,673 Net loss — ​ — ​ ​ — ​ ​ ( 3,812,179 ) ​ ​ — ​ ​ ( 3,812,179 ) Exercise of pre-funded warrants and warrants, net ​ 11,637,666 332,505 ​ 172,958 ​ — ​ — ​ ​ 172,958 Stock based compensation ​ — — ​ 360,357 ​ — ​ — ​ ​ 360,357 Balance at March 31, 2025 ​ 20,585,830 ​ 588,166 ​ $ 64,903,780 ​ $ ( 58,977,971 ) ​ $ — ​ $ 5,925,",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "55,661 ​ $ 64,370,465 ​ $ ( 55,165,792 ) ​ $ — ​ $ 9,204,673 Net loss — ​ — ​ ​ — ​ ​ ( 3,812,179 ) ​ ​ — ​ ​ ( 3,812,179 ) Exercise of pre-funded warrants and warrants, net ​ 11,637,666 332,505 ​ 172,958 ​ — ​ — ​ ​ 172,958 Stock based compensation ​ — — ​ 360,357 ​ — ​ — ​ ​ 360,357 Balance at March 31, 2025 ​ 20,585,830 ​ 588,166 ​ $ 64,903,780 ​ $ ( 58,977,971 ) ​ $ — ​ $ 5,925,809 Net loss",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-05",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926123342/qnrx-20260930x10q.htm",
+        "accession": "0001104659-26-123342",
+        "file_number": "001-37846",
+        "hits": [
+          {
+            "excerpt": "d QRX009, any future product candidate, or potentially discontinue operations. To the extent that we raise additional capital through the sale of our equity or convertible debt securities, and pursuant to the exercise of the warrants issued to the investors in our prior public and private offerings, the ownership interest of our equity holders will be diluted, and the terms of these securities may inclu",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-05",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926123342/qnrx-20260930x10q.htm",
+        "accession": "0001104659-26-123342",
+        "file_number": "001-37846",
+        "hits": [
+          {
+            "excerpt": "1,873,733 $ 2,323,733 Less: Short-term portion ​ ( 600,000 ) ​ ( 600,000 ) Long-term portion ​ $ 1,273,733 ​ $ 1,723,733 ​ Insider Participation in August 2026 Private Placement See Note 13. Interest Payable: See Note 4 for interest payable on and conversion of the 2020 Notes. ​ NOTE 12 – RESEARCH AGREEMENTS AND COMMITMENTS In November 2020, the Company, through its subsidiary Quoin Inc., entered into a",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          },
+          {
+            "excerpt": "or asset and in-licensed technology commitments. NOTE 13 – SHAREHOLDERS’ EQUITY In the nine months to September 30, 2026, certain investors in the October 2025 Private Placement exercised (i) 555,093 October 2025 Pre-Funded Warrants and (ii) 25,000 Series H Warrants, resulting in net proceeds to the Company of approximately $ 204,000 . On August 27, 2026, the Company entered into a securities purchase ag",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Regulatory / clinical",
+        "filed": "2026-11-05",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926123342/qnrx-20260930x10q.htm",
+        "accession": "0001104659-26-123342",
+        "file_number": "001-37846",
+        "hits": [
+          {
+            "excerpt": "s of cash flows and inability to meet working capital needs; ● our ability to obtain regulatory approvals; ● our ability to generate favorable pre-clinical and clinical trial results; ● our ability to identify and develop potential product candidates; ● additional costs or delays associated with unsuccessful clinical trials; ● the inability to predict the timing of revenue from sales of a future product; ● th",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-05",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926123342/qnrx-20260930x10q.htm",
+        "accession": "0001104659-26-123342",
+        "file_number": "001-37846",
+        "hits": [
+          {
+            "excerpt": "1,873,733 $ 2,323,733 Less: Short-term portion ​ ( 600,000 ) ​ ( 600,000 ) Long-term portion ​ $ 1,273,733 ​ $ 1,723,733 ​ Insider Participation in August 2026 Private Placement See Note 13. Interest Payable: See Note 4 for interest payable on and conversion of the 2020 Notes. ​ NOTE 12 – RESEARCH AGREEMENTS AND COMMITMENTS In November 2020, the Company, through its subsidiary Quoin Inc., entered into a",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-11-04",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926122790/tm2628971d1_8k.htm",
+        "accession": "0001104659-26-122790",
+        "file_number": "001-37846",
+        "hits": [
+          {
+            "excerpt": "ry Shares”), through Leerink Partners, acting as agent. The sales, if any, of ADSs made under the Sales Agreement will be made by any method that is deemed an “at the market offering” as defined in Rule 415(a)(4) promulgated under the Securities Act of 1933, as amended (the “Securities Act”), including sales made directly on Nasdaq or any other trading market for the Company’s ADSs. Subject to the terms and c",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-04",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926122790/tm2628971d1_8k.htm",
+        "accession": "0001104659-26-122790",
+        "file_number": "001-37846",
+        "hits": [
+          {
+            "excerpt": "ry Shares”), through Leerink Partners, acting as agent. The sales, if any, of ADSs made under the Sales Agreement will be made by any method that is deemed an “at the market offering” as defined in Rule 415(a)(4) promulgated under the Securities Act of 1933, as amended (the “Securities Act”), including sales made directly on Nasdaq or any other trading market for the Company’s ADSs. Subject to the terms and c",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-11-04",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926122776/tm2628246d2_424b5.htm",
+        "accession": "0001104659-26-122776",
+        "file_number": "333-299668",
+        "hits": [
+          {
+            "excerpt": ". Sales of our ADSs, if any, under this prospectus supplement and the accompanying base prospectus may be made by any method permitted that is deemed to be an “at the market offering” as defined in Rule 415(a)(4) promulgated under the Securities Act of 1933, as amended (the “Securities Act”). Leerink Partners is not required to sell any specific number or dollar amount of ADSs, but will act as a sales agent u",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "to our shelf registration statement. We provide information to you about this offering of our ADSs in two separate documents that are bound together: (1) this at-the-market sales agreement prospectus supplement, which describes the specific details regarding this offering of our ADSs and supplements information contained in the accompanying base prospectus and the documents incorporated by reference in th",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-04",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926122776/tm2628246d2_424b5.htm",
+        "accession": "0001104659-26-122776",
+        "file_number": "333-299668",
+        "hits": [
+          {
+            "excerpt": "NG FORWARD-LOOKING STATEMENTS 4 USE OF PROCEEDS 4 THE SECURITIES WE MAY OFFER 5 DESCRIPTION OF CAPITAL Stock 5 DESCRIPTION OF DEBT SECURITIES 17 DESCRIPTION OF WARRANTS 23 DESCRIPTION OF Rights 25 DESCRIPTION OF UNITS 26 Legal Ownership of Securities 27 PLAN OF DISTRIBUTION 30 LEGAL MATTERS 32 EXPERTS 32 ENFORCEABILITY OF CIVIL LIABILITIES 32 WHERE YOU CAN FIND MORE INFORMATION 34 INCORPORATION",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "eighted-average exercise price $14.78 per ADS; · 159,481,980 Ordinary Shares represented by 4,556,628 ADSs issuable upon the exercise of outstanding pre-funded warrants, which have an exercise price of $0.0001 per ADS; · 421,294,125 Ordinary Shares represented by 12,036,975 ADSs issuable upon the exercise of outstanding warrants, which have a weighted-average exercise price of $10.49 per ADS; ·",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-04",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926122776/tm2628246d2_424b5.htm",
+        "accession": "0001104659-26-122776",
+        "file_number": "333-299668",
+        "hits": [
+          {
+            "excerpt": "ON OF DEBT SECURITIES We may issue debt securities from time to time, in one or more series, as either senior or subordinated debt or as senior or subordinated convertible debt. While the terms we have summarized below will apply generally to any debt securities that we may offer under this prospectus, we will describe the particular terms of any debt securities that we may offer in more detail in the a",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-04",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926122776/tm2628246d2_424b5.htm",
+        "accession": "0001104659-26-122776",
+        "file_number": "333-299668",
+        "hits": [
+          {
+            "excerpt": "the part of our shareholders, and may adversely affect the holders of our ADSs. Pursuant to the Securities Purchase Agreement entered into in connection with a private placement of securities in August 2026 (the “August 2026 Private Placement”), we have agreed to hold a meeting of shareholders within 90 days after the closing of the August 2026 Private Placement for the purpose of seeking shareholder app",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          },
+          {
+            "excerpt": "s of our ADSs. Pursuant to the Securities Purchase Agreement entered into in connection with a private placement of securities in August 2026 (the “August 2026 Private Placement”), we have agreed to hold a meeting of shareholders within 90 days after the closing of the August 2026 Private Placement for the purpose of seeking shareholder approval to amend any limitation on ownership of Ordinary Shares (in",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-11-04",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926122776/tm2628246d2_424b5.htm",
+        "accession": "0001104659-26-122776",
+        "file_number": "333-299668",
+        "hits": [
+          {
+            "excerpt": "ectus supplement. Dealers and agents participating in the distribution of the securities may be deemed to be underwriters, and compensation received by them on resale of the securities may be deemed to be underwriting discounts. If such dealers or agents were deemed to be underwriters, they may be subject to statutory liabilities under the Securities Act. If underwriters are used in the sale, the",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-04",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926122776/tm2628246d2_424b5.htm",
+        "accession": "0001104659-26-122776",
+        "file_number": "333-299668",
+        "hits": [
+          {
+            "excerpt": ". Sales of our ADSs, if any, under this prospectus supplement and the accompanying base prospectus may be made by any method permitted that is deemed to be an “at the market offering” as defined in Rule 415(a)(4) promulgated under the Securities Act of 1933, as amended (the “Securities Act”). Leerink Partners is not required to sell any specific number or dollar amount of ADSs, but will act as a sales agent u",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-04",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926122766/tm2628246d4_424b5.htm",
+        "accession": "0001104659-26-122766",
+        "file_number": "333-299668",
+        "hits": [
+          {
+            "excerpt": "_424b5.htm 424B5 Filed Pursuant to Rule 424(b)(5) Registration No. 333-299668 PROSPECTUS $150,000,000 Ordinary Shares Represented by American Depositary Shares Warrants Subscription Rights Debt Securities Units We may, from time to time, offer and sell up to $150,000,000 in the aggregate, of our ordinary shares represented by American Depositary Shares, or “ADSs,” warrants to purchase ordinary s",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "its We may, from time to time, offer and sell up to $150,000,000 in the aggregate, of our ordinary shares represented by American Depositary Shares, or “ADSs,” warrants to purchase ordinary shares represented by ADSs, subscription rights, debt securities consisting of debentures, notes or other evidences of indebtedness, and units comprised of, or other combinations of, the foregoing securities,",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-04",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926122766/tm2628246d4_424b5.htm",
+        "accession": "0001104659-26-122766",
+        "file_number": "333-299668",
+        "hits": [
+          {
+            "excerpt": "ON OF DEBT SECURITIES We may issue debt securities from time to time, in one or more series, as either senior or subordinated debt or as senior or subordinated convertible debt. While the terms we have summarized below will apply generally to any debt securities that we may offer under this prospectus, we will describe the particular terms of any debt securities that we may offer in more detail in the a",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-04",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926122766/tm2628246d4_424b5.htm",
+        "accession": "0001104659-26-122766",
+        "file_number": "333-299668",
+        "hits": [
+          {
+            "excerpt": "viously exist a holder of more than 45% of the voting rights in the company. This requirement does not apply if the acquisition: (a) occurs in the context of a private placement by the company that received shareholder approval as a private placement giving the offeree 25% or 45% of the company’s voting rights (as the case may be); (b) is from a holder of 25% or more of the voting rights in the company a",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ny. This requirement does not apply if the acquisition: (a) occurs in the context of a private placement by the company that received shareholder approval as a private placement giving the offeree 25% or 45% of the company’s voting rights (as the case may be); (b) is from a holder of 25% or more of the voting rights in the company and results in the acquirer becoming a holder of 25% or more of the voting",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-11-04",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926122766/tm2628246d4_424b5.htm",
+        "accession": "0001104659-26-122766",
+        "file_number": "333-299668",
+        "hits": [
+          {
+            "excerpt": "ectus supplement. Dealers and agents participating in the distribution of the securities may be deemed to be underwriters, and compensation received by them on resale of the securities may be deemed to be underwriting discounts. If such dealers or agents were deemed to be underwriters, they may be subject to statutory liabilities under the Securities Act. If underwriters are used in the sale, the",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-04",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926122766/tm2628246d4_424b5.htm",
+        "accession": "0001104659-26-122766",
+        "file_number": "333-299668",
+        "hits": [
+          {
+            "excerpt": "viously exist a holder of more than 45% of the voting rights in the company. This requirement does not apply if the acquisition: (a) occurs in the context of a private placement by the company that received shareholder approval as a private placement giving the offeree 25% or 45% of the company’s voting rights (as the case may be); (b) is from a holder of 25% or more of the voting rights in the company a",
+            "qualifiers": []
+          }
+        ]
+      }
+    ],
+    "document_count": 6
   },
   "reviewed_context": [],
   "seo_noindex": true

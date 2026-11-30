@@ -2,7 +2,7 @@
   "ticker": "GNS",
   "company": "Genius Group Ltd",
   "cik": 1847806,
-  "checked_at": "2026-11-29T17:35:01+00:00",
+  "checked_at": "2026-11-30T05:45:36+00:00",
   "shares_history": [
     {
       "asof": "2021-12-31",
@@ -345,7 +345,74 @@
     "0001493152-26-015338": []
   },
   "reviewed": [],
-  "documents": [],
+  "documents": [
+    {
+      "form": "6-K",
+      "filed": "2026-11-20",
+      "accession": "0001493152-26-053384",
+      "file_number": "001-41353",
+      "url": "https://www.sec.gov/Archives/edgar/data/1847806/000149315226053384/0001493152-26-053384-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1847806/000149315226053384/form6-k.htm",
+      "financing": [],
+      "catalysts": []
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-11-12",
+      "accession": "0001493152-26-051198",
+      "file_number": "001-41353",
+      "url": "https://www.sec.gov/Archives/edgar/data/1847806/000149315226051198/0001493152-26-051198-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1847806/000149315226051198/form6-k.htm",
+      "financing": [],
+      "catalysts": []
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-11-10",
+      "accession": "0001493152-26-050886",
+      "file_number": "001-41353",
+      "url": "https://www.sec.gov/Archives/edgar/data/1847806/000149315226050886/0001493152-26-050886-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1847806/000149315226050886/form6-k.htm",
+      "financing": [],
+      "catalysts": []
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-10-21",
+      "accession": "0001493152-26-047934",
+      "file_number": "001-41353",
+      "url": "https://www.sec.gov/Archives/edgar/data/1847806/000149315226047934/0001493152-26-047934-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1847806/000149315226047934/form6-k.htm",
+      "financing": [],
+      "catalysts": []
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-09-28",
+      "accession": "0001493152-26-044455",
+      "file_number": "001-41353",
+      "url": "https://www.sec.gov/Archives/edgar/data/1847806/000149315226044455/0001493152-26-044455-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1847806/000149315226044455/form6-k.htm",
+      "financing": [],
+      "catalysts": [
+        {
+          "category": "Results / guidance",
+          "excerpt": "ase in Revenue, $6.4 Million Net Profit from Operating Units, 79% Reduction in Total Net Loss in First Half of 2026 99.2 Genius Group Limited Reports Unaudited Financial Results for H1 2026 SIGNATURES Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned, thereunto duly authorized. GENIUS GROUP LIMITED Dat",
+          "qualifiers": []
+        }
+      ]
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-07-29",
+      "accession": "0001493152-26-035101",
+      "file_number": "001-41353",
+      "url": "https://www.sec.gov/Archives/edgar/data/1847806/000149315226035101/0001493152-26-035101-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1847806/000149315226035101/form6-k.htm",
+      "financing": [],
+      "catalysts": []
+    }
+  ],
   "document_failures": [],
   "eligible_documents": 24,
   "coverage": "Primary documents only; no exhibit or live news coverage."

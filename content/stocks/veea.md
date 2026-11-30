@@ -16,7 +16,7 @@
     "ticker": "VEEA",
     "cik": 1840317,
     "company": "VEEA INC.",
-    "checked_at": "2026-11-29T17:30:55+00:00",
+    "checked_at": "2026-11-30T05:44:55+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001840317.json",
     "shares_history": [
       {
@@ -404,7 +404,7 @@
   ],
   "profile": {
     "cik": 1840317,
-    "checked_at": "2026-11-29T17:30:55+00:00",
+    "checked_at": "2026-11-30T05:44:55+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -1211,9 +1211,140 @@
             "qualifiers": []
           }
         ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-10-09",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026108466/ea0308208-8k_veea.htm",
+        "accession": "0001213900-26-108466",
+        "file_number": "001-40218",
+        "hits": [
+          {
+            "excerpt": "Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common stock, par value $0.0001 per share VEEA The Nasdaq Stock Market LLC Warrants, each whole warrant exercisable for one share of common stock at an exercise price of $11.50 per share VEEAW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Ru",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ass Trading Symbol(s) Name of each exchange on which registered Common stock, par value $0.0001 per share VEEA The Nasdaq Stock Market LLC Warrants, each whole warrant exercisable for one share of common stock at an exercise price of $11.50 per share VEEAW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securi",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-10-06",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026107305/ea0307897-8k_veea.htm",
+        "accession": "0001213900-26-107305",
+        "file_number": "001-40218",
+        "hits": [
+          {
+            "excerpt": "Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common stock, par value $0.0001 per share VEEA The Nasdaq Stock Market LLC Warrants, each whole warrant exercisable for one share of common stock at an exercise price of $11.50 per share VEEAW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Ru",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ass Trading Symbol(s) Name of each exchange on which registered Common stock, par value $0.0001 per share VEEA The Nasdaq Stock Market LLC Warrants, each whole warrant exercisable for one share of common stock at an exercise price of $11.50 per share VEEAW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securi",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-10-02",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026106421/ea0307544-8k_veea.htm",
+        "accession": "0001213900-26-106421",
+        "file_number": "001-40218",
+        "hits": [
+          {
+            "excerpt": "Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common stock, par value $0.0001 per share VEEA The Nasdaq Stock Market LLC Warrants, each whole warrant exercisable for one share of common stock at an exercise price of $11.50 per share VEEAW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Ru",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ass Trading Symbol(s) Name of each exchange on which registered Common stock, par value $0.0001 per share VEEA The Nasdaq Stock Market LLC Warrants, each whole warrant exercisable for one share of common stock at an exercise price of $11.50 per share VEEAW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securi",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-09-16",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026100507/ea0305721-8k_veea.htm",
+        "accession": "0001213900-26-100507",
+        "file_number": "001-40218",
+        "hits": [
+          {
+            "excerpt": "Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common stock, par value $0.0001 per share VEEA The Nasdaq Stock Market LLC Warrants, each whole warrant exercisable for one share of common stock at an exercise price of $11.50 per share VEEAW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Ru",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ass Trading Symbol(s) Name of each exchange on which registered Common stock, par value $0.0001 per share VEEA The Nasdaq Stock Market LLC Warrants, each whole warrant exercisable for one share of common stock at an exercise price of $11.50 per share VEEAW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securi",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-08-26",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026093996/ea0303433-8k_veea.htm",
+        "accession": "0001213900-26-093996",
+        "file_number": "001-40218",
+        "hits": [
+          {
+            "excerpt": "Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common stock, par value $0.0001 per share VEEA The Nasdaq Stock Market LLC Warrants, each whole warrant exercisable for one share of common stock at an exercise price of $11.50 per share VEEAW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Ru",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ass Trading Symbol(s) Name of each exchange on which registered Common stock, par value $0.0001 per share VEEA The Nasdaq Stock Market LLC Warrants, each whole warrant exercisable for one share of common stock at an exercise price of $11.50 per share VEEAW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securi",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-08-26",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026093996/ea0303433-8k_veea.htm",
+        "accession": "0001213900-26-093996",
+        "file_number": "001-40218",
+        "hits": [
+          {
+            "excerpt": "ers approved a proposal to amend the Company’s Amended and Restated Certificate of Incorporation (as amended, the “ Certificate of Incorporation ”) to effect a reverse stock split of its issued and outstanding shares of common stock, par value $0.0001 per share, at a ratio not less than one-for-two and not more than one-for-twenty, to be determined in the sole discretion of the Board of Directors of the Co",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "o be determined in the sole discretion of the Board of Directors of the Company (the “ Board ”). On August 10, 2026, the Board approved a one-for-twenty (1:20) reverse stock split of the Company’s issued and outstanding shares of common stock (the “ Reverse Stock Split ”). The Company intends to file with the Secretary of State of the State of Delaware a Certificate of Amendment to its Certificate of Incor",
+            "qualifiers": [
+              "Forward-looking wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-08-26",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026093996/ea0303433-8k_veea.htm",
+        "accession": "0001213900-26-093996",
+        "file_number": "001-40218",
+        "hits": [
+          {
+            "excerpt": "ers approved a proposal to amend the Company’s Amended and Restated Certificate of Incorporation (as amended, the “ Certificate of Incorporation ”) to effect a reverse stock split of its issued and outstanding shares of common stock, par value $0.0001 per share, at a ratio not less than one-for-two and not more than one-for-twenty, to be determined in the sole discretion of the Board of Directors of the Co",
+            "qualifiers": []
+          }
+        ]
       }
     ],
-    "document_count": 1
+    "document_count": 6
   },
   "reviewed_context": [
     {

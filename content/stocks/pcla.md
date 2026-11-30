@@ -7,7 +7,7 @@
     "ticker": "PCLA",
     "cik": 2018462,
     "company": "PicoCELA Inc.",
-    "checked_at": "2026-11-29T17:33:11+00:00",
+    "checked_at": "2026-11-30T05:45:05+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002018462.json",
     "shares_history": [
       {
@@ -262,7 +262,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 2018462,
-    "checked_at": "2026-11-29T17:33:11+00:00",
+    "checked_at": "2026-11-30T05:45:05+00:00",
     "financial": {},
     "metrics": {},
     "events": [
@@ -414,8 +414,54 @@
         "items": []
       }
     ],
-    "evidence": [],
-    "document_count": 0
+    "evidence": [
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-07-27",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/2018462/000149315226034791/form6-k.htm",
+        "accession": "0001493152-26-034791",
+        "file_number": "001-42470",
+        "hits": [
+          {
+            "excerpt": "ration requirements of the Securities Act of 1933, as amended (the “Securities Act”), pursuant to the exemption for transactions by an issuer not involving any public offering under Rule 506 of Regulation D promulgated under the Securities Act (“Regulation D”). The Investor represented to the Company that it is an accredited investor within the meaning of Rule 501(a) of Regulation D and that it was acq",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-07-27",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/2018462/000149315226034791/form6-k.htm",
+        "accession": "0001493152-26-034791",
+        "file_number": "001-42470",
+        "hits": [
+          {
+            "excerpt": "f such Common Share with the depositary and the issuance of such ADS by the depositary) per Preferred Share, subject to customary adjustments for stock splits, reverse stock splits and similar events. If the price of the Common Shares, or the ADS price equivalent, is $0.50 or less for 20 consecutive trading days, each Preferred Share becomes convertible into two Common Shares. Each Preferred Share is entit",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-07-27",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/2018462/000149315226034791/form6-k.htm",
+        "accession": "0001493152-26-034791",
+        "file_number": "001-42470",
+        "hits": [
+          {
+            "excerpt": "f such Common Share with the depositary and the issuance of such ADS by the depositary) per Preferred Share, subject to customary adjustments for stock splits, reverse stock splits and similar events. If the price of the Common Shares, or the ADS price equivalent, is $0.50 or less for 20 consecutive trading days, each Preferred Share becomes convertible into two Common Shares. Each Preferred Share is entit",
+            "qualifiers": []
+          }
+        ]
+      }
+    ],
+    "document_count": 6
   },
   "reviewed_context": [],
   "seo_noindex": true

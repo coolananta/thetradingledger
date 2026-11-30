@@ -2,7 +2,7 @@
   "ticker": "HCTI",
   "company": "Healthcare Triangle, Inc.",
   "cik": 1839285,
-  "checked_at": "2026-11-29T17:34:40+00:00",
+  "checked_at": "2026-11-30T05:45:27+00:00",
   "shares_history": [
     {
       "asof": "2024-05-20",
@@ -538,7 +538,221 @@
     "0001213900-26-037401": []
   },
   "reviewed": [],
-  "documents": [],
+  "documents": [
+    {
+      "form": "8-K",
+      "filed": "2026-11-25",
+      "accession": "0001213900-26-123975",
+      "file_number": "001-40903",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026123975/0001213900-26-123975-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026123975/ea0313550-8k_healthcare.htm",
+      "financing": [],
+      "catalysts": [
+        {
+          "category": "Listing / capital structure",
+          "excerpt": "ded transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 24, 2026, Healthcare Triangle, Inc. (the “Company”) received a written decision (the “Decision”) from the Nasdaq Hearings Panel (the “Pa",
+          "qualifiers": []
+        }
+      ]
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-11-13",
+      "accession": "0001213900-26-119847",
+      "file_number": "001-40903",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026119847/0001213900-26-119847-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026119847/ea0310042-10q_healthcare.htm",
+      "financing": [
+        {
+          "category": "ATM",
+          "excerpt": "Company can elect to issue shares of its common stock up to a value of $ 50,000 (see note 13(D)[iii]). In addition, the Company continues to have access to its At-the-Market Sales Agreement dated November 18, 2025, pursuant to which the Company can issue its common stock at market prices. Accordingly, management has concluded that the Company has sufficient resources to fund operations and meet its obligat",
+          "qualifiers": []
+        },
+        {
+          "category": "ATM",
+          "excerpt": "in stockholders’ equity. ii. At-The-Market Placements During the period ended September 30, 2026, the Company issued shares of its common stock pursuant to its At-the-Market Sales Agreement dated November 18, 2025. The Company sold an aggregate of 3,452,307 shares ( 172,615 shares subsequent to the one-for-twenty reverse stock-split effective October 26, 2026) of its common stock at the prevailing market p",
+          "qualifiers": []
+        },
+        {
+          "category": "Warrants",
+          "excerpt": ") ( 13,147 ) Transfer to additional paid-in capital ( 11 ) 11 - Effects of exchange translation reserve (OCI) - - - - - - - - 197 197 Common stock, pre-funded warrants and preferred stock issued for acquisition (1) - - - - 488,703 - 30,000 - - 30,000 Common stock issued for cash (ATM placements)- gross proceeds received - - - - 172,615 - 10,135 - - 10,135 Less: Placement commission - - - - - -",
+          "qualifiers": []
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "ffect the number of Series ‘A’ or Series ‘B’ Preferred Stock shares outstanding. Also see note 13. (1) See note 6(B) for details on common stock and pre-funded warrants issued in connection with the acquisition. (2) See note 13(A)(ii) for details on equity line of credit – prefunded warrants. (3) During September 2026, pursuant to its previously announced share repurchase program, the Company ex",
+          "qualifiers": []
+        },
+        {
+          "category": "Convertible securities",
+          "excerpt": "0 authorized: Series A super voting preferred stock - 20,000 shares issued and outstanding as of each of September 30, 2026, and December 31, 2025 - - Series B convertible preferred stock, nil and 1,600,000 shares issued and outstanding as of September 30, 2026, and December 31, 2025, respectively - 7,435 Common stock, par value $ 0.00001 ; 2,000,000,000 authorized; 886,497 and 7,121 shares issued and outsta",
+          "qualifiers": []
+        },
+        {
+          "category": "Convertible securities",
+          "excerpt": "stment in platform development work-in-progress 1,225 - Conversion of debt to common stock 10,167 - Acquisition of Teyame 6 (B) 39,400 - Settlement of Series B convertible preferred stock (including advance settlement of $ 626 ) 13 (B) 7,435 - Equity to be issued - 3,000 Operating right-of-use asset 973 - Acquisition of assets $ - $ 1,200 (*) Corresponding figures have been rearranged for the purposes of com",
+          "qualifiers": []
+        },
+        {
+          "category": "Equity line",
+          "excerpt": "- - ( 59 ) ( 2,473 ) ( 2,532 ) Transfer to additional paid-in capital ( 11 ) 11 - - - Effects of exchange translation reserve (OCI) - - - - - - - - - - 124 124 Equity line of credit – Hudson shares - - - - - - 2,500 - - - - - Common stock issued for cash (ELOC)- gross proceeds - - - - - - 17,500 - 338 - - 338 Less: ELOC issuance expenses ( 25 ) ( 25 ) Common stock issued for cash (ATM placements)-",
+          "qualifiers": []
+        },
+        {
+          "category": "Equity line",
+          "excerpt": "ived - - - - 172,615 - 10,135 - - 10,135 Less: Placement commission - - - - - - ( 322 ) - - ( 322 ) Shares buy back at market (3) - - - - - - ( 98 ) - - ( 98 ) Equity line of credit – Hudson shares (2) - - - - 2,500 - 112 - - 112 Common stock issued for cash (ELOC) - - - - 17,500 - 338 - - 338 Less: ELOC issuance costs - - - - - - ( 25 ) - - ( 25 ) Extinguishment and exchange of Series B preferred",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "fair value (recognized in earnings) 2,964 ( 41 ) Closing balance - fair value $ - $ 10,543 C. 2026 Convertible Notes On June 12, 2026, the Company completed a private placement to unrelated institutional investors of 15 % original issue discount senior convertible promissory notes (“2026 Debentures”) with an aggregate principal amount of approximately $ 4,235 for aggregate gross cash proceeds of $ 3,600",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "issued during the quarter ended September 30, 2026. See note 6(B) for further details. ii. Pre-Funded Warrants ● On February 26, 2026, the Company completed a registered direct offering pursuant to which it issued and sold an aggregate of 681,553 securities ( 34,078 subsequent to reverse stock-split of 1:20 effective October 26, 2026) at a purchase price of $ 5.81 per security ($ 116.20 subsequent to reverse sto",
+          "qualifiers": []
+        },
+        {
+          "category": "Reverse split",
+          "excerpt": "e Company executed a single transaction to repurchase 127,248 shares of its common stock (equivalent to approximately 6,362 shares following the one-for-twenty reverse stock split effective October 26, 2026, before fractional-share adjustments). As of September 30, 2026, the transfer of these shares to the Company remained pending. Upon completion of the transfer, the Company intends to cancel and retire t",
+          "qualifiers": [
+            "Forward-looking wording"
+          ]
+        },
+        {
+          "category": "Reverse split",
+          "excerpt": "960 - - 3,960 Less: Issuance costs - - - - - ( 397 ) - - ( 397 ) Balance at September 30, 2026 20,000 - - - 886,497 - 102,697 ( 148 ) ( 52,311 ) 50,238 (*) The reverse stock splits effected in August 2025, February 2026, and October 2026 applied to the Company’s common stock and did not affect the number of Series ‘A’ or Series ‘B’ Preferred Stock shares outstanding. Also see note 13. (1) See note 6(B) for",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Financing",
+          "excerpt": "fair value (recognized in earnings) 2,964 ( 41 ) Closing balance - fair value $ - $ 10,543 C. 2026 Convertible Notes On June 12, 2026, the Company completed a private placement to unrelated institutional investors of 15 % original issue discount senior convertible promissory notes (“2026 Debentures”) with an aggregate principal amount of approximately $ 4,235 for aggregate gross cash proceeds of $ 3,600",
+          "qualifiers": []
+        },
+        {
+          "category": "Listing / capital structure",
+          "excerpt": "e Company executed a single transaction to repurchase 127,248 shares of its common stock (equivalent to approximately 6,362 shares following the one-for-twenty reverse stock split effective October 26, 2026, before fractional-share adjustments). As of September 30, 2026, the transfer of these shares to the Company remained pending. Upon completion of the transfer, the Company intends to cancel and retire t",
+          "qualifiers": [
+            "Forward-looking wording"
+          ]
+        }
+      ]
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-10-27",
+      "accession": "0001213900-26-112972",
+      "file_number": "001-40903",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026112972/0001213900-26-112972-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026112972/ea0309716-8k_healthcare.htm",
+      "financing": [
+        {
+          "category": "Warrants",
+          "excerpt": "a share of Common Stock to round up to the next whole share, at a participant level. Proportional adjustments have also been made to the Company’s outstanding warrants, stock options, and convertible securities, in each case, in accordance with the terms thereof. The Reverse Stock Split reduced the number of shares of Common Stock issued and outstanding from 17,730,008 to 886,587 shares of Comm",
+          "qualifiers": []
+        },
+        {
+          "category": "Reverse split",
+          "excerpt": "-K is incorporated herein by reference. Item 8.01. Other Events On October 26, 2026, Healthcare Triangle, Inc. (the “Company”) effected a one-for-twenty (1:20) reverse stock split of all issued and outstanding shares of the Company’s common stock, par value $0.00001 per share (the “Common Stock”) effective as of 12:01 a.m. Eastern Time on October 26, 2026 (the “Reverse Stock Split”), vide a Certificate of",
+          "qualifiers": []
+        },
+        {
+          "category": "Reverse split",
+          "excerpt": "nding shares of the Company’s common stock, par value $0.00001 per share (the “Common Stock”) effective as of 12:01 a.m. Eastern Time on October 26, 2026 (the “Reverse Stock Split”), vide a Certificate of Amendment to the Amended Certificate of Incorporation of Healthcare Triangle, Inc. (the “Certificate of Amendment”) filed with the Secretary of State of the State of Delaware, and deemed effective on Octo",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Listing / capital structure",
+          "excerpt": "-K is incorporated herein by reference. Item 8.01. Other Events On October 26, 2026, Healthcare Triangle, Inc. (the “Company”) effected a one-for-twenty (1:20) reverse stock split of all issued and outstanding shares of the Company’s common stock, par value $0.00001 per share (the “Common Stock”) effective as of 12:01 a.m. Eastern Time on October 26, 2026 (the “Reverse Stock Split”), vide a Certificate of",
+          "qualifiers": []
+        }
+      ]
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-10-23",
+      "accession": "0001213900-26-112193",
+      "file_number": "001-40903",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026112193/0001213900-26-112193-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026112193/ea0309560-8k_healthcare.htm",
+      "financing": [
+        {
+          "category": "Reverse split",
+          "excerpt": "twenty five (1:25), with the exact ratio within such range to be determined by the Board of Directors of the Company, provided that the aggregate ratio of such reverse stock splits is not greater than 1:25; (ii) approved, for purposes of Nasdaq Listing Rule 5635(d), any 20% Issuance (as defined in the Proxy Statement) made by the Company that is less than the Minimum Price (as defined in the Proxy Statemen",
+          "qualifiers": []
+        },
+        {
+          "category": "Reverse split",
+          "excerpt": "in the Nasdaq Parameters described in the Proxy Statement; (iii) approved the amendment to the 2020 Stock Incentive Plan, as amended, to remove adjustments for reverse stock splits; and (iv) approved the adjournment of the Special Meeting, if necessary or appropriate, to solicit additional proxies. The proposals presented at the Special Meeting are described in more detail in the Company’s Definitive Proxy",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Listing / capital structure",
+          "excerpt": "twenty five (1:25), with the exact ratio within such range to be determined by the Board of Directors of the Company, provided that the aggregate ratio of such reverse stock splits is not greater than 1:25; (ii) approved, for purposes of Nasdaq Listing Rule 5635(d), any 20% Issuance (as defined in the Proxy Statement) made by the Company that is less than the Minimum Price (as defined in the Proxy Statemen",
+          "qualifiers": []
+        }
+      ]
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-10-02",
+      "accession": "0001213900-26-106533",
+      "file_number": "001-40903",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026106533/0001213900-26-106533-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026106533/ea0307459-8k_healthcare.htm",
+      "financing": [
+        {
+          "category": "Reverse split",
+          "excerpt": "to regain compliance. However, pursuant to Nasdaq Listing Rule 5810(c)(3)(A)(iv), the Company is not eligible for any compliance period because it has effected reverse stock splits over the prior two-year period with a cumulative ratio of 250 shares or more to one. Specifically, the Company effected a 1-for-249 reverse stock split on August 1, 2025, and a 1-for-60 reverse stock split on February 10, 2026,",
+          "qualifiers": []
+        },
+        {
+          "category": "Reverse split",
+          "excerpt": "fected reverse stock splits over the prior two-year period with a cumulative ratio of 250 shares or more to one. Specifically, the Company effected a 1-for-249 reverse stock split on August 1, 2025, and a 1-for-60 reverse stock split on February 10, 2026, resulting in a cumulative reverse stock split ratio of 1-for-14,940 over the prior two-year period. Nasdaq Listing Rule 5810(c)(3)(A)(iv) provides that “",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Listing / capital structure",
+          "excerpt": "nded transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On October 1, 2026, Healthcare Triangle, Inc. (the “Company”) received a letter (the “Notice”) from the Listing Qualifications Department (the “Staf",
+          "qualifiers": []
+        }
+      ]
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-09-25",
+      "accession": "0001213900-26-103604",
+      "file_number": "001-40903",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026103604/0001213900-26-103604-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026103604/ea0306547-8k_healthcare.htm",
+      "financing": [
+        {
+          "category": "Equity line",
+          "excerpt": "finitive Agreement. On September 22, 2026, Healthcare Triangle, Inc. (“HCTI” or the “Company”), a Delaware corporation, entered into the First Amendment to the Equity Purchase Agreement (the “Amendment”), which amends the Equity Purchase Agreement dated as of June 12, 2026 (the “Equity Purchase Agreement”) with Hudson Global Ventures, LLC, a Nevada limited liability company (the “Investor”). The Equity Purchase",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Equity line",
+          "excerpt": ", Inc. (“HCTI” or the “Company”), a Delaware corporation, entered into the First Amendment to the Equity Purchase Agreement (the “Amendment”), which amends the Equity Purchase Agreement dated as of June 12, 2026 (the “Equity Purchase Agreement”) with Hudson Global Ventures, LLC, a Nevada limited liability company (the “Investor”). The Equity Purchase Agreement was filed as exhibit 10.2 to the Current Report on F",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        }
+      ],
+      "catalysts": []
+    }
+  ],
   "document_failures": [],
   "eligible_documents": 21,
   "coverage": "Primary documents only; no exhibit or live news coverage."

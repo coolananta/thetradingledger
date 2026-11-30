@@ -2,7 +2,7 @@
   "ticker": "AMIX",
   "company": "Autonomix Medical, Inc.",
   "cik": 1617867,
-  "checked_at": "2026-11-29T17:30:40+00:00",
+  "checked_at": "2026-11-30T05:44:53+00:00",
   "shares_history": [
     {
       "asof": "2024-08-02",
@@ -547,6 +547,277 @@
       "document": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926037802/amix20261119_8k.htm",
       "financing": [],
       "catalysts": []
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-11-10",
+      "accession": "0001437749-26-036033",
+      "file_number": "001-41940",
+      "url": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926036033/0001437749-26-036033-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926036033/amix20260930_10q.htm",
+      "financing": [
+        {
+          "category": "Warrants",
+          "excerpt": "nStockValueMember 0 0 0 3 0 0 0 0 0 0 0 0 0 0 0 1 5 1 1 52 39 13 3,122 418 627 3.3 1 1 5.5 450 3.76 0 20 5 false false false false Amount includes 1,534 common warrants; 8,606 Representative's Warrants, 2,643 Series A Warrants, 70,366 Series B Warrants, 535,913 Series E -1 Warrants and 535,913 Series E-2 Warrants. 0001617867 2026-04-01 2026-09-30 xbrli:shares 0001617867 2026-11-06 thunderdome:it",
+          "qualifiers": []
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "0 0 0 0 0 0 0 1 5 1 1 52 39 13 3,122 418 627 3.3 1 1 5.5 450 3.76 0 20 5 false false false false Amount includes 1,534 common warrants; 8,606 Representative's Warrants, 2,643 Series A Warrants, 70,366 Series B Warrants, 535,913 Series E -1 Warrants and 535,913 Series E-2 Warrants. 0001617867 2026-04-01 2026-09-30 xbrli:shares 0001617867 2026-11-06 thunderdome:item iso4217:USD 0001617867 2026-09",
+          "qualifiers": []
+        },
+        {
+          "category": "Convertible securities",
+          "excerpt": "788 ) $ ( 10,788 ) Loss per share - basic and diluted $ ( 2.53 ) $ ( 53.35 ) Weighted average shares outstanding - basic and diluted 4,266,388 202,189 Note 2 – Convertible Notes Payable Warrants On September 9, 2023, the Company's Board authorized an offering of up to $ 2.0 million in unsecured, non-interest-bearing convertible promissory notes (the “Notes”) and accompanying warrants (the “Bridge Financi",
+          "qualifiers": []
+        },
+        {
+          "category": "Equity line",
+          "excerpt": "suance of common stock - warrants exercised, net of costs 73 - 2,254 - 2,254 Issuance of common stock, net of costs 18 - 473 - 473 Issuance of common stock for equity line of credit commitment fee 12 - 267 - 267 ​ ​ ​ ​ ​ Balance September 30, 2025 294 - 67,612 ( 61,167 ) 6,445 ​ ​ ​ ​ ​ Balance March 31, 2026 542 1 72,988 ( 67,094 ) 5,895 ​ ​ ​ ​ ​ Net loss - - - ( 2,728 ) ( 2,728 ) Stock-based co",
+          "qualifiers": []
+        },
+        {
+          "category": "Equity line",
+          "excerpt": "in operating activities: Stock-based compensation 55 526 Stock option cancellations, unamortized stock-based compensation - 3,732 Issuance of common stock for equity line of credit commitment fee - 267 Depreciation expense 7 5 Changes in operating assets - decrease: Other current assets 168 57 Changes in operating liabilities - (decrease)/increase: Accounts payable ( 153 ) 166 Accrued expenses ( 3",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "2025, the Company entered into a Securities Purchase Agreement (the \"Agreement\") with an institutional investor, pursuant to which the investor purchased in a private placement: (i) pre-funded warrants to purchase 214,366 shares of the Company’s common stock (the “November 2025 Pre-Funded Warrants”); and (ii) Series C Warrants to purchase up to an aggregate of 428,731 shares of the Company's common stoc",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Offering",
+          "excerpt": "e entered into an Exclusive License Termination Agreement (the “Termination Agreement”) in exchange for the issuance, upon the closing of the Company’s initial public offering within one year of the agreement’s execution, of a warrant to purchase shares of the Company for a variable number of shares. The variable number of shares issued was based upon a fixed value of $ 8.0 million divided by the price",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Resale",
+          "excerpt": "gistration provided by Section 4 (a)( 2 ) of the Securities Act of 1933, as amended (the “Securities Act”), with an exercise term of 5 years from issuance. The resale of the shares of Company common stock issuable upon exercise of the Existing Warrants has been registered for resale pursuant to an effective registration statement on Form S- 3 (File No. 333 - 298774 ). The Company received aggrega",
+          "qualifiers": []
+        },
+        {
+          "category": "Resale",
+          "excerpt": "Warrants and the issuance of the Series D Warrants to represent a cost of the capital transaction. The Company filed a registration statement providing for the resale of the Series D Warrant Shares issuable upon the exercise of the Series D Warrants and has agreed to keep the resale registration statement effective at all times until no holder of the Series D Warrants owns any Series D Warrants o",
+          "qualifiers": []
+        },
+        {
+          "category": "Reverse split",
+          "excerpt": "2026 542 1 72,988 ( 67,094 ) 5,895 ​ ​ ​ ​ ​ Net loss - - - ( 2,728 ) ( 2,728 ) Stock-based compensation - - 2 - 2 Fractional share buyback in connection with reverse stock split - - ( 7 ) - ( 7 ) ​ ​ ​ ​ ​ Balance June 30, 2026 542 1 72,983 ( 69,822 ) 3,162 ​ ​ ​ ​ ​ Net loss - - - ( 3,126 ) ( 3,126 ) Stock-based compensation - - 53 - 53 Issuance of common stock - warrants exercised, net of costs 1,287 1",
+          "qualifiers": []
+        },
+        {
+          "category": "Reverse split",
+          "excerpt": "Gross proceeds from exercise of warrants 7,503 2,546 Direct transaction costs for warrant exercises ( 602 ) ( 291 ) Fractional share buyback in connection with reverse stock split ( 7 ) - Settlement of restricted stock awards for statutory tax withholding ( 17 ) - Payment of issuance costs for registration statement ( 25 ) - Net cash provided by financing activities 6,852 4,762 Net increase (decrease) in c",
+          "qualifiers": []
+        },
+        {
+          "category": "Liquidity warning",
+          "excerpt": "its intended business objectives. If the Company is unable to raise sufficient additional funds, it will have to scale back its operations. These factors raise substantial doubt about the Company's ability to continue as a going concern within one year after the date the financial statements are issued. The accompanying condensed financial statements have been prepared on a going concern basis and do not include any adjustments that might be necessary if the Com",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Regulatory / clinical",
+          "excerpt": "n, High Blood Pressure Facts .) Renal denervation has emerged as a treatment option for selected patients with uncontrolled hypertension. In November 2023, the FDA approved the Paradise ultrasound and Symplicity Spyral radiofrequency renal denervation systems. In October 2025, the Centers for Medicare & Medicaid Services established national coverage for renal denervation, under specified conditions",
+          "qualifiers": []
+        },
+        {
+          "category": "Commercial agreement",
+          "excerpt": "aggregate sales price of shares of its common stock that may be sold pursuant to the updated ATM Agreement to $ 10.525 million. On August 25, 2025, the Company entered into a purchase agreement (the “Purchase Agreement”) with Lincoln Park Capital Fund, LLC (“Lincoln Park”), under which, subject to specified terms and conditions, the Company may sell up to $ 15.0 million in shares of the Company’s common stock. The Compa",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Financing",
+          "excerpt": "the exercise of the Series C Warrants and reimbursed Maxim for its reasonable expenses in an amount not to exceed $ 15,000 . 19 Table of Contents November 2025 Securities Purchase Agreement On November 18, 2025, the Company entered into a Securities Purchase Agreement (the \"Agreement\") with an institutional investor, pursuant to which the investor purchased in a private placement: (i) pre-funded warrants to purchase",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Listing / capital structure",
+          "excerpt": "2026 542 1 72,988 ( 67,094 ) 5,895 ​ ​ ​ ​ ​ Net loss - - - ( 2,728 ) ( 2,728 ) Stock-based compensation - - 2 - 2 Fractional share buyback in connection with reverse stock split - - ( 7 ) - ( 7 ) ​ ​ ​ ​ ​ Balance June 30, 2026 542 1 72,983 ( 69,822 ) 3,162 ​ ​ ​ ​ ​ Net loss - - - ( 3,126 ) ( 3,126 ) Stock-based compensation - - 53 - 53 Issuance of common stock - warrants exercised, net of costs 1,287 1",
+          "qualifiers": []
+        }
+      ]
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-11-03",
+      "accession": "0001437749-26-034696",
+      "file_number": "001-41940",
+      "url": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926034696/0001437749-26-034696-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926034696/amix20261029_8k.htm",
+      "financing": [
+        {
+          "category": "Reverse split",
+          "excerpt": "0 Proposal 3. To approve an amendment to the Company's amended and restated certificate of incorporation to grant our Board of Directors authority to affect a reverse stock split of the outstanding shares of the Company’s common stock, at a reverse stock split ratio of between 1-for-2 to 1-for-25 (or any whole number in between), as determined by the Board in its sole discretion, prior to the one-year ann",
+          "qualifiers": []
+        },
+        {
+          "category": "Reverse split",
+          "excerpt": "ficate of incorporation to grant our Board of Directors authority to affect a reverse stock split of the outstanding shares of the Company’s common stock, at a reverse stock split ratio of between 1-for-2 to 1-for-25 (or any whole number in between), as determined by the Board in its sole discretion, prior to the one-year anniversary of this Annual Meeting. Votes For Votes Against Abstain Broker Non-Votes",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Listing / capital structure",
+          "excerpt": "0 Proposal 3. To approve an amendment to the Company's amended and restated certificate of incorporation to grant our Board of Directors authority to affect a reverse stock split of the outstanding shares of the Company’s common stock, at a reverse stock split ratio of between 1-for-2 to 1-for-25 (or any whole number in between), as determined by the Board in its sole discretion, prior to the one-year ann",
+          "qualifiers": []
+        }
+      ]
+    },
+    {
+      "form": "424B3",
+      "filed": "2026-09-16",
+      "accession": "0001437749-26-030570",
+      "file_number": "333-298774",
+      "url": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926030570/0001437749-26-030570-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926030570/amix20260911_424b3.htm",
+      "financing": [
+        {
+          "category": "Warrants",
+          "excerpt": "Pursuant to Rule 424(b)(3) Registration No. 333-298774﻿ PROSPECTUS AUTONOMIX MEDICAL, INC. 1,071,826 Shares of Common Stock Issuable Upon Exercise of Series E Warrants This prospectus relates to the resale, from time to time, by the Selling Stockholder identified in this prospectus under the caption “Selling Stockholder,” of up to 1,071,826 shares of our common stock issuable upon exercise of S",
+          "qualifiers": []
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "this prospectus under the caption “Selling Stockholder,” of up to 1,071,826 shares of our common stock issuable upon exercise of Series E common stock purchase warrants with an exercise price of $6.25 per share (the “Warrants”) issued to the Selling Stockholder in a warrant inducement transaction. See “Prospectus Summary - August 2026 Warrant Inducement Offer” for additional information regardin",
+          "qualifiers": []
+        },
+        {
+          "category": "Convertible securities",
+          "excerpt": "five-year period, including if we become a “large accelerated filer,” our annual gross revenues exceed $1.235 billion or we issue more than $1.0 billion of non-convertible debt in any three-year period, we will cease to be an emerging growth company prior to the end of such five-year period. The JOBS Act provides that an emerging growth company can take advantage of an extended transition period for com",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "s not previously approved. 3 We may use these provisions until the last day of our fiscal year following the fifth anniversary of the completion of our initial public offering. However, if certain events occur prior to the end of such five-year period, including if we become a “large accelerated filer,” our annual gross revenues exceed $1.235 billion or we issue more than $1.0 billion of non-convertibl",
+          "qualifiers": []
+        },
+        {
+          "category": "Resale",
+          "excerpt": ", commencing six months after issuance, there is no effective registration statement registering, or the prospectus contained therein is not available for, the resale of the shares of common stock underlying the Warrants by the Selling Stockholder. The holder of a Warrant may not exercise any such Warrant to the extent that such exercise would result in the number of shares of common stock benefi",
+          "qualifiers": []
+        },
+        {
+          "category": "Resale",
+          "excerpt": "id to the holders of common stock but shall not have a Black-Scholes redemption right. We agreed to file a registration statement on Form S-3 providing for the resale of the Warrant Shares issuable upon the exercise of the Warrants as soon as reasonably practicable and in any event within fifteen calendar days of the date of the Inducement Letter, and to use commercially reasonable efforts to hav",
+          "qualifiers": []
+        },
+        {
+          "category": "Reverse split",
+          "excerpt": "nerve-related disorders. These potential applications remain under evaluation and will require further development and clinical validation. Recent Developments Reverse Stock Split On June 24, 2026, we effected a one-for-twenty-one (1:21) reverse stock split of our outstanding common stock (the “Reverse Stock Split”). The Reverse Stock Split was approved by our stockholders at our annual meeting held on Oct",
+          "qualifiers": []
+        },
+        {
+          "category": "Reverse split",
+          "excerpt": "and will require further development and clinical validation. Recent Developments Reverse Stock Split On June 24, 2026, we effected a one-for-twenty-one (1:21) reverse stock split of our outstanding common stock (the “Reverse Stock Split”). The Reverse Stock Split was approved by our stockholders at our annual meeting held on October 30, 2025. As a result of the Reverse Stock Split, every twenty-one shares",
+          "qualifiers": []
+        },
+        {
+          "category": "Liquidity warning",
+          "excerpt": "report given on the authority of such firm as experts in accounting and auditing. The report of Forvis Mazars, LLP contains an explanatory paragraph regarding substantial doubt about the Company’s ability to continue as a going concern. LEGAL MATTERS The validity of the securities offered hereby will be passed upon for us by ArentFox Schiff LLP, Washington, DC. WHERE YOU CAN FIND MORE INFORMATION We have filed with the SEC a registration statement on Form S-3 u",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Listing / capital structure",
+          "excerpt": "nerve-related disorders. These potential applications remain under evaluation and will require further development and clinical validation. Recent Developments Reverse Stock Split On June 24, 2026, we effected a one-for-twenty-one (1:21) reverse stock split of our outstanding common stock (the “Reverse Stock Split”). The Reverse Stock Split was approved by our stockholders at our annual meeting held on Oct",
+          "qualifiers": []
+        }
+      ]
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-09-16",
+      "accession": "0001437749-26-030505",
+      "file_number": "001-41940",
+      "url": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926030505/0001437749-26-030505-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926030505/amix20260914_8k.htm",
+      "financing": [],
+      "catalysts": []
+    },
+    {
+      "form": "424B5",
+      "filed": "2026-09-11",
+      "accession": "0001437749-26-030188",
+      "file_number": "333-285464",
+      "url": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926030188/0001437749-26-030188-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926030188/amix20260820_424b5.htm",
+      "financing": [
+        {
+          "category": "ATM",
+          "excerpt": "on stock, as reported on NASDAQ, was $4.58 per share. Sales of our common stock, if any, under this prospectus supplement may be made in sales deemed to be an “at the market offering” as defined in Rule 415(a)(4) promulgated under the Securities Act of 1933, as amended (the “Securities Act”). If authorized by us in writing, Ladenburg may also sell shares of our common stock in negotiated transactions at marke",
+          "qualifiers": []
+        },
+        {
+          "category": "ATM",
+          "excerpt": "on Stock Offered Shares of our common stock having an aggregate offering price of up to $10.525 million﻿ pursuant to the ATM Agreement. Manner of the Offering “At the market offering” that may be made from time to time through or to Ladenburg as sales agent or principal. See “Plan of Distribution”. Common Stock Currently Outstanding 1,959,938 ﻿ shares. Common Stock to Be Outstanding Immediately Following This",
+          "qualifiers": []
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "RWARD-LOOKING STATEMENTS 3 USE OF PROCEEDS 4 DESCRIPTION OF COMMON STOCK 4 DESCRIPTION OF PREFERRED STOCK 7 DESCRIPTION OF DEBT SECURITIES 7 DESCRIPTION OF THE WARRANTS 14 DESCRIPTION OF THE PURCHASE CONTRACTS 15 DESCRIPTION OF UNITS 16 PLAN OF DISTRIBUTION 16 LEGAL MATTERS 18 EXPERTS 18 ABOUT THIS PROSPECTUS SUPPLEMENT This prospectus supplement and the accompanying prospectus are part of a reg",
+          "qualifiers": []
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "common stock underlying outstanding options with a weighted average exercise price of $40﻿.630 per share; ● 2,728 shares of common stock underlying outstanding warrants with a weighted average exercise price of $327.405 per share; ● 2,643 shares of common stock underlying the Series A Warrants with a weighted average exercise price of $137.340 per share; ● 70,366 shares of common stock underlyin",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "formation” in this prospectus supplement and in the accompanying prospectus. No action is being taken in any jurisdiction outside the United States to permit a public offering of these securities or possession or distribution of this prospectus supplement or the accompanying prospectus in that jurisdiction. Persons who come into possession of this prospectus supplement and the accompanying prospectus i",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "ercise price of $6.250; ● 4,383 shares of common stock underlying the Representative Warrants issuable to the underwriters in connection with the November 2024 public offering with﻿ a weighted average exercise price of $212.877 per share; ● 4,223 shares of common stock underlying the Representative Warrants issuable to the underwriters in connection with the July 2025 warrant inducement offering with a",
+          "qualifiers": []
+        },
+        {
+          "category": "Resale",
+          "excerpt": "r IPO with respect to 12.5% of the shares issued and twelve months after the closing of our IPO for the remainder of the shares. We have agreed to register the resale of the shares of common stock underlying the warrant upon a notice of 20 business days by the warrant holder. Pre-IPO Warrants As of December 31, 2024, we have outstanding warrants to purchase 4,542 shares of our common stock at a w",
+          "qualifiers": []
+        },
+        {
+          "category": "Resale",
+          "excerpt": "ch securities directly to, institutional investors or others, who may be deemed to be underwriters within the meaning of the Securities Act with respect to any resale of such securities. The securities may also be offered and sold, if so indicated in a prospectus supplement, in connection with a remarketing upon their purchase, in accordance with a redemption or repayment pursuant to their terms,",
+          "qualifiers": []
+        },
+        {
+          "category": "Liquidity warning",
+          "excerpt": "report given on the authority of such firm as experts in accounting and auditing. The report of Forvis Mazars, LLP contains an explanatory paragraph regarding substantial doubt about the Company’s ability to continue as a going concern. S-11 INCORPORATION BY REFERENCE The SEC allows us to “incorporate by reference” information from other documents that we file with it, which means that we can disclose important information to you by referring you to those docum",
+          "qualifiers": []
+        },
+        {
+          "category": "Liquidity warning",
+          "excerpt": "report given on the authority of such firm as experts in accounting and auditing. The report of Forvis Mazars, LLP contains an explanatory paragraph regarding substantial doubt about the Company’s ability to continue as a going concern. 18 Up to $10.525 million of Shares of Common Stock PROSPECTUS Ladenburg Thalmann September 11, 2026",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Regulatory / clinical",
+          "excerpt": "commercial launch of our technology. As stated above, we are a development stage company and there is no guarantee that the results of any trials will produce positive results or that the results will support our claims. Corporate Information Our principal executive office is located at 21 Waterway Avenue, Suite 300, The Woodlands, Texas 77380. Our website address is www.autonomix.com. Information cont",
+          "qualifiers": []
+        },
+        {
+          "category": "Financing",
+          "excerpt": "on stock, as reported on NASDAQ, was $4.58 per share. Sales of our common stock, if any, under this prospectus supplement may be made in sales deemed to be an “at the market offering” as defined in Rule 415(a)(4) promulgated under the Securities Act of 1933, as amended (the “Securities Act”). If authorized by us in writing, Ladenburg may also sell shares of our common stock in negotiated transactions at marke",
+          "qualifiers": []
+        }
+      ]
     }
   ],
   "document_failures": [],

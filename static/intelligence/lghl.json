@@ -2,7 +2,7 @@
   "ticker": "LGHL",
   "company": "Lion Group Holding Ltd",
   "cik": 1806524,
-  "checked_at": "2026-11-29T17:32:24+00:00",
+  "checked_at": "2026-11-30T05:45:01+00:00",
   "shares_history": [],
   "filings": [
     {
@@ -280,7 +280,85 @@
     "0001213900-25-086681": []
   },
   "reviewed": [],
-  "documents": [],
+  "documents": [
+    {
+      "form": "6-K",
+      "filed": "2026-09-30",
+      "accession": "0001213900-26-104925",
+      "file_number": "001-39301",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026104925/0001213900-26-104925-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026104925/ea0307175-6k_lion.htm",
+      "financing": [],
+      "catalysts": []
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-09-29",
+      "accession": "0001213900-26-104356",
+      "file_number": "001-39301",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026104356/0001213900-26-104356-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026104356/ea0306667-6k_liongroup.htm",
+      "financing": [
+        {
+          "category": "Convertible securities",
+          "excerpt": "nt. On September 28, 2025, Lion Group Holdings Ltd. (the “Company”) consummated its subsequent offering (“Subsequent Offering”) of an additional senior secured convertible note (the “Subsequent Offering Note”) to an institutional buyer (the “Buyer”) pursuant to the terms of the Securities Purchase Agreement (the “Purchase Agreement”) and related transaction documents dated June 17, 2025 and as amended o",
+          "qualifiers": []
+        },
+        {
+          "category": "Convertible securities",
+          "excerpt": "the Buyer the Subsequent Offering Note in the principal amount of $3,000,000. The Subsequent Offering Note was offered on the same terms as the senior secured convertible notes issued to the Buyer on June 18, 2025. The net proceeds from the Subsequent Offering will be used for general working capital purposes and to fund the Company’s restructuring of Skyfame Realty (Holdings) Limited (In Liquidation) (",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Financing",
+          "excerpt": "fering”) of an additional senior secured convertible note (the “Subsequent Offering Note”) to an institutional buyer (the “Buyer”) pursuant to the terms of the Securities Purchase Agreement (the “Purchase Agreement”) and related transaction documents dated June 17, 2025 and as amended on December 5, 2025 entered by the Company and the Buyer as previously disclosed in the current report on Form 6-K filed with the Uni",
+          "qualifiers": []
+        }
+      ]
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-09-24",
+      "accession": "0001213900-26-102774",
+      "file_number": "001-39301",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026102774/0001213900-26-102774-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026102774/ea0306185-6k_lion.htm",
+      "financing": [],
+      "catalysts": []
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-09-21",
+      "accession": "0001213900-26-101676",
+      "file_number": "001-39301",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026101676/0001213900-26-101676-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026101676/ea0306083-6k_lion.htm",
+      "financing": [],
+      "catalysts": []
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-09-03",
+      "accession": "0001213900-26-096917",
+      "file_number": "001-39301",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026096917/0001213900-26-096917-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026096917/ea0304517-6k_lion.htm",
+      "financing": [],
+      "catalysts": []
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-08-24",
+      "accession": "0001213900-26-092835",
+      "file_number": "001-39301",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026092835/0001213900-26-092835-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026092835/ea0303141-6k_lion.htm",
+      "financing": [],
+      "catalysts": []
+    }
+  ],
   "document_failures": [],
   "eligible_documents": 25,
   "coverage": "Primary documents only; no exhibit or live news coverage."

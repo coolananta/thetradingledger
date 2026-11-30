@@ -7,7 +7,7 @@
     "ticker": "DKI",
     "cik": 2058584,
     "company": "DarkIris Inc.",
-    "checked_at": "2026-11-29T17:34:06+00:00",
+    "checked_at": "2026-11-30T05:45:13+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002058584.json",
     "shares_history": [],
     "filings": [
@@ -260,7 +260,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 2058584,
-    "checked_at": "2026-11-29T17:34:06+00:00",
+    "checked_at": "2026-11-30T05:45:13+00:00",
     "financial": {
       "assets": {
         "label": "Current assets",
@@ -584,8 +584,117 @@
         "items": []
       }
     ],
-    "evidence": [],
-    "document_count": 0
+    "evidence": [
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-25",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226054230/form6-k.htm",
+        "accession": "0001493152-26-054230",
+        "file_number": "001-42795",
+        "hits": [
+          {
+            "excerpt": ". (the “Company”) entered into a share purchase agreement with Hong Zhifang, its Chief Executive Officer, Chairman of the board of directors and director (the “Private Placement”). The Company also entered into certain mobile games purchase agreements with certain mobile games companies to purchase certain mobile games (the “Mobile Game Purchase Agreements”). The Private Placement closed on November 25,",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          },
+          {
+            "excerpt": "into certain mobile games purchase agreements with certain mobile games companies to purchase certain mobile games (the “Mobile Game Purchase Agreements”). The Private Placement closed on November 25, 2026, and the Company received a net proceeds of US$504,000. The Company intends to use the net proceeds for general corporate purposes. The transaction contemplated by the Mobile Game Purchase Agreements a",
+            "qualifiers": [
+              "Forward-looking wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-25",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226054230/form6-k.htm",
+        "accession": "0001493152-26-054230",
+        "file_number": "001-42795",
+        "hits": [
+          {
+            "excerpt": ". (the “Company”) entered into a share purchase agreement with Hong Zhifang, its Chief Executive Officer, Chairman of the board of directors and director (the “Private Placement”). The Company also entered into certain mobile games purchase agreements with certain mobile games companies to purchase certain mobile games (the “Mobile Game Purchase Agreements”). The Private Placement closed on November 25,",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-24",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226054034/form6-k.htm",
+        "accession": "0001493152-26-054034",
+        "file_number": "001-42795",
+        "hits": [
+          {
+            "excerpt": "ass A ordinary shares, par value $0.08 per share, of the Company (“Class A Ordinary Shares”) at a price of $1.20 per Class A Ordinary Share; and (ii) 2,500,000 warrants (the “Warrants”, and the Class A Ordinary Shares underlying such Warrants, the “Warrant Shares”) to subscribe for Class A Ordinary Shares. The initial exercise price of each Warrant Share is $0.40 per share. The exercise price is",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "shares, par value $0.08 per share, of the Company (“Class A Ordinary Shares”) at a price of $1.20 per Class A Ordinary Share; and (ii) 2,500,000 warrants (the “Warrants”, and the Class A Ordinary Shares underlying such Warrants, the “Warrant Shares”) to subscribe for Class A Ordinary Shares. The initial exercise price of each Warrant Share is $0.40 per share. The exercise price is subject to cus",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-24",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226054034/form6-k.htm",
+        "accession": "0001493152-26-054034",
+        "file_number": "001-42795",
+        "hits": [
+          {
+            "excerpt": "the Company (“Class B Ordinary Shares”) at a price of $1.20 per Class B Ordinary Share, for an aggregate subscription amount of approximately US$504,000 (the “Private Placement”). The closing of the Private Placement is expected to occur on or about November 25, 2026, subject to the satisfaction of customary closing conditions. The management of the Company will have discretion concerning the use of the",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "at a price of $1.20 per Class B Ordinary Share, for an aggregate subscription amount of approximately US$504,000 (the “Private Placement”). The closing of the Private Placement is expected to occur on or about November 25, 2026, subject to the satisfaction of customary closing conditions. The management of the Company will have discretion concerning the use of the proceeds from the Private Placement. Th",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-24",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226054034/form6-k.htm",
+        "accession": "0001493152-26-054034",
+        "file_number": "001-42795",
+        "hits": [
+          {
+            "excerpt": "the Company (“Class B Ordinary Shares”) at a price of $1.20 per Class B Ordinary Share, for an aggregate subscription amount of approximately US$504,000 (the “Private Placement”). The closing of the Private Placement is expected to occur on or about November 25, 2026, subject to the satisfaction of customary closing conditions. The management of the Company will have discretion concerning the use of the",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-04",
+        "form": "6-K/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226049880/form6-ka.htm",
+        "accession": "0001493152-26-049880",
+        "file_number": "001-42795",
+        "hits": [
+          {
+            "excerpt": "INFORMATION CONTAINED IN THIS REPORT ON FORM 6-K Darkiris Inc. (the “Company”) is furnishing this Form 6-K/A to correct the net proceeds from its best efforts public offering reported in its Form 6-K filed on October 9, 2026 (the “Original 6-K”), which incorrectly stated net proceeds of $4.59 million instead of approximately $5.58 million. All other information in the Original 6-K remains unchanged. S",
+            "qualifiers": []
+          }
+        ]
+      }
+    ],
+    "document_count": 6
   },
   "reviewed_context": [],
   "journal_posts": [

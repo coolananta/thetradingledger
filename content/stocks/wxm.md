@@ -7,7 +7,7 @@
     "ticker": "WXM",
     "cik": 1979610,
     "company": "WF International Ltd.",
-    "checked_at": "2026-11-29T17:34:29+00:00",
+    "checked_at": "2026-11-30T05:45:25+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001979610.json",
     "shares_history": [
       {
@@ -120,7 +120,7 @@
         "accession": "9999999995-26-001770",
         "file_number": "333-295778",
         "url": "https://www.sec.gov/Archives/edgar/data/1979610/999999999526001770/9999999995-26-001770-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1979610/999999999526001770/xslEFFECTX01%2Fprimary_doc.xml"
+        "document": "https://www.sec.gov/Archives/edgar/data/1979610/999999999526001770/xslEFFECTX01/primary_doc.xml"
       },
       {
         "form": "EFFECT",
@@ -128,7 +128,7 @@
         "accession": "9999999995-26-001766",
         "file_number": "333-290595",
         "url": "https://www.sec.gov/Archives/edgar/data/1979610/999999999526001766/9999999995-26-001766-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1979610/999999999526001766/xslEFFECTX01%2Fprimary_doc.xml"
+        "document": "https://www.sec.gov/Archives/edgar/data/1979610/999999999526001766/xslEFFECTX01/primary_doc.xml"
       },
       {
         "form": "POS AM",
@@ -144,7 +144,8 @@
         "accession": "0001731122-26-000704",
         "file_number": "333-295778",
         "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000704/0001731122-26-000704-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000704/e7618_f3.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000704/e7618_f3.htm",
+        "effect_notice": "https://www.sec.gov/Archives/edgar/data/1979610/999999999526001770/9999999995-26-001770-index.html"
       },
       {
         "form": "6-K",
@@ -216,7 +217,8 @@
         "accession": "0001731122-25-001389",
         "file_number": "333-290595",
         "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112225001389/0001731122-25-001389-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112225001389/e6951_f1a2.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112225001389/e6951_f1a2.htm",
+        "effect_notice": "https://www.sec.gov/Archives/edgar/data/1979610/999999999526001766/9999999995-26-001766-index.html"
       },
       {
         "form": "F-1/A",
@@ -224,7 +226,8 @@
         "accession": "0001731122-25-001329",
         "file_number": "333-290595",
         "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112225001329/0001731122-25-001329-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112225001329/e6890_f1a.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112225001329/e6890_f1a.htm",
+        "effect_notice": "https://www.sec.gov/Archives/edgar/data/1979610/999999999526001766/9999999995-26-001766-index.html"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -310,7 +313,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1979610,
-    "checked_at": "2026-11-29T17:34:29+00:00",
+    "checked_at": "2026-11-30T05:45:25+00:00",
     "financial": {
       "assets": {
         "label": "Current assets",
@@ -593,8 +596,303 @@
         "items": []
       }
     ],
-    "evidence": [],
-    "document_count": 0
+    "evidence": [
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-09-11",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001226/e7935_6k.htm",
+        "accession": "0001731122-26-001226",
+        "file_number": "001-42452",
+        "hits": [
+          {
+            "excerpt": "Purchase Agreement ”) with certain investors (collectively, the “ Purchasers ”), pursuant to which the Company agreed to sell and issue to the Purchasers, in a registered direct offering (the “ Offering ”), 5,000,000 ordinary shares, par value $0.00001 per share, of the Company (the “ Shares ”), at an offering price of $1.10 per share. The Offering is expected to close on September 14, 2026. The Shares are offere",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-09-11",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001226/e7935_6k.htm",
+        "accession": "0001731122-26-001226",
+        "file_number": "001-42452",
+        "hits": [
+          {
+            "excerpt": "Purchase Agreement ”) with certain investors (collectively, the “ Purchasers ”), pursuant to which the Company agreed to sell and issue to the Purchasers, in a registered direct offering (the “ Offering ”), 5,000,000 ordinary shares, par value $0.00001 per share, of the Company (the “ Shares ”), at an offering price of $1.10 per share. The Offering is expected to close on September 14, 2026. The Shares are offere",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-09-11",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001223/e7933_424b5.htm",
+        "accession": "0001731122-26-001223",
+        "file_number": "333-295778",
+        "hits": [
+          {
+            "excerpt": "INDEBTEDNESS 18 PLAN OF DISTRIBUTION 18 DESCRIPTION OF ORDINARY SHARES 21 DESCRIPTION OF PREFERENCE SHARES 21 DESCRIPTION OF DEBT SECURITIES 23 DESCRIPTION OF WARRANTS 26 DESCRIPTION OF SUBSCRIPTION RIGHTS 27 DESCRIPTION OF UNITS 28 EXPENSES 29 LEGAL MATTERS 29 EXPERTS 29 ENFORCEMENT OF CIVIL LIABILITIES 29 TAXATION 29 WHERE YOU CAN FIND MORE INFORMATION 30 INCORPORATION OF DOCUMENTS BY REFEREN",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "n of dilution, and the table quantifying it, assumes the sale of all shares covered by this prospectus supplement and no exercise of any outstanding options or warrants or other potentially dilutive securities. The exercise of potentially dilutive securities having an exercise price less than the offering price would increase the dilutive effect to new investors. S- 17 DESCRIPTION OF SECURITIES",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-09-11",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001223/e7933_424b5.htm",
+        "accession": "0001731122-26-001223",
+        "file_number": "333-295778",
+        "hits": [
+          {
+            "excerpt": "ies offering and listing. The Trial Measures states that, any post-listing follow-on offering by an issuer in an overseas market, including issuance of shares, convertible notes, exchangeable notes and preferred shares, shall be subject to filing requirement within three business days after the completion of the offering. In the opinion of our PRC counsel, Yuan Tai Law Offices, we are not required to fil",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ear period, including if we become a “large accelerated filer,” if our annual gross revenues exceed $1.235 billion or if we issue more than $1.0 billion of non-convertible debt in any three-year period, we will cease to be an emerging growth company before the end of such five-year period. S- 8 Section 107 of the JOBS Act provides that an emerging growth company can take advantage of the extended transi",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-09-11",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001223/e7933_424b5.htm",
+        "accession": "0001731122-26-001223",
+        "file_number": "333-295778",
+        "hits": [
+          {
+            "excerpt": "rities Regulatory Commission “Exchange Act” The Securities Exchange Act of 1934, as amended “HVAC” Heating, ventilation, and air conditioning “IPO” The initial public offering of our ordinary shares, which was closed on April 1, 2025. “Nasdaq” Nasdaq Stock Market LLC “ordinary shares” Our ordinary shares, par value $0.000001 per share “PCAOB” The Public Company Accounting Oversight Board “RMB” or “Renm",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "PRC subsidiaries’ operations. Furthermore, as of the date of this prospectus supplement , apart from the filings in connection with offerings after our initial public offering which have been submitted to CSRC and are currently under review by CSRC and the filing with CSRC in connection with this offering which is expected to be submitted within three business days after the closing of this offering, W",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-09-11",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001223/e7933_424b5.htm",
+        "accession": "0001731122-26-001223",
+        "file_number": "333-295778",
+        "hits": [
+          {
+            "excerpt": "ibution of the securities may be underwriters as defined in the Securities Act, and any discounts or commissions received by them from us and any profit on the resale of the securities by them may be treated as underwriting discounts and commissions under the Securities Act. Any underwriters, dealers or agents used in the offer or sale of securities will be identified and their compensation descr",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-09-11",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001223/e7933_424b5.htm",
+        "accession": "0001731122-26-001223",
+        "file_number": "333-295778",
+        "hits": [
+          {
+            "excerpt": "he minimum bid price requirement, and provide written notice to Nasdaq of our intent to cure the deficiency during this second compliance period by effecting a reverse stock split if necessary. However, if it appears to the Nasdaq Staff that we will not be able to cure the deficiency, or if we are otherwise not eligible, Nasdaq will provide notice to us that our ordinary shares will be subject to delisting",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-09-11",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001223/e7933_424b5.htm",
+        "accession": "0001731122-26-001223",
+        "file_number": "333-295778",
+        "hits": [
+          {
+            "excerpt": "actual basis and; ● on a pro forma basis to give effect to issuances of ordinary shares after March 31, 2026, which includes the ordinary shares issued in the private placement that was consummated in June 2026 (the “ June 2026 PIPE ”), certain payment shares issued to third-party consultants (the “ Consultant Shares ”), the ordinary shares issued in the August 2026 Offering and the ordinary shares to b",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-09-11",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001223/e7933_424b5.htm",
+        "accession": "0001731122-26-001223",
+        "file_number": "333-295778",
+        "hits": [
+          {
+            "excerpt": "”) from the Nasdaq Listing Qualifications Department of The Nasdaq Stock Market, LLC (the “ Nasdaq Staff ”) notifying us that we are not in compliance with the minimum bid price requirement set forth in Nasdaq Listing Rule 5450(a)(1) for continued listing on The Nasdaq Capital Market. To regain compliance, our ordinary shares must have a closing bid price of at least US$1.00 for a minimum of 10 consecutive business",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-08-20",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001112/e7877_6-k.htm",
+        "accession": "0001731122-26-001112",
+        "file_number": "001-42452",
+        "hits": [
+          {
+            "excerpt": "hase Agreement ”) with the certain investors (collectively, the “ Purchasers ”), pursuant to which the Company agreed to sell and issue to the Purchasers, in a registered direct offering (the “ Offering ”), 111,333 ordinary shares, par value $0.00001 per share, of the Company (the “ Shares ”), at an offering price of $1.50 per share. The Offering is expected to close on August 21, 2026. The Shares are offered and",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-08-20",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001112/e7877_6-k.htm",
+        "accession": "0001731122-26-001112",
+        "file_number": "001-42452",
+        "hits": [
+          {
+            "excerpt": "hase Agreement ”) with the certain investors (collectively, the “ Purchasers ”), pursuant to which the Company agreed to sell and issue to the Purchasers, in a registered direct offering (the “ Offering ”), 111,333 ordinary shares, par value $0.00001 per share, of the Company (the “ Shares ”), at an offering price of $1.50 per share. The Offering is expected to close on August 21, 2026. The Shares are offered and",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-08-20",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001111/e7872_424b5.htm",
+        "accession": "0001731122-26-001111",
+        "file_number": "333-295778",
+        "hits": [
+          {
+            "excerpt": "INDEBTEDNESS 16 PLAN OF DISTRIBUTION 16 DESCRIPTION OF ORDINARY SHARES 19 DESCRIPTION OF PREFERENCE SHARES 19 DESCRIPTION OF DEBT SECURITIES 20 DESCRIPTION OF WARRANTS 23 DESCRIPTION OF SUBSCRIPTION RIGHTS 24 DESCRIPTION OF UNITS 25 EXPENSES 26 LEGAL MATTERS 26 EXPERTS 26 ENFORCEMENT OF CIVIL LIABILITIES 26 TAXATION 26 WHERE YOU CAN FIND MORE INFORMATION 27 INCORPORATION OF DOCUMENTS BY REFEREN",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "on of dilution, and the table quantifying it, assume the sale of all shares covered by this prospectus supplement and no exercise of any outstanding options or warrants or other potentially dilutive securities. The exercise of potentially dilutive securities having an exercise price less than the offering price would increase the dilutive effect to new investors. S- 19 DESCRIPTION OF SECURITIES",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-08-20",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001111/e7872_424b5.htm",
+        "accession": "0001731122-26-001111",
+        "file_number": "333-295778",
+        "hits": [
+          {
+            "excerpt": "ies offering and listing. The Trial Measures states that, any post-listing follow-on offering by an issuer in an overseas market, including issuance of shares, convertible notes, exchangeable notes and preferred shares, shall be subject to filing requirement within three business days after the completion of the offering. In the opinion of our PRC counsel, Yuan Tai Law Offices, we are subject to the fili",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ear period, including if we become a “large accelerated filer,” if our annual gross revenues exceed $1.235 billion or if we issue more than $1.0 billion of non-convertible debt in any three-year period, we will cease to be an emerging growth company before the end of such five-year period. S- 8 Section 107 of the JOBS Act provides that an emerging growth company can take advantage of the extended transi",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-08-20",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001111/e7872_424b5.htm",
+        "accession": "0001731122-26-001111",
+        "file_number": "333-295778",
+        "hits": [
+          {
+            "excerpt": "rities Regulatory Commission “Exchange Act” The Securities Exchange Act of 1934, as amended “HVAC” Heating, ventilation, and air conditioning “IPO” The initial public offering of our ordinary shares, which was closed on April 1, 2025. “Nasdaq” Nasdaq Stock Market LLC “ordinary shares” Our ordinary shares, par value $0.000001 per share “PCAOB” The Public Company Accounting Oversight Board “RMB” or “Renm",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "PRC subsidiaries’ operations. Furthermore, as of the date of this prospectus supplement , apart from the filings in connection with offerings after our initial public offering which have been submitted to CSRC and are currently under review by CSRC and the filing with CSRC in connection with this offering which is expected to be submitted within three business days after the closing of this offering, W",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-08-20",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001111/e7872_424b5.htm",
+        "accession": "0001731122-26-001111",
+        "file_number": "333-295778",
+        "hits": [
+          {
+            "excerpt": "ibution of the securities may be underwriters as defined in the Securities Act, and any discounts or commissions received by them from us and any profit on the resale of the securities by them may be treated as underwriting discounts and commissions under the Securities Act. Any underwriters, dealers or agents used in the offer or sale of securities will be identified and their compensation descr",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-08-20",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001111/e7872_424b5.htm",
+        "accession": "0001731122-26-001111",
+        "file_number": "333-295778",
+        "hits": [
+          {
+            "excerpt": "he minimum bid price requirement, and provide written notice to Nasdaq of our intent to cure the deficiency during this second compliance period by effecting a reverse stock split if necessary. However, if it appears to the Nasdaq Staff that we will not be able to cure the deficiency, or if we are otherwise not eligible, Nasdaq will provide notice to us that our ordinary shares will be subject to delisting",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-08-20",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001111/e7872_424b5.htm",
+        "accession": "0001731122-26-001111",
+        "file_number": "333-295778",
+        "hits": [
+          {
+            "excerpt": "actual basis and; ● on a pro forma basis to give effect to issuances of ordinary shares after March 31, 2026, which includes the ordinary shares issued in the private placement that was consummated in June 2026 (the “ June 2026 PIPE ”), certain payment shares issued to third-party consultants (the “ Consultant Shares ”), and the ordinary shares in this offering, at the offering price of $1.50 per share,",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-08-20",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001111/e7872_424b5.htm",
+        "accession": "0001731122-26-001111",
+        "file_number": "333-295778",
+        "hits": [
+          {
+            "excerpt": "”) from the Nasdaq Listing Qualifications Department of The Nasdaq Stock Market, LLC (the “ Nasdaq Staff ”) notifying us that we are not in compliance with the minimum bid price requirement set forth in Nasdaq Listing Rule 5450(a)(1) for continued listing on The Nasdaq Capital Market. To regain compliance, our ordinary shares must have a closing bid price of at least US$1.00 for a minimum of 10 consecutive business",
+            "qualifiers": []
+          }
+        ]
+      }
+    ],
+    "document_count": 6
   },
   "reviewed_context": [],
   "journal_posts": [

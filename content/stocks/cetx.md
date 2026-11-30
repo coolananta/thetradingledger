@@ -7,7 +7,7 @@
     "ticker": "CETX",
     "cik": 1435064,
     "company": "CEMTREX INC",
-    "checked_at": "2026-11-29T17:34:51+00:00",
+    "checked_at": "2026-11-30T05:45:33+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001435064.json",
     "shares_history": [
       {
@@ -337,7 +337,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1435064,
-    "checked_at": "2026-11-29T17:34:51+00:00",
+    "checked_at": "2026-11-30T05:45:33+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -1117,8 +1117,303 @@
         ]
       }
     ],
-    "evidence": [],
-    "document_count": 0
+    "evidence": [
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-10-09",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000143774926032398/cetx20261007_8k.htm",
+        "accession": "0001437749-26-032398",
+        "file_number": "001-37464",
+        "hits": [
+          {
+            "excerpt": "e corresponding class or series of the Nevada corporation. Stockholders are not required to exchange certificates or book-entry positions. Outstanding options, warrants, and other rights to acquire capital stock continue on the same terms and entitle the holder to acquire the same number of shares of the corresponding Nevada security. The Company does not expect a new CUSIP number. The common st",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/form10-q.htm",
+        "accession": "0001493152-26-038337",
+        "file_number": "001-37464",
+        "hits": [
+          {
+            "excerpt": "88 4,586,779 Long-term operating lease liabilities 1,585,473 1,153,221 Other long-term liabilities 290,000 289,483 Deferred revenue - long-term 341,058 482,978 Warrant liabilities 2,866,152 8,735,197 Total long-term liabilities 13,660,671 15,247,658 Total liabilities 38,007,906 39,070,817 Commitments and contingencies - - Stockholders’ equity Preferred stock, $ 0.001 par value, 10,000,000 share",
+            "qualifiers": []
+          },
+          {
+            "excerpt": ",705 ) - Unrealized loss on marketable Securities ( 31,834 ) - ( 124,684 ) - Gain on Sale of marketable securities 52,952 - 52,952 - Gain/(loss) on exercise of warrant liabilities 6,837 74,008 ( 4,651,745 ) ( 15,722,097 ) Changes in fair value of warrant liability ( 2,199,991 ) ( 3,615,437 ) 85,820 ( 8,928,275 ) Total other income/(expense), net ( 3,295,351 ) ( 3,934,931 ) ( 17,343,292 ) ( 26,0",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/form10-q.htm",
+        "accession": "0001493152-26-038337",
+        "file_number": "001-37464",
+        "hits": [
+          {
+            "excerpt": "issued ASU 2024-04, “Debt with Conversion and Other Options (Subtopic 470-20), which clarifies the requirements for determining whether certain settlements of convertible debt instruments should be accounted for as an induced conversion. ASU 2024-04 is effective for annual periods beginning after December 15, 2025, and interim reporting periods within those annual reporting periods. Early adoption is p",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/form10-q.htm",
+        "accession": "0001493152-26-038337",
+        "file_number": "001-37464",
+        "hits": [
+          {
+            "excerpt": "he terms of the Series A and Series B warrants, in the event of an issuance below the current exercise price, the exercise price resets to the lower of (i) the public offering price, or (ii) the lowest VWAP during the period commencing five (5) consecutive trading days commencing on the public offering effective date and the number of warrants are adjusted as to keep the aggregate value of the warrants",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "resets to the lower of (i) the public offering price, or (ii) the lowest VWAP during the period commencing five (5) consecutive trading days commencing on the public offering effective date and the number of warrants are adjusted as to keep the aggregate value of the warrants then outstanding remains unchanged. On October 17, 2025, it was determined that the exercise price has reset to $ 4.56 . The fo",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/form10-q.htm",
+        "accession": "0001493152-26-038337",
+        "file_number": "001-37464",
+        "hits": [
+          {
+            "excerpt": "Station systems, and the company maintains long-standing relationships across the Missile Defense Agency and leading aerospace and defense primes. Common Stock Reverse Stock Split On September 29, 2025, and June 5, 2026, the Company completed 15:1 , and 10:1 respectively, reverse stock split on its common stock. All share and per share data have been retroactively adjusted for the reverse splits. Acquisiti",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ing aerospace and defense primes. Common Stock Reverse Stock Split On September 29, 2025, and June 5, 2026, the Company completed 15:1 , and 10:1 respectively, reverse stock split on its common stock. All share and per share data have been retroactively adjusted for the reverse splits. Acquisitions The Company accounts for business combinations using the acquisition method. The consideration transferred is",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/form10-q.htm",
+        "accession": "0001493152-26-038337",
+        "file_number": "001-37464",
+        "hits": [
+          {
+            "excerpt": "business. Pursuant to the requirements of the ASC 205, management must evaluate whether there are conditions or events considered in the aggregate, which raise substantial doubt about the Company’s ability to continue as a going concern for one year from the date these financial statements are issued. This evaluation does not take into consideration the potential mitigating effect of management’s plans that have not been fully implemented or are not within contr",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ments are issued. When substantial doubt exists under this methodology, management evaluates whether the mitigating effect of its plans sufficiently alleviates substantial doubt about the Company’s ability to continue as a going concern. The mitigating effect of management’s plans, however, is only considered if both (1) it is probable that the plans will be effectively implemented within one year after the date that the financial statements are issued, and (2)",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/form10-q.htm",
+        "accession": "0001493152-26-038337",
+        "file_number": "001-37464",
+        "hits": [
+          {
+            "excerpt": "nds Cemtrex XR, Virtual Driver Interactive, Bravo Strong, and good tech (formerly Cemtrex Labs), to Mr. Govil. On January 6, 2025, the Company and Saagar Govil signed an agreement to revise the purchase price structure and payment terms. The Agreement’s Purchase Price provisions were amended to reflect that the Purchase Price will solely consist of the royalties based on the actual revenues generated in th",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Acquisition / strategic transaction",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/form10-q.htm",
+        "accession": "0001493152-26-038337",
+        "file_number": "001-37464",
+        "hits": [
+          {
+            "excerpt": "pensed as incurred. Identifiable assets acquired and liabilities assumed are measured at their acquisition-date fair values. 10 On January 8, 2026, the Company completed the acquisition of Invocon, Inc. (“Invocon”). As a result of the transaction, Invocon became a wholly owned subsidiary of the Company. The purchase price of $ 7,060,000 was paid in cash at closing. Invocon will be the launch of the Company’s Aer",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/form10-q.htm",
+        "accession": "0001493152-26-038337",
+        "file_number": "001-37464",
+        "hits": [
+          {
+            "excerpt": "warrants outstanding Series A Warrants 147,324 $ 260,467 57,120 Series B Warrants 1,519,782 $ 8,061,006 1,767,778 On December 11, 2025, the Company closed on a Securities Purchase agreement of common stock. At the time, the Company had 57,120 Series A Warrants and 1,757,778 Series B Warrants outstanding at an exercise price of $ 4.56 . According to the terms of the Series A and Series B warrants, in the event of a p",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/form10-q.htm",
+        "accession": "0001493152-26-038337",
+        "file_number": "001-37464",
+        "hits": [
+          {
+            "excerpt": "Station systems, and the company maintains long-standing relationships across the Missile Defense Agency and leading aerospace and defense primes. Common Stock Reverse Stock Split On September 29, 2025, and June 5, 2026, the Company completed 15:1 , and 10:1 respectively, reverse stock split on its common stock. All share and per share data have been retroactively adjusted for the reverse splits. Acquisiti",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-07-06",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226032187/form8-k.htm",
+        "accession": "0001493152-26-032187",
+        "file_number": "001-37464",
+        "hits": [
+          {
+            "excerpt": "it on June 5, 2026, the Company has issued approximately 609,000 shares of its common stock in unregistered transactions. These issuances were made pursuant to private placements and other exempt transactions. As of July 2, 2026, the Company had approximately 1,721,141 shares of common stock outstanding. Item 8.01 Other Events On July 2, 2026, the Company issued a press release announcing the completion",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-07-06",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226032187/form8-k.htm",
+        "accession": "0001493152-26-032187",
+        "file_number": "001-37464",
+        "hits": [
+          {
+            "excerpt": "eport on Form 8-K and are incorporated herein by reference. Item 3.02 Unregistered Sales of Equity Securities Since the effectiveness of the Company’s 1-for-10 reverse stock split on June 5, 2026, the Company has issued approximately 609,000 shares of its common stock in unregistered transactions. These issuances were made pursuant to private placements and other exempt transactions. As of July 2, 2026, th",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Acquisition / strategic transaction",
+        "filed": "2026-07-06",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226032187/form8-k.htm",
+        "accession": "0001493152-26-032187",
+        "file_number": "001-37464",
+        "hits": [
+          {
+            "excerpt": "sition or Disposition of Assets On July 1, 2026, 2026, Cemtrex, Inc. (the “Company”), through its wholly owned subsidiary Advanced Industrial Services (“AIS”), completed the acquisition of substantially all of the assets of Plant Engineering Services, Inc, an Indiana corporation (“PES”) pursuant to an Asset Purchase Agreement dated July 1, 2026 (the “Asset Purchase Agreement”) by and among AIS Engineering, Inc.,",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-07-06",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226032187/form8-k.htm",
+        "accession": "0001493152-26-032187",
+        "file_number": "001-37464",
+        "hits": [
+          {
+            "excerpt": "it on June 5, 2026, the Company has issued approximately 609,000 shares of its common stock in unregistered transactions. These issuances were made pursuant to private placements and other exempt transactions. As of July 2, 2026, the Company had approximately 1,721,141 shares of common stock outstanding. Item 8.01 Other Events On July 2, 2026, the Company issued a press release announcing the completion",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-07-06",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226032187/form8-k.htm",
+        "accession": "0001493152-26-032187",
+        "file_number": "001-37464",
+        "hits": [
+          {
+            "excerpt": "eport on Form 8-K and are incorporated herein by reference. Item 3.02 Unregistered Sales of Equity Securities Since the effectiveness of the Company’s 1-for-10 reverse stock split on June 5, 2026, the Company has issued approximately 609,000 shares of its common stock in unregistered transactions. These issuances were made pursuant to private placements and other exempt transactions. As of July 2, 2026, th",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-06-02",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226026874/form8-k.htm",
+        "accession": "0001493152-26-026874",
+        "file_number": "001-37464",
+        "hits": [
+          {
+            "excerpt": "will be that (i) the number of shares of common stock issued and outstanding will be reduced to one-fifteenth that amount, and (ii) all outstanding options and warrants (other than the Adjustable Warrants defined below) entitling the holders thereof to purchase shares of common stock will enable such holders to purchase, upon exercise of their options or warrants, one-fifteenth of the number of",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "s of common stock issued and outstanding will be reduced to one-fifteenth that amount, and (ii) all outstanding options and warrants (other than the Adjustable Warrants defined below) entitling the holders thereof to purchase shares of common stock will enable such holders to purchase, upon exercise of their options or warrants, one-fifteenth of the number of shares of common stock which such ho",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-06-02",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226026874/form8-k.htm",
+        "accession": "0001493152-26-026874",
+        "file_number": "001-37464",
+        "hits": [
+          {
+            "excerpt": "to Articles of Incorporation or Bylaws; Change in Fiscal Year. The Board of Directors of Cemtrex, Inc., a Delaware corporation (the “Company”), has approved a reverse stock split of the Company’s issued and outstanding shares of common stock, par value $0.001 per share (“Common Stock”), at a ratio of 1-for-10 (the “Reverse Split”). The Reverse Split will become effective on Monday, June 5, 2026, at 12:01",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-06-02",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226026874/form8-k.htm",
+        "accession": "0001493152-26-026874",
+        "file_number": "001-37464",
+        "hits": [
+          {
+            "excerpt": "to Articles of Incorporation or Bylaws; Change in Fiscal Year. The Board of Directors of Cemtrex, Inc., a Delaware corporation (the “Company”), has approved a reverse stock split of the Company’s issued and outstanding shares of common stock, par value $0.001 per share (“Common Stock”), at a ratio of 1-for-10 (the “Reverse Split”). The Reverse Split will become effective on Monday, June 5, 2026, at 12:01",
+            "qualifiers": []
+          }
+        ]
+      }
+    ],
+    "document_count": 6
   },
   "reviewed_context": [],
   "seo_noindex": true

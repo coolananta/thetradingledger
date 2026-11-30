@@ -7,7 +7,7 @@
     "ticker": "LPCN",
     "cik": 1535955,
     "company": "Lipocine Inc.",
-    "checked_at": "2026-11-29T17:32:59+00:00",
+    "checked_at": "2026-11-30T05:45:03+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001535955.json",
     "shares_history": [
       {
@@ -305,7 +305,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1535955,
-    "checked_at": "2026-11-29T17:32:59+00:00",
+    "checked_at": "2026-11-30T05:45:03+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -1195,8 +1195,109 @@
         ]
       }
     ],
-    "evidence": [],
-    "document_count": 0
+    "evidence": [
+      {
+        "kind": "catalysts",
+        "category": "Results / guidance",
+        "filed": "2026-11-05",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1535955/000149315226050098/form8-k.htm",
+        "accession": "0001493152-26-050098",
+        "file_number": "001-36357",
+        "hits": [
+          {
+            "excerpt": "m 9.01 Financial Statements and Exhibits. (d) Exhibits The following exhibits are filed with this report: Exhibit No. Description 99.1 Press Release announcing Financial Results for the Quarter Ended September 30, 2026 104 Cover Page Interactive Data File (embedded within the Inline XBRL document) SIGNATURES Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused t",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-11-05",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1535955/000149315226050097/form10-q.htm",
+        "accession": "0001493152-26-050097",
+        "file_number": "001-36357",
+        "hits": [
+          {
+            "excerpt": "5716) (the “Form S-3”), through A.G.P. as the Company’s sales agent. A.G.P. may sell the Company’s common stock by any method permitted by law deemed to be an “at the market offering” as defined in Rule 415(a)(4) of the Securities Act, including sales made directly on or through The Nasdaq Capital Market or any other existing trade market for our common stock, in negotiated transactions at market prices preva",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "amended (File No. 333-275716) (the “Form S-3”), through A.G.P. as sales agent. A.G.P. may sell our common stock by any method permitted by law deemed to be an “at the market offering” as defined in Rule 415(a)(4) of the Securities Act, including sales made directly on or through The Nasdaq Capital Market or any other existing trade market for our common stock, in negotiated transactions at market prices preva",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-05",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1535955/000149315226050097/form10-q.htm",
+        "accession": "0001493152-26-050097",
+        "file_number": "001-36357",
+        "hits": [
+          {
+            "excerpt": "umber of common shares outstanding plus, where applicable, the additional potential common shares that would have been outstanding related to dilutive options, warrants and unvested restricted stock units to the extent such shares are dilutive. The following table sets forth the computation of basic and diluted loss per share of common stock for the three and nine months ended September 30, 2026",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "nvested Restricted Stock Units Balance at December 31, 2025 18,137 Granted - Vested ( 2,418 ) Cancelled - Balance at September 30, 2026 15,719 (f) Common Stock Warrants In an offering in February 2020, the Company issued 296,593 common stock warrants to shareholders which allowed the shareholder the option to purchase shares of common stock. However, because these warrants did not provide the wa",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Regulatory / clinical",
+        "filed": "2026-11-05",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1535955/000149315226050097/form10-q.htm",
+        "accession": "0001493152-26-050097",
+        "file_number": "001-36357",
+        "hits": [
+          {
+            "excerpt": "g, sublicensable right and license to develop and commercialize TLANDO, our product for TRT, in the U.S. and Canada effective February 1, 2024. TLANDO received FDA approval on March 28, 2022. Any FDA requirement to conduct certain post-marketing studies will be the responsibility of Verity. In addition, in September 2024, we granted SPC an exclusive, royalty-bearing license to commercialize TLANDO i",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-11-05",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1535955/000149315226050097/form10-q.htm",
+        "accession": "0001493152-26-050097",
+        "file_number": "001-36357",
+        "hits": [
+          {
+            "excerpt": "currently contemplated under its operating plan, or terminates, modifies the design of or suspends on-going clinical studies. On January 12, 2024, the Company entered into a License Agreement (the “Verity License Agreement”) with Gordon Silver Limited (“GSL”) and Verity Pharmaceuticals, Inc. (“Verity Pharma”), pursuant to which the Company granted to GSL (an affiliate of Verity Pharma) an exclusive, royalty-bearing, s",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-05",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1535955/000149315226050097/form10-q.htm",
+        "accession": "0001493152-26-050097",
+        "file_number": "001-36357",
+        "hits": [
+          {
+            "excerpt": "5716) (the “Form S-3”), through A.G.P. as the Company’s sales agent. A.G.P. may sell the Company’s common stock by any method permitted by law deemed to be an “at the market offering” as defined in Rule 415(a)(4) of the Securities Act, including sales made directly on or through The Nasdaq Capital Market or any other existing trade market for our common stock, in negotiated transactions at market prices preva",
+            "qualifiers": []
+          }
+        ]
+      }
+    ],
+    "document_count": 6
   },
   "reviewed_context": [],
   "seo_noindex": true
