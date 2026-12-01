@@ -7,7 +7,7 @@
     "ticker": "XCUR",
     "cik": 1698530,
     "company": "EXICURE, INC.",
-    "checked_at": "2026-11-29T17:35:12+00:00",
+    "checked_at": "2026-12-01T02:11:36+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001698530.json",
     "shares_history": [
       {
@@ -96,6 +96,14 @@
       }
     ],
     "filings": [
+      {
+        "form": "8-K",
+        "filed": "2026-11-30",
+        "accession": "0001193125-26-481733",
+        "file_number": "001-39011",
+        "url": "https://www.sec.gov/Archives/edgar/data/1698530/000119312526481733/0001193125-26-481733-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1698530/000119312526481733/xcur-20261130.htm"
+      },
       {
         "form": "10-Q",
         "filed": "2026-11-20",
@@ -287,39 +295,17 @@
         "file_number": "001-39011",
         "url": "https://www.sec.gov/Archives/edgar/data/1698530/000169853025000071/0001698530-25-000071-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/1698530/000169853025000071/xcur-20250804.htm"
-      },
-      {
-        "form": "EFFECT",
-        "filed": "2025-07-22",
-        "accession": "9999999995-25-002316",
-        "file_number": "333-288658",
-        "url": "https://www.sec.gov/Archives/edgar/data/1698530/999999999525002316/9999999995-25-002316-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1698530/999999999525002316/xslEFFECTX01/primary_doc.xml"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
   },
   "editorial_status": "SEC disclosure snapshot; not live data or a verified active financing inventory.",
   "reviewed_financing": [],
-  "registration_timelines": [
-    {
-      "file_number": "333-288658",
-      "status": "Effectiveness notice observed; current applicability unverified",
-      "latest_date": "2025-07-22",
-      "events": [
-        {
-          "form": "EFFECT",
-          "filed": "2025-07-22",
-          "accession": "9999999995-25-002316",
-          "url": "https://www.sec.gov/Archives/edgar/data/1698530/999999999525002316/9999999995-25-002316-index.html"
-        }
-      ]
-    }
-  ],
+  "registration_timelines": [],
   "reference_prices": [],
   "profile": {
     "cik": 1698530,
-    "checked_at": "2026-11-29T17:35:12+00:00",
+    "checked_at": "2026-12-01T02:11:36+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -844,6 +830,26 @@
     },
     "events": [
       {
+        "filed": "2026-11-30",
+        "form": "8-K",
+        "accession": "0001193125-26-481733",
+        "url": "https://www.sec.gov/Archives/edgar/data/1698530/000119312526481733/xcur-20261130.htm",
+        "items": [
+          {
+            "code": "1.01",
+            "label": "Entry into a material definitive agreement"
+          },
+          {
+            "code": "3.01",
+            "label": "Listing or transfer deficiency notice"
+          },
+          {
+            "code": "7.01",
+            "label": "Regulation FD disclosure"
+          }
+        ]
+      },
+      {
         "filed": "2026-11-20",
         "form": "8-K",
         "accession": "0001193125-26-469804",
@@ -1096,8 +1102,200 @@
         ]
       }
     ],
-    "evidence": [],
-    "document_count": 0
+    "evidence": [
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-30",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1698530/000119312526481733/xcur-20261130.htm",
+        "accession": "0001193125-26-481733",
+        "file_number": "001-39011",
+        "hits": [
+          {
+            "excerpt": "pany's common stock, par value $0.0001 per share (the \"Common Stock\"), at a purchase price of $1.00 per Share, for aggregate gross proceeds of $1,100,000 (the \"Private Placement\"). The Subscription Agreement contains customary representations, warranties and covenants of the Company and the Subscriber, including representations by the Subscriber about its status as a non-U.S. person. The foregoing descri",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "rrent Report on Form 8-K and incorporated herein by reference. Item 3.02. Unregistered Sales of Equity Securities. On November 30, 2026, the Company closed the Private Placement and issued 1,100,000 Shares to the Subscriber at a purchase price of $1.00 per share, for aggregate gross proceeds of $1,100,000. The Shares were offered and sold in an offshore transaction to a person who is not a \"U.S. Person\"",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-30",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1698530/000119312526481733/xcur-20261130.htm",
+        "accession": "0001193125-26-481733",
+        "file_number": "001-39011",
+        "hits": [
+          {
+            "excerpt": "pany's common stock, par value $0.0001 per share (the \"Common Stock\"), at a purchase price of $1.00 per Share, for aggregate gross proceeds of $1,100,000 (the \"Private Placement\"). The Subscription Agreement contains customary representations, warranties and covenants of the Company and the Subscriber, including representations by the Subscriber about its status as a non-U.S. person. The foregoing descri",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-20",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1698530/000119312526470486/xcur-20260930.htm",
+        "accession": "0001193125-26-470486",
+        "file_number": "001-39011",
+        "hits": [
+          {
+            "excerpt": "are no redemption or sinking fund provisions applicable to Common Stock. The outstanding shares of Common Stock are fully paid and non-assessable. Common Stock Warrants As of September 30, 2026 and December 31, 2025 , warrants to purchase 10,022 shares of common stock at a price of $ 40.5155 per share that were acquired in the December 2021 registered-direct offering transaction remain outstandi",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "Common Stock. The outstanding shares of Common Stock are fully paid and non-assessable. Common Stock Warrants As of September 30, 2026 and December 31, 2025 , warrants to purchase 10,022 shares of common stock at a price of $ 40.5155 per share that were acquired in the December 2021 registered-direct offering transaction remain outstanding. 6 . Equity-Based Compensation 2017 Equity Incentive Pl",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-20",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1698530/000119312526470486/xcur-20260930.htm",
+        "accession": "0001193125-26-470486",
+        "file_number": "001-39011",
+        "hits": [
+          {
+            "excerpt": "vailable when needed or on acceptable terms. 32 Table of Contents We expect to rely primarily on equity offerings to finance our cash needs. Sales of equity or convertible debt would dilute existing stockholders, and the securities could carry liquidation or other preferences. Debt or preferred equity financing could restrict our ability to borrow, make capital expenditures or pay dividends. Capital mar",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-11-20",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1698530/000119312526470486/xcur-20260930.htm",
+        "accession": "0001193125-26-470486",
+        "file_number": "001-39011",
+        "hits": [
+          {
+            "excerpt": "tional capital that is needed to fund our operations and our pursuit of strategic alternatives, particularly given our current lack of a revenue source and the substantial doubt about our ability to continue as a going concern; • our ability to remain listed on The Nasdaq Capital Market (“Nasdaq”), including the ability to comply with the minimum stockholders’ equity requirement and maintain stock price, and comply with applicable governance requiremen",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "“SEC”) on March 25, 2026 (the “Annual Report”). Going Concern At each reporting period, the Company evaluates whether there are conditions or events that raise substantial doubt about the Company’s ability to continue as a going concern for a period of one year after the date that the condensed consolidated financial statements are issued. The Company is required to make certain additional disclosures if it concludes substantial doubt exists that is not alleviat",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-11-20",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1698530/000119312526470486/xcur-20260930.htm",
+        "accession": "0001193125-26-470486",
+        "file_number": "001-39011",
+        "hits": [
+          {
+            "excerpt": "er current liabilities. At September 30, 2026, the contingent consideration of $ 5,351 is presented as a noncurrent liability. On October 29, 2026, the Company entered into an agreement with GPCRT pursuant to which GPCRT agreed to reimburse the Company for certain research and development and other costs incurred by the Company on behalf of GPCR USA. The 21 Table of Contents EXICURE, INC. NOTES TO UNAUDITED COND",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-09-16",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1698530/000119312526392654/xcur-20260916.htm",
+        "accession": "0001193125-26-392654",
+        "file_number": "001-39011",
+        "hits": [
+          {
+            "excerpt": "nded transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. Nasdaq Extension to Regain Compliance with Stockholders’ Equity Requirement As previously disclosed, on June 5, 2026, Exicure, Inc. (the “Company”)",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1698530/000119312526352011/xcur-20260630.htm",
+        "accession": "0001193125-26-352011",
+        "file_number": "001-39011",
+        "hits": [
+          {
+            "excerpt": "are no redemption or sinking fund provisions applicable to Common Stock. The outstanding shares of Common Stock are fully paid and non-assessable. Common Stock Warrants As of June 30, 2026 and December 31, 2025 , warrants to purchase 10,022 shares of common stock at a price of $ 40.5155 per share that were acquired in the December 2021 registered-direct offering transaction remain outstanding. 6",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "le to Common Stock. The outstanding shares of Common Stock are fully paid and non-assessable. Common Stock Warrants As of June 30, 2026 and December 31, 2025 , warrants to purchase 10,022 shares of common stock at a price of $ 40.5155 per share that were acquired in the December 2021 registered-direct offering transaction remain outstanding. 6. Equity-Based Compensation 2017 Equity Incentive Pla",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1698530/000119312526352011/xcur-20260630.htm",
+        "accession": "0001193125-26-352011",
+        "file_number": "001-39011",
+        "hits": [
+          {
+            "excerpt": "l revenue, we expect to finance our cash needs primarily through equity offerings. To the extent that we raise additional capital through the sale of equity or convertible debt securities, the ownership interest of our stockholders may be materially diluted, and the terms of such securities could include liquidation or other preferences that adversely affect the rights of our stockholders. Debt financin",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1698530/000119312526352011/xcur-20260630.htm",
+        "accession": "0001193125-26-352011",
+        "file_number": "001-39011",
+        "hits": [
+          {
+            "excerpt": "tional capital that is needed to fund our operations and our pursuit of strategic alternatives, particularly given our current lack of a revenue source and the substantial doubt about our ability to continue as a going concern; • our ability to remain listed on The Nasdaq Capital Market (“Nasdaq”), including the ability to comply with the minimum stockholders’ equity requirement and maintain stock price, and comply with applicable governance requiremen",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "“SEC”) on March 25, 2026 (the “Annual Report”). Going Concern At each reporting period, the Company evaluates whether there are conditions or events that raise substantial doubt about the Company’s ability to continue as a going concern for a period of one year after the date that the condensed consolidated financial statements are issued. The Company is required to make certain additional disclosures if it concludes substantial doubt exists that is not alleviat",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1698530/000119312526352011/xcur-20260630.htm",
+        "accession": "0001193125-26-352011",
+        "file_number": "001-39011",
+        "hits": [
+          {
+            "excerpt": "ately $ 1.1 million needed to bridge the $ 2.5 million retainer that the Company is liable for under its self- insured retention. On July 29, 2025, the Company entered into an agreement with the insurer to remit $ 1 million in order to satisfy the remaining balance of its self-insured retention obligation and paid this on August 13, 2025. Three related stockholder derivative lawsuits were filed against certain o",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      }
+    ],
+    "document_count": 6
   },
   "reviewed_context": [],
   "seo_noindex": true

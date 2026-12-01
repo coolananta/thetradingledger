@@ -2,7 +2,7 @@
   "ticker": "YXT",
   "company": "YXT.COM GROUP HOLDING Ltd",
   "cik": 1872090,
-  "checked_at": "2026-11-29T17:36:13+00:00",
+  "checked_at": "2026-12-01T02:12:11+00:00",
   "shares_history": [
     {
       "asof": "2025-12-31",
@@ -75,7 +75,7 @@
       "accession": "9999999995-26-002144",
       "file_number": "333-292185",
       "url": "https://www.sec.gov/Archives/edgar/data/1872090/999999999526002144/9999999995-26-002144-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1872090/999999999526002144/xslEFFECTX01%2Fprimary_doc.xml"
+      "document": "https://www.sec.gov/Archives/edgar/data/1872090/999999999526002144/xslEFFECTX01/primary_doc.xml"
     },
     {
       "form": "F-3/A",
@@ -83,7 +83,8 @@
       "accession": "0001193125-26-284087",
       "file_number": "333-292185",
       "url": "https://www.sec.gov/Archives/edgar/data/1872090/000119312526284087/0001193125-26-284087-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1872090/000119312526284087/d88705df3a.htm"
+      "document": "https://www.sec.gov/Archives/edgar/data/1872090/000119312526284087/d88705df3a.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/1872090/999999999526002144/9999999995-26-002144-index.html"
     },
     {
       "form": "20-F",
@@ -123,7 +124,8 @@
       "accession": "0001193125-25-321644",
       "file_number": "333-292185",
       "url": "https://www.sec.gov/Archives/edgar/data/1872090/000119312525321644/0001193125-25-321644-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1872090/000119312525321644/d78417df3.htm"
+      "document": "https://www.sec.gov/Archives/edgar/data/1872090/000119312525321644/d78417df3.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/1872090/999999999526002144/9999999995-26-002144-index.html"
     },
     {
       "form": "6-K",
@@ -300,7 +302,236 @@
     "0001171843-24-005915": []
   },
   "reviewed": [],
-  "documents": [],
+  "documents": [
+    {
+      "form": "6-K",
+      "filed": "2026-08-17",
+      "accession": "0001104659-26-097832",
+      "file_number": "001-42209",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926097832/0001104659-26-097832-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926097832/tm2623300d1_6k.htm",
+      "financing": [
+        {
+          "category": "Offering",
+          "excerpt": "ecutive offices) Indicate by check mark whether the registrant files or will file annual reports under cover of Form 20-F or Form 40-F. Form 20-F x Form 40-F ¨ Registered Direct Offering On August 14, 2026, YXT.COM Group Holding Limited (the “Company”) entered into that certain securities purchase agreement (the “Purchase Agreement”) with a non-affiliated institutional investor (the “Purchaser”) pursuant to which",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Offering",
+          "excerpt": "merican Depositary Shares (“ADSs”), each representing thirty (30) Class A ordinary shares of the Company, par value $0.0001 per share (“Ordinary Shares”), in a registered direct offering (the “Offering”). The offering price for each ADS is $3.00 (the “Offering Price”). The gross proceeds to the Company from the Offering were $1,500,000 before deducting placement agent’s fees and other estimated Offering expenses.",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Financing",
+          "excerpt": "ecutive offices) Indicate by check mark whether the registrant files or will file annual reports under cover of Form 20-F or Form 40-F. Form 20-F x Form 40-F ¨ Registered Direct Offering On August 14, 2026, YXT.COM Group Holding Limited (the “Company”) entered into that certain securities purchase agreement (the “Purchase Agreement”) with a non-affiliated institutional investor (the “Purchaser”) pursuant to which",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        }
+      ]
+    },
+    {
+      "form": "424B5",
+      "filed": "2026-08-17",
+      "accession": "0001104659-26-097706",
+      "file_number": "333-292185",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926097706/0001104659-26-097706-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926097706/tm2623315d1_424b5.htm",
+      "financing": [
+        {
+          "category": "Warrants",
+          "excerpt": "RISK FACTORS 4 USE OF PROCEEDS 5 DESCRIPTION OF SHARE CAPITAL 6 DESCRIPTION OF AMERICAN DEPOSITARY SHARES 16 DESCRIPTION OF PREFERRED SHARES 25 DESCRIPTION OF WARRANTS 27 DESCRIPTION OF SUBSCRIPTION RIGHTS 28 DESCRIPTION OF UNITS 29 ENFORCEABILITY OF CIVIL LIABILITIES 30 TAXATION 32 SELLING SHAREHOLDERS 33 PLAN OF DISTRIBUTION 34 LEGAL MATTERS 36 EXPERTS 37 WHERE YOU CAN FIND MORE INFORMATION A",
+          "qualifiers": []
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "or more offerings, offer and sell up to US$100,000,000 of our Class A ordinary shares, including Class A ordinary shares represented by ADSs, preferred shares, warrants, subscription rights and units, or any combination thereof, as described in the accompanying prospectus. We and The Bank of New York Mellon Corporation, as depositary, have also filed a registration statement on Form F-6 (File No",
+          "qualifiers": []
+        },
+        {
+          "category": "Convertible securities",
+          "excerpt": "tions, even if we believe that we have sufficient funds for our current or future operating plans. If we raise additional capital through the sale of equity or convertible debt securities, the issuance of such securities could result in further dilution to our stockholders. S- 10 DESCRIPTION OF OUR SECURITIES WE ARE OFFERING American Depositary Shares The material terms and provisions of our ADSs, inclu",
+          "qualifiers": []
+        },
+        {
+          "category": "Equity line",
+          "excerpt": "directly related to our business or the market for the ADSs or (ii) enter into, or effect a transaction under, any agreement, including, but not limited to, an equity line of credit or other variable-priced arrangement, whereby we may issue securities at a future determined price, subject to certain exemptions. Furthermore, each of our directors and officers has agreed with us and the placement age",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "rporated by reference is accurate as of any date other than its filing date. No action is being taken in any jurisdiction outside the United States to permit a public offering of the Units or possession or distribution of this prospectus supplement or the accompanying prospectus in that jurisdiction. Persons who come into possession of this prospectus supplement or the accompanying prospectus in jurisd",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "r operations are primarily conducted in China through our PRC subsidiaries and the contractual arrangements with Radnova Intelligence. We completed our initial public offering in August 2024, in which we offered ADSs at an initial public offering price of $11.00 per ADS, with each ADS then representing three (3) Class A ordinary shares. Effective July 14, 2026, we changed the ADS ratio so that each ADS",
+          "qualifiers": []
+        },
+        {
+          "category": "Resale",
+          "excerpt": "PREFERRED SHARES 25 DESCRIPTION OF WARRANTS 27 DESCRIPTION OF SUBSCRIPTION RIGHTS 28 DESCRIPTION OF UNITS 29 ENFORCEABILITY OF CIVIL LIABILITIES 30 TAXATION 32 SELLING SHAREHOLDERS 33 PLAN OF DISTRIBUTION 34 LEGAL MATTERS 36 EXPERTS 37 WHERE YOU CAN FIND MORE INFORMATION ABOUT US 38 INCORPORATION OF DOCUMENTS BY REFERENCE 39 You should rely only on the information contained in this prospectus supplement and",
+          "qualifiers": []
+        },
+        {
+          "category": "Resale",
+          "excerpt": "ed to be an underwriter within the meaning of Section 2(a)(11) of the Securities Act, and any fees or commissions received by it and any profit realized on the resale of securities sold by it while acting as principal might be deemed to be underwriting discounts or commissions under the Securities Act. As an underwriter, the placement agent is required to comply with the requirements of the Secur",
+          "qualifiers": []
+        },
+        {
+          "category": "Reverse split",
+          "excerpt": "came effective on July 14, 2026. Under Nasdaq Listing Rule 5810(c)(3)(A)(iv), a company that fails to meet the minimum bid price requirement and has effected a reverse stock split during the prior one-year period is not eligible for any compliance period, and Nasdaq will instead issue a delisting determination. If Nasdaq treats the ADS ratio change as a reverse stock split for this purpose, and if the clos",
+          "qualifiers": []
+        },
+        {
+          "category": "Reverse split",
+          "excerpt": "one-year period is not eligible for any compliance period, and Nasdaq will instead issue a delisting determination. If Nasdaq treats the ADS ratio change as a reverse stock split for this purpose, and if the closing bid price of our ADSs again falls below US$1.00 per ADS for 30 consecutive business days before July 14, 2027, we would not be entitled to a compliance period and our ADSs could be suspended a",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Financing",
+          "excerpt": "sis as of June 30, 2026; ● on a pro forma basis to give effect to the issuance and sale of 150,000 ADSs, representing 4,500,000 Class A ordinary shares, in the registered direct offering that closed on August 7, 2026; and ● on a pro forma as adjusted basis to give effect to the issuance and sale of 500,000 ADSs for aggregate net proceeds of approximately $1,210,000, after deducting the placement agent fees and es",
+          "qualifiers": []
+        },
+        {
+          "category": "Listing / capital structure",
+          "excerpt": "continued listing standards. On January 28, 2026, we announced that we had received a notification from Nasdaq stating that we were not in compliance with the minimum bid price requirement under Nasdaq Listing Rule 5450(a)(1) because the closing bid price of our ADSs had been below US$1.00 per ADS for 30 consecutive business days. As part of our efforts to regain compliance, we changed the ratio of our ADSs represe",
+          "qualifiers": []
+        }
+      ]
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-08-13",
+      "accession": "0001104659-26-095428",
+      "file_number": "001-42209",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926095428/0001104659-26-095428-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926095428/tm2622962d1_6k.htm",
+      "financing": [],
+      "catalysts": []
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-08-07",
+      "accession": "0001104659-26-092688",
+      "file_number": "001-42209",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926092688/0001104659-26-092688-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926092688/tm2622534d1_6k.htm",
+      "financing": [
+        {
+          "category": "Offering",
+          "excerpt": "ecutive offices) Indicate by check mark whether the registrant files or will file annual reports under cover of Form 20-F or Form 40-F. Form 20-F x Form 40-F ¨ Registered Direct Offering On August 6, 2026, YXT.COM Group Holding Limited (the “Company”) entered into that certain securities purchase agreement (the “Purchase Agreement”) with a non-affiliated institutional investor (the “Purchaser”) pursuant to which",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Offering",
+          "excerpt": "merican Depositary Shares (“ADSs”), each representing thirty (30) Class A ordinary shares of the Company, par value $0.0001 per share (“Ordinary Shares”), in a registered direct offering (the “Offering”). The offering price for each ADS is $7.00 (the “Offering Price”). The gross proceeds to the Company from the Offering were $1,050,000 before deducting placement agent’s fees and other estimated Offering expenses.",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Financing",
+          "excerpt": "ecutive offices) Indicate by check mark whether the registrant files or will file annual reports under cover of Form 20-F or Form 40-F. Form 20-F x Form 40-F ¨ Registered Direct Offering On August 6, 2026, YXT.COM Group Holding Limited (the “Company”) entered into that certain securities purchase agreement (the “Purchase Agreement”) with a non-affiliated institutional investor (the “Purchaser”) pursuant to which",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        }
+      ]
+    },
+    {
+      "form": "424B5",
+      "filed": "2026-08-07",
+      "accession": "0001104659-26-092557",
+      "file_number": "333-292185",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926092557/0001104659-26-092557-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926092557/tm2622425d1_424b5.htm",
+      "financing": [
+        {
+          "category": "Warrants",
+          "excerpt": "RISK FACTORS 4 USE OF PROCEEDS 5 DESCRIPTION OF SHARE CAPITAL 6 DESCRIPTION OF AMERICAN DEPOSITARY SHARES 16 DESCRIPTION OF PREFERRED SHARES 25 DESCRIPTION OF WARRANTS 27 DESCRIPTION OF SUBSCRIPTION RIGHTS 28 DESCRIPTION OF UNITS 29 ENFORCEABILITY OF CIVIL LIABILITIES 30 TAXATION 32 SELLING SHAREHOLDERS 33 PLAN OF DISTRIBUTION 34 LEGAL MATTERS 36 EXPERTS 37 WHERE YOU CAN FIND MORE INFORMATION A",
+          "qualifiers": []
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "or more offerings, offer and sell up to US$100,000,000 of our Class A ordinary shares, including Class A ordinary shares represented by ADSs, preferred shares, warrants, subscription rights and units, or any combination thereof, as described in the accompanying prospectus. We and The Bank of New York Mellon Corporation, as depositary, have also filed a registration statement on Form F-6 (File No",
+          "qualifiers": []
+        },
+        {
+          "category": "Convertible securities",
+          "excerpt": "tions, even if we believe that we have sufficient funds for our current or future operating plans. If we raise additional capital through the sale of equity or convertible debt securities, the issuance of such securities could result in further dilution to our stockholders. S- 10 DESCRIPTION OF OUR SECURITIES WE ARE OFFERING American Depositary Shares The material terms and provisions of our ADSs, inclu",
+          "qualifiers": []
+        },
+        {
+          "category": "Equity line",
+          "excerpt": "directly related to our business or the market for the ADSs or (ii) enter into, or effect a transaction under, any agreement, including, but not limited to, an equity line of credit or other variable-priced arrangement, whereby we may issue securities at a future determined price, subject to certain exemptions. Furthermore, each of our directors and officers has agreed with us and the placement age",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "rporated by reference is accurate as of any date other than its filing date. No action is being taken in any jurisdiction outside the United States to permit a public offering of the Units or possession or distribution of this prospectus supplement or the accompanying prospectus in that jurisdiction. Persons who come into possession of this prospectus supplement or the accompanying prospectus in jurisd",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "r operations are primarily conducted in China through our PRC subsidiaries and the contractual arrangements with Radnova Intelligence. We completed our initial public offering in August 2024, in which we offered ADSs at an initial public offering price of $11.00 per ADS, with each ADS then representing three (3) Class A ordinary shares. Effective July 14, 2026, we changed the ADS ratio so that each ADS",
+          "qualifiers": []
+        },
+        {
+          "category": "Resale",
+          "excerpt": "PREFERRED SHARES 25 DESCRIPTION OF WARRANTS 27 DESCRIPTION OF SUBSCRIPTION RIGHTS 28 DESCRIPTION OF UNITS 29 ENFORCEABILITY OF CIVIL LIABILITIES 30 TAXATION 32 SELLING SHAREHOLDERS 33 PLAN OF DISTRIBUTION 34 LEGAL MATTERS 36 EXPERTS 37 WHERE YOU CAN FIND MORE INFORMATION ABOUT US 38 INCORPORATION OF DOCUMENTS BY REFERENCE 39 You should rely only on the information contained in this prospectus supplement and",
+          "qualifiers": []
+        },
+        {
+          "category": "Resale",
+          "excerpt": "ed to be an underwriter within the meaning of Section 2(a)(11) of the Securities Act, and any fees or commissions received by it and any profit realized on the resale of securities sold by it while acting as principal might be deemed to be underwriting discounts or commissions under the Securities Act. As an underwriter, the placement agent is required to comply with the requirements of the Secur",
+          "qualifiers": []
+        },
+        {
+          "category": "Reverse split",
+          "excerpt": "came effective on July 14, 2026. Under Nasdaq Listing Rule 5810(c)(3)(A)(iv), a company that fails to meet the minimum bid price requirement and has effected a reverse stock split during the prior one-year period is not eligible for any compliance period, and Nasdaq will instead issue a delisting determination. If Nasdaq treats the ADS ratio change as a reverse stock split for this purpose, and if the clos",
+          "qualifiers": []
+        },
+        {
+          "category": "Reverse split",
+          "excerpt": "one-year period is not eligible for any compliance period, and Nasdaq will instead issue a delisting determination. If Nasdaq treats the ADS ratio change as a reverse stock split for this purpose, and if the closing bid price of our ADSs again falls below US$1.00 per ADS for 30 consecutive business days before July 14, 2027, we would not be entitled to a compliance period and our ADSs could be suspended a",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Financing",
+          "excerpt": "dollar amount of securities but has agreed to use its reasonable best efforts to arrange for the sale of all of the securities offered hereby. We entered into securities purchase agreements with certain institutional investors, pursuant to which we agreed to sell to the investors an aggregate of 150,000 ADSs in this takedown from our shelf registration statement, and we will only sell ADSs to investors who have ent",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Listing / capital structure",
+          "excerpt": "continued listing standards. On January 28, 2026, we announced that we had received a notification from Nasdaq stating that we were not in compliance with the minimum bid price requirement under Nasdaq Listing Rule 5450(a)(1) because the closing bid price of our ADSs had been below US$1.00 per ADS for 30 consecutive business days. As part of our efforts to regain compliance, we changed the ratio of our ADSs represe",
+          "qualifiers": []
+        }
+      ]
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-07-31",
+      "accession": "0001104659-26-088990",
+      "file_number": "001-42209",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926088990/0001104659-26-088990-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926088990/tm2621802d1_6k.htm",
+      "financing": [],
+      "catalysts": []
+    }
+  ],
   "document_failures": [],
   "eligible_documents": 24,
   "coverage": "Primary documents only; no exhibit or live news coverage."

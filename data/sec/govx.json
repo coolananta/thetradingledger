@@ -2,7 +2,7 @@
   "ticker": "GOVX",
   "cik": 832489,
   "company": "GeoVax Labs, Inc.",
-  "checked_at": "2026-11-29T17:36:07+00:00",
+  "checked_at": "2026-12-01T02:12:07+00:00",
   "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000832489.json",
   "shares_history": [
     {
@@ -91,6 +91,22 @@
     }
   ],
   "filings": [
+    {
+      "form": "S-1/A",
+      "filed": "2026-11-30",
+      "accession": "0001185185-26-005677",
+      "file_number": "333-299807",
+      "url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005677/0001185185-26-005677-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005677/govxs1a1112226.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-11-30",
+      "accession": "0001185185-26-005675",
+      "file_number": "001-39563",
+      "url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005675/0001185185-26-005675-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005675/govx8k112726.htm"
+    },
     {
       "form": "8-K",
       "filed": "2026-11-19",
@@ -276,22 +292,6 @@
       "file_number": "001-39563",
       "url": "https://www.sec.gov/Archives/edgar/data/832489/000143774926015613/0001437749-26-015613-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/832489/000143774926015613/govx20260507_8k.htm"
-    },
-    {
-      "form": "EFFECT",
-      "filed": "2026-04-21",
-      "accession": "9999999995-26-001278",
-      "file_number": "333-295082",
-      "url": "https://www.sec.gov/Archives/edgar/data/832489/999999999526001278/9999999995-26-001278-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/832489/999999999526001278/xslEFFECTX01/primary_doc.xml"
-    },
-    {
-      "form": "EFFECT",
-      "filed": "2026-04-21",
-      "accession": "9999999995-26-001277",
-      "file_number": "333-295081",
-      "url": "https://www.sec.gov/Archives/edgar/data/832489/999999999526001277/9999999995-26-001277-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/832489/999999999526001277/xslEFFECTX01/primary_doc.xml"
     }
   ],
   "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."

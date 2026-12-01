@@ -2,7 +2,7 @@
   "ticker": "PAVS",
   "company": "Paranovus Entertainment Technology Ltd.",
   "cik": 1751876,
-  "checked_at": "2026-11-29T17:36:03+00:00",
+  "checked_at": "2026-12-01T02:12:04+00:00",
   "shares_history": [
     {
       "asof": "2020-03-31",
@@ -215,7 +215,7 @@
       "accession": "9999999995-25-003517",
       "file_number": "333-291788",
       "url": "https://www.sec.gov/Archives/edgar/data/1751876/999999999525003517/9999999995-25-003517-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1751876/999999999525003517/xslEFFECTX01%2Fprimary_doc.xml"
+      "document": "https://www.sec.gov/Archives/edgar/data/1751876/999999999525003517/xslEFFECTX01/primary_doc.xml"
     },
     {
       "form": "F-3",
@@ -223,7 +223,8 @@
       "accession": "0001929980-25-000743",
       "file_number": "333-291788",
       "url": "https://www.sec.gov/Archives/edgar/data/1751876/000192998025000743/0001929980-25-000743-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1751876/000192998025000743/pavs_f3.htm"
+      "document": "https://www.sec.gov/Archives/edgar/data/1751876/000192998025000743/pavs_f3.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/1751876/999999999525003517/9999999995-25-003517-index.html"
     },
     {
       "form": "6-K",
@@ -328,7 +329,267 @@
     "0001929980-25-000726": []
   },
   "reviewed": [],
-  "documents": [],
+  "documents": [
+    {
+      "form": "20-F",
+      "filed": "2026-08-14",
+      "accession": "0001929980-26-000454",
+      "file_number": "001-39098",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000454/0001929980-26-000454-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000454/pavs_20f.htm",
+      "financing": [
+        {
+          "category": "ATM",
+          "excerpt": "026. A copy of the SPA was filed as Exhibit 10.1 to the Current Report on Form 6-K filed on July 6, 2026 and such document is incorporated herein by reference. At-The-Market Offering Sales Agreement with Alliance Global Partners On October 28, 2025, the Company entered into a sales agreement with A.G.P./Alliance Global Partners (“A.G.P.”), as sales agent, pursuant to which the Company could offer and sell fro",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "ATM",
+          "excerpt": "to which the Company could offer and sell from time to time Class A Ordinary Shares having an aggregate offering price of up to $100,000,000 million through an at-the-market offering. Under the sales agreement, A.G.P. was entitled to a commission equal to 3.5% of the gross proceeds from each sale of Class A Ordinary Shares made through A.G.P. as sales agent. The offering was conducted pursuant to the Company’",
+          "qualifiers": []
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "ny ordinary shares over which a person exercises sole or shared voting or investment power. For purposes of the table below, we deem shares subject to options, warrants or other exercisable or convertible securities that are exercisable or convertible currently or within 60 days of the date of this annual report, to be outstanding and to be beneficially owned by the person holding the options, w",
+          "qualifiers": []
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "or convertible currently or within 60 days of the date of this annual report, to be outstanding and to be beneficially owned by the person holding the options, warrants or other currently exercisable or convertible securities for the purposes of computing the percentage ownership of that person but we do not treat them as outstanding for the purpose of computing the percentage ownership of any o",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "nary Shares. The composition of our income and assets may also be affected by how, and how quickly, we use our liquid assets and the cash raised in our initial public offering. If we were to be or become a PFIC for any taxable year during which a U.S. Holder holds our Class A Ordinary Shares, certain adverse U.S. federal income tax consequences could apply to such U.S. Holder. See “Taxation— Passive Fo",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "urity laws and regulations; (5) issuers’ filing and reporting obligations, such as obligation to file with the CSRC after it submits an application for initial public offering to overseas regulators, and obligation after offering or listing overseas to report to the CSRC material events including change of control or voluntary or forced delisting of the issuer; and (6) the CSRC’s authority to fine both",
+          "qualifiers": []
+        },
+        {
+          "category": "Resale",
+          "excerpt": "lan of Distribution Not applicable. C. Markets Our Class A ordinary shares are currently trading under the ticker symbol “PAVS” on the NASDAQ Capital Market D. Selling Shareholders Not applicable. E. Dilution Not applicable. F. Expenses of the Issue Not Applicable. ITEM 10. ADDITIONAL INFORMATION A. Share Capital Not applicable. B. Memorandum and Articles of Association We incorporate by reference into this",
+          "qualifiers": []
+        },
+        {
+          "category": "Reverse split",
+          "excerpt": "as terminated effective March 22, 2026. As of the termination date, the Company had sold approximately 4,900 Class A Ordinary Shares, adjusted for the 1-for-12 reverse share split effective March 31, 2026 and for the 1-for-100 reverse share split effective June 29, 2026, under the sales agreement. A copy of the sales agreement was filed as Exhibit 1.1 to the Current Report on Form 6-K filed on October 29,",
+          "qualifiers": []
+        },
+        {
+          "category": "Reverse split",
+          "excerpt": "the Company had sold approximately 4,900 Class A Ordinary Shares, adjusted for the 1-for-12 reverse share split effective March 31, 2026 and for the 1-for-100 reverse share split effective June 29, 2026, under the sales agreement. A copy of the sales agreement was filed as Exhibit 1.1 to the Current Report on Form 6-K filed on October 29, 2025, and is incorporated herein by reference.* The foregoing is on",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Commercial agreement",
+          "excerpt": "any further AI entertainment initiatives. Our Legacy Businesses Automobile Sales In November 2020, the Company began its automobile sales business. The Company entered into agreements with automobile companies to purchase cars and obtain authorization to distribute the cars in different cities in China including Xiamen, Zhangzhou and Hangzhou. The Company utilized its online platform of “Taochejun” on WeChat,",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Acquisition / strategic transaction",
+          "excerpt": "plan to market and sell products under this brand in the United States through its e-commerce channel. On June 14, 2026, the Company entered into a non-binding letter of intent regarding the proposed acquisition of 100% equity interest of Jabanero Inc., a company incorporated under the laws of New York (“Jabanero”). Following the due diligence conducted by the management and further commercial negotiati",
+          "qualifiers": [
+            "Non-binding / conditional wording",
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Financing",
+          "excerpt": "e trading symbol to “PAVS”, effective on March 14, 2023, to better reflect the Company’s multiple business lines. On March 14, 2023, the Company entered into a securities purchase agreement with (i) 2lab3, a Delaware limited liability company; and (ii) the sole member of 2lab3. Pursuant to the acquisition SPA, the Company purchased all the membership interests of 2lab3 from the Seller, and, in exchange, the Company",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Listing / capital structure",
+          "excerpt": "as terminated effective March 22, 2026. As of the termination date, the Company had sold approximately 4,900 Class A Ordinary Shares, adjusted for the 1-for-12 reverse share split effective March 31, 2026 and for the 1-for-100 reverse share split effective June 29, 2026, under the sales agreement. A copy of the sales agreement was filed as Exhibit 1.1 to the Current Report on Form 6-K filed on October 29,",
+          "qualifiers": []
+        }
+      ]
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-08-05",
+      "accession": "0001929980-26-000415",
+      "file_number": "001-39098",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000415/0001929980-26-000415-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000415/pavs_6k.htm",
+      "financing": [],
+      "catalysts": [
+        {
+          "category": "Acquisition / strategic transaction",
+          "excerpt": "greement As previously disclosed in its press release, on June 15, 2026, Paranovus Entertainment Technology Ltd.’s (the “ Company ”) entered into a non-binding letter of intent (“ LOI ”) regarding the proposed acquisition of equity interests of Jabanero Inc., a company incorporated under the laws of New York (“ Jabanero ” or the “ Seller ”). Following the due diligence conducted by the management and fu",
+          "qualifiers": [
+            "Non-binding / conditional wording",
+            "Completed / executed wording"
+          ]
+        }
+      ]
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-07-06",
+      "accession": "0001929980-26-000302",
+      "file_number": "001-39098",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000302/0001929980-26-000302-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000302/pavs_6k.htm",
+      "financing": [],
+      "catalysts": [
+        {
+          "category": "Financing",
+          "excerpt": "nt (as described in paragraph (a)(1)(v) of Item 304 of Regulation S-K). Entry Into Material Definitive Agreements On June 30, 2026, the Company, entered into a securities purchase agreement (the “ Securities Purchase Agreement ”) with Happy Group Inc., a Cayman Islands company and an existing shareholder of the Company, which is wholly owned by the Company’s Chairwoman of the board of directors, Minzhu Xu (“ Affilia",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        }
+      ]
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-06-16",
+      "accession": "0001929980-26-000269",
+      "file_number": "001-39098",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000269/0001929980-26-000269-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000269/pavs_6k.htm",
+      "financing": [
+        {
+          "category": "Warrants",
+          "excerpt": "000 of the Company’s Class A ordinary shares, par value $0.000012 each (the “ Class A Ordinary Shares ”) at a per share purchase price of $0.20, and pre-funded warrants (the “ Pre-Funded Warrants ”) to purchase 40,700,000 Class A Ordinary Share, at a per Pre-Funded Warrant purchase price of $0.1999 (the “ Offering ”). The gross proceeds from this Offering to the Company were approximately $10 mi",
+          "qualifiers": []
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "A ordinary shares, par value $0.000012 each (the “ Class A Ordinary Shares ”) at a per share purchase price of $0.20, and pre-funded warrants (the “ Pre-Funded Warrants ”) to purchase 40,700,000 Class A Ordinary Share, at a per Pre-Funded Warrant purchase price of $0.1999 (the “ Offering ”). The gross proceeds from this Offering to the Company were approximately $10 million, before deducting fin",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "te by check mark whether the registrant files or will file annual reports under cover of Form 20-F or Form 40-F. Form 20-F ☒ Form 40-F ☐ Closing of $10 Million Registered Direct Offering On June 15, 2026, Paranovus Entertainment Technology Limited (the “ Company ”) entered into a certain securities purchase agreement (the “ Securities Purchase Agreement ”) with certain investors for the purchase and sale of an ag",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Financing",
+          "excerpt": "te by check mark whether the registrant files or will file annual reports under cover of Form 20-F or Form 40-F. Form 20-F ☒ Form 40-F ☐ Closing of $10 Million Registered Direct Offering On June 15, 2026, Paranovus Entertainment Technology Limited (the “ Company ”) entered into a certain securities purchase agreement (the “ Securities Purchase Agreement ”) with certain investors for the purchase and sale of an ag",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        }
+      ]
+    },
+    {
+      "form": "424B5",
+      "filed": "2026-06-16",
+      "accession": "0001929980-26-000266",
+      "file_number": "333-291788",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000266/0001929980-26-000266-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000266/pavs_424b5.htm",
+      "financing": [
+        {
+          "category": "ATM",
+          "excerpt": ".G.P/Alliance Global Partners (the “Sales Agent”) to issue and sell Company’s Class A ordinary shares, par value $0.01 per share, from time to time, through an at the market offering under which the Sales Agent will act as sales agent and/or principal. In connection with this sales agreement, the Company filed a prospectus supplement to offer up to an aggregate of 166,666,667 Class A ordinary shares, par valu",
+          "qualifiers": []
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "3-291788 PROSPECTUS SUPPLEMENT (To prospectus dated December 3 , 2025) Paranovus Entertainment Technology Ltd. 9,300,000 Class A Ordinary Shares and Pre-Funded Warrants to Purchase 40,700,000 Class A Ordinary Shares Up to 40,700,000 Class A Ordinary Shares Underlying such Pre-Funded Warrants Paranovus Entertainment Technology Ltd. (“we,” “our,” “us,” or “Company”) is offering 9,300,000 Class A o",
+          "qualifiers": []
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "ss A Ordinary Shares and Pre-Funded Warrants to Purchase 40,700,000 Class A Ordinary Shares Up to 40,700,000 Class A Ordinary Shares Underlying such Pre-Funded Warrants Paranovus Entertainment Technology Ltd. (“we,” “our,” “us,” or “Company”) is offering 9,300,000 Class A ordinary shares, par value $0.0000012 each (the “Class A Ordinary Shares”) and pre-funded warrants to purchase 40,700,000 Cla",
+          "qualifiers": []
+        },
+        {
+          "category": "Convertible securities",
+          "excerpt": "issue from time to time. The debt securities will either be senior debt securities, senior subordinated debt or subordinated debt securities. We may also issue convertible debt securities. Debt securities issued under an indenture (which we refer to herein as an Indenture) will be entered into between us and a trustee to be named therein. It is likely that convertible debt securities will not be issued",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Convertible securities",
+          "excerpt": "ities issued under an indenture (which we refer to herein as an Indenture) will be entered into between us and a trustee to be named therein. It is likely that convertible debt securities will not be issued under an Indenture. The Indenture or forms of Indentures, if any, will be filed as exhibits to the registration statement of which this prospectus is a part. As you read this section, please remember",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Offering",
+          "excerpt": "t” or “Warrant”, and, collectively, the “Pre-Funded Warrants” or “Warrants”; the Class A Ordinary Shares underlying the Warrants, the “Warrant Shares”), at the public offering price of $0.20 per share (the “Offering”). The purchase price of each pre-funded warrant equals the price per share at which Class A ordinary shares are being sold to the public in this offering, minus $0.0001, and the exercise p",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "t value of the pre-funded warrants will be uncertain, and there can be no assurance that the market value of the pre-funded warrants will equal or exceed their public offering price. Holders of our Pre-Funded Warrants will have no rights as shareholders until they acquire our Class A Ordinary Shares. Until you acquire Class A Ordinary Shares upon exercise of your Pre-Funded Warrants, you will have no r",
+          "qualifiers": []
+        },
+        {
+          "category": "Resale",
+          "excerpt": "be deemed to be an underwriter within the meaning of Section 2(a)(11) of the Securities Act, and any commissions received by it and any profit realized on the resale of the shares sold by it while acting as principal might be deemed to be underwriting discounts or commissions under the Securities Act. As an underwriter, the Financial Advisor would be required to comply with the requirements of t",
+          "qualifiers": []
+        },
+        {
+          "category": "Resale",
+          "excerpt": ". 6 Table of Contents On September 13, 2024, the Company filed a Form F-3 registration statement, which became effective on September 27, 2024, to register the resale of up to an aggregate of 60,000,000 Class A ordinary shares, par value $0.01 per share, by the investors from the offering that closed on August 7, 2024. On September 30, 2024 and January 13, 2025, respectively, the Company signed t",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Acquisition / strategic transaction",
+          "excerpt": "s such as livestreaming operations, influencer engagement, and ad placement for third-party merchants. On June 14, 2026, the Company entered into a non-binding letter of intent (“LOI”) regarding the proposed acquisition of Jabanero Inc., a holding company of a consumer brand focused on women's activewear and lifestyle products (“Jabanero”). Pursuant to the LOI, the Company is planning to acquire 100% of",
+          "qualifiers": [
+            "Non-binding / conditional wording",
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Financing",
+          "excerpt": "s agreement with A.G.P. dated October 28, 2025, for net proceeds of $14.8 million; (ii) the issuance of 1,190,477 Class A Ordinary Shares pursuant to a certain securities purchase agreement dated March 24, 2025 and warrant agreements dated March 25, 2026, for net proceeds of $4,540,000, (iii) the issuance of 39,248,940 Class A Ordinary Shares pursuant to a certain sales agreement dated June 4, 2026, for net proceeds",
+          "qualifiers": []
+        }
+      ]
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-06-15",
+      "accession": "0001929980-26-000260",
+      "file_number": "001-39098",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000260/0001929980-26-000260-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000260/pavs_6k.htm",
+      "financing": [
+        {
+          "category": "ATM",
+          "excerpt": "Sales Agent ”), to issue and sell Company’s Class A ordinary shares, par value $0.000012 each (the “ Class A Ordinary Shares ”), from time to time, through an at the market offering, pursuant to the Company’s registration statement on (File No. 333-291788), as supplemented by the prospectus supplement dated June 4, 2026. On June 14, 2026, the Company and the Sales Agent entered into a termination agreement,",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Financing",
+          "excerpt": "Sales Agent ”), to issue and sell Company’s Class A ordinary shares, par value $0.000012 each (the “ Class A Ordinary Shares ”), from time to time, through an at the market offering, pursuant to the Company’s registration statement on (File No. 333-291788), as supplemented by the prospectus supplement dated June 4, 2026. On June 14, 2026, the Company and the Sales Agent entered into a termination agreement,",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        }
+      ]
+    }
+  ],
   "document_failures": [],
   "eligible_documents": 24,
   "coverage": "Primary documents only; no exhibit or live news coverage."

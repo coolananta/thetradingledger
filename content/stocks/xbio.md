@@ -7,7 +7,7 @@
     "ticker": "XBIO",
     "cik": 1534525,
     "company": "Xenetic Biosciences, Inc.",
-    "checked_at": "2026-11-29T17:36:18+00:00",
+    "checked_at": "2026-12-01T02:12:13+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001534525.json",
     "shares_history": [
       {
@@ -325,7 +325,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1534525,
-    "checked_at": "2026-11-29T17:36:18+00:00",
+    "checked_at": "2026-12-01T02:12:13+00:00",
     "financial": {
       "assets": {
         "label": "Current assets",
@@ -1024,8 +1024,331 @@
         ]
       }
     ],
-    "evidence": [],
-    "document_count": 0
+    "evidence": [
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-13",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826008650/xenetic_8k.htm",
+        "accession": "0001683168-26-008650",
+        "file_number": "001-37937",
+        "hits": [
+          {
+            "excerpt": "\"plans,\" \"projects,\" \"will,\" \"may,\" \"anticipates,\" \"believes,\" \"should,\" \"intends,\" \"estimates,\" \"remain,\" \"focus\", \"confidence in\", \"potential\", \"continues\", \"warrants\", \"provides\", \"opportunity\", \"aim\" and other words of similar meaning, This communication contains \"forward-looking statements\" within the meaning of the \"safe harbor\" provisions of the Private Securities Litigation Reform Act of",
+            "qualifiers": [
+              "Forward-looking wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-11-13",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826008650/xenetic_8k.htm",
+        "accession": "0001683168-26-008650",
+        "file_number": "001-37937",
+        "hits": [
+          {
+            "excerpt": "maintain compliance with Nasdaq listing requirements following closing of the Proposed Transaction, and the potential need for the combined company to effect a reverse stock split in order to satisfy Nasdaq listing requirements; (xv) risks related to the combined company raising additional working capital and financing its business; and (xvi) the other factors discussed under the heading \"Risk Factors\" in",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-11-13",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826008650/xenetic_8k.htm",
+        "accession": "0001683168-26-008650",
+        "file_number": "001-37937",
+        "hits": [
+          {
+            "excerpt": "maintain compliance with Nasdaq listing requirements following closing of the Proposed Transaction, and the potential need for the combined company to effect a reverse stock split in order to satisfy Nasdaq listing requirements; (xv) risks related to the combined company raising additional working capital and financing its business; and (xvi) the other factors discussed under the heading \"Risk Factors\" in",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826008628/xenetic_i10q-093026.htm",
+        "accession": "0001683168-26-008628",
+        "file_number": "001-37937",
+        "hits": [
+          {
+            "excerpt": "d outstanding shares of Series B Preferred Stock as of September 30, 2026. There were no conversions during the three and nine months ended September 30, 2025. Warrants The Company had warrants to purchase approximately 800 shares of Company Common Stock outstanding as of December 31, 2025. These warrants had an exercise price of $ 29.09 per share of common stock and expired on July 3, 2026. As",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "eries B Preferred Stock as of September 30, 2026. There were no conversions during the three and nine months ended September 30, 2025. Warrants The Company had warrants to purchase approximately 800 shares of Company Common Stock outstanding as of December 31, 2025. These warrants had an exercise price of $ 29.09 per share of common stock and expired on July 3, 2026. As a result, all outstanding",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826008628/xenetic_i10q-093026.htm",
+        "accession": "0001683168-26-008628",
+        "file_number": "001-37937",
+        "hits": [
+          {
+            "excerpt": "nths from the date of the issuance of these financial statements. In addition, the Company raised net proceeds of approximately $4.0 million in an underwritten public offering of common stock in October 2025. However, we anticipate we will need additional capital in the long-term to pursue our business initiatives. While we believe that we will continue to have access to capital resources through possi",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826008628/xenetic_i10q-093026.htm",
+        "accession": "0001683168-26-008628",
+        "file_number": "001-37937",
+        "hits": [
+          {
+            "excerpt": "of the combined company to maintain compliance with Nasdaq listing requirements following Closing, and the potential need for the combined company to effect a reverse stock split of the Company Common Stock in order to satisfy Nasdaq listing requirements; and ° risks related to the combined company raising additional working capital and financing its business; · uncertainty of the expected financial perfo",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826008628/xenetic_i10q-093026.htm",
+        "accession": "0001683168-26-008628",
+        "file_number": "001-37937",
+        "hits": [
+          {
+            "excerpt": "h they are associated. Going Concern and Management’s Plan Management evaluates whether there are conditions or events, considered in the aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the financial statements are issued. The Company has incurred substantial losses since its inception and expects to continue to incur operating losses in the near-term. The Company believes tha",
+            "qualifiers": [
+              "Forward-looking wording"
+            ]
+          },
+          {
+            "excerpt": "relied upon sales of our equity securities to fund our operations. We evaluate whether there are conditions or events, considered in the aggregate, that raise substantial doubt about our ability to continue as a going concern within one year after the date that the financial statements are issued. We have incurred substantial losses since our inception and expect to continue to incur operating losses in the near-term. We believe that our existing reso",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Regulatory / clinical",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826008628/xenetic_i10q-093026.htm",
+        "accession": "0001683168-26-008628",
+        "file_number": "001-37937",
+        "hits": [
+          {
+            "excerpt": "roduct development and commercialization risks, including our ability to successfully develop the DNase technology; · the impact of adverse safety outcomes and clinical trial results for our therapies; · our ability to secure and maintain a manufacturer for our technologies; · the impact of new therapies and new uses of existing therapies on the competitive environment; · our ability to successfully commercia",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826008628/xenetic_i10q-093026.htm",
+        "accession": "0001683168-26-008628",
+        "file_number": "001-37937",
+        "hits": [
+          {
+            "excerpt": "of the combined company to maintain compliance with Nasdaq listing requirements following Closing, and the potential need for the combined company to effect a reverse stock split of the Company Common Stock in order to satisfy Nasdaq listing requirements; and ° risks related to the combined company raising additional working capital and financing its business; · uncertainty of the expected financial perfo",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-09-23",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826007340/xenetic_8k.htm",
+        "accession": "0001683168-26-007340",
+        "file_number": "001-37937",
+        "hits": [
+          {
+            "excerpt": "of the combined company to maintain compliance with Nasdaq listing requirements following closing, and the potential need for the combined company to effect a reverse stock split of Xenetic common stock in order to satisfy Nasdaq listing requirements; (xv) risks related to the combined company raising additional working capital and financing its business; and (xvi) the other factors discussed under the he",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-09-23",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826007340/xenetic_8k.htm",
+        "accession": "0001683168-26-007340",
+        "file_number": "001-37937",
+        "hits": [
+          {
+            "excerpt": "of the combined company to maintain compliance with Nasdaq listing requirements following closing, and the potential need for the combined company to effect a reverse stock split of Xenetic common stock in order to satisfy Nasdaq listing requirements; (xv) risks related to the combined company raising additional working capital and financing its business; and (xvi) the other factors discussed under the he",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-09-16",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826007181/xenetic_8k.htm",
+        "accession": "0001683168-26-007181",
+        "file_number": "001-37937",
+        "hits": [
+          {
+            "excerpt": "e Xenetic’s name to Santersus Bio, Inc. effective immediately following the Closing; and · the approval of any amendments to, or the adoption of, any option or warrant plans of Xenetic to give effect to the Acquisition. The Proxy Statement will also seek the approval of Xenetic’s stockholders with respect to certain actions related to Xenetic’s 2026 annual meeting of stockholders, including the",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-09-16",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826007181/xenetic_8k.htm",
+        "accession": "0001683168-26-007181",
+        "file_number": "001-37937",
+        "hits": [
+          {
+            "excerpt": "amended (the “Securities Act”), set forth in Section 4(a)(2) thereof and/or Regulation D promulgated thereunder, relating to sales by an issuer not involving a public offering. The Sellers have each represented that it is an “accredited investor” as defined in Rule 501(a) of Regulation D promulgated under the Securities Act. Concurrently with the filing of the Proxy Statement, Xenetic will prepare and",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-09-16",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826007181/xenetic_8k.htm",
+        "accession": "0001683168-26-007181",
+        "file_number": "001-37937",
+        "hits": [
+          {
+            "excerpt": "ct. Concurrently with the filing of the Proxy Statement, Xenetic will prepare and file with the SEC a resale registration statement on Form S-1 to register the resale of the shares of Company Common Stock to be issued in the Acquisition (the “Registration Statement”). The Exchange Agreement contains customary representations, warranties and covenants of Xenetic and Santersus, including, among oth",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-09-16",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826007181/xenetic_8k.htm",
+        "accession": "0001683168-26-007181",
+        "file_number": "001-37937",
+        "hits": [
+          {
+            "excerpt": "of the combined company to maintain compliance with Nasdaq listing requirements following Closing, and the potential need for the combined company to effect a reverse stock split of the Company Common Stock in order to satisfy Nasdaq listing requirements; (xv) risks related to the combined company raising additional working capital and financing its business; and (xvi) the other factors discussed under th",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-09-16",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826007181/xenetic_8k.htm",
+        "accession": "0001683168-26-007181",
+        "file_number": "001-37937",
+        "hits": [
+          {
+            "excerpt": "of the combined company to maintain compliance with Nasdaq listing requirements following Closing, and the potential need for the combined company to effect a reverse stock split of the Company Common Stock in order to satisfy Nasdaq listing requirements; (xv) risks related to the combined company raising additional working capital and financing its business; and (xvi) the other factors discussed under th",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-08-06",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826006061/xenetic_i10q-063026.htm",
+        "accession": "0001683168-26-006061",
+        "file_number": "001-37937",
+        "hits": [
+          {
+            "excerpt": "o issued and outstanding shares of Series B Preferred Stock as of June 30, 2026. There were no conversions during the three and six months ended June 30, 2025. Warrants The Company has warrants to purchase approximately 800 shares of the Company’s common stock outstanding as of both June 30, 2026 and December 31, 2025. These warrants have an exercise price of $ 29.09 per share of common stock an",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "shares of Series B Preferred Stock as of June 30, 2026. There were no conversions during the three and six months ended June 30, 2025. Warrants The Company has warrants to purchase approximately 800 shares of the Company’s common stock outstanding as of both June 30, 2026 and December 31, 2025. These warrants have an exercise price of $ 29.09 per share of common stock and expire on July 3, 2026.",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-08-06",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826006061/xenetic_i10q-063026.htm",
+        "accession": "0001683168-26-006061",
+        "file_number": "001-37937",
+        "hits": [
+          {
+            "excerpt": "nths from the date of the issuance of these financial statements. In addition, the Company raised net proceeds of approximately $4.0 million in an underwritten public offering of common stock in October 2025. However, we anticipate we will need additional capital in the long-term to pursue our business initiatives. While we believe that we will continue to have access to capital resources through possi",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-08-06",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826006061/xenetic_i10q-063026.htm",
+        "accession": "0001683168-26-006061",
+        "file_number": "001-37937",
+        "hits": [
+          {
+            "excerpt": "h they are associated. Going Concern and Management’s Plan Management evaluates whether there are conditions or events, considered in the aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the financial statements are issued. The Company has incurred substantial losses since its inception and expects to continue to incur operating losses in the near-term. The Company believes tha",
+            "qualifiers": [
+              "Forward-looking wording"
+            ]
+          },
+          {
+            "excerpt": "y relied upon sales of our equity securities to fund our operations. We evaluate whether there are conditions or events, considered in the aggregate that raise substantial doubt about our ability to continue as a going concern within one year after the date that the financial statements are issued. We have incurred substantial losses since our inception, and we expect to continue to incur operating losses in the near-term. We believe that our existing",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Regulatory / clinical",
+        "filed": "2026-08-06",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826006061/xenetic_i10q-063026.htm",
+        "accession": "0001683168-26-006061",
+        "file_number": "001-37937",
+        "hits": [
+          {
+            "excerpt": "roduct development and commercialization risks, including our ability to successfully develop the DNase technology; · the impact of adverse safety outcomes and clinical trial results for our therapies; · our ability to secure and maintain a manufacturer for our technologies; · the impact of new therapies and new uses of existing therapies on the competitive environment; · our ability to successfully commercia",
+            "qualifiers": []
+          }
+        ]
+      }
+    ],
+    "document_count": 6
   },
   "reviewed_context": [],
   "seo_noindex": true

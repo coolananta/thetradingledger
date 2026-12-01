@@ -2,7 +2,7 @@
   "ticker": "PAVS",
   "cik": 1751876,
   "company": "Paranovus Entertainment Technology Ltd.",
-  "checked_at": "2026-11-29T17:36:03+00:00",
+  "checked_at": "2026-12-01T02:12:04+00:00",
   "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001751876.json",
   "shares_history": [
     {
@@ -216,7 +216,7 @@
       "accession": "9999999995-25-003517",
       "file_number": "333-291788",
       "url": "https://www.sec.gov/Archives/edgar/data/1751876/999999999525003517/9999999995-25-003517-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1751876/999999999525003517/xslEFFECTX01%2Fprimary_doc.xml"
+      "document": "https://www.sec.gov/Archives/edgar/data/1751876/999999999525003517/xslEFFECTX01/primary_doc.xml"
     },
     {
       "form": "F-3",
@@ -224,7 +224,8 @@
       "accession": "0001929980-25-000743",
       "file_number": "333-291788",
       "url": "https://www.sec.gov/Archives/edgar/data/1751876/000192998025000743/0001929980-25-000743-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1751876/000192998025000743/pavs_f3.htm"
+      "document": "https://www.sec.gov/Archives/edgar/data/1751876/000192998025000743/pavs_f3.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/1751876/999999999525003517/9999999995-25-003517-index.html"
     },
     {
       "form": "6-K",

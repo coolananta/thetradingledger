@@ -2,7 +2,7 @@
   "ticker": "WFF",
   "company": "WF Holding Ltd",
   "cik": 1980210,
-  "checked_at": "2026-11-29T17:36:43+00:00",
+  "checked_at": "2026-12-01T02:12:25+00:00",
   "shares_history": [
     {
       "asof": "2024-12-31",
@@ -122,7 +122,7 @@
       "accession": "9999999995-26-001949",
       "file_number": "333-296397",
       "url": "https://www.sec.gov/Archives/edgar/data/1980210/999999999526001949/9999999995-26-001949-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1980210/999999999526001949/xslEFFECTX01%2Fprimary_doc.xml"
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/999999999526001949/xslEFFECTX01/primary_doc.xml"
     },
     {
       "form": "F-3",
@@ -130,7 +130,8 @@
       "accession": "0001213900-26-063548",
       "file_number": "333-296397",
       "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026063548/0001213900-26-063548-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026063548/ea0292671-f3_wfholding.htm"
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026063548/ea0292671-f3_wfholding.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/1980210/999999999526001949/9999999995-26-001949-index.html"
     },
     {
       "form": "6-K",
@@ -307,7 +308,297 @@
     "0001213900-25-040644": []
   },
   "reviewed": [],
-  "documents": [],
+  "documents": [
+    {
+      "form": "6-K",
+      "filed": "2026-10-28",
+      "accession": "0001213900-26-113160",
+      "file_number": "001-42566",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026113160/0001213900-26-113160-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026113160/ea0309924-6k_wfholding.htm",
+      "financing": [
+        {
+          "category": "Warrants",
+          "excerpt": "ile annual reports under cover of Form 20-F or Form 40-F. Form 20-F ☒ Form 40-F ☐ Information contained in this report Amendment to the Ordinary Share Purchase Warrant As previously disclosed, on October 14, 2026, WF Holding Limited (the “Company”) entered into a securities purchase agreement (the “Purchase Agreement”) with certain investors in connection with a registered direct offering of up",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "ation”), each consisting of (i) one ordinary share of the Company, par value $0.00025 per share (each, an “Ordinary Share”), or in lieu thereof, one pre-funded warrant to purchase one Ordinary Share, and (ii) one warrant (each, a “Warrant”). Under their original terms, each Warrant entitled its holder to receive nine Ordinary Shares upon a zero price exercise. On October 27, 2026, the Company e",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "4, 2026, WF Holding Limited (the “Company”) entered into a securities purchase agreement (the “Purchase Agreement”) with certain investors in connection with a registered direct offering of up to 12,000,000 units and up to an additional 12,000,000 units pursuant to an additional allocation (the “Additional Allocation”), each consisting of (i) one ordinary share of the Company, par value $0.00025 per share (each,",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Financing",
+          "excerpt": "in this report Amendment to the Ordinary Share Purchase Warrant As previously disclosed, on October 14, 2026, WF Holding Limited (the “Company”) entered into a securities purchase agreement (the “Purchase Agreement”) with certain investors in connection with a registered direct offering of up to 12,000,000 units and up to an additional 12,000,000 units pursuant to an additional allocation (the “Additional Allocation",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        }
+      ]
+    },
+    {
+      "form": "424B5",
+      "filed": "2026-10-28",
+      "accession": "0001213900-26-113145",
+      "file_number": "333-296397",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026113145/0001213900-26-113145-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026113145/ea0309923-424b5_wfholding.htm",
+      "financing": [
+        {
+          "category": "Warrants",
+          "excerpt": "us Supplement No. 1 dated October 14, 2026 and Prospectus dated June 10, 2026) Up to 12,000,000 Units, each consisting of one Ordinary Share, or one Pre-Funded Warrant to purchase one Ordinary Share in lieu thereof, and one Warrant to purchase one Ordinary Share 12,000,000 Ordinary Shares, or Pre-Funded Warrants to purchase Ordinary Shares in lieu thereof, Up to 12,000,000 Warrants to Purchase",
+          "qualifiers": []
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "June 10, 2026) Up to 12,000,000 Units, each consisting of one Ordinary Share, or one Pre-Funded Warrant to purchase one Ordinary Share in lieu thereof, and one Warrant to purchase one Ordinary Share 12,000,000 Ordinary Shares, or Pre-Funded Warrants to purchase Ordinary Shares in lieu thereof, Up to 12,000,000 Warrants to Purchase Ordinary Shares Up to 108,000,000 Ordinary Shares underlying 12,",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Financing",
+          "excerpt": "arrant (the “Pre-Funded Warrant”) to purchase one Ordinary Share, and (ii) one ordinary warrant (the “Ordinary Warrant”), pursuant to the terms of that certain securities purchase agreement dated October 14, 2026 (the “Securities Purchase Agreement”) by and between us and the investors named therein. The Prior Prospectuses also registered up to 108,000,000 Ordinary Shares issuable upon exercise of 12,000,000 Ordinar",
+          "qualifiers": []
+        }
+      ]
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-10-27",
+      "accession": "0001213900-26-112759",
+      "file_number": "001-42566",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026112759/0001213900-26-112759-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026112759/ea0309803-6k_wfholding.htm",
+      "financing": [
+        {
+          "category": "Warrants",
+          "excerpt": "Unit consisting of (i) one ordinary share of the Company with a par value of $0.00025 per share (each, an “Ordinary Share”) or in lieu thereof, one pre-funded warrant (each, a “Pre-Funded Warrant”) to purchase one Ordinary Share at an exercise price of $0.001 per share, and (ii) one warrant (each, a “Warrant” and, collectively with the Ordinary Shares, the Pre-Funded Warrants and the Ordinary",
+          "qualifiers": []
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "rdinary share of the Company with a par value of $0.00025 per share (each, an “Ordinary Share”) or in lieu thereof, one pre-funded warrant (each, a “Pre-Funded Warrant”) to purchase one Ordinary Share at an exercise price of $0.001 per share, and (ii) one warrant (each, a “Warrant” and, collectively with the Ordinary Shares, the Pre-Funded Warrants and the Ordinary Shares issuable upon exercise",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "4, 2026, WF Holding Limited (the “Company”) entered into a securities purchase agreement (the “Purchase Agreement”) with certain investors in connection with a registered direct offering for the offer and sale of 12,000,000 units (each, a “Unit”), with each Unit consisting of (i) one ordinary share of the Company with a par value of $0.00025 per share (each, an “Ordinary Share”) or in lieu thereof, one pre-funded",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Offering",
+          "excerpt": "of the Pre-Funded Warrants and the Warrants, the “Securities”), at a purchase price of $1.50 per Unit (or $1.499 per Unit including a Pre-Funded Warrant) in a registered direct offering (such offering, the “Offering”). On October 27, 2026, the Company entered into an Amendment No. 1 to Ordinary Share Purchase Warrant (the “Warrant Amendment”) with a holder (the “Holder”) of 2,568,000 outstanding Warrants (the “A",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Financing",
+          "excerpt": "40-F ☐ Information contained in this Current Report on Form 6-K As previously disclosed, on October 14, 2026, WF Holding Limited (the “Company”) entered into a securities purchase agreement (the “Purchase Agreement”) with certain investors in connection with a registered direct offering for the offer and sale of 12,000,000 units (each, a “Unit”), with each Unit consisting of (i) one ordinary share of the Company wit",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        }
+      ]
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-10-21",
+      "accession": "0001213900-26-111403",
+      "file_number": "001-42566",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026111403/0001213900-26-111403-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026111403/ea0309289-6k_wfholding.htm",
+      "financing": [
+        {
+          "category": "Warrants",
+          "excerpt": "Unit consisting of (i) one ordinary share of the Company with a par value of $0.00025 per share (each, an “Ordinary Share”) or in lieu thereof, one pre-funded warrant (each, a “Pre-Funded Warrant”) to purchase one Ordinary Share at an exercise price of $0.001 per share, and (ii) one warrant (each, a “Warrant” and, collectively with the Ordinary Shares, the Pre-Funded Warrants and the Ordinary",
+          "qualifiers": []
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "rdinary share of the Company with a par value of $0.00025 per share (each, an “Ordinary Share”) or in lieu thereof, one pre-funded warrant (each, a “Pre-Funded Warrant”) to purchase one Ordinary Share at an exercise price of $0.001 per share, and (ii) one warrant (each, a “Warrant” and, collectively with the Ordinary Shares, the Pre-Funded Warrants and the Ordinary Shares issuable upon exercise",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "4, 2026, WF Holding Limited (the “Company”) entered into a securities purchase agreement (the “Purchase Agreement”) with certain investors in connection with a registered direct offering for the offer and sale of 12,000,000 units (each, a “Unit”), with each Unit consisting of (i) one ordinary share of the Company with a par value of $0.00025 per share (each, an “Ordinary Share”) or in lieu thereof, one pre-funded",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Offering",
+          "excerpt": "of the Pre-Funded Warrants and the Warrants, the “Securities”), at a purchase price of $1.50 per Unit (or $1.499 per Unit including a Pre-Funded Warrant) in a registered direct offering (such offering, the “Offering”). Pursuant to the Purchase Agreement, each investor has the right (the “Additional Allocation”) to purchase, at the same purchase price and on the same terms, up to 100% of the number of Ordinary Sh",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Financing",
+          "excerpt": "Current Report on Form 6-K Termination of Additional Allocation As previously disclosed, on October 14, 2026, WF Holding Limited (the “Company”) entered into a securities purchase agreement (the “Purchase Agreement”) with certain investors in connection with a registered direct offering for the offer and sale of 12,000,000 units (each, a “Unit”), with each Unit consisting of (i) one ordinary share of the Company wit",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        }
+      ]
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-10-15",
+      "accession": "0001213900-26-109881",
+      "file_number": "001-42566",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026109881/0001213900-26-109881-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026109881/ea0308720-6k_wfholding.htm",
+      "financing": [
+        {
+          "category": "ATM",
+          "excerpt": "elin Global Investors Limited until the date that is forty-five (45) calendar days following the initial closing date, and not to enter into or utilize any new at-the-market offering, equity line of credit or similar facility during such period without the consent of investors holding a majority in interest of the Securities. In addition, the Company’s directors, officers and holders of 5% or more of the Ordi",
+          "qualifiers": []
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "Unit consisting of (i) one ordinary share of the Company with a par value of $0.00025 per share (each, an “Ordinary Share”) or in lieu thereof, one pre-funded warrant (each, a “Pre-Funded Warrant”) to purchase one Ordinary Share at an exercise price of $0.001 per share, and (ii) one warrant (each, a “Warrant” and, collectively with the Ordinary Shares, the Pre-Funded Warrants and the Ordinary",
+          "qualifiers": []
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "rdinary share of the Company with a par value of $0.00025 per share (each, an “Ordinary Share”) or in lieu thereof, one pre-funded warrant (each, a “Pre-Funded Warrant”) to purchase one Ordinary Share at an exercise price of $0.001 per share, and (ii) one warrant (each, a “Warrant” and, collectively with the Ordinary Shares, the Pre-Funded Warrants and the Ordinary Shares issuable upon exercise",
+          "qualifiers": []
+        },
+        {
+          "category": "Equity line",
+          "excerpt": "t effect or enter into any variable rate transaction. The Company has also agreed to suspend all additional advances, drawdowns and issuances under its standby equity purchase agreement, dated July 30, 2026, with Javelin Global Investors Limited until the date that is forty-five (45) calendar days following the initial closing date, and not to enter into or utilize any new at-the-market offering, equity line of",
+          "qualifiers": []
+        },
+        {
+          "category": "Equity line",
+          "excerpt": "mited until the date that is forty-five (45) calendar days following the initial closing date, and not to enter into or utilize any new at-the-market offering, equity line of credit or similar facility during such period without the consent of investors holding a majority in interest of the Securities. In addition, the Company’s directors, officers and holders of 5% or more of the Ordinary Shares h",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "4, 2026, WF Holding Limited (the “Company”) entered into a securities purchase agreement (the “Purchase Agreement”) with certain investors in connection with a registered direct offering for the offer and sale of 12,000,000 units (each, a “Unit”), with each Unit consisting of (i) one ordinary share of the Company with a par value of $0.00025 per share (each, an “Ordinary Share”) or in lieu thereof, one pre-funded",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Offering",
+          "excerpt": "of the Pre-Funded Warrants and the Warrants, the “Securities”), at a purchase price of $1.50 per Unit (or $1.499 per Unit including a Pre-Funded Warrant) in a registered direct offering (such offering, the “Offering”). Each Warrant has an exercise price of $1.50 per Ordinary Share, is exercisable immediately upon issuance and will expire on October 14, 2027. The Warrants include provisions for cashless exercise",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Financing",
+          "excerpt": "of Form 20-F or Form 40-F. Form 20-F ☒ Form 40-F ☐ Information contained in this report On October 14, 2026, WF Holding Limited (the “Company”) entered into a securities purchase agreement (the “Purchase Agreement”) with certain investors in connection with a registered direct offering for the offer and sale of 12,000,000 units (each, a “Unit”), with each Unit consisting of (i) one ordinary share of the Company wit",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        }
+      ]
+    },
+    {
+      "form": "424B5",
+      "filed": "2026-10-15",
+      "accession": "0001213900-26-109619",
+      "file_number": "333-296397",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026109619/0001213900-26-109619-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026109619/ea0308716-424b5_wfholding.htm",
+      "financing": [
+        {
+          "category": "Warrants",
+          "excerpt": "June 10, 2026) Up to 12,000,000 Units and 12,000,000 additional Units (for the Additional Allocation), each consisting of one Ordinary Share, or one Pre-Funded Warrant to purchase one Ordinary Share in lieu thereof, and one Warrant to purchase one Ordinary Share 12,000,000 Ordinary Shares, or Pre-Funded Warrants to purchase Ordinary Shares in lieu thereof, and additional 12,000,000 Ordinary Sha",
+          "qualifiers": []
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "Units (for the Additional Allocation), each consisting of one Ordinary Share, or one Pre-Funded Warrant to purchase one Ordinary Share in lieu thereof, and one Warrant to purchase one Ordinary Share 12,000,000 Ordinary Shares, or Pre-Funded Warrants to purchase Ordinary Shares in lieu thereof, and additional 12,000,000 Ordinary Shares, or Pre-Funded Warrants to purchase Ordinary Shares in lieu",
+          "qualifiers": []
+        },
+        {
+          "category": "Convertible securities",
+          "excerpt": "entity, identified in the applicable prospectus supplement, as trustee. Debt securities, whether senior, senior subordinated or subordinated, may be issued as convertible debt securities or exchangeable debt securities. We have summarized the general features of the debt securities to be governed by the indenture in this prospectus and the form of indenture has been filed as an exhibit to the registrat",
+          "qualifiers": []
+        },
+        {
+          "category": "Convertible securities",
+          "excerpt": "entity, identified in the applicable prospectus supplement, as trustee. Debt securities, whether senior, senior subordinated or subordinated, may be issued as convertible debt securities or exchangeable debt securities. The following is a summary of the material provisions of the indenture filed as an exhibit to the registration statement of which this prospectus is a part. As you read this section, pl",
+          "qualifiers": []
+        },
+        {
+          "category": "Equity line",
+          "excerpt": "of June 30, 2026: ● on an actual basis; and ● on a pro forma basis, to give effect to the issuance of 5,509,336 Ordinary Shares in connection with the Standby Equity Purchase Agreement dated July 20, 2027. ● on a pro forma as adjusted basis, to give effect to the issuance of 12,000,000 Ordinary Shares and 108,000,000 Warrant Shares (assuming the zero price exercise of all the Ordinary Warrants and no exercise o",
+          "qualifiers": []
+        },
+        {
+          "category": "Equity line",
+          "excerpt": "book value divided by the total number of shares outstanding. After giving effect to the issuance of 5,509,336 Class A Ordinary Shares pursuant to the Standby Equity Purchase Agreement dated July 20, 2027. the as adjusted net tangible book value as of June 30, 2026 would have been US$11.63 million, or US$0.21 per ordinary share. After giving further effect to the sale of up to 120,000,000 Ordinary Shares in thi",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "criminal offense. We have agreed to pay the Placement Agent the Placement Agent fees set forth in the table below. Per Share and Accompanying Warrant Total (2) Public offering price $ 1.50 $ 18,000,000 Placement agent fees (7.0%) (1) $ 0.105 $ 1,260,000 Proceeds, before expenses, to us (2) $ 1.395 $ 16,740,000 (1) Represents a cash fee equal to 7.0% of the aggregate purchase price paid by investors in",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "ket expenses, including the legal counsel fees and disbursements, not to exceed an aggregate of Fifty Thousand Dollars ($50,000). The following table shows the public offering price, Placement Agent fees and proceeds, before expenses, to us. Per Share and Accompanying Ordinary Warrants Total Public offering price $ 1.5 $ 18,000,000 Placement agent fees (7.0%) (1) $ 0.105 $ 1,260,000 Proceeds, before ex",
+          "qualifiers": []
+        },
+        {
+          "category": "Resale",
+          "excerpt": "be deemed to be an underwriter within the meaning of Section 2(a)(11) of the Securities Act, and any commissions received by it and any profit realized on the resale of the securities sold by it while acting as principal might be deemed to be underwriting discounts or commissions under the Securities Act. As an underwriter, the Placement Agent would be required to comply with the requirements of",
+          "qualifiers": []
+        },
+        {
+          "category": "Resale",
+          "excerpt": "curities may be deemed to be “underwriters” as that term is defined in the Securities Act, and any discounts allowed or commissions paid, and any profit on the resale of the securities they realize may be deemed to be underwriting discounts and commissions under the Securities Act. Any person who may be deemed to be an underwriter will be identified, and the compensation received from us will be",
+          "qualifiers": []
+        },
+        {
+          "category": "Reverse split",
+          "excerpt": "Shares was $0.175 per share. We previously received a notification from Nasdaq in October 2025 regarding a minimum bid price deficiency and effected a 1-for-5 reverse share split in April 2026. In addition, to maintain a listing on the Nasdaq Capital Market, we must satisfy minimum financial and other continued listing requirements and standards, including those regarding director independence and indepen",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Acquisition / strategic transaction",
+          "excerpt": "e completed a series of acquisitions and investments to establish and expand its business operations in Hong Kong SAR and Malaysia. On May 15, 2025, WF Venture completed the acquisition of 100% of the issued and outstanding equity interests of Global Key Investment Limited, a private company incorporated in Hong Kong SAR, China, from Ms. Yew Chean Lim, a director of our wholly owned subsidiary Win-Fung Fibreglas",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Financing",
+          "excerpt": "(the “Ordinary Warrant”) to certain investors pursuant to this prospectus supplement and the accompanying prospectus (the “Offering”). Pursuant to that certain securities purchase agreement (the “Securities Purchase Agreement”) dated October 14, 2026 by and between us and the investors named therein, the purchase price for each Unit is $1.50. Pursuant to the Securities Purchase Agreement, the investors named therein",
+          "qualifiers": []
+        },
+        {
+          "category": "Listing / capital structure",
+          "excerpt": "Shares was $0.175 per share. We previously received a notification from Nasdaq in October 2025 regarding a minimum bid price deficiency and effected a 1-for-5 reverse share split in April 2026. In addition, to maintain a listing on the Nasdaq Capital Market, we must satisfy minimum financial and other continued listing requirements and standards, including those regarding director independence and indepen",
+          "qualifiers": []
+        }
+      ]
+    }
+  ],
   "document_failures": [],
   "eligible_documents": 24,
   "coverage": "Primary documents only; no exhibit or live news coverage."

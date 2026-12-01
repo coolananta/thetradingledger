@@ -2,7 +2,7 @@
   "ticker": "FTFT",
   "cik": 1066923,
   "company": "Future FinTech Group Inc.",
-  "checked_at": "2026-11-29T17:35:32+00:00",
+  "checked_at": "2026-12-01T02:11:49+00:00",
   "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001066923.json",
   "shares_history": [
     {
@@ -225,7 +225,7 @@
       "accession": "9999999995-25-003393",
       "file_number": "333-290630",
       "url": "https://www.sec.gov/Archives/edgar/data/1066923/999999999525003393/9999999995-25-003393-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1066923/999999999525003393/xslEFFECTX01%2Fprimary_doc.xml"
+      "document": "https://www.sec.gov/Archives/edgar/data/1066923/999999999525003393/xslEFFECTX01/primary_doc.xml"
     },
     {
       "form": "10-Q",
@@ -241,7 +241,8 @@
       "accession": "0001213900-25-094039",
       "file_number": "333-290630",
       "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390025094039/0001213900-25-094039-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1066923/000121390025094039/ea0259092-s1_future.htm"
+      "document": "https://www.sec.gov/Archives/edgar/data/1066923/000121390025094039/ea0259092-s1_future.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/1066923/999999999525003393/9999999995-25-003393-index.html"
     },
     {
       "form": "8-K",

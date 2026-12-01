@@ -7,7 +7,7 @@
     "ticker": "INAB",
     "cik": 1740279,
     "company": "IN8BIO, INC.",
-    "checked_at": "2026-11-29T17:36:29+00:00",
+    "checked_at": "2026-12-01T02:12:18+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001740279.json",
     "shares_history": [
       {
@@ -365,7 +365,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1740279,
-    "checked_at": "2026-11-29T17:36:29+00:00",
+    "checked_at": "2026-12-01T02:12:18+00:00",
     "financial": {
       "assets": {
         "label": "Current assets",
@@ -928,8 +928,548 @@
         ]
       }
     ],
-    "evidence": [],
-    "document_count": 0
+    "evidence": [
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-11-05",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526449876/inab-20260930.htm",
+        "accession": "0001193125-26-449876",
+        "file_number": "001-39692",
+        "hits": [
+          {
+            "excerpt": ", Inc. (\"Truist\") under which Cantor Fitzgerald and Truist agreed to act as sales agents to sell shares of the Company’s common stock, from time to time, in an at-the-market offering program. In March 2024, the Company delivered a termination notice to Truist, removing them as sales agent under the sales agreement, and on May 29, 2026, the Company and Cantor Fitzgerald mutually agreed to terminate the sales a",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "y entered into a Capital on Demand TM Sales Agreement, (the \"Sales Agreement\") with JonesTrading Institutional Services LLC (\"JonesTrading\") with respect to an at-the-market offering program under which the Company may issue and sell, from time to time at its sole discretion, shares of its common stock, through or to JonesTrading (the \"ATM Program\") pursuant to the Shelf Registration Statement. Under current",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-05",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526449876/inab-20260930.htm",
+        "accession": "0001193125-26-449876",
+        "file_number": "001-39692",
+        "hits": [
+          {
+            "excerpt": "$ 7 $ 136,127 $ ( 121,656 ) $ 14,478 Issuance of common stock, net of issuance costs 245,428 1 3,734 — 3,735 Issuance of common stock upon exercise of Series C warrants, net of issuance costs 47,088 — 383 — 383 Stock-based compensation expense — — 831 — 831 Net loss — — — ( 5,550 ) ( 5,550 ) Balance at March 31, 2025 2,708,582 8 141,075 ( 127,206 ) 13,877 Issuance of common stock, net of issuanc",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "2 8 141,075 ( 127,206 ) 13,877 Issuance of common stock, net of issuance costs 1,058,861 2 3,615 — 3,617 Issuance of common stock upon exercise of Series A & B warrants, net of issuance costs 310,696 — 1,884 — 1,884 Stock-based compensation expense — — 955 — 955 Net loss — — — ( 5,094 ) ( 5,094 ) Balance at June 30, 2025 4,078,139 10 147,529 ( 132,300 ) 15,239 Issuance of common stock, net of is",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-05",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526449876/inab-20260930.htm",
+        "accession": "0001193125-26-449876",
+        "file_number": "001-39692",
+        "hits": [
+          {
+            "excerpt": "onal financing is required, we may not be able to raise it on terms acceptable to us, or at all. If we raise additional funds through the issuance of equity or convertible debt securities, it may result in dilution to our existing stockholders. If we raise funds through strategic collaboration, licensing or other arrangements, we may relinquish significant rights or grant licenses on terms that are not",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "1.235 billion in annual revenue, we have more than $700.0 million in market value of our stock held by non-affiliates or we issue more than $1.0 billion of non-convertible debt securities over a three-year period. For so long as we remain an EGC, we are permitted, and intend, to rely on exemptions from certain disclosure requirements that are applicable to other public companies that are not EGCs. We ma",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-05",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526449876/inab-20260930.htm",
+        "accession": "0001193125-26-449876",
+        "file_number": "001-39692",
+        "hits": [
+          {
+            "excerpt": "ly consist of pipeline prioritization, raising additional capital through some combination of equity and/or debt offerings, including through ATM offerings and private placements of securities, and identifying strategic collaborations, licensing or other arrangements to support development of the Company’s product candidates. 5 In connection with the Company’s private placement completed in December 2025",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ifying strategic collaborations, licensing or other arrangements to support development of the Company’s product candidates. 5 In connection with the Company’s private placement completed in December 2025, the Company may also be eligible to receive up to approximately $ 20.1 million in additional gross proceeds in exchange for up to 14,579,706 shares of common stock (or, for certain investors, pre-funde",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-11-05",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526449876/inab-20260930.htm",
+        "accession": "0001193125-26-449876",
+        "file_number": "001-39692",
+        "hits": [
+          {
+            "excerpt": "( 155,559 ) $ 14,174 (1) All share amounts and per share amounts disclosed in this Quarterly Report on Form 10-Q have been restated to reflect a one-for-thirty reverse stock split effected in June 2025. See Note 1, Organization and Nature of Operations, for details. The accompanying notes are an integral part of these unaudited condensed financial statements. 3 IN8BIO, INC. CONDENSED S TATEMENTS OF CASH FL",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "f Incysus Therapeutics and Incysus in July 2019, the Company does not have any subsidiaries to consolidate. The Company is headquartered in New York, New York. Reverse Stock Split On June 5, 2025, the Company effected a reverse stock split at a ratio of one-for-thirty (the \"Reverse Stock Split\"). Pursuant to their terms, a proportionate adjustment was made to the per share exercise price and the number of",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-11-05",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526449876/inab-20260930.htm",
+        "accession": "0001193125-26-449876",
+        "file_number": "001-39692",
+        "hits": [
+          {
+            "excerpt": "apital expenditure requirements for a period of at least 12 months from the date of issuance of these condensed financial statements, and accordingly, there is substantial doubt about the Company’s ability to continue to operate as a going concern. The Company continues to maintain cash preservation measures to defer or reduce costs in the near term in order to preserve capital and increase financial flexibility. To continue to fund the operations of the Company beyond thi",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "nditure requirements for a period of at least 12 months from the date of issuance of the accompanying condensed financial statements, and accordingly, there is substantial doubt about our ability to continue to operate as a going concern. We continue to maintain cash preservation measures to defer or reduce costs in the near term in order to preserve capital and increase financial flexibility given the ongoing market environment for biotechnology stocks. These ca",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Regulatory / clinical",
+        "filed": "2026-11-05",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526449876/inab-20260930.htm",
+        "accession": "0001193125-26-449876",
+        "file_number": "001-39692",
+        "hits": [
+          {
+            "excerpt": "atory authorities’ approval processes and are commercialized. The lengthy approval or marketing authorization process as well as the unpredictability of future clinical trial results may result in our failing to obtain regulatory approval or marketing authorization to market our product candidates, which would significantly harm our business, financial condition, results of operations and prospects. 33 Our pr",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-11-05",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526449876/inab-20260930.htm",
+        "accession": "0001193125-26-449876",
+        "file_number": "001-39692",
+        "hits": [
+          {
+            "excerpt": "ssets and lease liabilities as of the effective date. The Company’s leases generally do not include termination or purchase options. Finance Leases The Company entered into an agreement with an equipment leasing company in 2018, which provided up to $ 2.5 million for equipment purchases in the form of sale and leasebacks or direct leases. As of September 30, 2026, the Company had two active leases with the leasi",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-05",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526449876/inab-20260930.htm",
+        "accession": "0001193125-26-449876",
+        "file_number": "001-39692",
+        "hits": [
+          {
+            "excerpt": "ly consist of pipeline prioritization, raising additional capital through some combination of equity and/or debt offerings, including through ATM offerings and private placements of securities, and identifying strategic collaborations, licensing or other arrangements to support development of the Company’s product candidates. 5 In connection with the Company’s private placement completed in December 2025",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-11-05",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526449876/inab-20260930.htm",
+        "accession": "0001193125-26-449876",
+        "file_number": "001-39692",
+        "hits": [
+          {
+            "excerpt": "( 155,559 ) $ 14,174 (1) All share amounts and per share amounts disclosed in this Quarterly Report on Form 10-Q have been restated to reflect a one-for-thirty reverse stock split effected in June 2025. See Note 1, Organization and Nature of Operations, for details. The accompanying notes are an integral part of these unaudited condensed financial statements. 3 IN8BIO, INC. CONDENSED S TATEMENTS OF CASH FL",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Results / guidance",
+        "filed": "2026-11-05",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526449820/inab-20261105.htm",
+        "accession": "0001193125-26-449820",
+        "file_number": "001-39692",
+        "hits": [
+          {
+            "excerpt": "xchange Act. ☐ Item 2.02 Results of Operations and Financial Condition. On November 5, 2026, IN8bio, Inc. (the \"Company\") issued a press release announcing its financial results for the third quarter ended September 30, 2026. A copy of the press release is furnished as Exhibit 99.1 to this Current Report on Form 8-K and is incorporated herein by reference. The information in this Item 2.02, including Exhibit",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-08-06",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526338012/inab-20260630.htm",
+        "accession": "0001193125-26-338012",
+        "file_number": "001-39692",
+        "hits": [
+          {
+            "excerpt": ", Inc. (\"Truist\") under which Cantor Fitzgerald and Truist agreed to act as sales agents to sell shares of the Company’s common stock, from time to time, in an at-the-market offering program. In March 2024, the Company delivered a termination notice to Truist, removing them as sales agent under the sales agreement, and on May 29, 2026, the Company and Cantor mutually agreed to terminate the sales agreement ef",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "Capital on Demand TM Sales Agreement sales agreement, (the \"Sales Agreement\") with JonesTrading Institutional Services LLC (\"JonesTrading\") with respect to an at-the-market offering program under which the Company may issue and sell, from time to time at its sole discretion, shares of its common stock, through or to JonesTrading (the “ATM Program”) pursuant to the Shelf Registration Statement. Under current",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-08-06",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526338012/inab-20260630.htm",
+        "accession": "0001193125-26-338012",
+        "file_number": "001-39692",
+        "hits": [
+          {
+            "excerpt": "$ 7 $ 136,127 $ ( 121,656 ) $ 14,478 Issuance of common stock, net of issuance costs 245,428 1 3,734 — 3,735 Issuance of common stock upon exercise of Series C warrants, net of issuance costs 47,088 — 383 — 383 Stock-based compensation expense — — 831 — 831 Net loss — — — ( 5,550 ) ( 5,550 ) Balance at March 31, 2025 2,708,582 8 141,075 ( 127,206 ) 13,877 Issuance of common stock, net of issuanc",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "2 8 141,075 ( 127,206 ) 13,877 Issuance of common stock, net of issuance costs 1,058,861 2 3,615 — 3,617 Issuance of common stock upon exercise of Series A & B warrants, net of issuance costs 310,696 — 1,884 — 1,884 Stock-based compensation expense — — 955 — 955 Net loss — — — ( 5,094 ) ( 5,094 ) Balance at June 30, 2025 4,078,139 $ 10 $ 147,529 $ ( 132,300 ) $ 15,239 Balance at December 31, 202",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-08-06",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526338012/inab-20260630.htm",
+        "accession": "0001193125-26-338012",
+        "file_number": "001-39692",
+        "hits": [
+          {
+            "excerpt": "onal financing is required, we may not be able to raise it on terms acceptable to us, or at all. If we raise additional funds through the issuance of equity or convertible debt securities, it may result in dilution to our existing stockholders. If we raise funds through strategic collaboration, licensing or other arrangements, we may relinquish significant rights or grant licenses on terms that are not",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "1.235 billion in annual revenue, we have more than $700.0 million in market value of our stock held by non-affiliates or we issue more than $1.0 billion of non-convertible debt securities over a three-year period. For so long as we remain an EGC, we are permitted, and intend, to rely on exemptions from certain disclosure requirements that are applicable to other public companies that are not EGCs. We ma",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-08-06",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526338012/inab-20260630.htm",
+        "accession": "0001193125-26-338012",
+        "file_number": "001-39692",
+        "hits": [
+          {
+            "excerpt": "ly consist of pipeline prioritization, raising additional capital through some combination of equity and/or debt offerings, including through ATM offerings and private placements of securities, and identifying strategic collaborations, licensing or other arrangements to support development of the Company’s product candidates. 5 In connection with the Company’s private placement completed in December 2025",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ifying strategic collaborations, licensing or other arrangements to support development of the Company’s product candidates. 5 In connection with the Company’s private placement completed in December 2025, the Company may also be eligible to receive up to approximately $ 20.1 million in additional gross proceeds in exchange for up to 14,579,706 shares of common stock (or, for certain investors, pre-funde",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-08-06",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526338012/inab-20260630.htm",
+        "accession": "0001193125-26-338012",
+        "file_number": "001-39692",
+        "hits": [
+          {
+            "excerpt": "( 150,967 ) $ 18,363 (1) All share amounts and per share amounts disclosed in this Quarterly Report on Form 10-Q have been restated to reflect a one-for-thirty reverse stock split effected in June 2025. See Note 1, Organization and Nature of Operations, for details. The accompanying notes are an integral part of these unaudited condensed financial statements. 3 IN8BIO, INC. CONDENSED S TATEMENTS OF CASH FL",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "f Incysus Therapeutics and Incysus in July 2019, the Company does not have any subsidiaries to consolidate. The Company is headquartered in New York, New York. Reverse Stock Split On June 5, 2025, the Company effected a reverse stock split at a ratio of one-for-thirty (the \"Reverse Stock Split\"). Pursuant to their terms, a proportionate adjustment was made to the per share exercise price and the number of",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-08-06",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526338012/inab-20260630.htm",
+        "accession": "0001193125-26-338012",
+        "file_number": "001-39692",
+        "hits": [
+          {
+            "excerpt": "apital expenditure requirements for a period of at least 12 months from the date of issuance of these condensed financial statements, and accordingly, there is substantial doubt about the Company’s ability to continue to operate as a going concern. The Company continues to maintain cash preservation measures to defer or reduce costs in the near term in order to preserve capital and increase financial flexibility. To continue to fund the operations of the Company beyond thi",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "nditure requirements for a period of at least 12 months from the date of issuance of the accompanying condensed financial statements, and accordingly, there is substantial doubt about our ability to continue to operate as a going concern. We continue to maintain cash preservation measures to defer or reduce costs in the near term in order to preserve capital and increase financial flexibility given the ongoing market environment for biotechnology stocks. These ca",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Regulatory / clinical",
+        "filed": "2026-08-06",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526338012/inab-20260630.htm",
+        "accession": "0001193125-26-338012",
+        "file_number": "001-39692",
+        "hits": [
+          {
+            "excerpt": "atory authorities’ approval processes and are commercialized. The lengthy approval or marketing authorization process as well as the unpredictability of future clinical trial results may result in our failing to obtain regulatory approval or marketing authorization to market our product candidates, which would significantly harm our business, financial condition, results of operations and prospects. 32 Our pr",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-08-06",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526338012/inab-20260630.htm",
+        "accession": "0001193125-26-338012",
+        "file_number": "001-39692",
+        "hits": [
+          {
+            "excerpt": "ssets and lease liabilities as of the effective date. The Company’s leases generally do not include termination or purchase options. Finance Leases The Company entered into an agreement with an equipment leasing company in 2018, which provided up to $ 2.5 million for equipment purchases in the form of sale and leasebacks or direct leases. As of June 30, 2026, the Company has two active leases from the leasing co",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-08-06",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526338012/inab-20260630.htm",
+        "accession": "0001193125-26-338012",
+        "file_number": "001-39692",
+        "hits": [
+          {
+            "excerpt": "ly consist of pipeline prioritization, raising additional capital through some combination of equity and/or debt offerings, including through ATM offerings and private placements of securities, and identifying strategic collaborations, licensing or other arrangements to support development of the Company’s product candidates. 5 In connection with the Company’s private placement completed in December 2025",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-08-06",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526338012/inab-20260630.htm",
+        "accession": "0001193125-26-338012",
+        "file_number": "001-39692",
+        "hits": [
+          {
+            "excerpt": "( 150,967 ) $ 18,363 (1) All share amounts and per share amounts disclosed in this Quarterly Report on Form 10-Q have been restated to reflect a one-for-thirty reverse stock split effected in June 2025. See Note 1, Organization and Nature of Operations, for details. The accompanying notes are an integral part of these unaudited condensed financial statements. 3 IN8BIO, INC. CONDENSED S TATEMENTS OF CASH FL",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Results / guidance",
+        "filed": "2026-08-06",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526337944/inab-20260806.htm",
+        "accession": "0001193125-26-337944",
+        "file_number": "001-39692",
+        "hits": [
+          {
+            "excerpt": "Exchange Act. ☐ Item 2.02 Results of Operations and Financial Condition. On August 6, 2026, IN8bio, Inc. (the \"Company\") issued a press release announcing its financial results for the second quarter ended June 30, 2026. A copy of the press release is furnished as Exhibit 99.1 to this Current Report on Form 8-K and is incorporated herein by reference. The information in this Item 2.02, including Exhibit 99.",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-06-01",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526249684/d100941d8k.htm",
+        "accession": "0001193125-26-249684",
+        "file_number": "001-39692",
+        "hits": [
+          {
+            "excerpt": ") entered into a Capital on Demand TM Sales Agreement (the “ Sales Agreement ”) with JonesTrading Institutional Services LLC (the “ Agent ”) with respect to an at the market offering program under which the Company may issue and sell, from time to time at its sole discretion, shares (the “ Placement Shares ”) of its common stock, par value $0.0001 per share (the “ Common Stock ”), through or to the Agent. The",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          },
+          {
+            "excerpt": "notice and subject to the terms and conditions of the Sales Agreement, the Agent may sell the Placement Shares by any method permitted by law deemed to be an “at the market offering” as defined in Rule 415 of the Securities Act of 1933, as amended, including, without limitation, sales made through The Nasdaq Capital Market or on any other existing trading market for the Common Stock. The Agent will use comme",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-06-01",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526249684/d100941d8k.htm",
+        "accession": "0001193125-26-249684",
+        "file_number": "001-39692",
+        "hits": [
+          {
+            "excerpt": ") entered into a Capital on Demand TM Sales Agreement (the “ Sales Agreement ”) with JonesTrading Institutional Services LLC (the “ Agent ”) with respect to an at the market offering program under which the Company may issue and sell, from time to time at its sole discretion, shares (the “ Placement Shares ”) of its common stock, par value $0.0001 per share (the “ Common Stock ”), through or to the Agent. The",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-06-01",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526249564/d18796d424b5.htm",
+        "accession": "0001193125-26-249564",
+        "file_number": "333-291393",
+        "hits": [
+          {
+            "excerpt": "sale price of our common stock was $1.87 per share. Sales of our common stock, if any, under this prospectus supplement will be made in sales deemed to be an “at the market offering” as defined in Rule 415(a)(4) promulgated under the Securities Act of 1933, as amended, or the Securities Act. The Sales Agent is not required to sell any specific amount of securities, but will act as our sales agent using comme",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "the Nasdaq Capital Market on May 29, 2026. The actual number of shares issued will vary depending on the sales price under this offering. Plan of Distribution “At the market offering” that may be made from time to time through or to the Sales Agent. See “ Plan of Distribution ” on page 13. Use of Proceeds We intend to use the net proceeds from this offering, if any, as described in “ Use of Proceeds ” on page",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-06-01",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526249564/d18796d424b5.htm",
+        "accession": "0001193125-26-249564",
+        "file_number": "333-291393",
+        "hits": [
+          {
+            "excerpt": "FACTORS 5 SPECIAL NOTE REGARDING FORWARD-LOOKING STATEMENTS 6 USE OF PROCEEDS 8 DESCRIPTION OF CAPITAL STOCK 9 DESCRIPTION OF DEBT SECURITIES 14 DESCRIPTION OF WARRANTS 21 DESCRIPTION OF RIGHTS 23 DESCRIPTION OF UNITS 24 LEGAL OWNERSHIP OF SECURITIES 26 PLAN OF DISTRIBUTION 30 LEGAL MATTERS 32 EXPERTS 32 WHERE YOU CAN FIND ADDITIONAL INFORMATION 32 INCORPORATION OF CERTAIN INFORMATION BY REFEREN",
+            "qualifiers": []
+          },
+          {
+            "excerpt": ", 2026, with a weighted-average exercise price of $26.56 per share; • 9,620,002 shares of our common stock issuable upon the exercise of outstanding pre-funded warrants as of March 31, 2026, with a weighted-average exercise price of $0.0001 per share; • 995,827 shares of our common stock issuable upon the exercise of outstanding Series B warrants and Series C warrants as of March 31, 2026, with",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-06-01",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526249564/d18796d424b5.htm",
+        "accession": "0001193125-26-249564",
+        "file_number": "333-291393",
+        "hits": [
+          {
+            "excerpt": "mon stock that is held by non-affiliates exceeds $700 million as of the prior June 30th, or (iv) the date on which we have issued more than $1.0 billion of non-convertible debt over the prior three-year period. For so long as we remain an emerging growth company, we are permitted, and intend, to rely on exemptions from certain disclosure requirements that are applicable to other public companies that ar",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-06-01",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526249564/d18796d424b5.htm",
+        "accession": "0001193125-26-249564",
+        "file_number": "333-291393",
+        "hits": [
+          {
+            "excerpt": "00. Common stock to be outstanding after this offering Up to 11,344,415 shares, assuming the sale of 1,497,326 shares of our common stock in this offering at a public offering price of $1.87 per share, which was the last reported sale price of our common stock on the Nasdaq Capital Market on May 29, 2026. The actual number of shares issued will vary depending on the sales price under this offering. Pla",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "es price per share sold under the Sales Agreement. Because there is no minimum offering amount required as a condition to close this offering, the actual total public offering amount, commissions and proceeds to us, if any, are not determinable at this time. We have also agreed to reimburse the Sales Agent for certain specified expenses, including the reasonable and documented fees and disbursements of",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-06-01",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526249564/d18796d424b5.htm",
+        "accession": "0001193125-26-249564",
+        "file_number": "333-291393",
+        "hits": [
+          {
+            "excerpt": "ectus supplement. Dealers and agents participating in the distribution of the securities may be deemed to be underwriters, and compensation received by them on resale of the securities may be deemed to be underwriting discounts. If such dealers or agents were deemed to be underwriters, they may be subject to statutory liabilities under the Securities Act. If underwriters are used in the sale, the",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-06-01",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526249564/d18796d424b5.htm",
+        "accession": "0001193125-26-249564",
+        "file_number": "333-291393",
+        "hits": [
+          {
+            "excerpt": "d or implied by the forward-looking statements. Forward-looking statements may include, but are not limited to, statements about: • our ability to mitigate the substantial doubt to continue as a going concern; • our estimates regarding expenses, future revenue, capital requirements and needs for additional financing; • our plans to develop and commercialize our product candidates; • the initiation, timing, progress and results of our",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-06-01",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526249564/d18796d424b5.htm",
+        "accession": "0001193125-26-249564",
+        "file_number": "333-291393",
+        "hits": [
+          {
+            "excerpt": "sale price of our common stock was $1.87 per share. Sales of our common stock, if any, under this prospectus supplement will be made in sales deemed to be an “at the market offering” as defined in Rule 415(a)(4) promulgated under the Securities Act of 1933, as amended, or the Securities Act. The Sales Agent is not required to sell any specific amount of securities, but will act as our sales agent using comme",
+            "qualifiers": []
+          }
+        ]
+      }
+    ],
+    "document_count": 6
   },
   "reviewed_context": [],
   "seo_noindex": true

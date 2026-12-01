@@ -2,7 +2,7 @@
   "ticker": "DCOY",
   "cik": 1615219,
   "company": "Decoy Therapeutics Inc.",
-  "checked_at": "2026-11-29T17:36:33+00:00",
+  "checked_at": "2026-12-01T02:12:20+00:00",
   "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001615219.json",
   "shares_history": [
     {
@@ -97,7 +97,7 @@
       "accession": "9999999995-26-003599",
       "file_number": "333-300047",
       "url": "https://www.sec.gov/Archives/edgar/data/1615219/999999999526003599/9999999995-26-003599-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1615219/999999999526003599/xslEFFECTX01%2Fprimary_doc.xml"
+      "document": "https://www.sec.gov/Archives/edgar/data/1615219/999999999526003599/xslEFFECTX01/primary_doc.xml"
     },
     {
       "form": "S-3",
@@ -105,7 +105,8 @@
       "accession": "0001193125-26-460860",
       "file_number": "333-300047",
       "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526460860/0001193125-26-460860-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526460860/dcoy-20261113.htm"
+      "document": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526460860/dcoy-20261113.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/1615219/999999999526003599/9999999995-26-003599-index.html"
     },
     {
       "form": "10-Q",
@@ -121,7 +122,7 @@
       "accession": "9999999995-26-003278",
       "file_number": "333-299353",
       "url": "https://www.sec.gov/Archives/edgar/data/1615219/999999999526003278/9999999995-26-003278-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1615219/999999999526003278/xslEFFECTX01%2Fprimary_doc.xml"
+      "document": "https://www.sec.gov/Archives/edgar/data/1615219/999999999526003278/xslEFFECTX01/primary_doc.xml"
     },
     {
       "form": "424B3",
@@ -137,7 +138,8 @@
       "accession": "0001193125-26-417053",
       "file_number": "333-299353",
       "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526417053/0001193125-26-417053-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526417053/dcoy-20261007.htm"
+      "document": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526417053/dcoy-20261007.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/1615219/999999999526003278/9999999995-26-003278-index.html"
     },
     {
       "form": "8-K",
@@ -169,7 +171,7 @@
       "accession": "9999999995-26-002352",
       "file_number": "333-297381",
       "url": "https://www.sec.gov/Archives/edgar/data/1615219/999999999526002352/9999999995-26-002352-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1615219/999999999526002352/xslEFFECTX01%2Fprimary_doc.xml"
+      "document": "https://www.sec.gov/Archives/edgar/data/1615219/999999999526002352/xslEFFECTX01/primary_doc.xml"
     },
     {
       "form": "424B3",
@@ -193,7 +195,8 @@
       "accession": "0001193125-26-300954",
       "file_number": "333-297381",
       "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526300954/0001193125-26-300954-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526300954/dcoy-20260710.htm"
+      "document": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526300954/dcoy-20260710.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/1615219/999999999526002352/9999999995-26-002352-index.html"
     },
     {
       "form": "8-K",
@@ -209,7 +212,7 @@
       "accession": "9999999995-26-002113",
       "file_number": "333-296773",
       "url": "https://www.sec.gov/Archives/edgar/data/1615219/999999999526002113/9999999995-26-002113-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1615219/999999999526002113/xslEFFECTX01%2Fprimary_doc.xml"
+      "document": "https://www.sec.gov/Archives/edgar/data/1615219/999999999526002113/xslEFFECTX01/primary_doc.xml"
     },
     {
       "form": "S-1",
@@ -217,7 +220,8 @@
       "accession": "0001193125-26-269891",
       "file_number": "333-296773",
       "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526269891/0001193125-26-269891-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526269891/dcoy-20260612.htm"
+      "document": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526269891/dcoy-20260612.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/1615219/999999999526002113/9999999995-26-002113-index.html"
     },
     {
       "form": "RW",

@@ -2,7 +2,7 @@
   "ticker": "NXL",
   "company": "Nexalin Technology, Inc.",
   "cik": 1527352,
-  "checked_at": "2026-11-29T17:35:11+00:00",
+  "checked_at": "2026-12-01T02:11:34+00:00",
   "shares_history": [
     {
       "asof": "2024-05-09",
@@ -809,6 +809,166 @@
           "qualifiers": [
             "Completed / executed wording"
           ]
+        },
+        {
+          "category": "Financing",
+          "excerpt": "of Common Stock (the “Common Warrant Shares”) issuable upon exercise of the common stock purchase warrants (the “Common Warrants”) issued to the Investor in a private placement pursuant to the Securities Purchase Agreement, dated August 19, 2026, by and between the Company and the Investor (the “August 2026 SPA”). To the extent that the issuance of AMPA Shares or Commitment Shares would result in the In",
+          "qualifiers": []
+        },
+        {
+          "category": "Listing / capital structure",
+          "excerpt": "o the Company’s Amended and Restated Certificate of Incorporation (the “Certificate of Amendment”) with the Secretary of State of Delaware to effect a 1-for-30 reverse stock split (the “Reverse Stock Split”) of the outstanding shares of the Company’s Common Stock. Effective August 28, 2026 at 5:00 p.m. Eastern Time, every 30 shares of our Common Stock, either issued or outstanding, immediately prior to the",
+          "qualifiers": []
+        }
+      ]
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-10-01",
+      "accession": "0001829126-26-010686",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626010686/0001829126-26-010686-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626010686/nexalintec_8k.htm",
+      "financing": [],
+      "catalysts": [
+        {
+          "category": "Listing / capital structure",
+          "excerpt": "th Nasdaq Listing Rule 5550(a)(2), which requires issuers listed on The Nasdaq Capital Market to maintain a closing bid price of at least $1.00 per share (the “Minimum Bid Price Requirement”). As previously reported in the Company’s Current Report on Form 8-K filed with the Securities and Exchange Commission on September 28, 2026, on September 25, 2026, the Company received a written notification (the “Notice”) from",
+          "qualifiers": []
+        }
+      ]
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-10-01",
+      "accession": "0001829126-26-010685",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626010685/0001829126-26-010685-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626010685/nexalintec_8k.htm",
+      "financing": [],
+      "catalysts": [
+        {
+          "category": "Commercial agreement",
+          "excerpt": "t to Section 13(a) of the Exchange Act. ☐ Item 1.01 Entry into a Material Definitive Agreement. On September 28, 2026, Nexalin Technology, Inc. (the “Company”) entered into a Distribution Agreement, effective as of September 22, 2026 (the “Agreement”), with the Original Distributors (as defined in the Agreement), acting as founders of, and on behalf of, INOVANEXA MEDICAL TECHNOLOGIES S.A., a Brazilian corporation in formati",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        }
+      ]
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-09-28",
+      "accession": "0001829126-26-010495",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626010495/0001829126-26-010495-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626010495/nexalintec_8k.htm",
+      "financing": [],
+      "catalysts": [
+        {
+          "category": "Listing / capital structure",
+          "excerpt": "nded transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. As previously reported, on September 1, 2026, Nexalin Technology, Inc. (the “Company”) presented its plan of compliance to the Hearings Panel (the “",
+          "qualifiers": []
+        }
+      ]
+    },
+    {
+      "form": "S-1",
+      "filed": "2026-09-03",
+      "accession": "0001829126-26-009723",
+      "file_number": "333-298744",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626009723/0001829126-26-009723-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626009723/nexalintech_s1.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/1527352/999999999526003253/9999999995-26-003253-index.html",
+      "financing": [
+        {
+          "category": "ATM",
+          "excerpt": "Justin Van Fleet, dated July 21, 2025 (incorporated herein by reference to Exhibit 10.1 to the Company’s Current Report on Form 8-K filed July 21, 2025). 10.20 Equity Distribution Agreement, dated April 23, 2025, between the Company and Maxim Group LLC (incorporated herein by reference to Exhibit 1.2 to the Company’s Resale Registration Statement on Form S-3 filed on April 23, 2025). 10.21 Underwriting Agreement, da",
+          "qualifiers": []
+        },
+        {
+          "category": "ATM",
+          "excerpt": "porated herein by reference to Exhibit 10.1 to the Company’s Current Report on Form 8-K filed on May 6, 2025). 10.22 Amendment No. 1, dated May 5, 2025, to the Equity Distribution Agreement, between the Company and Maxim Group LLC (incorporated herein by reference to Exhibit 10.1 to the Company’s Current Report on Form 8-K filed on May 5, 2025). 10.23 Amendment No. 2, dated October 15, 2025, to the Equity Distributi",
+          "qualifiers": []
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "itment Shares”) issuable to the Investor in payment of a commitment fee in connection with the AMPA; and (iii) up to 40,323 shares of Common Stock (the “Common Warrant Shares”) issuable upon exercise of the common stock purchase warrants (the “Common Warrants”) issued to the Investor in a private placement pursuant to the Securities Purchase Agreement, dated August 19, 2026, by and between the",
+          "qualifiers": []
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "ee in connection with the AMPA; and (iii) up to 40,323 shares of Common Stock (the “Common Warrant Shares”) issuable upon exercise of the common stock purchase warrants (the “Common Warrants”) issued to the Investor in a private placement pursuant to the Securities Purchase Agreement, dated August 19, 2026, by and between the Company and the Investor (the “August 2026 SPA”). To the extent that t",
+          "qualifiers": []
+        },
+        {
+          "category": "Convertible securities",
+          "excerpt": "ay of the fiscal year in which we have total annual gross revenues of $1.235 billion or more; (iii) the date on which we have issued more than $1 billion in nonconvertible debt during the previous three years; or (iv) the date on which we are deemed to be a large accelerated filer under applicable SEC rules. We expect that we will remain an emerging growth company for the foreseeable future, but cannot",
+          "qualifiers": []
+        },
+        {
+          "category": "Convertible securities",
+          "excerpt": "ial product revenue, we expect to finance our cash needs through equity offerings. To the extent that we raise additional capital through the sale of equity or convertible debt securities, your ownership interest will be diluted, and the terms of these securities may include liquidation or other preferences that adversely affect your rights as a stockholder. Debt financing and equity financing, if avail",
+          "qualifiers": []
+        },
+        {
+          "category": "Equity line",
+          "excerpt": "hares (the “AMPA Shares”) of Common Stock that we may issue and sell to Alumni Capital, LP (the “Investor”) from time to time in our discretion pursuant to the Any Market Purchase Agreement, dated August 19, 2026, by and between the Company and the Investor (the “AMPA”); (ii) up to 112,500 shares of Common Stock (the “Commitment Shares”) issuable to the Investor in payment of a commitment fee in connection with the",
+          "qualifiers": []
+        },
+        {
+          "category": "Equity line",
+          "excerpt": "ectus. See “Risk Factors.” Committed Equity Facility . On August 19, 2026, concurrently with the August 2026 SPA relating to this offering, we entered into the Any Market Purchase Agreement (“AMPA”) with the Investor, pursuant to which we have the right, but not the obligation, to direct the Investor to purchase up to $15,000,000 of shares of our common stock from time to time until the earlier of (i) the date on wh",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Offering",
+          "excerpt": "of Common Stock (the “Common Warrant Shares”) issuable upon exercise of the common stock purchase warrants (the “Common Warrants”) issued to the Investor in a private placement pursuant to the Securities Purchase Agreement, dated August 19, 2026, by and between the Company and the Investor (the “August 2026 SPA”). To the extent that the issuance of AMPA Shares or Commitment Shares would result in the In",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "offer of any securities in any jurisdiction in which such offer is unlawful. No action is being taken in any jurisdiction outside the United States to permit a public offering of our securities or possession or distribution of this prospectus in that jurisdiction. Persons who come into possession of this prospectus in jurisdictions outside the United States are required to inform themselves about and t",
+          "qualifiers": []
+        },
+        {
+          "category": "Resale",
+          "excerpt": "TEMBER 3, 2026 Preliminary PROSPECTUS NEXALIN TECHNOLOGY, INC. Up to 5,752,823 Shares of Common Stock This prospectus relates to the offering and resale by the selling stockholders listed herein (the “Selling Stockholders”) of up to an aggregate of 5,752,823 shares of our common stock, par value $0.001 per share (the “Common Stock”), consisting of (i) up to 5,600,000 shares (the “AMPA Shares”) of Common Sto",
+          "qualifiers": []
+        },
+        {
+          "category": "Resale",
+          "excerpt": "ALIN TECHNOLOGY, INC. Up to 5,752,823 Shares of Common Stock This prospectus relates to the offering and resale by the selling stockholders listed herein (the “Selling Stockholders”) of up to an aggregate of 5,752,823 shares of our common stock, par value $0.001 per share (the “Common Stock”), consisting of (i) up to 5,600,000 shares (the “AMPA Shares”) of Common Stock that we may issue and sell to Alumni C",
+          "qualifiers": []
+        },
+        {
+          "category": "Reverse split",
+          "excerpt": "o the Company’s Amended and Restated Certificate of Incorporation (the “Certificate of Amendment”) with the Secretary of State of Delaware to effect a 1-for-30 reverse stock split (the “Reverse Stock Split”) of the outstanding shares of the Company’s Common Stock. Effective August 28, 2026 at 5:00 p.m. Eastern Time, every 30 shares of our Common Stock, either issued or outstanding, immediately prior to the",
+          "qualifiers": []
+        },
+        {
+          "category": "Reverse split",
+          "excerpt": "d Restated Certificate of Incorporation (the “Certificate of Amendment”) with the Secretary of State of Delaware to effect a 1-for-30 reverse stock split (the “Reverse Stock Split”) of the outstanding shares of the Company’s Common Stock. Effective August 28, 2026 at 5:00 p.m. Eastern Time, every 30 shares of our Common Stock, either issued or outstanding, immediately prior to the filing and effectiveness",
+          "qualifiers": []
+        },
+        {
+          "category": "Liquidity warning",
+          "excerpt": "e if necessary. Our independent accountant’s audit report included in our annual report on Form 10-K for the year ended December 31, 2025, states that there is substantial doubt about our ability to continue as a going concern. We have incurred only losses since our inception, raising substantial doubt about our ability to continue as a going concern. Therefore, our ability to continue as a going concern is highly dependent upon us executing our busine",
+          "qualifiers": []
+        },
+        {
+          "category": "Liquidity warning",
+          "excerpt": "er 31, 2025, states that there is substantial doubt about our ability to continue as a going concern. We have incurred only losses since our inception, raising substantial doubt about our ability to continue as a going concern. Therefore, our ability to continue as a going concern is highly dependent upon us executing our business plan in the planned amount of time allotted and obtaining additional financing for our planned operations, if necessary. There can be no assurance that we will be able to raise a",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Regulatory / clinical",
+          "excerpt": "and enrollment are underway. The University of California, San Diego (“UCSD”) conducted a clinical study evaluating Nexalin’s Gen-2 SYNC device, which provided positive results in reducing pain in veteran patients with Mild Traumatic Brain Injury (mTBI). We also acquired software and related intellectual property during the second quarter of 2026 supporting our Nexalin NeuroCare™ digital health platform",
+          "qualifiers": []
         },
         {
           "category": "Financing",

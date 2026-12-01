@@ -2,7 +2,7 @@
   "ticker": "ELMT",
   "cik": 2101698,
   "company": "Elmet Group Co.",
-  "checked_at": "2026-11-29T17:35:21+00:00",
+  "checked_at": "2026-12-01T02:11:40+00:00",
   "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002101698.json",
   "shares_history": [
     {
@@ -194,7 +194,7 @@
       "accession": "9999999995-26-001297",
       "file_number": "333-294725",
       "url": "https://www.sec.gov/Archives/edgar/data/2101698/999999999526001297/9999999995-26-001297-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/2101698/999999999526001297/xslEFFECTX01%2Fprimary_doc.xml"
+      "document": "https://www.sec.gov/Archives/edgar/data/2101698/999999999526001297/xslEFFECTX01/primary_doc.xml"
     },
     {
       "form": "S-1/A",
@@ -202,7 +202,8 @@
       "accession": "0001213900-26-043190",
       "file_number": "333-294725",
       "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026043190/0001213900-26-043190-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026043190/ea0270360-05.htm"
+      "document": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026043190/ea0270360-05.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/2101698/999999999526001297/9999999995-26-001297-index.html"
     },
     {
       "form": "S-1",
@@ -210,7 +211,8 @@
       "accession": "0001213900-26-035970",
       "file_number": "333-294725",
       "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026035970/0001213900-26-035970-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026035970/ea0270360-04.htm"
+      "document": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026035970/ea0270360-04.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/2101698/999999999526001297/9999999995-26-001297-index.html"
     }
   ],
   "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."

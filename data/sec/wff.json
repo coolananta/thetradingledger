@@ -2,7 +2,7 @@
   "ticker": "WFF",
   "cik": 1980210,
   "company": "WF Holding Ltd",
-  "checked_at": "2026-11-29T17:36:43+00:00",
+  "checked_at": "2026-12-01T02:12:25+00:00",
   "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001980210.json",
   "shares_history": [
     {
@@ -123,7 +123,7 @@
       "accession": "9999999995-26-001949",
       "file_number": "333-296397",
       "url": "https://www.sec.gov/Archives/edgar/data/1980210/999999999526001949/9999999995-26-001949-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1980210/999999999526001949/xslEFFECTX01%2Fprimary_doc.xml"
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/999999999526001949/xslEFFECTX01/primary_doc.xml"
     },
     {
       "form": "F-3",
@@ -131,7 +131,8 @@
       "accession": "0001213900-26-063548",
       "file_number": "333-296397",
       "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026063548/0001213900-26-063548-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026063548/ea0292671-f3_wfholding.htm"
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026063548/ea0292671-f3_wfholding.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/1980210/999999999526001949/9999999995-26-001949-index.html"
     },
     {
       "form": "6-K",

@@ -7,7 +7,7 @@
     "ticker": "WHLR",
     "cik": 1527541,
     "company": "Wheeler Real Estate Investment Trust, Inc.",
-    "checked_at": "2026-11-29T17:35:40+00:00",
+    "checked_at": "2026-12-01T02:11:55+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001527541.json",
     "shares_history": [
       {
@@ -466,7 +466,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1527541,
-    "checked_at": "2026-11-29T17:35:40+00:00",
+    "checked_at": "2026-12-01T02:11:55+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -1057,9 +1057,232 @@
             "qualifiers": []
           }
         ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-24",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000469/whlr-20261124.htm",
+        "accession": "0001527541-26-000469",
+        "file_number": "001-35713",
+        "hits": [
+          {
+            "excerpt": "on which registered Common Stock, $0.01 par value per share WHLR Nasdaq Capital Market Series B Preferred Stock WHLRP Nasdaq Capital Market Series D Cumulative Convertible Preferred Stock WHLRD Nasdaq Capital Market 7.00% Subordinated Convertible Notes due 2031 WHLRL Nasdaq Capital Market Item 3.03. Material Modification to Rights of Security Holders. To the extent required by Item 3.03 of Form 8-K, the info",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ital Market Series B Preferred Stock WHLRP Nasdaq Capital Market Series D Cumulative Convertible Preferred Stock WHLRD Nasdaq Capital Market 7.00% Subordinated Convertible Notes due 2031 WHLRL Nasdaq Capital Market Item 3.03. Material Modification to Rights of Security Holders. To the extent required by Item 3.03 of Form 8-K, the information contained in Item 5.03 of this Current Report on Form 8-K is in",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-11-24",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000469/whlr-20261124.htm",
+        "accession": "0001527541-26-000469",
+        "file_number": "001-35713",
+        "hits": [
+          {
+            "excerpt": "is incorporated herein by reference. Item 5.03. Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year. Charter Amendments for One-for -Four Reverse Stock Split O n November 24, 2026 , in connection with a one- for-four reve rse stock split (the “ Reverse Stock Split ”) of the common stock, $0.01 par value per share (the \"Common Stock\"), of Wheeler Real Estate Investment Trust, Inc. (the",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "in Fiscal Year. Charter Amendments for One-for -Four Reverse Stock Split O n November 24, 2026 , in connection with a one- for-four reve rse stock split (the “ Reverse Stock Split ”) of the common stock, $0.01 par value per share (the \"Common Stock\"), of Wheeler Real Estate Investment Trust, Inc. (the \"Company\"), to be effective on November 27, 202 6 the Company filed two Articles of Amendment to its chart",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-11-24",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000469/whlr-20261124.htm",
+        "accession": "0001527541-26-000469",
+        "file_number": "001-35713",
+        "hits": [
+          {
+            "excerpt": "is incorporated herein by reference. Item 5.03. Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year. Charter Amendments for One-for -Four Reverse Stock Split O n November 24, 2026 , in connection with a one- for-four reve rse stock split (the “ Reverse Stock Split ”) of the common stock, $0.01 par value per share (the \"Common Stock\"), of Wheeler Real Estate Investment Trust, Inc. (the",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-20",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000467/a8-kmicnotesnovember202026.htm",
+        "accession": "0001527541-26-000467",
+        "file_number": "333-298634",
+        "hits": [
+          {
+            "excerpt": "on which registered Common Stock, $0.01 par value per share WHLR Nasdaq Capital Market Series B Preferred Stock WHLRP Nasdaq Capital Market Series D Cumulative Convertible Preferred Stock WHLRD Nasdaq Capital Market 7.00% Subordinated Convertible Notes due 2031 WHLRL Nasdaq Capital Market Item 1.01 Entry into a Material Definitive Agreement. Note Purchase Agreements As previously disclosed in a Current Repor",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ital Market Series B Preferred Stock WHLRP Nasdaq Capital Market Series D Cumulative Convertible Preferred Stock WHLRD Nasdaq Capital Market 7.00% Subordinated Convertible Notes due 2031 WHLRL Nasdaq Capital Market Item 1.01 Entry into a Material Definitive Agreement. Note Purchase Agreements As previously disclosed in a Current Report on Form 8-K filed with the Securities and Exchange Commission (the “S",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-20",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000467/a8-kmicnotesnovember202026.htm",
+        "accession": "0001527541-26-000467",
+        "file_number": "333-298634",
+        "hits": [
+          {
+            "excerpt": "s incorporated by reference into this Item 2.03. Item 3.02 Unregistered Sales of Equity Securities. The disclosures set forth in Item 1.01 above related to the private placement are incorporated by reference into this Item 3.02. The offer, sale and issuance of the Notes have not been and will not be registered under the Securities Act of 1933, as amended (the “Securities Act”), in reliance upon the exemp",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-11-20",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000467/a8-kmicnotesnovember202026.htm",
+        "accession": "0001527541-26-000467",
+        "file_number": "333-298634",
+        "hits": [
+          {
+            "excerpt": "of up to 710,466 shares of Series B Preferred Stock, without par value (the “ Series B Preferred Stock ”), of Wheeler Real Estate Investment Trust, Inc. by the selling stockholders identified in the Prospectus. Terms used but not defined in this Prospectus Supplement have the meanings ascribed to them in the Prospectus. We have attached to this Prospectus Supplement our Current Report on Form 8-K filed on N",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "to the Notes in accordance with Nasdaq Listing Rule 5635(d) (the “Stockholder Approval”), and (ii) the effectiveness of the registration statement covering the resale of all of the shares of Common Stock issuable pursuant to the Notes (the “Amortization Stock”)) have been satisfied. As of the date of this Current Report on Form 8-K, the Company has entered into Purchase Agreements for up to $13,6",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-11-20",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000467/a8-kmicnotesnovember202026.htm",
+        "accession": "0001527541-26-000467",
+        "file_number": "333-298634",
+        "hits": [
+          {
+            "excerpt": "Common Stock issuable pursuant to the Notes (the “Amortization Stock”)) have been satisfied. As of the date of this Current Report on Form 8-K, the Company has entered into Purchase Agreements for up to $13,601,000 in Notes. Terms of the Additional Notes The description of the terms of the Notes in Item 1.01 of the Prior Form 8-K is hereby incorporated herein by reference. Terms of the Purchase Agreements The descript",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-20",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000467/a8-kmicnotesnovember202026.htm",
+        "accession": "0001527541-26-000467",
+        "file_number": "333-298634",
+        "hits": [
+          {
+            "excerpt": "s incorporated by reference into this Item 2.03. Item 3.02 Unregistered Sales of Equity Securities. The disclosures set forth in Item 1.01 above related to the private placement are incorporated by reference into this Item 3.02. The offer, sale and issuance of the Notes have not been and will not be registered under the Securities Act of 1933, as amended (the “Securities Act”), in reliance upon the exemp",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-20",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000465/a8-kmicnotesnovember202026.htm",
+        "accession": "0001527541-26-000465",
+        "file_number": "333-299965",
+        "hits": [
+          {
+            "excerpt": "on which registered Common Stock, $0.01 par value per share WHLR Nasdaq Capital Market Series B Preferred Stock WHLRP Nasdaq Capital Market Series D Cumulative Convertible Preferred Stock WHLRD Nasdaq Capital Market 7.00% Subordinated Convertible Notes due 2031 WHLRL Nasdaq Capital Market Item 1.01 Entry into a Material Definitive Agreement. Note Purchase Agreements As previously disclosed in a Current Repor",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ital Market Series B Preferred Stock WHLRP Nasdaq Capital Market Series D Cumulative Convertible Preferred Stock WHLRD Nasdaq Capital Market 7.00% Subordinated Convertible Notes due 2031 WHLRL Nasdaq Capital Market Item 1.01 Entry into a Material Definitive Agreement. Note Purchase Agreements As previously disclosed in a Current Report on Form 8-K filed with the Securities and Exchange Commission (the “S",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-20",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000465/a8-kmicnotesnovember202026.htm",
+        "accession": "0001527541-26-000465",
+        "file_number": "333-299965",
+        "hits": [
+          {
+            "excerpt": "s incorporated by reference into this Item 2.03. Item 3.02 Unregistered Sales of Equity Securities. The disclosures set forth in Item 1.01 above related to the private placement are incorporated by reference into this Item 3.02. The offer, sale and issuance of the Notes have not been and will not be registered under the Securities Act of 1933, as amended (the “Securities Act”), in reliance upon the exemp",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-11-20",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000465/a8-kmicnotesnovember202026.htm",
+        "accession": "0001527541-26-000465",
+        "file_number": "333-299965",
+        "hits": [
+          {
+            "excerpt": "to the Notes in accordance with Nasdaq Listing Rule 5635(d) (the “Stockholder Approval”), and (ii) the effectiveness of the registration statement covering the resale of all of the shares of Common Stock issuable pursuant to the Notes (the “Amortization Stock”)) have been satisfied. As of the date of this Current Report on Form 8-K, the Company has entered into Purchase Agreements for up to $13,6",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-11-20",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000465/a8-kmicnotesnovember202026.htm",
+        "accession": "0001527541-26-000465",
+        "file_number": "333-299965",
+        "hits": [
+          {
+            "excerpt": "Common Stock issuable pursuant to the Notes (the “Amortization Stock”)) have been satisfied. As of the date of this Current Report on Form 8-K, the Company has entered into Purchase Agreements for up to $13,601,000 in Notes. Terms of the Additional Notes The description of the terms of the Notes in Item 1.01 of the Prior Form 8-K is hereby incorporated herein by reference. Terms of the Purchase Agreements The descript",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-20",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000465/a8-kmicnotesnovember202026.htm",
+        "accession": "0001527541-26-000465",
+        "file_number": "333-299965",
+        "hits": [
+          {
+            "excerpt": "s incorporated by reference into this Item 2.03. Item 3.02 Unregistered Sales of Equity Securities. The disclosures set forth in Item 1.01 above related to the private placement are incorporated by reference into this Item 3.02. The offer, sale and issuance of the Notes have not been and will not be registered under the Securities Act of 1933, as amended (the “Securities Act”), in reliance upon the exemp",
+            "qualifiers": []
+          }
+        ]
       }
     ],
-    "document_count": 3
+    "document_count": 6
   },
   "reviewed_context": [
     {

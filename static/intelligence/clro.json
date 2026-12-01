@@ -2,7 +2,7 @@
   "ticker": "CLRO",
   "company": "CLEARONE INC",
   "cik": 840715,
-  "checked_at": "2026-11-29T17:35:55+00:00",
+  "checked_at": "2026-12-01T02:12:00+00:00",
   "shares_history": [
     {
       "asof": "2024-03-29",
@@ -785,6 +785,116 @@
         {
           "category": "Listing / capital structure",
           "excerpt": "rrying amounts, and the conversion had no effect on the Company's financial position, results of operations, or cash flows. See Note 10 — Shareholders' Equity. Reverse Stock Split The Company completed a 1-for-15 reverse stock split of the Company's issued and outstanding common stock, par value $ 0.001 per share, effective at 5 : 00 p.m. Eastern Time on June 9, 2025. The common stock began trading on a sp",
+          "qualifiers": []
+        }
+      ]
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-10-15",
+      "accession": "0001753926-26-001940",
+      "file_number": "001-33660",
+      "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626001940/0001753926-26-001940-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/840715/000175392626001940/clro-20261014.htm",
+      "financing": [],
+      "catalysts": []
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-10-13",
+      "accession": "0001753926-26-001927",
+      "file_number": "001-33660",
+      "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626001927/0001753926-26-001927-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/840715/000175392626001927/clro-20261008.htm",
+      "financing": [],
+      "catalysts": [
+        {
+          "category": "Listing / capital structure",
+          "excerpt": "12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, $0.001 CLRO The NASDAQ Capital Market Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing As previously disclosed, on April 7, 2026, ClearOne, Inc. (the “Company”) received a notice from the Listing Qualifications Department (the “Staff”)",
+          "qualifiers": []
+        }
+      ]
+    },
+    {
+      "form": "S-1/A",
+      "filed": "2026-09-04",
+      "accession": "0001753926-26-001724",
+      "file_number": "333-298195",
+      "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626001724/0001753926-26-001724-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/840715/000175392626001724/MainDocument.htm",
+      "financing": [
+        {
+          "category": "Warrants",
+          "excerpt": "PLETION DATED SEPTEMBER 4 , 20 26 Minimum Offering: 2,857,143 Units Maximum Offering: 4,285,714 Units Each Unit consisting of one share of Common Stock and one Warrant to purchase one share of Common Stock ClearOne , Inc. We are offering , on a best-efforts basis, a minimum of 2,857,143 units (“Units”) and a maximum of 4,285,714 Units at a price of $3.50 per Unit. Each Unit consists of one shar",
+          "qualifiers": []
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "85,714 Units at a price of $3.50 per Unit. Each Unit consists of one share of our common stock, par value $0.001 per share ( the “ C ommon S tock ” ) , and one warrant to purchase one share of C ommon S tock ( “ Warrant ” ) . The Units have no stand-alone rights and will not be certificated or issued as stand-alone securities. The issuance of such Units may result in the issuance, in the aggreg",
+          "qualifiers": []
+        },
+        {
+          "category": "Convertible securities",
+          "excerpt": "to raise additional capital due to market conditions or strategic considerations. To the extent that additional capital is raised through the sale of equity or convertible debt securities, the issuance of these securities could result in further dilution to our stockholders. Business Overview and Corporate History ClearOne was incorporated in Utah in 1983 and reincorporated in Delaware in 2018. Effectiv",
+          "qualifiers": []
+        },
+        {
+          "category": "Convertible securities",
+          "excerpt": ",000 authorized shares of our preferred stock, 2,069,065 shares are designated as Class A Redeemable Preferred Stock and 5,100 shares are designated as Class B Convertible Preferred Stock. As of September 4 , 2026, 2,675,412 shares of C ommon S tock are issued and outstanding and no shares of preferred stock are issued and outstanding. There are no redemption or sinking fund provisions applicable to the shar",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "ant to said Section 8(a), may determine. EXPLANATORY NOTE This registration statement contains two forms of prospectuses: one to be used in connection with the public offering of up to 4,285,714 units through the placement agent named on the cover page of this prospectus (the “ Primary Offering Prospectus ”) and one to be used in connection with the potential resale by selling stockholders of up to 2,4",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "701 USA. Our telephone number is (801) 975‑7200 . 13 THE OFFERING Securities Offered By Us A minimum of 2,857,143 Units up to a maximum of 4,285,714 Units at a public offering price of $3.50 per Unit. Each Unit consists of one share of Common Stock and one Warrant to purchase one share of Common Stock. On August 25, 2026, a majority of our stockholders approved the potential issuance of the Units for p",
+          "qualifiers": []
+        },
+        {
+          "category": "Resale",
+          "excerpt": "placement agent named on the cover page of this prospectus (the “ Primary Offering Prospectus ”) and one to be used in connection with the potential resale by selling stockholders of up to 2,496,162 shares of Common Stock (the “Resale Prospectus”). The Resale Prospectus is substantively identical to the Primary Offering Prospectus, except for the following principal points: they contain different outside a",
+          "qualifiers": []
+        },
+        {
+          "category": "Resale",
+          "excerpt": ", “Description of the Securities We are Offering ” and “Legal Matters” sections of the Primary Offering Prospectus are deleted from the Resale Prospectus; a “ Selling Stockholders ” section is included in the Resale Prospectus; and they contain different “ Plan of Distribution ” sections. The Company has included in this registration statement a set of alternate pages after the back-cover page of the Prima",
+          "qualifiers": []
+        },
+        {
+          "category": "Liquidity warning",
+          "excerpt": "uire additional financing to fund our operations and obligations, which may not be available to us on acceptable terms or at all, and our auditor has expressed substantial doubt about our ability to continue as a going concern . As of December 31, 2025, we had approximately $0.7 million of cash and cash equivalents and restricted cash. Following the October 2025 disposition of certain operating assets and the resulting reduction in revenue-generating a",
+          "qualifiers": []
+        },
+        {
+          "category": "Liquidity warning",
+          "excerpt": "ears ended December 31, 2025 and 2024 have been prepared on a going concern basis. We have incurred significant losses and experienced negative cash flows, and substantial doubt exists about our ability to continue as a going concern. We may not be able to obtain the necessary financing, complete a Strategic Transaction, or otherwise improve our liquidity position on acceptable terms or at all. The outcome of these matters cannot be predicted with any certain",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Regulatory / clinical",
+          "excerpt": "vice was initially available in the United Kingdom, France, Germany and several other countries at a price of approximately USD $115,000. In February 2013, the FDA approved Argus II under a n HDE , and in August 2013, the reimbursement price for Medicare patients was approved at approximately $150,000. More than 350 profoundly blind people around the world have received Argus II retinal implants. Ma",
+          "qualifiers": []
+        },
+        {
+          "category": "Commercial agreement",
+          "excerpt": "and pursuing strategic alternatives, including potential mergers or other transaction s intended to maximize stockholder value. The Merger On July 1, 2026, we entered into an Agreement and Plan of Merger (the “ Merger Agreement ” ) by and among ClearOne , CLRO Merger Sub, Inc., a wholly-owned subsidiary of ClearOne ( “ Merger Sub ” ), Vivani Medical, Inc. ( “ Vivani ” ), and Cortigent , a wholly owned subsidiar",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Financing",
+          "excerpt": "on April 21, 2026. Significant Ownership Changes On October 30 , 2025, Edward D. Bagley sold 700,000 shares of Common Stock to First Finance Ltd. pursuant to a Securities Purchase Agreement dated as of October 30, 2025 by and between First Finance Ltd. and Edward D. Bagley at a purchase price of $3.00 per share of Common Stock . Effective November 24, 2025, First Finance Ltd. converted 3,026 shares of our Class B Pr",
+          "qualifiers": []
+        },
+        {
+          "category": "Listing / capital structure",
+          "excerpt": "e with the requirement to maintain a minimum bid price of $1.00 per share for continued listing on Nasdaq, as set forth in Nasdaq Listing Rule 5550(a)(2) (the “Minimum Bid Price Requirement”), which matter serves as a basis for delisting our securities from Nasdaq. Nasdaq provided us with a 180-day compliance period through December 17, 2024 to regain compliance. On December 18, 2024, we received a letter from Nasda",
           "qualifiers": []
         }
       ]

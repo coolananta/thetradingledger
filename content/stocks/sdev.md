@@ -7,7 +7,7 @@
     "ticker": "SDEV",
     "cik": 1389545,
     "company": "Stablecoin Development Corp",
-    "checked_at": "2026-11-29T17:36:52+00:00",
+    "checked_at": "2026-12-01T02:12:30+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001389545.json",
     "shares_history": [
       {
@@ -102,7 +102,7 @@
         "accession": "9999999995-26-003602",
         "file_number": "333-298229",
         "url": "https://www.sec.gov/Archives/edgar/data/1389545/999999999526003602/9999999995-26-003602-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1389545/999999999526003602/xslEFFECTX01%2Fprimary_doc.xml"
+        "document": "https://www.sec.gov/Archives/edgar/data/1389545/999999999526003602/xslEFFECTX01/primary_doc.xml"
       },
       {
         "form": "S-3",
@@ -134,7 +134,8 @@
         "accession": "0001437749-26-037180",
         "file_number": "333-298229",
         "url": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926037180/0001437749-26-037180-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926037180/sdev20261114_s3a.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926037180/sdev20261114_s3a.htm",
+        "effect_notice": "https://www.sec.gov/Archives/edgar/data/1389545/999999999526003602/9999999995-26-003602-index.html"
       },
       {
         "form": "8-K",
@@ -166,7 +167,8 @@
         "accession": "0001437749-26-033525",
         "file_number": "333-298229",
         "url": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926033525/0001437749-26-033525-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926033525/sdev20261023_s3a.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926033525/sdev20261023_s3a.htm",
+        "effect_notice": "https://www.sec.gov/Archives/edgar/data/1389545/999999999526003602/9999999995-26-003602-index.html"
       },
       {
         "form": "S-3/A",
@@ -174,7 +176,8 @@
         "accession": "0001437749-26-032232",
         "file_number": "333-298229",
         "url": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926032232/0001437749-26-032232-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926032232/sdev20261004_s3a.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926032232/sdev20261004_s3a.htm",
+        "effect_notice": "https://www.sec.gov/Archives/edgar/data/1389545/999999999526003602/9999999995-26-003602-index.html"
       },
       {
         "form": "8-K",
@@ -198,7 +201,8 @@
         "accession": "0001437749-26-030554",
         "file_number": "333-298229",
         "url": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926030554/0001437749-26-030554-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926030554/sdev20260914_s3a.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926030554/sdev20260914_s3a.htm",
+        "effect_notice": "https://www.sec.gov/Archives/edgar/data/1389545/999999999526003602/9999999995-26-003602-index.html"
       },
       {
         "form": "8-K",
@@ -214,7 +218,8 @@
         "accession": "0001437749-26-027018",
         "file_number": "333-298229",
         "url": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926027018/0001437749-26-027018-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926027018/nby20260806_s3.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926027018/nby20260806_s3.htm",
+        "effect_notice": "https://www.sec.gov/Archives/edgar/data/1389545/999999999526003602/9999999995-26-003602-index.html"
       },
       {
         "form": "8-K",
@@ -375,7 +380,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1389545,
-    "checked_at": "2026-11-29T17:36:52+00:00",
+    "checked_at": "2026-12-01T02:12:30+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -1198,8 +1203,336 @@
         ]
       }
     ],
-    "evidence": [],
-    "document_count": 0
+    "evidence": [
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-11-23",
+        "form": "S-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926038070/sdev20261118_s3.htm",
+        "accession": "0001437749-26-038070",
+        "file_number": "333-300227",
+        "hits": [
+          {
+            "excerpt": "units, or any combination thereof, in one or more offerings in amounts, at prices and on terms determined at the time of such offering or offerings; and ● an “at the market offering” prospectus (the “ATM Prospectus”) covering the offering, issuance and sale by the registrant of up to $200,000,000 of shares of our common stock that may be issued and sold from time to time under the ATM Sales Agreement, dated",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ed in these documents, including statements regarding our digital asset strategy, our intended use of proceeds, the expected pace and amount of sales under our at-the-market offering programs or other offerings, our future acquisitions of SKY tokens or other digital assets, the expected results of our staking activities, the Sky Protocol and the market for SKY, our liquidity and capital resources, the remedia",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-23",
+        "form": "S-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926038070/sdev20261118_s3.htm",
+        "accession": "0001437749-26-038070",
+        "file_number": "333-300227",
+        "hits": [
+          {
+            "excerpt": "prospectus which covers the offer and sale from time to time of shares of our common stock, shares of our preferred stock, depositary shares, debt securities, warrants, subscription rights, purchase contracts or units, or any combination thereof, in one or more offerings in amounts, at prices and on terms determined at the time of such offering or offerings; and ● an “at the market offering” pr",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "SUBJECT TO COMPLETION, DATED NOVEMBER 23, 2026 STABLECOIN DEVELOPMENT CORPORATION $1,000,000,000 Common Stock Preferred Stock Depositary Shares Debt Securities Warrants Subscription Rights Purchase Contracts Units From time to time, we may offer and sell up to $1,000,000,000 of any combination of our common stock, preferred stock, depositary shares, debt securities, warrants, subscription rights",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-23",
+        "form": "S-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926038070/sdev20261118_s3.htm",
+        "accession": "0001437749-26-038070",
+        "file_number": "333-300227",
+        "hits": [
+          {
+            "excerpt": "ON OF DEBT SECURITIES We may issue debt securities from time to time, in one or more series, as either senior or subordinated debt or as senior or subordinated convertible debt. While the terms we have summarized below will apply generally to any debt securities that we may offer under this prospectus, we will describe the particular terms of any debt securities that we may offer in more detail in the a",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "tions, even if we believe that we have sufficient funds for our current or future operating plans. If we raise additional capital through the sale of equity or convertible debt securities, the issuance of these securities could result in further dilution to our stockholders. PLAN OF DISTRIBUTION We have entered into the ATM Sales Agreement with Virtu, under which we may offer and sell our shares of comm",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-23",
+        "form": "S-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926038070/sdev20261118_s3.htm",
+        "accession": "0001437749-26-038070",
+        "file_number": "333-300227",
+        "hits": [
+          {
+            "excerpt": "ether Investments, S.A. de C.V. (“Tether”) and Sky Frontier Foundation (together with R01, Framework and Tether, the “Purchasers” and each, a “Purchaser”) in a private placement (the “January 2026 Private Placement”) for pre-funded warrants (the “January 2026 Pre-Funded Warrants”) exercisable for an aggregate of 167,539,227 shares of Common Stock at an exercise price of $0.05 per share, for aggregate gro",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "her”) and Sky Frontier Foundation (together with R01, Framework and Tether, the “Purchasers” and each, a “Purchaser”) in a private placement (the “January 2026 Private Placement”) for pre-funded warrants (the “January 2026 Pre-Funded Warrants”) exercisable for an aggregate of 167,539,227 shares of Common Stock at an exercise price of $0.05 per share, for aggregate gross proceeds of approximately $134.0 m",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-11-23",
+        "form": "S-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926038070/sdev20261118_s3.htm",
+        "accession": "0001437749-26-038070",
+        "file_number": "333-300227",
+        "hits": [
+          {
+            "excerpt": ",” “we,” “our” or “us” in this prospectus refer to Stablecoin Development Corporation. 1 Table of Contents On February 20, 2026, the Company effected a 1-for-5 reverse stock split (the “Reverse Stock Split”). All share numbers and per-share figures in this prospectus are presented on a post-split basis, unless otherwise indicated. PROSPECTUS SUMMARY This summary highlights selected information contained el",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "this prospectus refer to Stablecoin Development Corporation. 1 Table of Contents On February 20, 2026, the Company effected a 1-for-5 reverse stock split (the “Reverse Stock Split”). All share numbers and per-share figures in this prospectus are presented on a post-split basis, unless otherwise indicated. PROSPECTUS SUMMARY This summary highlights selected information contained elsewhere in this prospectus",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-23",
+        "form": "S-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926038070/sdev20261118_s3.htm",
+        "accession": "0001437749-26-038070",
+        "file_number": "333-300227",
+        "hits": [
+          {
+            "excerpt": "units, or any combination thereof, in one or more offerings in amounts, at prices and on terms determined at the time of such offering or offerings; and ● an “at the market offering” prospectus (the “ATM Prospectus”) covering the offering, issuance and sale by the registrant of up to $200,000,000 of shares of our common stock that may be issued and sold from time to time under the ATM Sales Agreement, dated",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-11-23",
+        "form": "S-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926038070/sdev20261118_s3.htm",
+        "accession": "0001437749-26-038070",
+        "file_number": "333-300227",
+        "hits": [
+          {
+            "excerpt": ",” “we,” “our” or “us” in this prospectus refer to Stablecoin Development Corporation. 1 Table of Contents On February 20, 2026, the Company effected a 1-for-5 reverse stock split (the “Reverse Stock Split”). All share numbers and per-share figures in this prospectus are presented on a post-split basis, unless otherwise indicated. PROSPECTUS SUMMARY This summary highlights selected information contained el",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-11-17",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926037420/sdev20261116_8k.htm",
+        "accession": "0001437749-26-037420",
+        "file_number": "001-33678",
+        "hits": [
+          {
+            "excerpt": "(“Virtu”) to sell shares of its common stock, par value $0.01 per share (the “Common Stock,” and such shares, the “ATM Shares”), from time to time, through an “at the market offering” program under which Virtu, acting as sales agent or principal, will offer and sell the ATM Shares. The sales, if any, of the ATM Shares made under the Sales Agreement will be made by any method permitted by law deemed to be an “",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "offer and sell the ATM Shares. The sales, if any, of the ATM Shares made under the Sales Agreement will be made by any method permitted by law deemed to be an “at the market offering” as defined in Rule 415 promulgated under the Securities Act of 1933, as amended. The Company previously filed a prospectus supplement (the “Original Prospectus”) to the prospectus included in the Company’s Registration Statement",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-17",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926037420/sdev20261116_8k.htm",
+        "accession": "0001437749-26-037420",
+        "file_number": "001-33678",
+        "hits": [
+          {
+            "excerpt": "(“Virtu”) to sell shares of its common stock, par value $0.01 per share (the “Common Stock,” and such shares, the “ATM Shares”), from time to time, through an “at the market offering” program under which Virtu, acting as sales agent or principal, will offer and sell the ATM Shares. The sales, if any, of the ATM Shares made under the Sales Agreement will be made by any method permitted by law deemed to be an “",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-11-17",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926037418/sdev20261116_424b5.htm",
+        "accession": "0001437749-26-037418",
+        "file_number": "333-290712",
+        "hits": [
+          {
+            "excerpt": "Stock on the NYSE American was $0.71 per share. Sales of our Common Stock, if any, under this Prospectus Supplement may be made by any method deemed to be an “at the market offering” as defined in Rule 415(a)(4) under the Securities Act. Virtu is not required to sell any specific amount of securities, but will act as our sales agent using commercially reasonable efforts consistent with its normal trading and",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-17",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926037418/sdev20261116_424b5.htm",
+        "accession": "0001437749-26-037418",
+        "file_number": "333-290712",
+        "hits": [
+          {
+            "excerpt": "Stock on the NYSE American was $0.71 per share. Sales of our Common Stock, if any, under this Prospectus Supplement may be made by any method deemed to be an “at the market offering” as defined in Rule 415(a)(4) under the Securities Act. Virtu is not required to sell any specific amount of securities, but will act as our sales agent using commercially reasonable efforts consistent with its normal trading and",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-11-16",
+        "form": "S-3/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926037180/sdev20261114_s3a.htm",
+        "accession": "0001437749-26-037180",
+        "file_number": "333-298229",
+        "hits": [
+          {
+            "excerpt": "of SKY are opportunistic and are executed exclusively through open-market transactions. Acquisitions are funded by available cash, proceeds from the Company’s at-the-market offering program (the “ATM Program”), for which Virtu Americas LLC acts as sales agent and under which approximately $83.2 million remained available of the $100.0 million program as of September 30, 2026, and by potential future financin",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-16",
+        "form": "S-3/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926037180/sdev20261114_s3a.htm",
+        "accession": "0001437749-26-037180",
+        "file_number": "333-298229",
+        "hits": [
+          {
+            "excerpt": "information in the prospectus, including the number of shares of common stock and the number of shares of common stock issuable upon the exercise of pre-funded warrants being offered in this Registration Statement to reflect the cashless exercise on October 13, 2026 by Tether Investments, S.A. de C.V. of a portion of its pre-funded warrant, resulting in the issuance of 5,546,110 shares of common",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "offered in this Registration Statement to reflect the cashless exercise on October 13, 2026 by Tether Investments, S.A. de C.V. of a portion of its pre-funded warrant, resulting in the issuance of 5,546,110 shares of common stock, with 197,652 shares having been withheld in net settlement of the exercise price. This Amendment does not register any additional securities. Table of Contents The i",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-16",
+        "form": "S-3/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926037180/sdev20261114_s3a.htm",
+        "accession": "0001437749-26-037180",
+        "file_number": "333-298229",
+        "hits": [
+          {
+            "excerpt": "ether Investments, S.A. de C.V. (“Tether”) and Sky Frontier Foundation (together with R01, Framework and Tether, the “Purchasers” and each, a “Purchaser”) in a private placement that closed on January 16, 2026 (the “January 2026 Private Placement”). The registration of the January 2026 Pre-Funded Warrant Shares and the January 2026 Exercise Shares is required by the Investors’ Rights Agreement dated Janu",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "n (together with R01, Framework and Tether, the “Purchasers” and each, a “Purchaser”) in a private placement that closed on January 16, 2026 (the “January 2026 Private Placement”). The registration of the January 2026 Pre-Funded Warrant Shares and the January 2026 Exercise Shares is required by the Investors’ Rights Agreement dated January 16, 2026 (the “IRA”), which requires the Company to file, and to",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-11-16",
+        "form": "S-3/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926037180/sdev20261114_s3a.htm",
+        "accession": "0001437749-26-037180",
+        "file_number": "333-298229",
+        "hits": [
+          {
+            "excerpt": "s Amendment does not register any additional securities. Table of Contents The information contained in this prospectus is not complete and may be changed. The selling stockholders may not sell these securities pursuant to this registration statement until the registration statement filed with the Securities and Exchange Commission is effective. This prospectus is not an offer to sell these securities and i",
+            "qualifiers": []
+          },
+          {
+            "excerpt": ",795,465 shares of Common Stock Underlying January 2026 Pre-Funded Warrants This prospectus relates to the resale or other disposition from time to time by the selling stockholders identified in this prospectus, including their transferees, pledgees, donees or successors, of up to an aggregate of 212,678,607 shares of our common stock, par value $0.01 per share (“Common Stock”), consisting of: (i) 50,883,14",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-11-16",
+        "form": "S-3/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926037180/sdev20261114_s3a.htm",
+        "accession": "0001437749-26-037180",
+        "file_number": "333-298229",
+        "hits": [
+          {
+            "excerpt": "change of the Company’s name from “NovaBay Pharmaceuticals, Inc.” to “Stablecoin Development Corporation.” On February 20, 2026, the Company effected a 1-for-5 reverse stock split (the “Reverse Stock Split”). All share numbers and per-share figures in this prospectus are presented on a post-split basis, unless otherwise indicated. 1 Table of Contents PROSPECTUS SUMMARY This summary provides an overview of",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "me from “NovaBay Pharmaceuticals, Inc.” to “Stablecoin Development Corporation.” On February 20, 2026, the Company effected a 1-for-5 reverse stock split (the “Reverse Stock Split”). All share numbers and per-share figures in this prospectus are presented on a post-split basis, unless otherwise indicated. 1 Table of Contents PROSPECTUS SUMMARY This summary provides an overview of selected information inclu",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-16",
+        "form": "S-3/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926037180/sdev20261114_s3a.htm",
+        "accession": "0001437749-26-037180",
+        "file_number": "333-298229",
+        "hits": [
+          {
+            "excerpt": "Shares and the Preferred Conversion Shares collectively as the “Securities” in this prospectus. The January 2026 Pre-Funded Warrants were issued pursuant to a Securities Purchase Agreement, dated as of January 16, 2026 (the “January 2026 SPA”), by and among Stablecoin Development Corporation (the “Company”), R01 Fund LP (“R01”), Framework Ventures IV L.P. (“Framework”), Tether Investments, S.A. de C.V. (“Tether”) a",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-11-16",
+        "form": "S-3/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926037180/sdev20261114_s3a.htm",
+        "accession": "0001437749-26-037180",
+        "file_number": "333-298229",
+        "hits": [
+          {
+            "excerpt": "change of the Company’s name from “NovaBay Pharmaceuticals, Inc.” to “Stablecoin Development Corporation.” On February 20, 2026, the Company effected a 1-for-5 reverse stock split (the “Reverse Stock Split”). All share numbers and per-share figures in this prospectus are presented on a post-split basis, unless otherwise indicated. 1 Table of Contents PROSPECTUS SUMMARY This summary provides an overview of",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Results / guidance",
+        "filed": "2026-10-29",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926033952/sdev20261027_8k.htm",
+        "accession": "0001437749-26-033952",
+        "file_number": "001-33678",
+        "hits": [
+          {
+            "excerpt": "2. Results of Operations and Financial Condition. On October 29, 2026, Stablecoin Development Corporation (the “Company”) issued a press release announcing its financial results for the quarter ended September 30, 2026. A copy of the press release is furnished as Exhibit 99.1 to this Current Report on Form 8-K. The information disclosed under this Item 2.02, including Exhibit 99.1 hereto, is being “furnished",
+            "qualifiers": []
+          }
+        ]
+      }
+    ],
+    "document_count": 6
   },
   "reviewed_context": [],
   "seo_noindex": true

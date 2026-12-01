@@ -2,7 +2,7 @@
   "ticker": "AKAN",
   "company": "AKANDA CORP.",
   "cik": 1888014,
-  "checked_at": "2026-11-29T17:35:26+00:00",
+  "checked_at": "2026-12-01T02:11:44+00:00",
   "shares_history": [
     {
       "asof": "2022-04-30",
@@ -536,6 +536,244 @@
           "qualifiers": []
         }
       ]
+    },
+    {
+      "form": "F-1/A",
+      "filed": "2026-10-19",
+      "accession": "0001213900-26-110457",
+      "file_number": "333-299253",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026110457/0001213900-26-110457-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026110457/ea0308777-f1a1_akanda.htm",
+      "financing": [
+        {
+          "category": "Warrants",
+          "excerpt": "ation, or sale is not permitted. SUBJECT TO COMPLETION DATED OCTOBER 19, 2026 PRELIMINARY PROSPECTUS Up to 10,869,565 Common Shares Up to 10,869,565 Pre-Funded Warrants to Purchase 10,869,565 Common Shares Up to 10,869,565 Common Shares Underlying the Pre-Funded Warrants Akanda Corp. We are offering up to 10,869,565 of our Common Shares, no par value (the “ Common Shares ”) at an assumed public",
+          "qualifiers": []
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "to 10,869,565 Common Shares Up to 10,869,565 Pre-Funded Warrants to Purchase 10,869,565 Common Shares Up to 10,869,565 Common Shares Underlying the Pre-Funded Warrants Akanda Corp. We are offering up to 10,869,565 of our Common Shares, no par value (the “ Common Shares ”) at an assumed public offering price of $1.38, which is the latest reported sale price of our Common Share on The Nasdaq Capi",
+          "qualifiers": []
+        },
+        {
+          "category": "Convertible securities",
+          "excerpt": "e ”), which resulted in Halo owning 49.6% of our issued and outstanding Common Shares (the “ Halo Transfer ”) at the time. On March 14, 2024, and pursuant to a convertible debenture agreement between Akanda and Halo, Akanda issued 29 Common Shares to Halo to settle the principal amount and accrued interest (at the time of conversion) of $6,582,980 owing to Halo as per the terms of the convertible debenture a",
+          "qualifiers": []
+        },
+        {
+          "category": "Convertible securities",
+          "excerpt": "ed 29 Common Shares to Halo to settle the principal amount and accrued interest (at the time of conversion) of $6,582,980 owing to Halo as per the terms of the convertible debenture agreement. On April 20, 2024, Akanda, Cannahealth, The Flowr Corporation (“ Flowr ”) and Holigen Limited (“ Holigen ”), a wholly-owned subsidiary of Flowr entered into a share purchase agreement (the “ Holigen Agreement ”) whereb",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Offering",
+          "excerpt": "hares Underlying the Pre-Funded Warrants Akanda Corp. We are offering up to 10,869,565 of our Common Shares, no par value (the “ Common Shares ”) at an assumed public offering price of $1.38, which is the latest reported sale price of our Common Share on The Nasdaq Capital Market on October 13, 2026, for gross proceeds of $15,000,000. We are also offering pre-funded warrants each to purchase one Common",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "pital Market under the symbol “AKAN”. The last sale price of our Common Share as reported by The Nasdaq Capital Market on October 13, 2026 was $1.38. The final public offering price per Common Share will be determined through negotiation between us and the underwriters in this offering and will take into account the recent market price of our Common Shares, the general condition of the securities marke",
+          "qualifiers": []
+        },
+        {
+          "category": "Resale",
+          "excerpt": "he anticipation of such sales, could make it more difficult for us to sell equity or equity-related securities in the future at a desirable time and price. The resale of Common Shares by stockholders in the public market or otherwise or the perception that such sales could occur, could also harm the prevailing market price of our Common Shares. 30 We may not be able to maintain a listing of our C",
+          "qualifiers": []
+        },
+        {
+          "category": "Reverse split",
+          "excerpt": "nd reporting currency is the U.S. dollar, the legal currency of the United States (“USD”, “US$” or “$”). On August 26, 2025, the Company effected a 3.125-for-1 reverse stock split on its common shares, on January 12, 2026, the Company effected a 5-for-1 reverse stock split on its common shares and, on April 13, 2026, the Company effected a 4.5-for-1 reverse stock split on its common shares. Except as speci",
+          "qualifiers": []
+        },
+        {
+          "category": "Reverse split",
+          "excerpt": "” or “$”). On August 26, 2025, the Company effected a 3.125-for-1 reverse stock split on its common shares, on January 12, 2026, the Company effected a 5-for-1 reverse stock split on its common shares and, on April 13, 2026, the Company effected a 4.5-for-1 reverse stock split on its common shares. Except as specifically provided to the contrary or as provided in the historical financial statements include",
+          "qualifiers": []
+        },
+        {
+          "category": "Liquidity warning",
+          "excerpt": "n be given that our revenues will increase or that additional financing will be available, or if available, will be on acceptable terms. These conditions raise substantial doubt about our ability to continue as a going concern. If adequate working capital is not available, we may be forced to discontinue operations, which would cause investors to lose their entire investment. 10 We are currently not in compliance with Nasdaq’s minimum stockholders’ equ",
+          "qualifiers": []
+        },
+        {
+          "category": "Liquidity warning",
+          "excerpt": "n be given that our revenues will increase or that additional financing will be available, or if available, will be on acceptable terms. These conditions raise substantial doubt about our ability to continue as a going concern. If adequate working capital is not available, we may be forced to discontinue operations, which would cause investors to lose their entire investment. Cash Flows - Year Ended December 31, 2025 Compared to the Year Ended December",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Commercial agreement",
+          "excerpt": "ny, and its executive officers. In 2025, Christopher Cooper received $100,000 as compensation for his service as President of First Towers. The Company has not entered into an agreement with Mr. Cooper for compensation in connection with his service as Chief Executive Officer of the Company. Stock Option Plan The Company has a 2021 Equity Incentive Plan (the “ Stock Option Plan ” or the “ Plan ”) whereby it may",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Financing",
+          "excerpt": "subject to all corporate governance requirements. Recent Developments January 2026 Convertible Note Transaction On January 21, 2026, the Company entered into a Securities Purchase Agreement dated January 20, 2026 (the “ January Purchase Agreement ”) with certain institutional investors (the “ January Investors ”) to issue and sell to each of the January Investors a convertible promissory note (each, individually, a",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Listing / capital structure",
+          "excerpt": "nd reporting currency is the U.S. dollar, the legal currency of the United States (“USD”, “US$” or “$”). On August 26, 2025, the Company effected a 3.125-for-1 reverse stock split on its common shares, on January 12, 2026, the Company effected a 5-for-1 reverse stock split on its common shares and, on April 13, 2026, the Company effected a 4.5-for-1 reverse stock split on its common shares. Except as speci",
+          "qualifiers": []
+        }
+      ]
+    },
+    {
+      "form": "F-1",
+      "filed": "2026-10-01",
+      "accession": "0001213900-26-105921",
+      "file_number": "333-299253",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026105921/0001213900-26-105921-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026105921/ea0302976-f1_akanda.htm",
+      "financing": [
+        {
+          "category": "Warrants",
+          "excerpt": "citation, or sale is not permitted. SUBJECT TO COMPLETION DATED OCTOBER 1, 2026 PRELIMINARY PROSPECTUS Up to 4,823,151 Common Shares Up to 4,823,151 Pre-Funded Warrants to Purchase 4,823,151 Common Shares Up to 4,823,151 Common Shares Underlying the Pre-Funded Warrants Akanda Corp. We are offering up to 4,823,151 of our Common Shares, no par value (the “ Common Shares ”) at an assumed public off",
+          "qualifiers": []
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "S Up to 4,823,151 Common Shares Up to 4,823,151 Pre-Funded Warrants to Purchase 4,823,151 Common Shares Up to 4,823,151 Common Shares Underlying the Pre-Funded Warrants Akanda Corp. We are offering up to 4,823,151 of our Common Shares, no par value (the “ Common Shares ”) at an assumed public offering price of $3.11, which is the latest reported sale price of our Common Share on The Nasdaq Capit",
+          "qualifiers": []
+        },
+        {
+          "category": "Convertible securities",
+          "excerpt": "e ”), which resulted in Halo owning 49.6% of our issued and outstanding Common Shares (the “ Halo Transfer ”) at the time. On March 14, 2024, and pursuant to a convertible debenture agreement between Akanda and Halo, Akanda issued 29 Common Shares to Halo to settle the principal amount and accrued interest (at the time of conversion) of $6,582,980 owing to Halo as per the terms of the convertible debenture a",
+          "qualifiers": []
+        },
+        {
+          "category": "Convertible securities",
+          "excerpt": "ed 29 Common Shares to Halo to settle the principal amount and accrued interest (at the time of conversion) of $6,582,980 owing to Halo as per the terms of the convertible debenture agreement. On April 20, 2024, Akanda, Cannahealth, The Flowr Corporation (“ Flowr ”) and Holigen Limited (“ Holigen ”), a wholly-owned subsidiary of Flowr entered into a share purchase agreement (the “ Holigen Agreement ”) whereb",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Offering",
+          "excerpt": "Shares Underlying the Pre-Funded Warrants Akanda Corp. We are offering up to 4,823,151 of our Common Shares, no par value (the “ Common Shares ”) at an assumed public offering price of $3.11, which is the latest reported sale price of our Common Share on The Nasdaq Capital Market on September 23, 2026, for gross proceeds of $15,000,000. We are also offering pre-funded warrants each to purchase one Comm",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "tal Market under the symbol “AKAN”. The last sale price of our Common Share as reported by The Nasdaq Capital Market on September 23, 2026 was $3.11. The final public offering price per Common Share will be determined through negotiation between us and the underwriters in this offering and will take into account the recent market price of our Common Shares, the general condition of the securities marke",
+          "qualifiers": []
+        },
+        {
+          "category": "Resale",
+          "excerpt": "he anticipation of such sales, could make it more difficult for us to sell equity or equity-related securities in the future at a desirable time and price. The resale of Common Shares by stockholders in the public market or otherwise or the perception that such sales could occur, could also harm the prevailing market price of our Common Shares. 30 We may not be able to maintain a listing of our C",
+          "qualifiers": []
+        },
+        {
+          "category": "Reverse split",
+          "excerpt": "nd reporting currency is the U.S. dollar, the legal currency of the United States (“USD”, “US$” or “$”). On August 26, 2025, the Company effected a 3.125-for-1 reverse stock split on its common shares, on January 12, 2026, the Company effected a 5-for-1 reverse stock split on its common shares and, on April 13, 2026, the Company effected a 4.5-for-1 reverse stock split on its common shares. Except as speci",
+          "qualifiers": []
+        },
+        {
+          "category": "Reverse split",
+          "excerpt": "” or “$”). On August 26, 2025, the Company effected a 3.125-for-1 reverse stock split on its common shares, on January 12, 2026, the Company effected a 5-for-1 reverse stock split on its common shares and, on April 13, 2026, the Company effected a 4.5-for-1 reverse stock split on its common shares. Except as specifically provided to the contrary or as provided in the historical financial statements include",
+          "qualifiers": []
+        },
+        {
+          "category": "Liquidity warning",
+          "excerpt": "n be given that our revenues will increase or that additional financing will be available, or if available, will be on acceptable terms. These conditions raise substantial doubt about our ability to continue as a going concern. If adequate working capital is not available, we may be forced to discontinue operations, which would cause investors to lose their entire investment. 10 We are currently not in compliance with Nasdaq’s minimum stockholders’ equ",
+          "qualifiers": []
+        },
+        {
+          "category": "Liquidity warning",
+          "excerpt": "n be given that our revenues will increase or that additional financing will be available, or if available, will be on acceptable terms. These conditions raise substantial doubt about our ability to continue as a going concern. If adequate working capital is not available, we may be forced to discontinue operations, which would cause investors to lose their entire investment. Cash Flows - Year Ended December 31, 2025 Compared to the Year Ended December",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Commercial agreement",
+          "excerpt": "ny, and its executive officers. In 2025, Christopher Cooper received $100,000 as compensation for his service as President of First Towers. The Company has not entered into an agreement with Mr. Cooper for compensation in connection with his service as Chief Executive Officer of the Company. Stock Option Plan The Company has a 2021 Equity Incentive Plan (the “ Stock Option Plan ” or the “ Plan ”) whereby it may",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Financing",
+          "excerpt": "subject to all corporate governance requirements. Recent Developments January 2026 Convertible Note Transaction On January 21, 2026, the Company entered into a Securities Purchase Agreement dated January 20, 2026 (the “ January Purchase Agreement ”) with certain institutional investors (the “ January Investors ”) to issue and sell to each of the January Investors a convertible promissory note (each, individually, a",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Listing / capital structure",
+          "excerpt": "nd reporting currency is the U.S. dollar, the legal currency of the United States (“USD”, “US$” or “$”). On August 26, 2025, the Company effected a 3.125-for-1 reverse stock split on its common shares, on January 12, 2026, the Company effected a 5-for-1 reverse stock split on its common shares and, on April 13, 2026, the Company effected a 4.5-for-1 reverse stock split on its common shares. Except as speci",
+          "qualifiers": []
+        }
+      ]
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-09-30",
+      "accession": "0001213900-26-105355",
+      "file_number": "001-41324",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026105355/0001213900-26-105355-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026105355/ea0306489-6k_akanda.htm",
+      "financing": [
+        {
+          "category": "Convertible securities",
+          "excerpt": "rease in expenses during the six months ended June 30, 2026 was mainly due to a large amount of interest paid or accrued from secured promissory notes, secured convertible debentures and loans assumed by Akanda Group as a result of the acquisition of First Towers as compared to the same period in the prior year when we did not own First Towers. 7 Interest income Interest income for the six months ended June 3",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "at we will be able to achieve a level of revenues adequate to generate sufficient cash flow from operations or obtain funding from additional financing through private placements, public offerings and/or bank financing necessary to support our working capital requirements. As a result of cash on hand and revenues from First Tower, as of June 30, 2026, the Company had approximately $755,238 in cash and ca",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "o achieve a level of revenues adequate to generate sufficient cash flow from operations or obtain funding from additional financing through private placements, public offerings and/or bank financing necessary to support our working capital requirements. As a result of cash on hand and revenues from First Tower, as of June 30, 2026, the Company had approximately $755,238 in cash and cash equivalents; an",
+          "qualifiers": []
+        },
+        {
+          "category": "Reverse split",
+          "excerpt": "tatements and financial information presented on June 30, 2026. On August 26, 2025, January 12, 2026 and April 13, 2026, Akanda Group implemented a 1-for-3.125 Reverse Stock Split, a 1-for-5 Reverse Stock Split and a 1-for-4.5 Reverse Stock Split on its common shares, respectively. No fractional shares were issued in connection with the Reverse Stock Split. Any fractional shares resulting from the Reverse",
+          "qualifiers": []
+        },
+        {
+          "category": "Reverse split",
+          "excerpt": "tion presented on June 30, 2026. On August 26, 2025, January 12, 2026 and April 13, 2026, Akanda Group implemented a 1-for-3.125 Reverse Stock Split, a 1-for-5 Reverse Stock Split and a 1-for-4.5 Reverse Stock Split on its common shares, respectively. No fractional shares were issued in connection with the Reverse Stock Split. Any fractional shares resulting from the Reverse Stock Split were rounded to the",
+          "qualifiers": []
+        },
+        {
+          "category": "Liquidity warning",
+          "excerpt": "n be given that our revenues will increase or that additional financing will be available, or if available, will be on acceptable terms. These conditions raise substantial doubt about our ability to continue as a going concern. If adequate working capital is not available, we may be forced to discontinue operations, which would cause investors to lose their entire investment. Cash Flows The Akanda Group’s principal liquidity requirements are for corpor",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Financing",
+          "excerpt": "at we will be able to achieve a level of revenues adequate to generate sufficient cash flow from operations or obtain funding from additional financing through private placements, public offerings and/or bank financing necessary to support our working capital requirements. As a result of cash on hand and revenues from First Tower, as of June 30, 2026, the Company had approximately $755,238 in cash and ca",
+          "qualifiers": []
+        },
+        {
+          "category": "Listing / capital structure",
+          "excerpt": "tatements and financial information presented on June 30, 2026. On August 26, 2025, January 12, 2026 and April 13, 2026, Akanda Group implemented a 1-for-3.125 Reverse Stock Split, a 1-for-5 Reverse Stock Split and a 1-for-4.5 Reverse Stock Split on its common shares, respectively. No fractional shares were issued in connection with the Reverse Stock Split. Any fractional shares resulting from the Reverse",
+          "qualifiers": []
+        }
+      ]
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-09-25",
+      "accession": "0001213900-26-103621",
+      "file_number": "001-41324",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026103621/0001213900-26-103621-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026103621/ea0306755-6k_akanda.htm",
+      "financing": [],
+      "catalysts": []
     }
   ],
   "document_failures": [],

@@ -7,7 +7,7 @@
     "ticker": "MEDS",
     "cik": 2030763,
     "company": "DataMeds AI, Inc.",
-    "checked_at": "2026-11-29T17:35:42+00:00",
+    "checked_at": "2026-12-01T02:11:57+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002030763.json",
     "shares_history": [
       {
@@ -68,6 +68,14 @@
       }
     ],
     "filings": [
+      {
+        "form": "8-K",
+        "filed": "2026-11-30",
+        "accession": "0001493152-26-054680",
+        "file_number": "001-42530",
+        "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226054680/0001493152-26-054680-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226054680/form8-k.htm"
+      },
       {
         "form": "S-1/A",
         "filed": "2026-11-27",
@@ -259,14 +267,6 @@
         "file_number": "001-42530",
         "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226035058/0001493152-26-035058-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226035058/form8-k.htm"
-      },
-      {
-        "form": "8-K",
-        "filed": "2026-07-21",
-        "accession": "0001493152-26-034086",
-        "file_number": "001-42530",
-        "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226034086/0001493152-26-034086-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226034086/form8-k.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -328,7 +328,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 2030763,
-    "checked_at": "2026-11-29T17:35:42+00:00",
+    "checked_at": "2026-12-01T02:11:57+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -699,6 +699,22 @@
     },
     "events": [
       {
+        "filed": "2026-11-30",
+        "form": "8-K",
+        "accession": "0001493152-26-054680",
+        "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226054680/form8-k.htm",
+        "items": [
+          {
+            "code": "5.03",
+            "label": "Amendments to charter or bylaws"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
         "filed": "2026-11-27",
         "form": "8-K",
         "accession": "0001493152-26-054450",
@@ -965,30 +981,286 @@
             "label": "Financial statements and exhibits"
           }
         ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-30",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226054680/form8-k.htm",
+        "accession": "0001493152-26-054680",
+        "file_number": "001-42530",
+        "hits": [
+          {
+            "excerpt": "ority of the issued and outstanding shares of the Company’s common stock. On November 30, 2026, the Company also filed a Certificate of Designation of Series A Convertible Preferred Stock (the “Certificate of Designation”) with the Secretary of State of the State of Delaware, designating 25,000 shares of the Company’s authorized preferred stock as Series A Convertible Preferred Stock (the “Series A Preferred",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ficate of Designation”) with the Secretary of State of the State of Delaware, designating 25,000 shares of the Company’s authorized preferred stock as Series A Convertible Preferred Stock (the “Series A Preferred Stock”). Each share of Series A Preferred Stock has an initial stated value of $1,000, subject to increase for accrued dividends. Each share of Series A Preferred Stock is convertible at the option",
+            "qualifiers": []
+          }
+        ]
       },
       {
-        "filed": "2026-07-21",
-        "form": "8-K",
-        "accession": "0001493152-26-034086",
-        "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226034086/form8-k.htm",
-        "items": [
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-27",
+        "form": "S-1/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226054462/forms-1a.htm",
+        "accession": "0001493152-26-054462",
+        "file_number": "333-298154",
+        "hits": [
           {
-            "code": "5.03",
-            "label": "Amendments to charter or bylaws"
+            "excerpt": "tisfaction of certain conditions (including effectiveness of a resale registration statement and receipt of required stockholder approvals), together with PIPE warrants and placement agent warrants. The notes, the PIPE warrants, the placement agent warrants, the Series A Convertible Preferred Stock issuable upon conversion of the notes, and the shares of common stock issuable upon conversion of",
+            "qualifiers": []
           },
           {
-            "code": "8.01",
-            "label": "Other events"
+            "excerpt": "ons (including effectiveness of a resale registration statement and receipt of required stockholder approvals), together with PIPE warrants and placement agent warrants. The notes, the PIPE warrants, the placement agent warrants, the Series A Convertible Preferred Stock issuable upon conversion of the notes, and the shares of common stock issuable upon conversion of the Series A Convertible Pref",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-27",
+        "form": "S-1/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226054462/forms-1a.htm",
+        "accession": "0001493152-26-054462",
+        "file_number": "333-298154",
+        "hits": [
+          {
+            "excerpt": "h lock-up period from the applicable issuance date, subject to customary exceptions. On May 27, 2026, we entered into a financing that included the issuance of convertible notes that will automatically convert into shares of our Series A Convertible Preferred Stock upon the satisfaction of certain conditions (including effectiveness of a resale registration statement and receipt of required stockholder a",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
           },
           {
-            "code": "9.01",
-            "label": "Financial statements and exhibits"
+            "excerpt": "tions. On May 27, 2026, we entered into a financing that included the issuance of convertible notes that will automatically convert into shares of our Series A Convertible Preferred Stock upon the satisfaction of certain conditions (including effectiveness of a resale registration statement and receipt of required stockholder approvals), together with PIPE warrants and placement agent warrants. The notes, th",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-27",
+        "form": "S-1/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226054462/forms-1a.htm",
+        "accession": "0001493152-26-054462",
+        "file_number": "333-298154",
+        "hits": [
+          {
+            "excerpt": "(a)(2) of the Securities Act and Rule 506(b) promulgated thereunder. On January 5, 2026, we entered into a note purchase agreement providing for the sale, in a private placement, of up to an aggregate principal amount of $3,125,000 of convertible promissory notes. The notes were offered and sold without registration under the Securities Act of 1933, as amended, in reliance upon the exemption from registr",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          },
+          {
+            "excerpt": "as a settlement fee and 6,000 shares to cover legal fees and expenses. On April 1, 2026, we entered into a note purchase agreement providing for the sale, in a private placement, of up to an aggregate principal amount of $1,250,000 of promissory notes, for an aggregate purchase price of $1,000,000 (reflecting a 20% original issue discount). The notes were offered and sold without registration under the S",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Acquisition / strategic transaction",
+        "filed": "2026-11-27",
+        "form": "S-1/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226054462/forms-1a.htm",
+        "accession": "0001493152-26-054462",
+        "file_number": "333-298154",
+        "hits": [
+          {
+            "excerpt": "orporated by reference to Exhibit 10.4 of Wellgistics Health, Inc.’s Current Report on Form 8-K filed with the SEC on May 29, 2026). 10.58 Amended and Restated Letter of Intent dated July 29, 2026 (incorporated by reference to Exhibit 10.1 of DataMed AI, Inc.’s Current Report on Form 8-K filed with the SEC on August 4, 2026). II- 8 16.1 Letter from Suri & Co., Chartered Accountants, dated as of July 8,",
+            "qualifiers": [
+              "Non-binding / conditional wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-27",
+        "form": "S-1/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226054462/forms-1a.htm",
+        "accession": "0001493152-26-054462",
+        "file_number": "333-298154",
+        "hits": [
+          {
+            "excerpt": "(a)(2) of the Securities Act and Rule 506(b) promulgated thereunder. On January 5, 2026, we entered into a note purchase agreement providing for the sale, in a private placement, of up to an aggregate principal amount of $3,125,000 of convertible promissory notes. The notes were offered and sold without registration under the Securities Act of 1933, as amended, in reliance upon the exemption from registr",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-11-17",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226052900/form424b5.htm",
+        "accession": "0001493152-26-052900",
+        "file_number": "333-295078",
+        "hits": [
+          {
+            "excerpt": "a placement notice and subject to the terms and conditions of the Sales Agreement, the Sales Agent may sell shares of common stock by methods deemed to be an “at the market offering” as defined in Rule 415(a)(4) promulgated under the Securities Act of 1933, as amended (the “Securities Act”). The Sales Agent will use its commercially reasonable efforts consistent with its normal trading and sales practices an",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "TERS 21 EXPERTS 21 WHERE YOU CAN FIND MORE INFORMATION 21 i ABOUT THIS PROSPECTUS This prospectus supplement and the accompanying base prospectus relate to an “at the market offering” of shares of our common stock. Before purchasing any shares of our common stock offered hereby, you should carefully read both this prospectus supplement and the accompanying base prospectus, together with the additional informa",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-17",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226052900/form424b5.htm",
+        "accession": "0001493152-26-052900",
+        "file_number": "333-295078",
+        "hits": [
+          {
+            "excerpt": "SE OF PROCEEDS 6 DESCRIPTION OF THE SECURITIES 6 DESCRIPTION OF COMMON STOCK 7 DESCRIPTION OF PREFERRED STOCK 8 DESCRIPTION OF DEBT SECURITIES 9 DESCRIPTION OF WARRANTS 10 DESCRIPTION OF RIGHTS 11 DESCRIPTION OF UNITS 11 FORMS OF SECURITIES 13 PLAN OF DISTRIBUTION 15 CERTAIN PROVISIONS OF DELAWARE LAW AND OUR CERTIFICATE OF INCORPORATION AND BYLAWS 18 INFORMATION INCORPORATED BY REFERENCE 20 LEG",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ng is based on 5,724,857 shares of common stock outstanding as of November 16, 2026, and excludes: ● 9,442,355 shares of common stock issuable upon exercise of warrants with a weighted average exercise price of $7.31; ● 21,687,403 shares of common stock issuable upon conversion of outstanding convertible promissory notes; and ● 920,191 shares of common stock reserved for future issuance under ou",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-17",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226052900/form424b5.htm",
+        "accession": "0001493152-26-052900",
+        "file_number": "333-295078",
+        "hits": [
+          {
+            "excerpt": "ay of the fiscal year in which we have total annual gross revenues of $1.235 billion or more; (iii) the date on which we have issued more than $1 billion in nonconvertible debt during the previous three years; or (iv) the date on which we are deemed to be a large accelerated filer under applicable rules of the Securities and Exchange Commission (the “SEC”). We expect that we will remain an emerging grow",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "tions, even if we believe that we have sufficient funds for our current or future operating plans. If we raise additional capital through the sale of equity or convertible debt securities, the issuance of these securities could result in further dilution to our stockholders. S- 9 DESCRIPTION OF SECURITIES WE ARE OFFERING The following description is a summary of some of the terms of our securities, our",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-17",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226052900/form424b5.htm",
+        "accession": "0001493152-26-052900",
+        "file_number": "333-295078",
+        "hits": [
+          {
+            "excerpt": ", and government securities. S- 8 DILUTION If you invest in our securities, your ownership interest will be diluted to the extent of the difference between the public offering price per share of our common stock and the pro forma as adjusted net tangible book value per share of our common stock immediately after this offering. As of September 30, 2026, we had a historical net tangible book value of $(2",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "2.00 per share to new investors purchasing shares of common stock in this offering. The following table illustrates this dilution on a per share basis: Assumed public offering price per share $ 0.642 Pro forma net tangible book value per share as of September 30, 2026 $ (5.13 ) Increase in pro forma net tangible book value per share attributable to new investors in this offering $ 3.78 Pro forma as adj",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-11-17",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226052900/form424b5.htm",
+        "accession": "0001493152-26-052900",
+        "file_number": "333-295078",
+        "hits": [
+          {
+            "excerpt": "ibution of the securities may be deemed to be underwriters under the Securities Act and any discounts or commissions they receive from us and any profit on the resale of securities they realize may be deemed to be underwriting discounts and commissions under the Securities Act. The applicable prospectus supplement will, where applicable: ● identify any such underwriter or agent; ● describe any co",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "hich might otherwise prevail in the open market. The impositions of a penalty bid may also affect the price of the securities to the extent that it discourages resale of the securities. The magnitude or effect of any stabilization or other transactions is uncertain. These transactions may be effected on Nasdaq or otherwise and, if commenced, may be discontinued at any time. We do not make any rep",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-11-17",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226052900/form424b5.htm",
+        "accession": "0001493152-26-052900",
+        "file_number": "333-295078",
+        "hits": [
+          {
+            "excerpt": "Common Stock at a ratio of 1-to-1,677,000, resulting in 191,458,151 shares of issued and outstanding shares of Common Stock. On December 5, 2024, we effected a reverse stock split of all issued and outstanding shares of Common Stock at a ratio of 1-for-3.75, resulting in 51,055,508 shares of issued and outstanding shares of Common Stock. On February 24, 2025, we closed on our initial public offering of 888",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-11-17",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226052900/form424b5.htm",
+        "accession": "0001493152-26-052900",
+        "file_number": "333-295078",
+        "hits": [
+          {
+            "excerpt": "us entitled “ Business,” “Unaudited Pro Forma Combined Financial Information ” and “ Certain Relationships and Related Person Transactions .” In April 2025, we entered into an Agreement and Plan of Merger (the “Peek Merger Agreement”) by and among Wellgistics Health, Inc., Wellpeek Merger Sub 1, Inc. (“Merger Sub 1”), Wellpeek Merger Sub 2, LLC (“Merger Sub 2” and together with Merger Sub 1, the “Merger Subs”),",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-17",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226052900/form424b5.htm",
+        "accession": "0001493152-26-052900",
+        "file_number": "333-295078",
+        "hits": [
+          {
+            "excerpt": "a placement notice and subject to the terms and conditions of the Sales Agreement, the Sales Agent may sell shares of common stock by methods deemed to be an “at the market offering” as defined in Rule 415(a)(4) promulgated under the Securities Act of 1933, as amended (the “Securities Act”). The Sales Agent will use its commercially reasonable efforts consistent with its normal trading and sales practices an",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-11-17",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226052900/form424b5.htm",
+        "accession": "0001493152-26-052900",
+        "file_number": "333-295078",
+        "hits": [
+          {
+            "excerpt": "Common Stock at a ratio of 1-to-1,677,000, resulting in 191,458,151 shares of issued and outstanding shares of Common Stock. On December 5, 2024, we effected a reverse stock split of all issued and outstanding shares of Common Stock at a ratio of 1-for-3.75, resulting in 51,055,508 shares of issued and outstanding shares of Common Stock. On February 24, 2025, we closed on our initial public offering of 888",
+            "qualifiers": []
           }
         ]
       }
     ],
-    "evidence": [],
-    "document_count": 0
+    "document_count": 6
   },
   "reviewed_context": [],
   "seo_noindex": true

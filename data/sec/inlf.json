@@ -2,7 +2,7 @@
   "ticker": "INLF",
   "cik": 1991592,
   "company": "INLIF Ltd",
-  "checked_at": "2026-11-29T17:36:22+00:00",
+  "checked_at": "2026-12-01T02:12:15+00:00",
   "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001991592.json",
   "shares_history": [
     {
@@ -51,7 +51,7 @@
       "accession": "9999999995-26-003547",
       "file_number": "333-292580",
       "url": "https://www.sec.gov/Archives/edgar/data/1991592/999999999526003547/9999999995-26-003547-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1991592/999999999526003547/xslEFFECTX01%2Fprimary_doc.xml"
+      "document": "https://www.sec.gov/Archives/edgar/data/1991592/999999999526003547/xslEFFECTX01/primary_doc.xml"
     },
     {
       "form": "POS AM",

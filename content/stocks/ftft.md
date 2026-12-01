@@ -7,7 +7,7 @@
     "ticker": "FTFT",
     "cik": 1066923,
     "company": "Future FinTech Group Inc.",
-    "checked_at": "2026-11-29T17:35:32+00:00",
+    "checked_at": "2026-12-01T02:11:49+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001066923.json",
     "shares_history": [
       {
@@ -230,7 +230,7 @@
         "accession": "9999999995-25-003393",
         "file_number": "333-290630",
         "url": "https://www.sec.gov/Archives/edgar/data/1066923/999999999525003393/9999999995-25-003393-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1066923/999999999525003393/xslEFFECTX01%2Fprimary_doc.xml"
+        "document": "https://www.sec.gov/Archives/edgar/data/1066923/999999999525003393/xslEFFECTX01/primary_doc.xml"
       },
       {
         "form": "10-Q",
@@ -246,7 +246,8 @@
         "accession": "0001213900-25-094039",
         "file_number": "333-290630",
         "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390025094039/0001213900-25-094039-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1066923/000121390025094039/ea0259092-s1_future.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/1066923/000121390025094039/ea0259092-s1_future.htm",
+        "effect_notice": "https://www.sec.gov/Archives/edgar/data/1066923/999999999525003393/9999999995-25-003393-index.html"
       },
       {
         "form": "8-K",
@@ -344,7 +345,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1066923,
-    "checked_at": "2026-11-29T17:35:32+00:00",
+    "checked_at": "2026-12-01T02:11:49+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -1123,8 +1124,455 @@
         ]
       }
     ],
-    "evidence": [],
-    "document_count": 0
+    "evidence": [
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-18",
+        "form": "S-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026121861/ea0310966-s3_future.htm",
+        "accession": "0001213900-26-121861",
+        "file_number": "333-300142",
+        "hits": [
+          {
+            "excerpt": "ale is not permitted. SUBJECT TO COMPLETION, DATED November 18, 2026 PRELIMINARY PROSPECTUS Future FinTech Group Inc. $200,000,000 Common Stock Preferred Stock Warrants Rights Units We may offer from time to time shares of our common stock, par value $0.001 (“Common Stock”), preferred stock, warrants, rights and units that include any of these securities. The aggregate initial offering price of",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "mmon Stock Preferred Stock Warrants Rights Units We may offer from time to time shares of our common stock, par value $0.001 (“Common Stock”), preferred stock, warrants, rights and units that include any of these securities. The aggregate initial offering price of the securities sold under this prospectus will not exceed $200,000,000. We will offer the securities in amounts, at prices and on ter",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-18",
+        "form": "S-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026121861/ea0310966-s3_future.htm",
+        "accession": "0001213900-26-121861",
+        "file_number": "333-300142",
+        "hits": [
+          {
+            "excerpt": "n offering may exceed the net tangible book value per share of our outstanding common stock. In addition, we have issued and may continue to issue shares under convertible notes, pre-paid purchase arrangements and the FT Global settlement, and may issue additional equity in connection with any potential future acquisitions, each of which could result in significant dilution. Our controlling shareholder h",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-18",
+        "form": "S-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026121861/ea0310966-s3_future.htm",
+        "accession": "0001213900-26-121861",
+        "file_number": "333-300142",
+        "hits": [
+          {
+            "excerpt": "dealers or agents; the purchase price and the proceeds we will receive; any underwriting discounts, commissions and other items constituting compensation; the public offering price; and any securities exchange on which the securities may be listed. Underwriters, dealers and agents that participate in the distribution may be deemed to be “underwriters” under the Securities Act. We may agree to indemnif",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-11-18",
+        "form": "S-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026121861/ea0310966-s3_future.htm",
+        "accession": "0001213900-26-121861",
+        "file_number": "333-300142",
+        "hits": [
+          {
+            "excerpt": "s prospectus, excludes Taiwan and, except where the context requires, Hong Kong and Macau. All share and per share data in this prospectus reflect the 1-for-10 reverse stock split effected in April 2025, the 1-for-4 reverse stock split effected in January 2026, the 1-for-4 reverse stock split effected in July 2026 and the 1-for-4 reverse stock split effected in August 2026. ii PROSPECTUS SUMMARY This summa",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ext requires, Hong Kong and Macau. All share and per share data in this prospectus reflect the 1-for-10 reverse stock split effected in April 2025, the 1-for-4 reverse stock split effected in January 2026, the 1-for-4 reverse stock split effected in July 2026 and the 1-for-4 reverse stock split effected in August 2026. ii PROSPECTUS SUMMARY This summary highlights selected information contained elsewhere o",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-11-18",
+        "form": "S-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026121861/ea0310966-s3_future.htm",
+        "accession": "0001213900-26-121861",
+        "file_number": "333-300142",
+        "hits": [
+          {
+            "excerpt": "tered public accounting firm’s report on our consolidated financial statements for the year ended December 31, 2025 contains an explanatory paragraph regarding substantial doubt about our ability to continue as a going concern. Recent Developments ● Dispositions. During 2024 and 2025 we exited a number of businesses, including our Hong Kong asset management business (Nice Talent Asset Management Limited, sold in November 2024), our cryptocurrency minin",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "plement. The occurrence of any of these risks could cause you to lose all or part of your investment. Risks Related to Our Securities and Any Offering There is substantial doubt about our ability to continue as a going concern. We incurred operating losses from continuing operations of $30.95 million and negative operating cash flows from continuing operations of $31.77 million for the year ended December 31, 2025, and our auditor’s report includes an",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-11-18",
+        "form": "S-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026121861/ea0310966-s3_future.htm",
+        "accession": "0001213900-26-121861",
+        "file_number": "333-300142",
+        "hits": [
+          {
+            "excerpt": "s prospectus, excludes Taiwan and, except where the context requires, Hong Kong and Macau. All share and per share data in this prospectus reflect the 1-for-10 reverse stock split effected in April 2025, the 1-for-4 reverse stock split effected in January 2026, the 1-for-4 reverse stock split effected in July 2026 and the 1-for-4 reverse stock split effected in August 2026. ii PROSPECTUS SUMMARY This summa",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026120700/ea0311100-10q_future.htm",
+        "accession": "0001213900-26-120700",
+        "file_number": "001-34502",
+        "hits": [
+          {
+            "excerpt": "ordinary shares issuable upon the conversion of the convertible note, using the if-converted method, and shares issuable upon the exercise of share options and warrants using the treasury stock method. Ordinary equivalent shares are not included in the denominator of the diluted EPS calculation when inclusion of such share would be anti-dilutive. The numerators and denominators used in the compu",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "operations $ ( 30,869,714 ) 60,423 $ ( 510.89 ) Income available to common stockholders from discontinued operations $ 26,182,834 60,423 $ 433.33 Diluted EPS: Warrants 66 Diluted loss per share is calculated by taking net loss, divided by the diluted weighted average common shares outstanding. Diluted net loss per share equals basic net loss per share because the effect of securities convertibl",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026120700/ea0311100-10q_future.htm",
+        "accession": "0001213900-26-120700",
+        "file_number": "001-34502",
+        "hits": [
+          {
+            "excerpt": "ITY CURRENT LIABILITIES Accounts payable $ 3,017,569 $ 3,261,785 Accrued expenses and other payable 1,542,694 2,219,258 Advances from customers 914,699 223,472 Convertible notes payable 1,996,565 1,734,044 Lease liability - current 91,856 174,423 Current portion of other non-current liabilities 948,819 - Amounts due to related parties 495,703 596,924 TOTAL CURRENT LIABILITIES 9,007,905 8,209,906 NON-CURR",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "debt 4,024 4 572,484 - - - 572,488 Issuance of common stocks - debt restructuring 5,313 5 363,795 - - - 363,800 Pre-delivery ordinary shares for conversion of convertible notes payable 22,578 23 ( 23 ) - - - - Pending Equity Settlement - - ( 363,800 ) - - - ( 363,800 ) Net loss from continuing operations - - - - ( 2,074,536 ) - ( 2,074,536 ) Net income from discontinued operations - - - - 109,224 - 109,",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026120700/ea0311100-10q_future.htm",
+        "accession": "0001213900-26-120700",
+        "file_number": "001-34502",
+        "hits": [
+          {
+            "excerpt": "ally, the Company generates revenue from financial advisory and consulting services, which primarily consist of fees from private equity placements and initial public offerings for its customers. These services are customized with no alternative use. For projects where the Company has an enforceable right to payment for performance completed to date, revenue is recognized over time when contract obliga",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "December 24, 2020, the Company entered into a securities purchase agreement with certain purchasers, pursuant to which the Company sold to the purchasers in a registered direct offering, an aggregate of 6,579 units, each consisting of one share of the Company’s common stock and a warrant to purchase 1 share of the Company’s Common Stock, at a purchase price of $ 1,215.99 per unit, for aggregate gross proceeds to",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026120700/ea0311100-10q_future.htm",
+        "accession": "0001213900-26-120700",
+        "file_number": "001-34502",
+        "hits": [
+          {
+            "excerpt": "43,957,690 TOTAL LIABILITIES AND STOCKHOLDERS’ EQUITY $ 84,599,379 $ 53,287,334 * All shares and per share data have been retroactively restated to reflect the reverse stock splits effected on April 1, 2025, January 8, 2026, July 10, 2026 and August 28, 2026. The accompanying notes are an integral part of these unaudited condensed consolidated financial statements. 1 FUTURE FINTECH GROUP INC. CONDENSED CON",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "c* 5,862,023 92,230 2,209,119 60,423 Diluted* 5,862,023 92,296 2,209,119 60,489 * All shares and per share data have been retroactively restated to reflect the reverse stock splits effected on April 1, 2025, January 8, 2026, July 10, 2026 and August 28, 2026. The accompanying notes are an integral part of these unaudited condensed consolidated financial statements. 2 Future Fintech Group, Inc. CONDENSED CO",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026120700/ea0311100-10q_future.htm",
+        "accession": "0001213900-26-120700",
+        "file_number": "001-34502",
+        "hits": [
+          {
+            "excerpt": "illion, and it had negative operating cash flows from continuing operations of $ 2.41 million for the nine months ended September 30, 2026. These factors raise substantial doubts about the Company’s ability to continue as a going concern. The Company has raised funds through the issuance of convertible notes and common stock and expects to further enhance its liquidity by acquiring quality assets with stable cash-generating capacity. The Company’s projected liqui",
+            "qualifiers": [
+              "Forward-looking wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026120700/ea0311100-10q_future.htm",
+        "accession": "0001213900-26-120700",
+        "file_number": "001-34502",
+        "hits": [
+          {
+            "excerpt": "ed an expense of $ 1.39 million in the second quarter of fiscal year 2026. As of June 3, 2026, the Shares have been issued to the Grantees. 25 17. COMMON STOCK Securities Purchase Agreement On December 24, 2020, the Company entered into a securities purchase agreement with certain purchasers, pursuant to which the Company sold to the purchasers in a registered direct offering, an aggregate of 6,579 units, each consi",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026120700/ea0311100-10q_future.htm",
+        "accession": "0001213900-26-120700",
+        "file_number": "001-34502",
+        "hits": [
+          {
+            "excerpt": "43,957,690 TOTAL LIABILITIES AND STOCKHOLDERS’ EQUITY $ 84,599,379 $ 53,287,334 * All shares and per share data have been retroactively restated to reflect the reverse stock splits effected on April 1, 2025, January 8, 2026, July 10, 2026 and August 28, 2026. The accompanying notes are an integral part of these unaudited condensed consolidated financial statements. 1 FUTURE FINTECH GROUP INC. CONDENSED CON",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-08-26",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026094034/ea0303552-8k_future.htm",
+        "accession": "0001213900-26-094034",
+        "file_number": "001-34502",
+        "hits": [
+          {
+            "excerpt": "roportionate adjustments will be made to the number of shares of Common Stock issuable upon the exercise or vesting of the Company’s outstanding stock options, warrants, and other equity-based awards, and to the applicable exercise or conversion prices thereof, in accordance with their respective terms. The Common Stock will begin trading on The Nasdaq Capital Market on a reverse split-adjusted",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-08-26",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026094034/ea0303552-8k_future.htm",
+        "accession": "0001213900-26-094034",
+        "file_number": "001-34502",
+        "hits": [
+          {
+            "excerpt": "d and Restated Articles of Incorporation (the “ Articles of Amendment ”) with the Secretary of State of the State of Florida to effect a one-for-four (1-for-4) reverse stock split (the “ Reverse Stock Split ”) of the Company’s common stock, par value $0.001 per share (the “ Common Stock ”). The Articles of Amendment shall become effective at 4:00 p.m., Eastern Time, on August 28, 2026 (the “ Effective Time",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "Incorporation (the “ Articles of Amendment ”) with the Secretary of State of the State of Florida to effect a one-for-four (1-for-4) reverse stock split (the “ Reverse Stock Split ”) of the Company’s common stock, par value $0.001 per share (the “ Common Stock ”). The Articles of Amendment shall become effective at 4:00 p.m., Eastern Time, on August 28, 2026 (the “ Effective Time ”). The Reverse Stock Spli",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-08-26",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026094034/ea0303552-8k_future.htm",
+        "accession": "0001213900-26-094034",
+        "file_number": "001-34502",
+        "hits": [
+          {
+            "excerpt": "d and Restated Articles of Incorporation (the “ Articles of Amendment ”) with the Secretary of State of the State of Florida to effect a one-for-four (1-for-4) reverse stock split (the “ Reverse Stock Split ”) of the Company’s common stock, par value $0.001 per share (the “ Common Stock ”). The Articles of Amendment shall become effective at 4:00 p.m., Eastern Time, on August 28, 2026 (the “ Effective Time",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026090012/ea0301500-10q_future.htm",
+        "accession": "0001213900-26-090012",
+        "file_number": "001-34502",
+        "hits": [
+          {
+            "excerpt": "the period. Diluted EPS is calculated by using the treasury stock method, assuming conversion of all potentially dilutive securities, such as stock options and warrants. Under this method, (i) exercise of options and warrants is assumed at the beginning of the period and shares of Common Stock are assumed to be issued, (ii) the proceeds from exercise are assumed to be used to purchase Common Sto",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ry stock method, assuming conversion of all potentially dilutive securities, such as stock options and warrants. Under this method, (i) exercise of options and warrants is assumed at the beginning of the period and shares of Common Stock are assumed to be issued, (ii) the proceeds from exercise are assumed to be used to purchase Common Stock at the average market price during the period, and (ii",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026090012/ea0301500-10q_future.htm",
+        "accession": "0001213900-26-090012",
+        "file_number": "001-34502",
+        "hits": [
+          {
+            "excerpt": "TY CURRENT LIABILITIES Accounts payable $ 2,302,979 $ 3,261,785 Accrued expenses and other payables 1,411,982 2,219,258 Advances from customers 184,910 223,472 Convertible notes payable 3,031,693 1,734,044 Lease liability - current 127,545 174,423 Amounts due to a related party 500,298 596,924 TOTAL CURRENT LIABILITIES 7,559,407 8,209,906 NON-CURRENT LIABILITIES Other non-current liabilities 948,819 1,08",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "osses/doubtful accounts ( 138,456 ) 28,254,490 Share-based payments 1,387,500 1,085,000 Gain on debt restructuring - ( 3,071,827 ) Interest expenses related to convertible note 87,549 13,651 Changes in operating assets and liabilities: Accounts receivable ( 81,295 ) 445,361 Other receivables 403,023 ( 27,951,895 ) Advances to suppliers and other current assets 149,975 34,083 Operating lease assets and l",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026090012/ea0301500-10q_future.htm",
+        "accession": "0001213900-26-090012",
+        "file_number": "001-34502",
+        "hits": [
+          {
+            "excerpt": "any has raised funds through issuance of convertible notes and common stock. In July 2026, the Company received aggregate gross proceeds of $ 30,000,000 from a private placement of its common stock, as described in Note 23. The ability of the Company to continue as a going concern is dependent upon its ability to successfully execute its new business strategy and eventually attain profitable operations.",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "omers. Additionally, the Company generates revenue from financial advisory services, which primarily consist of fees from private equity placements and initial public offerings for its customers. These services are customized with no alternative use. For projects where the Company has an enforceable right to payment for performance completed to date, revenue is recognized over time when contract obliga",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026090012/ea0301500-10q_future.htm",
+        "accession": "0001213900-26-090012",
+        "file_number": "001-34502",
+        "hits": [
+          {
+            "excerpt": "43,957,690 TOTAL LIABILITIES AND STOCKHOLDERS’ EQUITY $ 52,941,429 $ 53,287,334 * All shares and per share data have been retroactively restated to reflect the reverse stock splits effected on April 1, 2025, January 8, 2026 and July 10, 2026. The accompanying notes are an integral part of these unaudited condensed consolidated financial statements. 1 FUTURE FINTECH GROUP INC. CONDENSED CONSOLIDATED STATEME",
+            "qualifiers": []
+          },
+          {
+            "excerpt": ",528,063 190,415 1,409,622 177,024 Diluted* 1,528,063 190,678 1,409,622 177,287 * All shares and per share data have been retroactively restated to reflect the reverse stock splits effected on April 1, 2025, January 8, 2026 and July 10, 2026. The accompanying notes are an integral part of these unaudited condensed consolidated financial statements. 2 Future Fintech Group, Inc. CONDENSED CONSOLIDATED STATEM",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026090012/ea0301500-10q_future.htm",
+        "accession": "0001213900-26-090012",
+        "file_number": "001-34502",
+        "hits": [
+          {
+            "excerpt": "3.20 million, and it had negative operating cash flows from continuing operations of $ 3.21 million for the six months ended June 30, 2026. These factors raise substantial doubts about the Company’s ability to continue as a going concern. The Company has raised funds through issuance of convertible notes and common stock. In July 2026, the Company received aggregate gross proceeds of $ 30,000,000 from a private placement of its common stock, as described in Note",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Acquisition / strategic transaction",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026090012/ea0301500-10q_future.htm",
+        "accession": "0001213900-26-090012",
+        "file_number": "001-34502",
+        "hits": [
+          {
+            "excerpt": "uisition of TansGen SC Tech Limited has been terminated, and the Company is currently searching for other suitable acquisition targets. As of June 30, 2026, no definitive acquisition agreement had been executed, and the Company continued to conduct financial, legal and operational due diligence and valuation procedures. The execution of any definitive agreement remains subject to completion of due diligence, negotiatio",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026090012/ea0301500-10q_future.htm",
+        "accession": "0001213900-26-090012",
+        "file_number": "001-34502",
+        "hits": [
+          {
+            "excerpt": "any has raised funds through issuance of convertible notes and common stock. In July 2026, the Company received aggregate gross proceeds of $ 30,000,000 from a private placement of its common stock, as described in Note 23. The ability of the Company to continue as a going concern is dependent upon its ability to successfully execute its new business strategy and eventually attain profitable operations.",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026090012/ea0301500-10q_future.htm",
+        "accession": "0001213900-26-090012",
+        "file_number": "001-34502",
+        "hits": [
+          {
+            "excerpt": "43,957,690 TOTAL LIABILITIES AND STOCKHOLDERS’ EQUITY $ 52,941,429 $ 53,287,334 * All shares and per share data have been retroactively restated to reflect the reverse stock splits effected on April 1, 2025, January 8, 2026 and July 10, 2026. The accompanying notes are an integral part of these unaudited condensed consolidated financial statements. 1 FUTURE FINTECH GROUP INC. CONDENSED CONSOLIDATED STATEME",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-08-04",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026085281/ea0300532-8k_future.htm",
+        "accession": "0001213900-26-085281",
+        "file_number": "001-34502",
+        "hits": [
+          {
+            "excerpt": "into, and each Purchaser irrevocably waived any and all registration rights with respect to the Shares. The Company has no obligation to register the offer or resale of the Shares, which remain \"restricted securities\" that may be resold only pursuant to an effective registration statement under the Securities Act of 1933, as amended, or an available exemption therefrom. The Shares were offered a",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-08-04",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026085281/ea0300532-8k_future.htm",
+        "accession": "0001213900-26-085281",
+        "file_number": "001-34502",
+        "hits": [
+          {
+            "excerpt": "Act. ☐ Item 1.01 Entry into a Material Definitive Agreement. On July 29, 2026, Future FinTech Group Inc., a Florida corporation (the “ Company ”), entered into Securities Purchase Agreements (collectively, the “ SPA ”) with certain purchasers named therein (collectively, the “ Purchasers ”), pursuant to which the Company agreed to issue and sell to the Purchasers, and the Purchasers agreed to purchase from the Compa",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      }
+    ],
+    "document_count": 6
   },
   "reviewed_context": [],
   "journal_posts": [

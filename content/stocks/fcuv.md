@@ -7,7 +7,7 @@
     "ticker": "FCUV",
     "cik": 1590418,
     "company": "FOCUS UNIVERSAL INC.",
-    "checked_at": "2026-11-29T17:36:09+00:00",
+    "checked_at": "2026-12-01T02:12:09+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001590418.json",
     "shares_history": [
       {
@@ -392,7 +392,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1590418,
-    "checked_at": "2026-11-29T17:36:09+00:00",
+    "checked_at": "2026-12-01T02:12:09+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -1297,9 +1297,164 @@
             "qualifiers": []
           }
         ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-08-19",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1590418/000168316826006590/focus_8k.htm",
+        "accession": "0001683168-26-006590",
+        "file_number": "001-40770",
+        "hits": [
+          {
+            "excerpt": "For Votes Against Abstentions Broker Non-Votes 879,837 1,642 13 0 Proposal 3 – Approval of the issuance of up to $250,000,000 of securities in one or more non-public offerings on the terms and conditions described in the Proxy Statement. The results of the voting for this approved proposal are as follows: Votes For Votes Against Abstentions Broker Non-Votes 871,975 9,484 33 0 Proposal 4 – Approval, on",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1590418/000168316826006446/focus_i10q-63026.htm",
+        "accession": "0001683168-26-006446",
+        "file_number": "001-40770",
+        "hits": [
+          {
+            "excerpt": "ilable). Upon conversion of the Series B Convertible Preferred Stock into common stock, the related carrying amount is reclassified to stockholders’ equity. 13 Warrants We evaluate the appropriate balance sheet classification of warrants we issue as either equity or as a derivative liability. In accordance with ASC 815, we classify a warrant as equity if it is “indexed to the Company’s equity” a",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "into common stock, the related carrying amount is reclassified to stockholders’ equity. 13 Warrants We evaluate the appropriate balance sheet classification of warrants we issue as either equity or as a derivative liability. In accordance with ASC 815, we classify a warrant as equity if it is “indexed to the Company’s equity” and meets several specific conditions for equity classification. A war",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1590418/000168316826006446/focus_i10q-63026.htm",
+        "accession": "0001683168-26-006446",
+        "file_number": "001-40770",
+        "hits": [
+          {
+            "excerpt": "Amortization expense will be included in cost of revenues. Capitalized software will be reviewed for impairment when indicators of loss are present. Redeemable Convertible Preferred Stock The Company accounts for its Series B Convertible Preferred Stock in accordance with the guidance in ASC Topic 480, Distinguishing Liabilities from Equity, and related SEC guidance for redeemable equity instruments. The Ser",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ized software will be reviewed for impairment when indicators of loss are present. Redeemable Convertible Preferred Stock The Company accounts for its Series B Convertible Preferred Stock in accordance with the guidance in ASC Topic 480, Distinguishing Liabilities from Equity, and related SEC guidance for redeemable equity instruments. The Series B Convertible Preferred Stock contains redemption features tha",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1590418/000168316826006446/focus_i10q-63026.htm",
+        "accession": "0001683168-26-006446",
+        "file_number": "001-40770",
+        "hits": [
+          {
+            "excerpt": "ing activities: Redemption of preferred stock ( 961,861 ) – Repayment on bank loan ( 51,294 ) – Shares issued for pre-funded units 3,547,348 – Stock issued for private placement – 381,224 Purchases of treasury stock ( 354,143 ) ( 173,837 ) Net cash flows provided by financing activities 2,180,050 207,387 Effect of exchange rate 6,579 ( 12,125 ) Net change in cash ( 6,334,700 ) ( 2,478,117 ) Cash beginnin",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "the Company’s Series B Convertible Preferred Stock, par value $0.001 per share (the “Series B Preferred Stock”) at a price per share of $850.00 (the “Series B Private Placement”), which represents a 15% original issuance discount. There were three Closings: (i) $3,000,000 for the purchase of the Series B Preferred Stock funded at the Initial Closing; (ii) $1,000,000 for the purchase of the Series B Pref",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1590418/000168316826006446/focus_i10q-63026.htm",
+        "accession": "0001683168-26-006446",
+        "file_number": "001-40770",
+        "hits": [
+          {
+            "excerpt": "A Common Warrants and Series B Common Warrants may be exercised on a cashless basis if there is no effective registration statement registering the issuance or resale of the warrant shares at the time of exercise. During the six months ended June 30, 2026, Armistice has exercised 279,330 shares of its Pre-Funded Warrant and as a result, the Company has issued 279,330 shares of Common Stock. 20 St",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1590418/000168316826006446/focus_i10q-63026.htm",
+        "accession": "0001683168-26-006446",
+        "file_number": "001-40770",
+        "hits": [
+          {
+            "excerpt": "the effect of altering the conversion price and floor price calculations of the Series B Preferred Stock in the event that the Company approves a subdivision, reverse stock split, or similar transaction. The amendment to Series B Designation also provided for voluntary redemption rights at the option of the holder of Series B Preferred Stock and upon the occurrence of events outside the Company’s control.",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "Less: Amounts representing interest ( 7,005,375 ) Total $ 10,998,706 19 Note 10 – Stockholders’ Equity Common stock On February 9, 2026, the Company effected a reverse stock split of its outstanding common stock on a 1-for-10 basis . On June 23,2026, the Company effected another reverse stock split of its outstanding common stock on a 1-for-4 basis . No adjustment was made to the Company’s authorized share",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1590418/000168316826006446/focus_i10q-63026.htm",
+        "accession": "0001683168-26-006446",
+        "file_number": "001-40770",
+        "hits": [
+          {
+            "excerpt": "ccumulated deficit of $ 34,015,113 as of June 30, 2026, and negative cash flow from operating activities of $ 1,889,277 for the six months ended June 30, 2026. Substantial doubt about the Company’s ability to continue as a going concern exists when relevant conditions and events, considered in the aggregate, indicate that it is probable that the Company will be unable to meet its obligations as they become due within one year from the financial statement issuanc",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "completed its efforts to establish a stabilized source of revenues sufficient to cover operating costs over an extended period of time. These conditions raise substantial doubt as to its ability to continue as a going concern. These condensed consolidated financial statements do not include adjustments relating to the recoverability and classification of reported asset amounts or the amount and classification of liabilities that might be necessary sho",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1590418/000168316826006446/focus_i10q-63026.htm",
+        "accession": "0001683168-26-006446",
+        "file_number": "001-40770",
+        "hits": [
+          {
+            "excerpt": "ing activities: Redemption of preferred stock ( 961,861 ) – Repayment on bank loan ( 51,294 ) – Shares issued for pre-funded units 3,547,348 – Stock issued for private placement – 381,224 Purchases of treasury stock ( 354,143 ) ( 173,837 ) Net cash flows provided by financing activities 2,180,050 207,387 Effect of exchange rate 6,579 ( 12,125 ) Net change in cash ( 6,334,700 ) ( 2,478,117 ) Cash beginnin",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1590418/000168316826006446/focus_i10q-63026.htm",
+        "accession": "0001683168-26-006446",
+        "file_number": "001-40770",
+        "hits": [
+          {
+            "excerpt": "the effect of altering the conversion price and floor price calculations of the Series B Preferred Stock in the event that the Company approves a subdivision, reverse stock split, or similar transaction. The amendment to Series B Designation also provided for voluntary redemption rights at the option of the holder of Series B Preferred Stock and upon the occurrence of events outside the Company’s control.",
+            "qualifiers": []
+          }
+        ]
       }
     ],
-    "document_count": 3
+    "document_count": 6
   },
   "reviewed_context": [],
   "seo_noindex": false

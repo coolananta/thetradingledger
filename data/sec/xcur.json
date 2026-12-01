@@ -2,7 +2,7 @@
   "ticker": "XCUR",
   "cik": 1698530,
   "company": "EXICURE, INC.",
-  "checked_at": "2026-11-29T17:35:12+00:00",
+  "checked_at": "2026-12-01T02:11:36+00:00",
   "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001698530.json",
   "shares_history": [
     {
@@ -91,6 +91,14 @@
     }
   ],
   "filings": [
+    {
+      "form": "8-K",
+      "filed": "2026-11-30",
+      "accession": "0001193125-26-481733",
+      "file_number": "001-39011",
+      "url": "https://www.sec.gov/Archives/edgar/data/1698530/000119312526481733/0001193125-26-481733-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1698530/000119312526481733/xcur-20261130.htm"
+    },
     {
       "form": "10-Q",
       "filed": "2026-11-20",
@@ -282,14 +290,6 @@
       "file_number": "001-39011",
       "url": "https://www.sec.gov/Archives/edgar/data/1698530/000169853025000071/0001698530-25-000071-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1698530/000169853025000071/xcur-20250804.htm"
-    },
-    {
-      "form": "EFFECT",
-      "filed": "2025-07-22",
-      "accession": "9999999995-25-002316",
-      "file_number": "333-288658",
-      "url": "https://www.sec.gov/Archives/edgar/data/1698530/999999999525002316/9999999995-25-002316-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1698530/999999999525002316/xslEFFECTX01/primary_doc.xml"
     }
   ],
   "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."

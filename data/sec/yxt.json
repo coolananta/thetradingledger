@@ -2,7 +2,7 @@
   "ticker": "YXT",
   "cik": 1872090,
   "company": "YXT.COM GROUP HOLDING Ltd",
-  "checked_at": "2026-11-29T17:36:13+00:00",
+  "checked_at": "2026-12-01T02:12:11+00:00",
   "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001872090.json",
   "shares_history": [
     {
@@ -76,7 +76,7 @@
       "accession": "9999999995-26-002144",
       "file_number": "333-292185",
       "url": "https://www.sec.gov/Archives/edgar/data/1872090/999999999526002144/9999999995-26-002144-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1872090/999999999526002144/xslEFFECTX01%2Fprimary_doc.xml"
+      "document": "https://www.sec.gov/Archives/edgar/data/1872090/999999999526002144/xslEFFECTX01/primary_doc.xml"
     },
     {
       "form": "F-3/A",
@@ -84,7 +84,8 @@
       "accession": "0001193125-26-284087",
       "file_number": "333-292185",
       "url": "https://www.sec.gov/Archives/edgar/data/1872090/000119312526284087/0001193125-26-284087-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1872090/000119312526284087/d88705df3a.htm"
+      "document": "https://www.sec.gov/Archives/edgar/data/1872090/000119312526284087/d88705df3a.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/1872090/999999999526002144/9999999995-26-002144-index.html"
     },
     {
       "form": "20-F",
@@ -124,7 +125,8 @@
       "accession": "0001193125-25-321644",
       "file_number": "333-292185",
       "url": "https://www.sec.gov/Archives/edgar/data/1872090/000119312525321644/0001193125-25-321644-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1872090/000119312525321644/d78417df3.htm"
+      "document": "https://www.sec.gov/Archives/edgar/data/1872090/000119312525321644/d78417df3.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/1872090/999999999526002144/9999999995-26-002144-index.html"
     },
     {
       "form": "6-K",

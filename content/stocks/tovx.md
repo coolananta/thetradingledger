@@ -7,7 +7,7 @@
     "ticker": "TOVX",
     "cik": 894158,
     "company": "Theriva Biologics, Inc.",
-    "checked_at": "2026-11-29T17:36:37+00:00",
+    "checked_at": "2026-12-01T02:12:23+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000894158.json",
     "shares_history": [
       {
@@ -305,7 +305,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 894158,
-    "checked_at": "2026-11-29T17:36:37+00:00",
+    "checked_at": "2026-12-01T02:12:23+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -1212,8 +1212,255 @@
         ]
       }
     ],
-    "evidence": [],
-    "document_count": 0
+    "evidence": [
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-11-23",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465926131095/tm2630506d1_8k.htm",
+        "accession": "0001104659-26-131095",
+        "file_number": "001-12584",
+        "hits": [
+          {
+            "excerpt": "n Stock traded below $0.10 on November 23, 2026. The Company expects that such halt in trading will remain in effect until the Company effectuates the 1-for-30 reverse stock split of its Common Stock that it announced on November 20, 2026 (the “Reverse Split”). The Company anticipates that the Reverse Stock Split will be effective at 11:59 p.m., Eastern Time, on December 1, 2026, and that, subject to NYSE",
+            "qualifiers": [
+              "Forward-looking wording"
+            ]
+          },
+          {
+            "excerpt": "effectuates the 1-for-30 reverse stock split of its Common Stock that it announced on November 20, 2026 (the “Reverse Split”). The Company anticipates that the Reverse Stock Split will be effective at 11:59 p.m., Eastern Time, on December 1, 2026, and that, subject to NYSE American approval, the Company’s Common Stock will begin trading on the NYSE American on a split-adjusted basis when the market opens o",
+            "qualifiers": [
+              "Forward-looking wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-11-23",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465926131095/tm2630506d1_8k.htm",
+        "accession": "0001104659-26-131095",
+        "file_number": "001-12584",
+        "hits": [
+          {
+            "excerpt": "n Stock traded below $0.10 on November 23, 2026. The Company expects that such halt in trading will remain in effect until the Company effectuates the 1-for-30 reverse stock split of its Common Stock that it announced on November 20, 2026 (the “Reverse Split”). The Company anticipates that the Reverse Stock Split will be effective at 11:59 p.m., Eastern Time, on December 1, 2026, and that, subject to NYSE",
+            "qualifiers": [
+              "Forward-looking wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-11-20",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465926130644/tm2630359d1_8k.htm",
+        "accession": "0001104659-26-130644",
+        "file_number": "001-12584",
+        "hits": [
+          {
+            "excerpt": "026, Theriva Biologics, Inc., a Nevada corporation (the “Company”), issued a press release announcing that the Company’s Board of Directors approved a 1-for-30 reverse stock split of the Company’s issued, outstanding and authorized common stock, pursuant to Section 78.207 of the Nevada Revised Statutes (the “Reverse Stock Split”). The Reverse Stock Split is anticipated to be effective as of 11:59 p.m. (Eas",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "1-for-30 reverse stock split of the Company’s issued, outstanding and authorized common stock, pursuant to Section 78.207 of the Nevada Revised Statutes (the “Reverse Stock Split”). The Reverse Stock Split is anticipated to be effective as of 11:59 p.m. (Eastern Time) on December 1, 2026, and it is expected that the Company’s common stock will begin trading on a split-adjusted basis as of the open of trad",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-11-20",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465926130644/tm2630359d1_8k.htm",
+        "accession": "0001104659-26-130644",
+        "file_number": "001-12584",
+        "hits": [
+          {
+            "excerpt": "026, Theriva Biologics, Inc., a Nevada corporation (the “Company”), issued a press release announcing that the Company’s Board of Directors approved a 1-for-30 reverse stock split of the Company’s issued, outstanding and authorized common stock, pursuant to Section 78.207 of the Nevada Revised Statutes (the “Reverse Stock Split”). The Reverse Stock Split is anticipated to be effective as of 11:59 p.m. (Eas",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-18",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465926129752/tm2630193d1_8k.htm",
+        "accession": "0001104659-26-129752",
+        "file_number": "001-12584",
+        "hits": [
+          {
+            "excerpt": "r Votes Against Abstentions Broker Non-Votes 10,798,374 5,790,533 165,316 0 Proposal 2 - Ratification and Approval of Issuance of Common Stock Upon Exercise of Warrants. The stockholders ratified and confirmed the prior approval obtained at the Company’s 2026 Annual Meeting of Stockholders held on August 3, 2026 and, approved, to the extent necessary, in each case pursuant to Section 713(a) of t",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ms of an inducement agreement, the issuance of up to an aggregate of 16,184,560 shares of common stock upon the exercise of the Company’s common stock purchase warrants issued to institutional investors in the Company’s private placement offering, which closed on October 17, 2025, as described in the Definitive Proxy Statement. The results of the voting for this approved proposal are as follows:",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-18",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465926129752/tm2630193d1_8k.htm",
+        "accession": "0001104659-26-129752",
+        "file_number": "001-12584",
+        "hits": [
+          {
+            "excerpt": "egate of 16,184,560 shares of common stock upon the exercise of the Company’s common stock purchase warrants issued to institutional investors in the Company’s private placement offering, which closed on October 17, 2025, as described in the Definitive Proxy Statement. The results of the voting for this approved proposal are as follows: Votes For Votes Against Abstentions Broker Non-Votes 2,804,211 2,516",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-18",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465926129752/tm2630193d1_8k.htm",
+        "accession": "0001104659-26-129752",
+        "file_number": "001-12584",
+        "hits": [
+          {
+            "excerpt": "egate of 16,184,560 shares of common stock upon the exercise of the Company’s common stock purchase warrants issued to institutional investors in the Company’s private placement offering, which closed on October 17, 2025, as described in the Definitive Proxy Statement. The results of the voting for this approved proposal are as follows: Votes For Votes Against Abstentions Broker Non-Votes 2,804,211 2,516",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465926125918/tmb-20260930x10q.htm",
+        "accession": "0001104659-26-125918",
+        "file_number": "001-12584",
+        "hits": [
+          {
+            "excerpt": "Agreement, pursuant to which the Company may offer and sell, from time to time, at its option, shares of the Common Stock through A.G.P, as sales agent, in an “at the market offering” as defined in Rule 415(a)(4) under the Securities Act of 1933, as amended. Sales in the “at the market offering” may occur under the Company’s current effective registration statement on Form S-3 (File No. 333-279077). During th",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "on Stock through A.G.P, as sales agent, in an “at the market offering” as defined in Rule 415(a)(4) under the Securities Act of 1933, as amended. Sales in the “at the market offering” may occur under the Company’s current effective registration statement on Form S-3 (File No. 333-279077). During the nine months ended September 30, 2026, the Company sold 10,204,319 shares of the Company’s Common Stock pursuant",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465926125918/tmb-20260930x10q.htm",
+        "accession": "0001104659-26-125918",
+        "file_number": "001-12584",
+        "hits": [
+          {
+            "excerpt": "( 288 ) ​ $ 15,497 ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ Stock-based compensation ​ — ​ ​ — ​ ​ 173 ​ ​ — ​ ​ — ​ ​ — ​ ​ 173 Issuance of Common Stock and Warrants, net of issuance costs ​ 1,990,900 ​ ​ 2 ​ ​ 6,688 ​ ​ — ​ ​ — ​ ​ — ​ ​ 6,690 Conversion of Warrants to Common ​ 4,285,883 ​ ​ 3 ​ ​ 1 ​ ​ — ​ ​ — ​ ​ — ​ ​ 4 Foreign currency exchange gains ​ — ​ ​ — ​ ​ — ​ ​ — ​ ​ 1,317 ​ ​ —",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "73 ​ ​ — ​ ​ — ​ ​ — ​ ​ 173 Issuance of Common Stock and Warrants, net of issuance costs ​ 1,990,900 ​ ​ 2 ​ ​ 6,688 ​ ​ — ​ ​ — ​ ​ — ​ ​ 6,690 Conversion of Warrants to Common ​ 4,285,883 ​ ​ 3 ​ ​ 1 ​ ​ — ​ ​ — ​ ​ — ​ ​ 4 Foreign currency exchange gains ​ — ​ ​ — ​ ​ — ​ ​ — ​ ​ 1,317 ​ ​ — ​ ​ 1,317 Net loss ​ — ​ ​ — ​ ​ — ​ ​ ( 13,058 ) ​ ​ — ​ ​ — ​ ​ ( 13,058 ) ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465926125918/tmb-20260930x10q.htm",
+        "accession": "0001104659-26-125918",
+        "file_number": "001-12584",
+        "hits": [
+          {
+            "excerpt": "urrent Report on Form 8-K filed October 15, 2018, File No. 001-12584.) ​ ​ ​ 3.13 ​ Certificate of Amendment to the Certificate of Designation for the Series A Convertible Preferred Stock (Incorporated by reference to Exhibit 3.1 of the Registrant’s Current Report on Form 8-K/A filed on February 1, 2021 File No. 001-12584.) ​ ​ ​ 3.14 ​ Certificate of Change filed with the Secretary of State of the State of",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465926125918/tmb-20260930x10q.htm",
+        "accession": "0001104659-26-125918",
+        "file_number": "001-12584",
+        "hits": [
+          {
+            "excerpt": "he Company’s capital needs, including its planned clinical trials, the Company is actively pursuing additional equity or debt financing in the form of either a private placement or a public offering as well as partnerships, other collaborations and other strategic alternatives. The Company has been in ongoing discussions with strategic institutional investors and investment banks with respect to such pos",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "eds, including its planned clinical trials, the Company is actively pursuing additional equity or debt financing in the form of either a private placement or a public offering as well as partnerships, other collaborations and other strategic alternatives. The Company has been in ongoing discussions with strategic institutional investors and investment banks with respect to such possible offerings and l",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465926125918/tmb-20260930x10q.htm",
+        "accession": "0001104659-26-125918",
+        "file_number": "001-12584",
+        "hits": [
+          {
+            "excerpt": "om the proceeds of the issuance of equity securities. Management has evaluated whether there are conditions and events, considered in the aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that these financial statements are issued. The Company’s ability to continue as a going concern is dependent upon the Company’s ability to raise additional debt and equity capital or secure a poten",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ment activities. There can be no assurance that such capital will be available in sufficient amounts or on terms acceptable to the Company. These factors raise substantial doubt about the Company’s ability to continue as a going concern. The accompanying consolidated financial statements do not include any adjustments relating to the recoverability of the recorded assets or the classification of liabilities that may be necessary should the Company be unable to c",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465926125918/tmb-20260930x10q.htm",
+        "accession": "0001104659-26-125918",
+        "file_number": "001-12584",
+        "hits": [
+          {
+            "excerpt": "​ There were no impairment charges recorded during the three and nine months ended September 30, 2026 and 2025. ​ 5. Revenue On February 18, 2026, the Company entered into a license agreement with Rasayana Therapeutics, Inc. (“Rasayana”), whereby the Company granted Rasayana an exclusive worldwide license with the right to grant sublicenses to research, develop, manufacture and commercialize, which includes SYN-020, a",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465926125918/tmb-20260930x10q.htm",
+        "accession": "0001104659-26-125918",
+        "file_number": "001-12584",
+        "hits": [
+          {
+            "excerpt": "he Company’s capital needs, including its planned clinical trials, the Company is actively pursuing additional equity or debt financing in the form of either a private placement or a public offering as well as partnerships, other collaborations and other strategic alternatives. The Company has been in ongoing discussions with strategic institutional investors and investment banks with respect to such pos",
+            "qualifiers": []
+          }
+        ]
+      }
+    ],
+    "document_count": 6
   },
   "reviewed_context": [],
   "seo_noindex": true

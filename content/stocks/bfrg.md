@@ -7,7 +7,7 @@
     "ticker": "BFRG",
     "cik": 1829247,
     "company": "BullFrog AI Holdings, Inc.",
-    "checked_at": "2026-11-29T17:35:39+00:00",
+    "checked_at": "2026-12-01T02:11:51+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001829247.json",
     "shares_history": [
       {
@@ -377,7 +377,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1829247,
-    "checked_at": "2026-11-29T17:35:39+00:00",
+    "checked_at": "2026-12-01T02:11:51+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -1011,8 +1011,713 @@
         ]
       }
     ],
-    "evidence": [],
-    "document_count": 0
+    "evidence": [
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-25",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226054121/form8-k.htm",
+        "accession": "0001493152-26-054121",
+        "file_number": "001-41600",
+        "hits": [
+          {
+            "excerpt": "(s) Name of each exchange on which registered Common Stock, par value $0.00001 per share BFRG The Nasdaq Stock Market LLC (The Nasdaq Capital Market) Tradeable Warrants BFRGW The Nasdaq Stock Market LLC (The Nasdaq Capital Market) Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-11-25",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226054121/form8-k.htm",
+        "accession": "0001493152-26-054121",
+        "file_number": "001-41600",
+        "hits": [
+          {
+            "excerpt": "nge Act. ☐ Item 8.01. Other Events. On November 25, 2026, BullFrog AI Holdings, Inc. (the “Company”) issued a press release announcing a one-for-ten (1-for-10) reverse stock split of the Company’s issued and outstanding common stock, par value $0.00001 per share. A copy of the press release is filed herewith as Exhibit 99.1 to this Current Report on Form 8-K and is incorporated herein by reference. Item 9.",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-11-25",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226054121/form8-k.htm",
+        "accession": "0001493152-26-054121",
+        "file_number": "001-41600",
+        "hits": [
+          {
+            "excerpt": "nge Act. ☐ Item 8.01. Other Events. On November 25, 2026, BullFrog AI Holdings, Inc. (the “Company”) issued a press release announcing a one-for-ten (1-for-10) reverse stock split of the Company’s issued and outstanding common stock, par value $0.00001 per share. A copy of the press release is filed herewith as Exhibit 99.1 to this Current Report on Form 8-K and is incorporated herein by reference. Item 9.",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-11-13",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026073811/bfrg-20260930.htm",
+        "accession": "0001628280-26-073811",
+        "file_number": "001-41600",
+        "hits": [
+          {
+            "excerpt": "ths ended September 30, 2026, the Company received net cash proceeds of approximately $ 2.0 million from the sale of its common stock pursuant to the Company’s At-The-Market Sales Agreement with BTIG, LLC (the “ATM Agreement”). Also, during the nine months ended September 30, 2026, the Company sold common stock for net cash proceeds of approximately $ 5.8 million under the Company’s equity line of credit f",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "bruary 2023 (the “IPO”), aided by the receipt of the IPO proceeds in addition to the proceeds from our February 2024 and October 2024 offerings and our ongoing At-The-Market Sales Agreement with BTIG, LLC (the “ATM Agreement”) and equity line of credit created pursuant to our purchase agreement with Lincoln Park Capital Fund, LLC (the “ELOC Facility”), we have implemented several initiatives including: inv",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-13",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026073811/bfrg-20260930.htm",
+        "accession": "0001628280-26-073811",
+        "file_number": "001-41600",
+        "hits": [
+          {
+            "excerpt": "mbol Name of each exchange on which registered Common Stock $0.00001 par value per share BFRG The Nasdaq Stock Market LLC (The Nasdaq Capital Market) Tradeable Warrants BFRGW The Nasdaq Stock Market LLC (The Nasdaq Capital Market) The number of shares of the registrant’s common stock issued and outstanding as of November 12, 2026 was 18,693,280 . Table of Contents BULLFROG AI HOLDINGS, INC. TABL",
+            "qualifiers": []
+          },
+          {
+            "excerpt": ",449 $ 1 9,113,139 $ 91 $ 21,757,204 $ — $ ( 16,793,556 ) $ 4,963,740 Stock-based compensation — — — — 300,288 — — 300,288 Issuance of common stock pursuant to warrant exercises — — 302,386 3 ( 3 ) — — — Net loss — — — — — — ( 2,017,553 ) ( 2,017,553 ) Balance at March 31, 2025 73,449 $ 1 9,415,525 $ 94 $ 22,057,489 $ — $ ( 18,811,109 ) $ 3,246,475 Stock-based compensation — — — — 177,905 — — 1",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-13",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026073811/bfrg-20260930.htm",
+        "accession": "0001628280-26-073811",
+        "file_number": "001-41600",
+        "hits": [
+          {
+            "excerpt": "9,474 503,871 Short term insurance financing 45,516 — Total current liabilities 719,310 672,022 Total liabilities 719,310 672,022 Stockholders’ equity Series A Convertible Preferred stock, $ 0.00001 par value, 5,500,000 shares authorized; 73,449 shares issued and outstanding as of September 30, 2026 and December 31, 2025. 1 1 Common stock, $ 0.00001 par value, 100,000,000 shares authorized; 18,693,280 and 11",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "Equity Preferred Stock The Company has 10,000,000 shares of preferred stock authorized at a par value of $ 0.00001 with 5,500,000 being designated as Series A Convertible Preferred Stock. Of the 5,500,000 authorized shares of Series A Convertible Preferred Stock, 73,449 were issued and outstanding as of September 30, 2026. Each share of Series A Convertible Preferred Stock is convertible at any time into 10",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Equity line",
+        "filed": "2026-11-13",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026073811/bfrg-20260930.htm",
+        "accession": "0001628280-26-073811",
+        "file_number": "001-41600",
+        "hits": [
+          {
+            "excerpt": ". Also, during the nine months ended September 30, 2026, the Company sold common stock for net cash proceeds of approximately $ 5.8 million under the Company’s equity line of credit facility pursuant to its purchase agreement with Lincoln Park Capital Fund, LLC (the “ELOC Facility”). As of September 30, 2026, the Company's cash and cash equivalents position is not sufficient to fund the Company's p",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "dition to the proceeds from our February 2024 and October 2024 offerings and our ongoing At-The-Market Sales Agreement with BTIG, LLC (the “ATM Agreement”) and equity line of credit created pursuant to our purchase agreement with Lincoln Park Capital Fund, LLC (the “ELOC Facility”), we have implemented several initiatives including: investor relations and marketing to raise awareness of the Company",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-13",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026073811/bfrg-20260930.htm",
+        "accession": "0001628280-26-073811",
+        "file_number": "001-41600",
+        "hits": [
+          {
+            "excerpt": "nine months ended September 30, 2025, the Company issued 302,386 shares of common stock upon the cashless exercise of prefunded warrants originally issued in a registered direct offering completed in October 2024. The Company did not receive any proceeds from the exercise of the prefunded warrants. In April 2025, the Company entered into the ATM Agreement with BTIG, LLC (“BTIG”), pursuant to which the Company may",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          },
+          {
+            "excerpt": "ip deals with biopharmaceutical companies. We intend to secure the rights to other proprietary data sets and repeat this strategy. Since completing our initial public offering in February 2023 (the “IPO”), aided by the receipt of the IPO proceeds in addition to the proceeds from our February 2024 and October 2024 offerings and our ongoing At-The-Market Sales Agreement with BTIG, LLC (the “ATM Agreement",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-11-13",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026073811/bfrg-20260930.htm",
+        "accession": "0001628280-26-073811",
+        "file_number": "001-41600",
+        "hits": [
+          {
+            "excerpt": "the Second Compliance Period, the Company provided notice to Nasdaq that, if not cured organically, it intended to cure the bid price deficiency by effecting a reverse stock split prior to the end of the Second Compliance Period. Notably, at a Special Meeting of Stockholders in October 2025, the Company received stockholder approval to effect a reverse stock split at a ratio of not less than 1-to-2 and not",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "o the end of the Second Compliance Period. Notably, at a Special Meeting of Stockholders in October 2025, the Company received stockholder approval to effect a reverse stock split at a ratio of not less than 1-to-2 and not more than 1-to-15, such ratio and timing to be determined in the discretion of its Board of Directors. If at any time during the Second Compliance Period, the closing bid price of the Co",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-11-13",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026073811/bfrg-20260930.htm",
+        "accession": "0001628280-26-073811",
+        "file_number": "001-41600",
+        "hits": [
+          {
+            "excerpt": "operations for at least a year beyond the filing date of the unaudited condensed consolidated financial statements. This factor as well as other factors raise substantial doubt about the Company's ability to continue as a going concern. The ability to continue as a going concern is dependent upon the Company obtaining the necessary financing or revenues to meet its obligations arising from normal business operations when they become due. Accordingly, the Company will require additional capital to continu",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "cash of $0.1 million held by a financial institution as collateral for our corporate credit card program. As discussed under “Liquidity and Capital Resources”, substantial doubt exists about our ability to continue as a going concern. Our Strategy We have a strategy designed to reduce risk and increase the frequency of cash flow. The first part of the strategy is to generate revenues through strategic relationships with biopharma companies. These relationship",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Regulatory / clinical",
+        "filed": "2026-11-13",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026073811/bfrg-20260930.htm",
+        "accession": "0001628280-26-073811",
+        "file_number": "001-41600",
+        "hits": [
+          {
+            "excerpt": "lieves the bfLEAP® analytics platform is a potentially disruptive tool for analysis of pre-clinical and clinical data sets, such as the robust pre-clinical and clinical trial datasets being generated in translational R&D and clinical trial settings. 6 Table of Contents Liquidity and Going Concern The Company has generated negative cash flows from operations and operated at a net loss since inception. As of",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-11-13",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026073811/bfrg-20260930.htm",
+        "accession": "0001628280-26-073811",
+        "file_number": "001-41600",
+        "hits": [
+          {
+            "excerpt": "mance obligation was $ 71,037 , which the Company expects to recognize upon completion of the third deliverable. 5. Notes Payable In February 2025, the Company entered into an agreement to finance a portion of the premium for its directors and officers insurance policy for the policy period of February 2025 through February 2026. The agreement provided for financing of $ 181,797 of the premium, repayments in 10",
+            "qualifiers": [
+              "Forward-looking wording",
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-13",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026073811/bfrg-20260930.htm",
+        "accession": "0001628280-26-073811",
+        "file_number": "001-41600",
+        "hits": [
+          {
+            "excerpt": "nine months ended September 30, 2025, the Company issued 302,386 shares of common stock upon the cashless exercise of prefunded warrants originally issued in a registered direct offering completed in October 2024. The Company did not receive any proceeds from the exercise of the prefunded warrants. In April 2025, the Company entered into the ATM Agreement with BTIG, LLC (“BTIG”), pursuant to which the Company may",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-11-13",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026073811/bfrg-20260930.htm",
+        "accession": "0001628280-26-073811",
+        "file_number": "001-41600",
+        "hits": [
+          {
+            "excerpt": "share (the “Common Stock”), was below $1.00 per share, which is the minimum closing bid price required for continued listing on the Nasdaq Capital Market (the “Minimum Bid Price Requirement”) pursuant to Nasdaq Listing Rule 5550(a)(2). The notice had no immediate effect on the listing of the Company’s Common Stock and tradeable warrants. In accordance with Nasdaq Listing Rule 5810(c)(3)(A), the Company was provided",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-08-20",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026058143/bfrg-20260818.htm",
+        "accession": "0001628280-26-058143",
+        "file_number": "001-41600",
+        "hits": [
+          {
+            "excerpt": "bol Name of each exchange on which registered Common Stock, par value $0.00001 per share BFRG The Nasdaq Stock Market LLC (The Nasdaq Capital Market) Tradeable Warrants BFRGW The Nasdaq Stock Market LLC (The Nasdaq Capital Market) Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 12b-2 of the Exchange Act. Emerging growth company x If an emerging grow",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-08-20",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026058143/bfrg-20260818.htm",
+        "accession": "0001628280-26-058143",
+        "file_number": "001-41600",
+        "hits": [
+          {
+            "excerpt": "the Second Compliance Period, the Company provided notice to Nasdaq that, if not cured organically, it intended to cure the bid price deficiency by effecting a reverse stock split prior to the end of the Second Compliance Period. Notably, at a Special Meeting of Stockholders in October 2025, the Company received stockholder approval to effect a reverse stock split at a ratio of not less than 1-to-2 and not",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "o the end of the Second Compliance Period. Notably, at a Special Meeting of Stockholders in October 2025, the Company received stockholder approval to effect a reverse stock split at a ratio of not less than 1-to-2 and not more than 1-to-15, such ratio and timing to be determined in the discretion of our Board of Directors. If at any time during the Second Compliance Period, the closing bid price of the Co",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-08-20",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026058143/bfrg-20260818.htm",
+        "accession": "0001628280-26-058143",
+        "file_number": "001-41600",
+        "hits": [
+          {
+            "excerpt": "nded transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. o Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. As previously reported, on February 10, 2026, BullFrog AI Holdings, Inc. (the “Company”) received a letter from the listing staff (the “Staff”) of T",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026057121/bfrg-20260630.htm",
+        "accession": "0001628280-26-057121",
+        "file_number": "001-41600",
+        "hits": [
+          {
+            "excerpt": "x months ended June 30, 2026, the Company received net cash proceeds of approximately $ 2.0 million from the sale of its common stock pursuant to the Company’s At-The-Market Sales Agreement with BTIG, LLC (the “ATM Agreement”). Also, during the six months ended June 30, 2026, the Company sold common stock for net cash proceeds of approximately $ 5.8 million under the Company’s equity line of credit facilit",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "bruary 2023 (the “IPO”), aided by the receipt of the IPO proceeds in addition to the proceeds from our February 2024 and October 2024 offerings and our ongoing At-The-Market Sales Agreement with BTIG, LLC (the “ATM Agreement”) and equity line of credit created pursuant to our purchase agreement with Lincoln Park Capital Fund, LLC (the “ELOC Facility”), we have implemented several initiatives including: inv",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026057121/bfrg-20260630.htm",
+        "accession": "0001628280-26-057121",
+        "file_number": "001-41600",
+        "hits": [
+          {
+            "excerpt": "mbol Name of each exchange on which registered Common Stock $0.00001 par value per share BFRG The Nasdaq Stock Market LLC (The Nasdaq Capital Market) Tradeable Warrants BFRGW The Nasdaq Stock Market LLC (The Nasdaq Capital Market) The number of shares of the registrant’s common stock issued and outstanding as of August 13, 2026 was 18,541,651 . Table of Contents BULLFROG AI HOLDINGS, INC. TABLE",
+            "qualifiers": []
+          },
+          {
+            "excerpt": ",449 $ 1 9,113,139 $ 91 $ 21,757,204 $ — $ ( 16,793,556 ) $ 4,963,740 Stock-based compensation — — — — 300,288 — — 300,288 Issuance of common stock pursuant to warrant exercises — — 302,386 3 ( 3 ) — — — Net loss — — — — — — ( 2,017,553 ) ( 2,017,553 ) Balance at March 31, 2025 73,449 $ 1 9,415,525 $ 94 $ 22,057,489 $ — $ ( 18,811,109 ) $ 3,246,475 Stock-based compensation — — — — 177,905 — — 1",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026057121/bfrg-20260630.htm",
+        "accession": "0001628280-26-057121",
+        "file_number": "001-41600",
+        "hits": [
+          {
+            "excerpt": "6,507 503,871 Short term insurance financing 90,138 — Total current liabilities 706,590 672,022 Total liabilities 706,590 672,022 Stockholders’ equity Series A Convertible Preferred stock, $ 0.00001 par value, 5,500,000 shares authorized; 73,449 shares issued and outstanding as of June 30, 2026 and December 31, 2025. 1 1 Common stock, $ 0.00001 par value, 100,000,000 shares authorized; 18,541,651 and 11,418,",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "Equity Preferred Stock The Company has 10,000,000 shares of preferred stock authorized at a par value of $ 0.00001 with 5,500,000 being designated as Series A Convertible Preferred Stock. Of the 5,500,000 authorized shares of Series A Convertible Preferred Stock, 73,449 were issued and outstanding as of June 30, 2026. Each share of Series A Convertible Preferred Stock is convertible at any time into 10 shar",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Equity line",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026057121/bfrg-20260630.htm",
+        "accession": "0001628280-26-057121",
+        "file_number": "001-41600",
+        "hits": [
+          {
+            "excerpt": "ment”). Also, during the six months ended June 30, 2026, the Company sold common stock for net cash proceeds of approximately $ 5.8 million under the Company’s equity line of credit facility pursuant to its purchase agreement with Lincoln Park Capital Fund, LLC (the “ELOC Facility”). As of June 30, 2026, the Company's cash and cash equivalents position is not sufficient to fund the Company's planne",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "dition to the proceeds from our February 2024 and October 2024 offerings and our ongoing At-The-Market Sales Agreement with BTIG, LLC (the “ATM Agreement”) and equity line of credit created pursuant to our purchase agreement with Lincoln Park Capital Fund, LLC (the “ELOC Facility”), we have implemented several initiatives including: investor relations and marketing to raise awareness of the Company",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026057121/bfrg-20260630.htm",
+        "accession": "0001628280-26-057121",
+        "file_number": "001-41600",
+        "hits": [
+          {
+            "excerpt": "n the six months ended June 30, 2025, the Company issued 302,386 shares of common stock upon the cashless exercise of prefunded warrants originally issued in a registered direct offering completed in October 2024. The Company did not receive any proceeds from the exercise of the prefunded warrants. In April 2025, the Company entered into the ATM Agreement with BTIG, LLC (“BTIG”), pursuant to which the Company may",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          },
+          {
+            "excerpt": "d a warrant equal to five percent ( 5 %) of the then fully diluted equity base of the Company, which was diluted following the closing of the Company’s initial public offering and subsequent financings. 14 Table of Contents In July 2022, the Company entered into an exclusive, world-wide, royalty-bearing license from JHU-APL for the additional technology developed to enhance the bfLEAP™ platform (the “2",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026057121/bfrg-20260630.htm",
+        "accession": "0001628280-26-057121",
+        "file_number": "001-41600",
+        "hits": [
+          {
+            "excerpt": "Nasdaq Capital Market until the completion of the appeal process. While the Company plans to review all available options, including, if necessary, effecting a reverse stock split, there can be no assurance that the Company will regain compliance with the Minimum Bid Price Requirement during the compliance period, secure a second 180 -day period to regain compliance with the Minimum Bid Price Requirement,",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "pliance with the other Nasdaq listing requirements. Notably, at a Special Meeting of Stockholders in October 2025, we received stockholder approval to effect a reverse stock split at a ratio of not less than 1-to-2 and not more than 1-to-15, such ratio and timing to be determined in the discretion of our Board of Directors. The Company intends to monitor the closing bid price of its Common Stock and assess",
+            "qualifiers": [
+              "Forward-looking wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026057121/bfrg-20260630.htm",
+        "accession": "0001628280-26-057121",
+        "file_number": "001-41600",
+        "hits": [
+          {
+            "excerpt": "operations for at least a year beyond the filing date of the unaudited condensed consolidated financial statements. This factor as well as other factors raise substantial doubt about the Company's ability to continue as a going concern. The ability to continue as a going concern is dependent upon the Company obtaining the necessary financing or revenues to meet its obligations arising from normal business operations when they become due. Accordingly, the Company will require additional capital to continu",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "operations for at least a year beyond the filing date of the unaudited condensed consolidated financial statements. This factor as well as other factors raise substantial doubt about the Company's ability to continue as a going concern. The ability to continue as a going concern is dependent upon the Company obtaining the necessary financing or revenues to meet its obligations arising from normal business operations when they become due. Our Strategy We have a strategy designed to reduce risk and increas",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Regulatory / clinical",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026057121/bfrg-20260630.htm",
+        "accession": "0001628280-26-057121",
+        "file_number": "001-41600",
+        "hits": [
+          {
+            "excerpt": "lieves the bfLEAP™ analytics platform is a potentially disruptive tool for analysis of pre-clinical and clinical data sets, such as the robust pre-clinical and clinical trial datasets being generated in translational R&D and clinical trial settings. 6 Table of Contents Liquidity and Going Concern The Company has generated negative cash flows from operations and operated at a net loss since inception. As of",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026057121/bfrg-20260630.htm",
+        "accession": "0001628280-26-057121",
+        "file_number": "001-41600",
+        "hits": [
+          {
+            "excerpt": "payment has been recorded as accrued revenue on the condensed consolidated balance sheets. 10 Table of Contents 5. Notes Payable In February 2025, the Company entered into an agreement to finance a portion of the premium for its directors and officers insurance policy for the policy period of February 2025 through February 2026. The agreement provided for financing of $ 181,797 of the premium, repayments in 10",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026057121/bfrg-20260630.htm",
+        "accession": "0001628280-26-057121",
+        "file_number": "001-41600",
+        "hits": [
+          {
+            "excerpt": "n the six months ended June 30, 2025, the Company issued 302,386 shares of common stock upon the cashless exercise of prefunded warrants originally issued in a registered direct offering completed in October 2024. The Company did not receive any proceeds from the exercise of the prefunded warrants. In April 2025, the Company entered into the ATM Agreement with BTIG, LLC (“BTIG”), pursuant to which the Company may",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-08-14",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026057121/bfrg-20260630.htm",
+        "accession": "0001628280-26-057121",
+        "file_number": "001-41600",
+        "hits": [
+          {
+            "excerpt": "share (the “Common Stock”), was below $ 1.00 per share, which is the minimum closing bid price required for continued listing on the Nasdaq Global Market (the “Minimum Bid Price Requirement”) pursuant to Nasdaq Listing Rule 5550(a)(2) (the “Bid Price Notice”). The Bid Price Notice had no immediate effect on the listing of the Company’s Common Stock and tradeable warrants. As such, the Company’s Common Stock will con",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-07-06",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226032150/form424b3.htm",
+        "accession": "0001493152-26-032150",
+        "file_number": "333-296363",
+        "hits": [
+          {
+            "excerpt": "n February 2023 (the “IPO”), aided by the receipt of the IPO proceeds in addition to the proceeds from our February 2024 and October 2024 offerings,our ongoing At-The-Market Sales Agreement with BTIG, LLC (the “ATM Agreement”), and equity line of credit created pursuant to our purchase agreement with Lincoln Park Capital Fund, LLC (the “ELOC Facility”), we have implemented several initiatives including: in",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ay be granted by the Panel following the hearing. Since requesting such hearing, the Company has completed certain sales of its common stock under its existing at-the-market sales agreement and equity line of credit facility for aggregate net proceeds of at least $3.45 million. Following the foregoing transactions, on April 21, 2026, the Company received a letter from Nasdaq notifying the Company that it h",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-07-06",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226032150/form424b3.htm",
+        "accession": "0001493152-26-032150",
+        "file_number": "333-296363",
+        "hits": [
+          {
+            "excerpt": "modifications and improvements. In consideration of the rights granted to the Company under the original License Agreement, the Company granted JHU-APL 178,571 warrants exercisable to purchase shares of common stock at $2.10 per share. In July 2022, we entered into an exclusive, worldwide, royalty-bearing license from JHU-APL that provides additional intellectual property rights including patent",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          },
+          {
+            "excerpt": "asdaq Listing Rule 5550(a)(2) (the “Bid Price Notice”). The Bid Price Notice had no immediate effect on the listing of the Company’s Common Stock and tradeable warrants. As such, the Company’s Common Stock will continue to trade on the Nasdaq Capital Market under the symbol “BFRG,” and its tradeable warrants will continue to trade on the Nasdaq Capital Market under the symbol “BFRGW.” In accorda",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-07-06",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226032150/form424b3.htm",
+        "accession": "0001493152-26-032150",
+        "file_number": "333-296363",
+        "hits": [
+          {
+            "excerpt": "es exceeds $700 million as of the last business day of our prior second fiscal quarter, and (ii) the date on which we have issued more than $1.0 billion in non-convertible debt during the prior three-year period. In addition, Section 107 of the JOBS Act also provides that an emerging growth company can take advantage of the exemption from complying with new or revised accounting standards provided in Se",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "be acquired by an individual or group within 60 days of May 13, 2026, pursuant to the exercise of options or warrants, vesting of common stock or conversion of convertible debt, are deemed to be outstanding for the purpose of computing the percentage ownership of such individual or group, but are not deemed to be outstanding for the purpose of computing the percentage ownership of any other person shown",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Equity line",
+        "filed": "2026-07-06",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226032150/form424b3.htm",
+        "accession": "0001493152-26-032150",
+        "file_number": "333-296363",
+        "hits": [
+          {
+            "excerpt": "addition to the proceeds from our February 2024 and October 2024 offerings,our ongoing At-The-Market Sales Agreement with BTIG, LLC (the “ATM Agreement”), and equity line of credit created pursuant to our purchase agreement with Lincoln Park Capital Fund, LLC (the “ELOC Facility”), we have implemented several initiatives including: investor relations and marketing to raise awareness for the Compan",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ng the hearing. Since requesting such hearing, the Company has completed certain sales of its common stock under its existing at-the-market sales agreement and equity line of credit facility for aggregate net proceeds of at least $3.45 million. Following the foregoing transactions, on April 21, 2026, the Company received a letter from Nasdaq notifying the Company that it had regained compliance wit",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-07-06",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226032150/form424b3.htm",
+        "accession": "0001493152-26-032150",
+        "file_number": "333-296363",
+        "hits": [
+          {
+            "excerpt": "stitutions in the world, which has already been successfully applied in multiple sectors. We operate and have staffed our business using funds from our initial public offering and subsequent financings, have entered into partnerships and relationships, completed our first commercial service contract with a leading rare disease non-profit organization for AI/ML analysis of late-stage clinical data in 20",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          },
+          {
+            "excerpt": "uire, in all cases, partners and the establishment of third-party relationships for execution and completion of clinical trials. 2 Since completing our initial public offering in February 2023 (the “IPO”), aided by the receipt of the IPO proceeds in addition to the proceeds from our February 2024 and October 2024 offerings,our ongoing At-The-Market Sales Agreement with BTIG, LLC (the “ATM Agreement”),",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-07-06",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226032150/form424b3.htm",
+        "accession": "0001493152-26-032150",
+        "file_number": "333-296363",
+        "hits": [
+          {
+            "excerpt": "common stock described in this prospectus by the selling stockholder. We will pay the expenses incurred in registering, under the Securities Act, the offer and resale of such shares of common stock by the selling stockholder, including legal and accounting fees. See “Plan of Distribution”. Our common stock is listed on the Nasdaq Capital Market LLC (“Nasdaq”) under the symbol “BFRG”. The last rep",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "s of common stock acquired by Lincoln Park pursuant to the Purchase Agreement, which had not been resold by Lincoln Park as of the date of this prospectus. The resale of such shares of common stock by Lincoln Park was registered under the Securities Act under the Prior Registration Statement, and therefore such shares are not included in the shares being registered for resale under the registrati",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-07-06",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226032150/form424b3.htm",
+        "accession": "0001493152-26-032150",
+        "file_number": "333-296363",
+        "hits": [
+          {
+            "excerpt": "ith the other Nasdaq listing requirements. Notably, at a Special Meeting of Stockholders in October 2025, the Company received stockholder approval to effect a reverse stock split at a ratio of not less than 1-to-2 and not more than 1-to-15, such ratio and timing to be determined in the discretion of the Company’s Board of Directors. The Company intends to monitor the closing bid price of its Common Stock",
+            "qualifiers": [
+              "Forward-looking wording"
+            ]
+          },
+          {
+            "excerpt": "r the closing bid price of its Common Stock and assess potential options to regain compliance with Nasdaq’s Listing Rules, including, if necessary, effecting a reverse stock split. Feasibility Agreement On March 27, 2026, the Company entered into a Feasibility Agreement (the “Agreement”) with a global pharmaceutical company (the “Client”). Pursuant to the Agreement, the Company will apply its proprietary m",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-07-06",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226032150/form424b3.htm",
+        "accession": "0001493152-26-032150",
+        "file_number": "333-296363",
+        "hits": [
+          {
+            "excerpt": "ounting firm, in its audit report to the financial statements included in our Annual Report on Form 10-K for the fiscal year ended December 31, 2025, expressed substantial doubt about our ability to continue as a going concern. Our consolidated financial statements do not include any adjustments that may result from the outcome of this uncertainty. Following this offering, we may need to raise additional capital to fund our operations and continue to s",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "stating that we have incurred significant losses and need to raise additional funds to meet our obligations and sustain our operations. These conditions raise substantial doubt about our ability to continue as a going concern. As of December 31, 2025, we had approximately $2.3 million in cash, which includes restricted cash of $0.1 million held by a financial institution as collateral for the Company’s corporate credit card program, and an accumulated",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-07-06",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226032150/form424b3.htm",
+        "accession": "0001493152-26-032150",
+        "file_number": "333-296363",
+        "hits": [
+          {
+            "excerpt": "remains uncured for thirty days following receipt of notice of such breach from the non-breaching party. The Lincoln Park Transaction On September 15, 2025, we entered into the Purchase Agreement with Lincoln Park, pursuant to which Lincoln Park has agreed to purchase from us up to an aggregate of $10 million of our common stock. Pursuant to the Purchase Agreement, we issued 147,682 shares of common stock to Lincoln Park",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-07-06",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226032150/form424b3.htm",
+        "accession": "0001493152-26-032150",
+        "file_number": "333-296363",
+        "hits": [
+          {
+            "excerpt": "share (the “Common Stock”), was below $1.00 per share, which is the minimum closing bid price required for continued listing on the Nasdaq Global Market (the “Minimum Bid Price Requirement”) pursuant to Nasdaq Listing Rule 5550(a)(2) (the “Bid Price Notice”). The Bid Price Notice had no immediate effect on the listing of the Company’s Common Stock and tradeable warrants. As such, the Company’s Common Stock will con",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-06-15",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226028747/form8-k.htm",
+        "accession": "0001493152-26-028747",
+        "file_number": "001-41600",
+        "hits": [
+          {
+            "excerpt": "(s) Name of each exchange on which registered Common Stock, par value $0.00001 per share BFRG The Nasdaq Stock Market LLC (The Nasdaq Capital Market) Tradeable Warrants BFRGW The Nasdaq Stock Market LLC (The Nasdaq Capital Market) Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b",
+            "qualifiers": []
+          }
+        ]
+      }
+    ],
+    "document_count": 6
   },
   "reviewed_context": [],
   "seo_noindex": true

@@ -7,7 +7,7 @@
     "ticker": "SLS",
     "cik": 1390478,
     "company": "SELLAS Life Sciences Group, Inc.",
-    "checked_at": "2026-11-29T17:35:20+00:00",
+    "checked_at": "2026-12-01T02:11:38+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001390478.json",
     "shares_history": [
       {
@@ -358,7 +358,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1390478,
-    "checked_at": "2026-11-29T17:35:20+00:00",
+    "checked_at": "2026-12-01T02:11:38+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -1201,8 +1201,470 @@
         ]
       }
     ],
-    "evidence": [],
-    "document_count": 0
+    "evidence": [
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-20",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926130331/tm2630303d1_8k.htm",
+        "accession": "0001104659-26-130331",
+        "file_number": "001-33958",
+        "hits": [
+          {
+            "excerpt": "LLC and TD Securities (USA) LLC, as representatives of the several underwriters named therein (collectively, the “ Underwriters ”), relating to an underwritten public offering of 11,538,462 shares (the “ Offering Shares ”) of the Company’s common stock, par value $0.0001 per share (the “ Common Stock ”) at a price to public of $13.00 per share. In addition, pursuant to the Underwriting Agreement, the C",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "d incorporated by reference herein. ITEM 8.01 Other Events. On November 18, 2026, the Company issued a press release announcing the pricing of the underwritten public offering, a copy of which is attached hereto as Exhibit 99.1 and is incorporated herein by reference. ITEM 9.01 Financial Statements and Exhibits. (d) Exhibits Exhibit Number Description 1.1 Underwriting Agreement, dated November 18, 2026",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-11-19",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926130132/tm2629996d2_424b5.htm",
+        "accession": "0001104659-26-130132",
+        "file_number": "333-294504",
+        "hits": [
+          {
+            "excerpt": "ur Sales Agreement. Under the Sales Agreement, we may offer and sell, from time to time, shares of our common stock through TD Securities (USA) LLC through an “at the market offering” as defined in Rule 415(a)(4) promulgated under the Securities Act. In addition, from time to time, certain of the underwriters and their affiliates may effect transactions for their own account or the account of customers, and h",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "dependent market levels. Any such underwriters are not required to engage in these activities and may end any of these activities at any time. We may engage in at the market offerings into an existing trading market in accordance with Rule 415(a)(4) under the Securities Act. In addition, we may enter into derivative transactions with third parties, or sell securities not covered by this prospectus to third pa",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-19",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926130132/tm2629996d2_424b5.htm",
+        "accession": "0001104659-26-130132",
+        "file_number": "333-294504",
+        "hits": [
+          {
+            "excerpt": "AL NOTE REGARDING FORWARD-LOOKING STATEMENTS 10 USE OF PROCEEDS 12 DILUTION 13 DESCRIPTION OF CAPITAL STOCK 14 DESCRIPTION OF DEBT SECURITIES 18 DESCRIPTION OF WARRANTS 24 DESCRIPTION OF UNITS 26 LEGAL OWNERSHIP OF SECURITIES 27 PLAN OF DISTRIBUTION 30 LEGAL MATTERS 32 EXPERTS 32 WHERE YOU CAN FIND MORE INFORMATION 32 INCORPORATION BY REFERENCE 33 S- i ABOUT THIS PROSPECTUS SUPPLEMENT This prosp",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "g and settlement of restricted stock units, or RSUs, outstanding as of September 30, 2026; · 8,121,874 shares of our common stock issuable upon the exercise of warrants outstanding as of September 30, 2026, at a weighted-average exercise price of $2.07 per share; · 18,957,472 shares of our common stock reserved for future issuance under our 2026 Amended and Restated Equity Incentive Plan, or the",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-19",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926130132/tm2629996d2_424b5.htm",
+        "accession": "0001104659-26-130132",
+        "file_number": "333-294504",
+        "hits": [
+          {
+            "excerpt": "me we believe we have sufficient funds for our current or future operating plans. To the extent that additional capital is raised through the sale of equity or convertible debt securities, the issuance of these securities will result in further dilution to our stockholders. S- 11 MATERIAL U.S. FEDERAL INCOME TAX CONSIDERATIONS The following discussion is a summary of the material U.S. federal income tax",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "rms of redemption or repurchase, liquidation preferences, sinking fund terms and the number of shares constituting any series or the designation of any series. Convertible preferred stock may be convertible into our common stock or exchangeable for our other securities. Conversion may be mandatory or at the holder’s option and would be at prescribed conversion rates. 6 We will file as an exhibit to the regis",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-19",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926130132/tm2629996d2_424b5.htm",
+        "accession": "0001104659-26-130132",
+        "file_number": "333-294504",
+        "hits": [
+          {
+            "excerpt": "5 and in our subsequent filings with the Securities and Exchange Commission that are incorporated by reference into this prospectus supplement. Per Share Total Public offering price $ 13.00 $ 150,000,006.00 Underwriting discounts and commissions (1) $ 0.78 $ 9,000,000.36 Proceeds to SELLAS Life Sciences Group, Inc., before expenses $ 12.22 $ 141,000,005.64 (1) See “Underwriting” for additional disclosu",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "g compensation.. We have granted the underwriters an option for a period of 30 days to purchase up to an additional 1,730,769 shares of our common stock at the public offering price, less underwriting discounts and commissions. Neither the Securities and Exchange Commission nor any state securities commission has approved or disapproved of these securities or determined if this prospectus supplement or",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-11-19",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926130132/tm2629996d2_424b5.htm",
+        "accession": "0001104659-26-130132",
+        "file_number": "333-294504",
+        "hits": [
+          {
+            "excerpt": "t (Ontario), and are permitted clients, as defined in National Instrument 31-103 Registration Requirements, Exemptions and Ongoing Registrant Obligations . Any resale of the securities must be made in accordance with an exemption from, or in a transaction not subject to, the prospectus requirements of applicable securities laws. Securities legislation in certain provinces or territories of Canada",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Regulatory / clinical",
+        "filed": "2026-11-19",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926130132/tm2629996d2_424b5.htm",
+        "accession": "0001104659-26-130132",
+        "file_number": "333-294504",
+        "hits": [
+          {
+            "excerpt": "mmunotherapeutic agents to address a broad spectrum of hematologic, or blood, cancers, and solid tumor indications. On November 17, 2026, we announced positive topline results from our pivotal randomized Phase 3 REGAL trial for GPS monotherapy for acute acute myeloid leukemia, or AML, as maintenance monotherapy in patients who achieved a second complete remission, or CR2, or later or complete remission",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-11-19",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926130132/tm2629996d2_424b5.htm",
+        "accession": "0001104659-26-130132",
+        "file_number": "333-294504",
+        "hits": [
+          {
+            "excerpt": "nts who initiate treatment with aza/ven, but demonstrate confirmed lack of any response after two treatment cycles). S- 2 In January 2026, we announced that we entered into an agreement with IMPACT-AML, a European collaborative initiative dedicated to advancing innovative treatments for patients with AML. Under the agreement, the IMPACT-AML network will sponsor and conduct a clinical study evaluating SLS009, ena",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-19",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926130132/tm2629996d2_424b5.htm",
+        "accession": "0001104659-26-130132",
+        "file_number": "333-294504",
+        "hits": [
+          {
+            "excerpt": "ur Sales Agreement. Under the Sales Agreement, we may offer and sell, from time to time, shares of our common stock through TD Securities (USA) LLC through an “at the market offering” as defined in Rule 415(a)(4) promulgated under the Securities Act. In addition, from time to time, certain of the underwriters and their affiliates may effect transactions for their own account or the account of customers, and h",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-11-17",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926129063/tm2629996d1_424b5.htm",
+        "accession": "0001104659-26-129063",
+        "file_number": "333-294504",
+        "hits": [
+          {
+            "excerpt": "ur Sales Agreement. Under the Sales Agreement, we may offer and sell, from time to time, shares of our common stock through TD Securities (USA) LLC through an “at the market offering” as defined in Rule 415(a)(4) promulgated under the Securities Act. In addition, from time to time, certain of the underwriters and their affiliates may effect transactions for their own account or the account of customers, and h",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "dependent market levels. Any such underwriters are not required to engage in these activities and may end any of these activities at any time. We may engage in at the market offerings into an existing trading market in accordance with Rule 415(a)(4) under the Securities Act. In addition, we may enter into derivative transactions with third parties, or sell securities not covered by this prospectus to third pa",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-17",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926129063/tm2629996d1_424b5.htm",
+        "accession": "0001104659-26-129063",
+        "file_number": "333-294504",
+        "hits": [
+          {
+            "excerpt": "AL NOTE REGARDING FORWARD-LOOKING STATEMENTS 10 USE OF PROCEEDS 12 DILUTION 13 DESCRIPTION OF CAPITAL STOCK 14 DESCRIPTION OF DEBT SECURITIES 18 DESCRIPTION OF WARRANTS 24 DESCRIPTION OF UNITS 26 LEGAL OWNERSHIP OF SECURITIES 27 PLAN OF DISTRIBUTION 30 LEGAL MATTERS 32 EXPERTS 32 WHERE YOU CAN FIND MORE INFORMATION 32 INCORPORATION BY REFERENCE 33 S- i ABOUT THIS PROSPECTUS SUPPLEMENT This prosp",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "g and settlement of restricted stock units, or RSUs, outstanding as of September 30, 2026; · 8,121,874 shares of our common stock issuable upon the exercise of warrants outstanding as of September 30, 2026, at a weighted-average exercise price of $2.07 per share; · 18,957,472 shares of our common stock reserved for future issuance under our 2026 Amended and Restated Equity Incentive Plan, or the",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-17",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926129063/tm2629996d1_424b5.htm",
+        "accession": "0001104659-26-129063",
+        "file_number": "333-294504",
+        "hits": [
+          {
+            "excerpt": "me we believe we have sufficient funds for our current or future operating plans. To the extent that additional capital is raised through the sale of equity or convertible debt securities, the issuance of these securities will result in further dilution to our stockholders. S- 11 MATERIAL U.S. FEDERAL INCOME TAX CONSIDERATIONS The following discussion is a summary of the material U.S. federal income tax",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "rms of redemption or repurchase, liquidation preferences, sinking fund terms and the number of shares constituting any series or the designation of any series. Convertible preferred stock may be convertible into our common stock or exchangeable for our other securities. Conversion may be mandatory or at the holder’s option and would be at prescribed conversion rates. 6 We will file as an exhibit to the regis",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-17",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926129063/tm2629996d1_424b5.htm",
+        "accession": "0001104659-26-129063",
+        "file_number": "333-294504",
+        "hits": [
+          {
+            "excerpt": "5 and in our subsequent filings with the Securities and Exchange Commission that are incorporated by reference into this prospectus supplement. Per Share Total Public offering price $ $ Underwriting discounts and commissions (1) $ $ Proceeds to SELLAS Life Sciences Group, Inc., before expenses $ $ (1) See “Underwriting” for additional disclosure regarding underwriting compensation.. We have granted the",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "compensation.. We have granted the underwriters an option for a period of 30 days to purchase up to an additional $22,500,000 shares of our common stock at the public offering price, less underwriting discounts and commissions. Neither the Securities and Exchange Commission nor any state securities commission has approved or disapproved of these securities or determined if this prospectus supplement or",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-11-17",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926129063/tm2629996d1_424b5.htm",
+        "accession": "0001104659-26-129063",
+        "file_number": "333-294504",
+        "hits": [
+          {
+            "excerpt": "t (Ontario), and are permitted clients, as defined in National Instrument 31-103 Registration Requirements, Exemptions and Ongoing Registrant Obligations . Any resale of the securities must be made in accordance with an exemption from, or in a transaction not subject to, the prospectus requirements of applicable securities laws. Securities legislation in certain provinces or territories of Canada",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Regulatory / clinical",
+        "filed": "2026-11-17",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926129063/tm2629996d1_424b5.htm",
+        "accession": "0001104659-26-129063",
+        "file_number": "333-294504",
+        "hits": [
+          {
+            "excerpt": "mmunotherapeutic agents to address a broad spectrum of hematologic, or blood, cancers, and solid tumor indications. On November 17, 2026, we announced positive topline results from our pivotal randomized Phase 3 REGAL trial for GPS monotherapy for acute acute myeloid leukemia, or AML, as maintenance monotherapy in patients who achieved a second complete remission, or CR2, or later or complete remission",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-11-17",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926129063/tm2629996d1_424b5.htm",
+        "accession": "0001104659-26-129063",
+        "file_number": "333-294504",
+        "hits": [
+          {
+            "excerpt": "nts who initiate treatment with aza/ven, but demonstrate confirmed lack of any response after two treatment cycles). S- 2 In January 2026, we announced that we entered into an agreement with IMPACT-AML, a European collaborative initiative dedicated to advancing innovative treatments for patients with AML. Under the agreement, the IMPACT-AML network will sponsor and conduct a clinical study evaluating SLS009, ena",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-17",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926129063/tm2629996d1_424b5.htm",
+        "accession": "0001104659-26-129063",
+        "file_number": "333-294504",
+        "hits": [
+          {
+            "excerpt": "ur Sales Agreement. Under the Sales Agreement, we may offer and sell, from time to time, shares of our common stock through TD Securities (USA) LLC through an “at the market offering” as defined in Rule 415(a)(4) promulgated under the Securities Act. In addition, from time to time, certain of the underwriters and their affiliates may effect transactions for their own account or the account of customers, and h",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Regulatory / clinical",
+        "filed": "2026-11-17",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926128825/tm2629947d1_8k.htm",
+        "accession": "0001104659-26-128825",
+        "file_number": "001-33958",
+        "hits": [
+          {
+            "excerpt": "egulation FD Disclosure On November 17, 2026, SELLAS Life Sciences Group, Inc. (the “Company”) issued a press release (the “Press Release”) announcing positive topline results from the pivotal randomized Phase 3 REGAL trial evaluating galinpepimut-S (“GPS”), an immunotherapeutic cancer vaccine, in patients with acute myeloid leukemia (“AML”). A copy of the Press Release is attached hereto as Exhibit 99",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Results / guidance",
+        "filed": "2026-11-12",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1390478/000139047826000021/sls-20261112.htm",
+        "accession": "0001390478-26-000021",
+        "file_number": "001-33958",
+        "hits": [
+          {
+            "excerpt": "erations and Financial Condition. On November 12, 2026, SELLAS Life Sciences Group, Inc. (“SELLAS”) issued a press release (the “Press Release”) announcing its financial results for the quarter ended September 30, 2026 and providing a corporate update. A copy of the Press Release is furnished hereto as Exhibit 99.1 and is incorporated by reference herein. The information contained in this Item 2.02 and in th",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1390478/000139047826000020/sls-20260930.htm",
+        "accession": "0001390478-26-000020",
+        "file_number": "001-33958",
+        "hits": [
+          {
+            "excerpt": "TD Securities (USA) LLC (\"TD Cowen\") to sell shares of its common stock, from time to time, with aggregate gross proceeds of up to $ 150.0 million, through an at-the-market equity offering program (the \"2026 ATM\"). The Company has not sold any shares of common stock pursuant to the 2026 ATM to date. As of September 30, 2026, the Company had cash and cash equivalents of approximately $ 134.7 million and res",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "TD Securities (USA) LLC, or TD Cowen, to sell shares of our common stock, from time to time, with aggregate gross proceeds of up to $150.0 million, through an at-the-market equity offering program, or the 2026 ATM. We have not sold any shares of common stock pursuant to the 2026 ATM to date. In December 2020, together with our wholly-owned subsidiary, SLSG Limited, LLC, we entered into the 3D Medicines Agr",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1390478/000139047826000020/sls-20260930.htm",
+        "accession": "0001390478-26-000020",
+        "file_number": "001-33958",
+        "hits": [
+          {
+            "excerpt": "al Stockholders' Equity Shares Amount Balance at June 30, 2026 201,918,874 $ 20 $ 430,636 $ ( 293,000 ) $ 137,656 Issuance of common stock upon the exercise of warrants 1,590,535 — 2,224 — 2,224 Issuance of common stock under employee stock purchase plan 18,424 — 84 — 84 Stock-based compensation — — 1,932 — 1,932 Net loss — — — ( 10,091 ) ( 10,091 ) Balance at September 30, 2026 203,527,833 $ 20",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "Stockholders' Equity Shares Amount Balance at December 31, 2025 153,103,459 $ 15 $ 345,844 $ ( 274,988 ) $ 70,871 Issuance of common stock upon the exercise of warrants 50,360,100 5 85,137 — 85,142 Issuance of common stock under employee stock purchase plan 64,274 — 150 — 150 Stock-based compensation — — 3,745 — 3,745 Net loss — — — ( 28,103 ) ( 28,103 ) Balance at September 30, 2026 203,527,833",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1390478/000139047826000020/sls-20260930.htm",
+        "accession": "0001390478-26-000020",
+        "file_number": "001-33958",
+        "hits": [
+          {
+            "excerpt": "incurred net losses, used net cash in our operations, and have funded substantially all of our operations through proceeds of the sale of equity securities and convertible notes. Sources of Liquidity During the nine months ended September 30, 2026, we received approximately $85.1 million from the exercise of 50.4 million outstanding warrants at a weighted average exercise price of $1.69 per share. In Mar",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1390478/000139047826000020/sls-20260930.htm",
+        "accession": "0001390478-26-000020",
+        "file_number": "001-33958",
+        "hits": [
+          {
+            "excerpt": "ctober 2025 Inducement Warrants 22,364 ( 18,300 ) 4,064 $ 2.00 October 2030 September 2025 Inducement Warrants 19,685 ( 19,685 ) — $ 1.88 March 2031 March 2024 Registered Direct Offering 6,514 ( 3,415 ) 3,099 $ 1.41 September 2029 Other 9,919 ( 8,960 ) 959 $ 1.72 April 2027 - January 2029 58,482 ( 50,360 ) 8,122 14 Table of Contents SELLAS LIFE SCIENCES GROUP, INC. NOTES TO CONSOLIDATED FINANCIAL STATEMENTS - Con",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "h from financing activities during the nine months ended September 30, 2025, which was due to approximately $23.1 million in net proceeds from the January 2025 registered direct offering, $22.0 million in net proceeds from the September 2025 warrant inducement transaction, $8.7 million in 27 proceeds from the exercise of warrants, and approximately $0.1 million from the purchase of shares of common stock by emplo",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1390478/000139047826000020/sls-20260930.htm",
+        "accession": "0001390478-26-000020",
+        "file_number": "001-33958",
+        "hits": [
+          {
+            "excerpt": ", Presentation of Financial Statements - Going Concern , the Company evaluated whether there are conditions and events, considered in the aggregate, that raise substantial doubt about its ability to continue as a going concern within one year after the consolidated financial statements are issued. The Company expects its cash and cash equivalents will be sufficient to fund its current planned operations for at least the next twelve months from the date",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Regulatory / clinical",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1390478/000139047826000020/sls-20260930.htm",
+        "accession": "0001390478-26-000020",
+        "file_number": "001-33958",
+        "hits": [
+          {
+            "excerpt": "rams or be unable to expand its operations or otherwise prepare for the potential regulatory approval and commercialization of its product candidates, assuming positive data. Since inception, the Company has incurred recurring losses and negative cash flows from operations and, as of September 30, 2026, has an accumulated deficit of $ 303.1 million. During the nine months ended September 30, 2026, th",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1390478/000139047826000020/sls-20260930.htm",
+        "accession": "0001390478-26-000020",
+        "file_number": "001-33958",
+        "hits": [
+          {
+            "excerpt": "ients who initiate treatment with aza/ven, but demonstrate confirmed lack of any response after two treatment cycles). 20 In January 2026, we announced that we entered into an agreement with IMPACT-AML, a European collaborative initiative dedicated to advancing innovative treatments for patients with AML. Under the agreement, the IMPACT-AML network will sponsor and conduct a clinical study evaluating SLS009, ena",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1390478/000139047826000020/sls-20260930.htm",
+        "accession": "0001390478-26-000020",
+        "file_number": "001-33958",
+        "hits": [
+          {
+            "excerpt": "ctober 2025 Inducement Warrants 22,364 ( 18,300 ) 4,064 $ 2.00 October 2030 September 2025 Inducement Warrants 19,685 ( 19,685 ) — $ 1.88 March 2031 March 2024 Registered Direct Offering 6,514 ( 3,415 ) 3,099 $ 1.41 September 2029 Other 9,919 ( 8,960 ) 959 $ 1.72 April 2027 - January 2029 58,482 ( 50,360 ) 8,122 14 Table of Contents SELLAS LIFE SCIENCES GROUP, INC. NOTES TO CONSOLIDATED FINANCIAL STATEMENTS - Con",
+            "qualifiers": []
+          }
+        ]
+      }
+    ],
+    "document_count": 6
   },
   "reviewed_context": [],
   "seo_noindex": true

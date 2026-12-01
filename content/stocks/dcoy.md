@@ -7,7 +7,7 @@
     "ticker": "DCOY",
     "cik": 1615219,
     "company": "Decoy Therapeutics Inc.",
-    "checked_at": "2026-11-29T17:36:33+00:00",
+    "checked_at": "2026-12-01T02:12:20+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001615219.json",
     "shares_history": [
       {
@@ -102,7 +102,7 @@
         "accession": "9999999995-26-003599",
         "file_number": "333-300047",
         "url": "https://www.sec.gov/Archives/edgar/data/1615219/999999999526003599/9999999995-26-003599-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1615219/999999999526003599/xslEFFECTX01%2Fprimary_doc.xml"
+        "document": "https://www.sec.gov/Archives/edgar/data/1615219/999999999526003599/xslEFFECTX01/primary_doc.xml"
       },
       {
         "form": "S-3",
@@ -110,7 +110,8 @@
         "accession": "0001193125-26-460860",
         "file_number": "333-300047",
         "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526460860/0001193125-26-460860-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526460860/dcoy-20261113.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526460860/dcoy-20261113.htm",
+        "effect_notice": "https://www.sec.gov/Archives/edgar/data/1615219/999999999526003599/9999999995-26-003599-index.html"
       },
       {
         "form": "10-Q",
@@ -126,7 +127,7 @@
         "accession": "9999999995-26-003278",
         "file_number": "333-299353",
         "url": "https://www.sec.gov/Archives/edgar/data/1615219/999999999526003278/9999999995-26-003278-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1615219/999999999526003278/xslEFFECTX01%2Fprimary_doc.xml"
+        "document": "https://www.sec.gov/Archives/edgar/data/1615219/999999999526003278/xslEFFECTX01/primary_doc.xml"
       },
       {
         "form": "424B3",
@@ -142,7 +143,8 @@
         "accession": "0001193125-26-417053",
         "file_number": "333-299353",
         "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526417053/0001193125-26-417053-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526417053/dcoy-20261007.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526417053/dcoy-20261007.htm",
+        "effect_notice": "https://www.sec.gov/Archives/edgar/data/1615219/999999999526003278/9999999995-26-003278-index.html"
       },
       {
         "form": "8-K",
@@ -174,7 +176,7 @@
         "accession": "9999999995-26-002352",
         "file_number": "333-297381",
         "url": "https://www.sec.gov/Archives/edgar/data/1615219/999999999526002352/9999999995-26-002352-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1615219/999999999526002352/xslEFFECTX01%2Fprimary_doc.xml"
+        "document": "https://www.sec.gov/Archives/edgar/data/1615219/999999999526002352/xslEFFECTX01/primary_doc.xml"
       },
       {
         "form": "424B3",
@@ -198,7 +200,8 @@
         "accession": "0001193125-26-300954",
         "file_number": "333-297381",
         "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526300954/0001193125-26-300954-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526300954/dcoy-20260710.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526300954/dcoy-20260710.htm",
+        "effect_notice": "https://www.sec.gov/Archives/edgar/data/1615219/999999999526002352/9999999995-26-002352-index.html"
       },
       {
         "form": "8-K",
@@ -214,7 +217,7 @@
         "accession": "9999999995-26-002113",
         "file_number": "333-296773",
         "url": "https://www.sec.gov/Archives/edgar/data/1615219/999999999526002113/9999999995-26-002113-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1615219/999999999526002113/xslEFFECTX01%2Fprimary_doc.xml"
+        "document": "https://www.sec.gov/Archives/edgar/data/1615219/999999999526002113/xslEFFECTX01/primary_doc.xml"
       },
       {
         "form": "S-1",
@@ -222,7 +225,8 @@
         "accession": "0001193125-26-269891",
         "file_number": "333-296773",
         "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526269891/0001193125-26-269891-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526269891/dcoy-20260612.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526269891/dcoy-20260612.htm",
+        "effect_notice": "https://www.sec.gov/Archives/edgar/data/1615219/999999999526002113/9999999995-26-002113-index.html"
       },
       {
         "form": "RW",
@@ -407,7 +411,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1615219,
-    "checked_at": "2026-11-29T17:36:33+00:00",
+    "checked_at": "2026-12-01T02:12:20+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -1046,8 +1050,730 @@
         ]
       }
     ],
-    "evidence": [],
-    "document_count": 0
+    "evidence": [
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-11-13",
+        "form": "S-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526460860/dcoy-20261113.htm",
+        "accession": "0001193125-26-460860",
+        "file_number": "333-300047",
+        "hits": [
+          {
+            "excerpt": "specific offering. 5 PLAN OF DISTRIBU TION We may sell the securities, from time to time pursuant to public offerings, negotiated transactions, block trades, “At the Market Offerings,” within the meaning of Rule 415(a)(4) of the Securities Act, into an existing trading market, at prevailing market prices, or a combination of these methods. We may sell the securities to or through underwriters or dealers, thr",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "following additional terms: Mandatory Redemption. Fifty percent (50%) of the net proceeds received by us from any post-closing drawdowns and/or sales under our at-the-market equity program with Ladenburg Thalmann & Co. Inc. or equity line of credit with C/M Capital Master Fund, LP must be used to redeem outstanding shares of Series B Preferred Stock at the redemption price until all Series B Preferred Stock",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-13",
+        "form": "S-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526460860/dcoy-20261113.htm",
+        "accession": "0001193125-26-460860",
+        "file_number": "333-300047",
+        "hits": [
+          {
+            "excerpt": "ties in any state where such offer or sale is not permitted. SUBJECT TO COMPLETION, DATED NOVEMBER 13, 2026 PROSPECTUS $50,000,000 Common Stock Preferred Stock Warrants Debt Securities Units We may offer to the public from time to time in one or more series or issuances and on terms that we will determine at the time of offering: • shares of our common stock; • shares of our preferred stock; • w",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "n one or more series or issuances and on terms that we will determine at the time of offering: • shares of our common stock; • shares of our preferred stock; • warrants to purchase shares of our common stock, preferred stock and/or debt securities; • debt securities consisting of debentures, notes or other evidences of indebtedness; • units consisting of a combination of the foregoing securities",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-13",
+        "form": "S-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526460860/dcoy-20261113.htm",
+        "accession": "0001193125-26-460860",
+        "file_number": "333-300047",
+        "hits": [
+          {
+            "excerpt": "surviving and becoming a wholly owned subsidiary of the Company (the “Merger”). In connection with the Merger, we issued 877.709 shares of Series A Non-Voting Convertible Preferred Stock (the “Series A Preferred Stock”) and 796.306 shares of Series B Non-Voting Convertible Preferred Stock (the “Series B Preferred Stock”) to former Legacy Decoy stockholders and debtholders. The shares of Series A Preferred S",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "Merger, we issued 877.709 shares of Series A Non-Voting Convertible Preferred Stock (the “Series A Preferred Stock”) and 796.306 shares of Series B Non-Voting Convertible Preferred Stock (the “Series B Preferred Stock”) to former Legacy Decoy stockholders and debtholders. The shares of Series A Preferred Stock and Series B Preferred Stock are not convertible into common stock until our stockholders approve",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Equity line",
+        "filed": "2026-11-13",
+        "form": "S-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526460860/dcoy-20261113.htm",
+        "accession": "0001193125-26-460860",
+        "file_number": "333-300047",
+        "hits": [
+          {
+            "excerpt": "%) of the net proceeds received by us from any post-closing drawdowns and/or sales under our at-the-market equity program with Ladenburg Thalmann & Co. Inc. or equity line of credit with C/M Capital Master Fund, LP must be used to redeem outstanding shares of Series B Preferred Stock at the redemption price until all Series B Preferred Stock is fully redeemed. Optional Redemption. We have the optio",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-13",
+        "form": "S-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526460860/dcoy-20261113.htm",
+        "accession": "0001193125-26-460860",
+        "file_number": "333-300047",
+        "hits": [
+          {
+            "excerpt": "rities that we may offer. Each time that we offer securities under this prospectus, we will provide the specific terms of the securities offered, including the public offering price, in a supplement to this prospectus. Any prospectus supplement may add to, update or change information contained or incorporated by reference in this prospectus. The securities may be sold by us to or through underwriters",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "in the accompanying prospectus supplement relating to the specific offering. 5 PLAN OF DISTRIBU TION We may sell the securities, from time to time pursuant to public offerings, negotiated transactions, block trades, “At the Market Offerings,” within the meaning of Rule 415(a)(4) of the Securities Act, into an existing trading market, at prevailing market prices, or a combination of these methods. We m",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-11-13",
+        "form": "S-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526460860/dcoy-20261113.htm",
+        "accession": "0001193125-26-460860",
+        "file_number": "333-300047",
+        "hits": [
+          {
+            "excerpt": "its appointment. Dealers and agents participating in the distribution of the securities may be deemed to be underwriters, and compensation received by them on resale of the securities may be deemed to be underwriting discounts. If such dealers or agents were deemed to be underwriters, they may be subject to statutory liabilities under the Securities Act. We may sell securities directly to one or",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "tribution of the securities may be underwriters as defined in the Securities Act, and any discounts or commissions they receive from us and any profit on their resale of the securities may be treated as underwriting discounts and commissions under the Securities Act. We may authorize agents or underwriters to solicit offers by certain types of institutional investors to purchase securities from u",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-11-13",
+        "form": "S-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526460860/dcoy-20261113.htm",
+        "accession": "0001193125-26-460860",
+        "file_number": "333-300047",
+        "hits": [
+          {
+            "excerpt": "rademarks or service marks to imply relationships with, or endorsements or sponsorship of us by, these other companies. On June 14, 2024, we effected a 1-for-8 reverse stock split of our issued and outstanding shares of common stock, par value $0.0001 per share. On August 15, 2025, we filed a Certificate of Amendment to our amended and restated certificate of incorporation, as amended, with the Secretary o",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "te of Amendment to our amended and restated certificate of incorporation, as amended, with the Secretary of State of the State of Delaware to effect a 1-for-15 reverse stock split of our issued and outstanding shares of common stock, which became effective on August 18, 2025. On March 5, 2026, we filed a Certificate of Amendment to our amended and restated certificate of incorporation, as amended, to effec",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-11-13",
+        "form": "S-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526460860/dcoy-20261113.htm",
+        "accession": "0001193125-26-460860",
+        "file_number": "333-300047",
+        "hits": [
+          {
+            "excerpt": "common stock could decline, and you could lose all or part of your investment. Risks Related to Our Liquidity and Capital Needs Our financial condition raises substantial doubt about our ability to continue as a going concern. We have incurred recurring losses from operations since inception and have not generated any revenue from product sales. Our independent registered public accounting firm and management have concluded that there is substantial d",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "inception and have not generated any revenue from product sales. Our independent registered public accounting firm and management have concluded that there is substantial doubt about our ability to continue as a going concern, and the report of our independent registered public accounting firm on our consolidated financial statements for the year ended December 31, 2025 includes an explanatory paragraph to that effect. We believe our existing cash and",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-13",
+        "form": "S-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526460860/dcoy-20261113.htm",
+        "accession": "0001193125-26-460860",
+        "file_number": "333-300047",
+        "hits": [
+          {
+            "excerpt": "specific offering. 5 PLAN OF DISTRIBU TION We may sell the securities, from time to time pursuant to public offerings, negotiated transactions, block trades, “At the Market Offerings,” within the meaning of Rule 415(a)(4) of the Securities Act, into an existing trading market, at prevailing market prices, or a combination of these methods. We may sell the securities to or through underwriters or dealers, thr",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-11-13",
+        "form": "S-3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526460860/dcoy-20261113.htm",
+        "accession": "0001193125-26-460860",
+        "file_number": "333-300047",
+        "hits": [
+          {
+            "excerpt": "rademarks or service marks to imply relationships with, or endorsements or sponsorship of us by, these other companies. On June 14, 2024, we effected a 1-for-8 reverse stock split of our issued and outstanding shares of common stock, par value $0.0001 per share. On August 15, 2025, we filed a Certificate of Amendment to our amended and restated certificate of incorporation, as amended, with the Secretary o",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526458490/dcoy-20260930.htm",
+        "accession": "0001193125-26-458490",
+        "file_number": "001-36812",
+        "hits": [
+          {
+            "excerpt": "months ended September 30, 2026. Common Stock Issuances During the nine months ended September 30, 2025 t he Company sold 38,458 shares of common stock in an \"at the market offering\" with gross proceeds of $ 2.8 million. The Company issued 32,250 shares of common stock with proceeds of $ 4.5 million during the nine months ended September 30, 2025 pursuant to the ELOC Agreement. Preferred Stock Issued to Lega",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "before deducting placement agent fees and other expenses. During the nine months ended September 30, 2025 the Company sold 38,458 shares of common stock in an \"at the market offering\" with gross proceeds of $2.8 million. The Company issued 32,250 shares of common stock with proceeds of $4.5 million during the nine months ended September 30, 2025 pursuant to the ELOC Agreement. No sales of common stock under e",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526458490/dcoy-20260930.htm",
+        "accession": "0001193125-26-458490",
+        "file_number": "001-36812",
+        "hits": [
+          {
+            "excerpt": "pense — — — — 206,177 — 206,177 Net loss — — — — — ( 2,373,800 ) ( 2,373,800 ) Balance at June 30, 2026 531,968 53 1,674 — 103,361,379 ( 99,040,526 ) 4,320,906 Warrants exercised for cash, net 1,776,651 178 — — 2,959,707 — 2,959,885 Equity-based compensation expense 76,663 7 — — 253,467 — 253,474 Net loss — — — — — ( 2,987,830 ) ( 2,987,830 ) Balance at September 30, 2026 2,385,282 238 1,674 — 1",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "n. Although the balances in these accounts exceed the federally insured limit from time to time, the Company has not incurred losses related to these deposits. Warrants The Company determines whether warrants should be classified as a liability or equity. For warrants classified as liabilities, the Company estimates the fair value of the warrants at each reporting period using Level 3 inputs wit",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526458490/dcoy-20260930.htm",
+        "accession": "0001193125-26-458490",
+        "file_number": "001-36812",
+        "hits": [
+          {
+            "excerpt": "al current assets 8,380,384 10,985,160 Property and equipment, net 385,118 40,559 Other assets 27,670 30,988 Total assets $ 8,793,172 $ 11,056,707 Liabilities, convertible preferred stock and stockholders' equity Current liabilities: Accounts payable $ 778,612 $ 940,586 Accrued expenses and other current liabilities 637,781 861,748 Deferred revenue 2,690,521 3,225,581 Due to related party 139,823 139,823 Tot",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ELOC Agreement. Preferred Stock Issued to Legacy Decoy Stockholders and Debtholders In November 2025, the Company issued 877.709 shares of Series A Non-Voting Convertible Preferred Stock (the \"Series A Stock\") and 796.306 shares of Series B Non-Voting Convertible Preferred Stock (the \"Series B Stock\") to former Legacy Decoy stockholders and debtholders. In connection with the adjustment to the conversion ra",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526458490/dcoy-20260930.htm",
+        "accession": "0001193125-26-458490",
+        "file_number": "001-36812",
+        "hits": [
+          {
+            "excerpt": ", and restricted cash at end of period $ 8,168,071 $ 4,809,680 Supplemental cash flow information Cash paid for interest $ — $ 5,800 Accrued issuance costs for public offering $ 138,412 $ 290,058 Property and equipment purchases in accounts payable $ — $ — Property and equipment reclassified from prepaid expenses $ 263,870 $ — See accompanying notes to condensed consolidated financial statements. 7 Tab",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "general corporate purposes. As consideration for the immediate exercise of the Existing Warrants, on September 23, 2026, the Company issued to the Holder in a private placement new unregistered warrants (the “New Warrants”) to purchase up to 2,368,868 shares of Common Stock, representing 200 % of the number of shares underlying the exercised Existing Warrants, replacing the June 2026 Milestone B warrant",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526458490/dcoy-20260930.htm",
+        "accession": "0001193125-26-458490",
+        "file_number": "001-36812",
+        "hits": [
+          {
+            "excerpt": "ckholders' equity $ 8,793,172 $ 11,056,707 Historical common stock and additional paid-in capital amounts have been recast to reflect the 1-for-15 and 1-for-12 reverse stock splits effected on August 15, 2025 and March 6, 2026, respectively. See accompanying notes to condensed consolidated financial statements. 5 Table of Contents DECOY THERAPEUTICS INC. CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS (Una",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "and diluted 845,439 40,132 637,221 20,562 Historical common stock and additional paid-in capital amounts have been recast to reflect the 1-for-15 and 1-for-12 reverse stock splits effected on August 15, 2025 and March 6, 2026, respectively. See accompanying notes to condensed consolidated financial statements. 6 Table of Contents DECOY THERAPEUTICS INC. CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS (Una",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526458490/dcoy-20260930.htm",
+        "accession": "0001193125-26-458490",
+        "file_number": "001-36812",
+        "hits": [
+          {
+            "excerpt": "rring losses from operations since its inception. The lack of revenue from product sales to date and recurring losses from operations since its inception raise substantial doubt as to the Company's ability to continue as a going concern. The accompanying financial statements are prepared using accounting principles generally accepted in the United States applicable to a going concern entity, which contemplates the realization of assets and the satisfaction of li",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526458490/dcoy-20260930.htm",
+        "accession": "0001193125-26-458490",
+        "file_number": "001-36812",
+        "hits": [
+          {
+            "excerpt": "aggregate amount paid to the Company by CPRIT under the CPRIT contract. License Agreement with the University of Utah Research Foundation In 2011, the Company entered into a license agreement with the University of Utah, under which the Company acquired a license to LSD 1. In exchange for the license, the Company issued 2 % equity ownership in the Company based on a fully diluted basis at the effective date of the agr",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526458490/dcoy-20260930.htm",
+        "accession": "0001193125-26-458490",
+        "file_number": "001-36812",
+        "hits": [
+          {
+            "excerpt": "general corporate purposes. As consideration for the immediate exercise of the Existing Warrants, on September 23, 2026, the Company issued to the Holder in a private placement new unregistered warrants (the “New Warrants”) to purchase up to 2,368,868 shares of Common Stock, representing 200 % of the number of shares underlying the exercised Existing Warrants, replacing the June 2026 Milestone B warrant",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526458490/dcoy-20260930.htm",
+        "accession": "0001193125-26-458490",
+        "file_number": "001-36812",
+        "hits": [
+          {
+            "excerpt": "ckholders' equity $ 8,793,172 $ 11,056,707 Historical common stock and additional paid-in capital amounts have been recast to reflect the 1-for-15 and 1-for-12 reverse stock splits effected on August 15, 2025 and March 6, 2026, respectively. See accompanying notes to condensed consolidated financial statements. 5 Table of Contents DECOY THERAPEUTICS INC. CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS (Una",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-10-16",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526424075/dcoy_424b3_333-299353.htm",
+        "accession": "0001193125-26-424075",
+        "file_number": "333-299353",
+        "hits": [
+          {
+            "excerpt": "g stockholder”) of up to 2,368,868 shares of our common stock, par value $0.0001 per share (“common stock”) issuable upon the exercise of common stock purchase warrants (the “New Warrants”). We issued the New Warrants to a certain investor as consideration for such investor’s exercise of Series B milestone-based common stock purchase warrants (the “Existing Series B Warrants”) issued on June 29,",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "up to 2,368,868 shares of our common stock, par value $0.0001 per share (“common stock”) issuable upon the exercise of common stock purchase warrants (the “New Warrants”). We issued the New Warrants to a certain investor as consideration for such investor’s exercise of Series B milestone-based common stock purchase warrants (the “Existing Series B Warrants”) issued on June 29, 2026, pursuant to",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-10-16",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526424075/dcoy_424b3_333-299353.htm",
+        "accession": "0001193125-26-424075",
+        "file_number": "333-299353",
+        "hits": [
+          {
+            "excerpt": "surviving and becoming a wholly owned subsidiary of the Company (the “Merger”). In connection with the Merger, we issued 877.709 shares of Series A Non-Voting Convertible Preferred Stock (the “Series A Preferred Stock”) and 796.306 shares of Series B Non-Voting Convertible Preferred Stock (the “Series B Preferred Stock”) to former Legacy Decoy stockholders and debtholders. The shares of Series A Preferred S",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "Merger, we issued 877.709 shares of Series A Non-Voting Convertible Preferred Stock (the “Series A Preferred Stock”) and 796.306 shares of Series B Non-Voting Convertible Preferred Stock (the “Series B Preferred Stock”) to former Legacy Decoy stockholders and debtholders. The shares of Series A Preferred Stock and Series B Preferred Stock are not convertible into common stock until our stockholders approve",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-10-16",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526424075/dcoy_424b3_333-299353.htm",
+        "accession": "0001193125-26-424075",
+        "file_number": "333-299353",
+        "hits": [
+          {
+            "excerpt": "t inducement offer letter (the “Inducement Letter”) with the investor to immediately exercise its Existing Series B Warrants. The New Warrants were issued in a private placement that closed on September 23, 2026, as described under “The Private Placement.” We are not selling any securities under this prospectus and will not receive any of the proceeds from the resale of shares of common stock by the sell",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "diately exercise its Existing Series B Warrants. The New Warrants were issued in a private placement that closed on September 23, 2026, as described under “The Private Placement.” We are not selling any securities under this prospectus and will not receive any of the proceeds from the resale of shares of common stock by the selling stockholder. We will, however, receive the proceeds of any cash exercise",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-10-16",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526424075/dcoy_424b3_333-299353.htm",
+        "accession": "0001193125-26-424075",
+        "file_number": "333-299353",
+        "hits": [
+          {
+            "excerpt": "23, 2026, as described under “The Private Placement.” We are not selling any securities under this prospectus and will not receive any of the proceeds from the resale of shares of common stock by the selling stockholder. We will, however, receive the proceeds of any cash exercise of the New Warrants. See “Use of Proceeds.” The selling stockholder may sell or otherwise dispose of the shares of com",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ommon stock, representing 200% of the number of shares underlying the exercised Existing Series B Warrants (the “Private Placement”). We agreed to register the resale of the shares of common stock issuable upon exercise of the New Warrants, and the registration statement of which this prospectus forms a part is being filed in part to satisfy that obligation. See “The Private Placement.” Corporate",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-10-16",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526424075/dcoy_424b3_333-299353.htm",
+        "accession": "0001193125-26-424075",
+        "file_number": "333-299353",
+        "hits": [
+          {
+            "excerpt": "common stock could decline, and you could lose all or part of your investment. Risks Related to Our Liquidity and Capital Needs Our financial condition raises substantial doubt about our ability to continue as a going concern. We have incurred recurring losses from operations since inception and have not generated any revenue from product sales. Our independent registered public accounting firm and management have concluded that there is substantial d",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "inception and have not generated any revenue from product sales. Our independent registered public accounting firm and management have concluded that there is substantial doubt about our ability to continue as a going concern, and the report of our independent registered public accounting firm on our consolidated financial statements for the year ended December 31, 2025 includes an explanatory paragraph to that effect. We believe our existing cash and",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-10-16",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526424075/dcoy_424b3_333-299353.htm",
+        "accession": "0001193125-26-424075",
+        "file_number": "333-299353",
+        "hits": [
+          {
+            "excerpt": "t inducement offer letter (the “Inducement Letter”) with the investor to immediately exercise its Existing Series B Warrants. The New Warrants were issued in a private placement that closed on September 23, 2026, as described under “The Private Placement.” We are not selling any securities under this prospectus and will not receive any of the proceeds from the resale of shares of common stock by the sell",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-10-16",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526424075/dcoy_424b3_333-299353.htm",
+        "accession": "0001193125-26-424075",
+        "file_number": "333-299353",
+        "hits": [
+          {
+            "excerpt": "ersely affect the liquidity and market price of our common stock. We have a history of non-compliance with Nasdaq continued listing requirements, including the minimum bid price requirement and the stockholders’ equity requirement, and we remain subject to a mandatory panel monitor through March 31, 2027 (the “Mandatory Panel Monitor”). If we again fail to comply with Nasdaq’s continued listing requirements, Nasdaq",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-10-07",
+        "form": "S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526417053/dcoy-20261007.htm",
+        "accession": "0001193125-26-417053",
+        "file_number": "333-299353",
+        "hits": [
+          {
+            "excerpt": "Incentive Plan, as amended (incorporated by reference to Exhibit 10.1 to the Registrant’s Current Report on Form 8-K filed with the SEC on June 19, 2020) 10.17 At the Market Offering Agreement, dated February 5, 2021, between Salarius Pharmaceuticals, Inc. and Ladenburg Thalmann & Co. Inc. (incorporated by reference to Exhibit 1.1 to the Registrant’s Current Report on Form 8-K filed with the SEC on February 5",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-10-07",
+        "form": "S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526417053/dcoy-20261007.htm",
+        "accession": "0001193125-26-417053",
+        "file_number": "333-299353",
+        "hits": [
+          {
+            "excerpt": "g stockholder”) of up to 2,368,868 shares of our common stock, par value $0.0001 per share (“common stock”) issuable upon the exercise of common stock purchase warrants (the “New Warrants”). We issued the New Warrants to a certain investor as consideration for such investor’s exercise of Series B milestone-based common stock purchase warrants (the “Existing Series B Warrants”) issued on June 29,",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "up to 2,368,868 shares of our common stock, par value $0.0001 per share (“common stock”) issuable upon the exercise of common stock purchase warrants (the “New Warrants”). We issued the New Warrants to a certain investor as consideration for such investor’s exercise of Series B milestone-based common stock purchase warrants (the “Existing Series B Warrants”) issued on June 29, 2026, pursuant to",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-10-07",
+        "form": "S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526417053/dcoy-20261007.htm",
+        "accession": "0001193125-26-417053",
+        "file_number": "333-299353",
+        "hits": [
+          {
+            "excerpt": "surviving and becoming a wholly owned subsidiary of the Company (the “Merger”). In connection with the Merger, we issued 877.709 shares of Series A Non-Voting Convertible Preferred Stock (the “Series A Preferred Stock”) and 796.306 shares of Series B Non-Voting Convertible Preferred Stock (the “Series B Preferred Stock”) to former Legacy Decoy stockholders and debtholders. The shares of Series A Preferred S",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "Merger, we issued 877.709 shares of Series A Non-Voting Convertible Preferred Stock (the “Series A Preferred Stock”) and 796.306 shares of Series B Non-Voting Convertible Preferred Stock (the “Series B Preferred Stock”) to former Legacy Decoy stockholders and debtholders. The shares of Series A Preferred Stock and Series B Preferred Stock are not convertible into common stock until our stockholders approve",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-10-07",
+        "form": "S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526417053/dcoy-20261007.htm",
+        "accession": "0001193125-26-417053",
+        "file_number": "333-299353",
+        "hits": [
+          {
+            "excerpt": "t inducement offer letter (the “Inducement Letter”) with the investor to immediately exercise its Existing Series B Warrants. The New Warrants were issued in a private placement that closed on September 23, 2026, as described under “The Private Placement.” We are not selling any securities under this prospectus and will not receive any of the proceeds from the resale of shares of common stock by the sell",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "diately exercise its Existing Series B Warrants. The New Warrants were issued in a private placement that closed on September 23, 2026, as described under “The Private Placement.” We are not selling any securities under this prospectus and will not receive any of the proceeds from the resale of shares of common stock by the selling stockholder. We will, however, receive the proceeds of any cash exercise",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-10-07",
+        "form": "S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526417053/dcoy-20261007.htm",
+        "accession": "0001193125-26-417053",
+        "file_number": "333-299353",
+        "hits": [
+          {
+            "excerpt": "23, 2026, as described under “The Private Placement.” We are not selling any securities under this prospectus and will not receive any of the proceeds from the resale of shares of common stock by the selling stockholder. We will, however, receive the proceeds of any cash exercise of the New Warrants. See “Use of Proceeds.” The selling stockholder may sell or otherwise dispose of the shares of com",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ommon stock, representing 200% of the number of shares underlying the exercised Existing Series B Warrants (the “Private Placement”). We agreed to register the resale of the shares of common stock issuable upon exercise of the New Warrants, and the registration statement of which this prospectus forms a part is being filed in part to satisfy that obligation. See “The Private Placement.” Corporate",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-10-07",
+        "form": "S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526417053/dcoy-20261007.htm",
+        "accession": "0001193125-26-417053",
+        "file_number": "333-299353",
+        "hits": [
+          {
+            "excerpt": "common stock could decline, and you could lose all or part of your investment. Risks Related to Our Liquidity and Capital Needs Our financial condition raises substantial doubt about our ability to continue as a going concern. We have incurred recurring losses from operations since inception and have not generated any revenue from product sales. Our independent registered public accounting firm and management have concluded that there is substantial d",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "inception and have not generated any revenue from product sales. Our independent registered public accounting firm and management have concluded that there is substantial doubt about our ability to continue as a going concern, and the report of our independent registered public accounting firm on our consolidated financial statements for the year ended December 31, 2025 includes an explanatory paragraph to that effect. We believe our existing cash and",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-10-07",
+        "form": "S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526417053/dcoy-20261007.htm",
+        "accession": "0001193125-26-417053",
+        "file_number": "333-299353",
+        "hits": [
+          {
+            "excerpt": "t inducement offer letter (the “Inducement Letter”) with the investor to immediately exercise its Existing Series B Warrants. The New Warrants were issued in a private placement that closed on September 23, 2026, as described under “The Private Placement.” We are not selling any securities under this prospectus and will not receive any of the proceeds from the resale of shares of common stock by the sell",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-10-07",
+        "form": "S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526417053/dcoy-20261007.htm",
+        "accession": "0001193125-26-417053",
+        "file_number": "333-299353",
+        "hits": [
+          {
+            "excerpt": "ersely affect the liquidity and market price of our common stock. We have a history of non-compliance with Nasdaq continued listing requirements, including the minimum bid price requirement and the stockholders’ equity requirement, and we remain subject to a mandatory panel monitor through March 31, 2027 (the “Mandatory Panel Monitor”). If we again fail to comply with Nasdaq’s continued listing requirements, Nasdaq",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-09-23",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000161521926000019/dcoy-20260922.htm",
+        "accession": "0001615219-26-000019",
+        "file_number": "001-36812",
+        "hits": [
+          {
+            "excerpt": "(a) of the Exchange Act. ☐ Item 1.01. Entry into a Material Definitive Agreement. On September 22, 2026, Decoy Therapeutics Inc. (the “Company”) entered into a warrant inducement letter agreement (the “Inducement Letter”) with a holder (the “Holder”) of the Company’s outstanding Series A, Series B and Series C milestone-based common warrants issued on June 29, 2026 (the “Milestone Warrants”), p",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          },
+          {
+            "excerpt": "ent letter agreement (the “Inducement Letter”) with a holder (the “Holder”) of the Company’s outstanding Series A, Series B and Series C milestone-based common warrants issued on June 29, 2026 (the “Milestone Warrants”), pursuant to which the Holder agreed to exercise for cash, in full, the Series B Milestone Warrants (the “Existing Warrants”) to purchase an aggregate of 1,184,434 shares of the",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-09-23",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000161521926000019/dcoy-20260922.htm",
+        "accession": "0001615219-26-000019",
+        "file_number": "001-36812",
+        "hits": [
+          {
+            "excerpt": "general corporate purposes. As consideration for the immediate exercise of the Existing Warrants, on September 23, 2026, the Company issued to the Holder in a private placement new unregistered warrants (the “New Warrants”) to purchase up to 2,368,868 shares of Common Stock, representing 200% of the number of shares underlying the exercised Existing Warrants. The New Warrants have an exercise price of $",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-09-23",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000161521926000019/dcoy-20260922.htm",
+        "accession": "0001615219-26-000019",
+        "file_number": "001-36812",
+        "hits": [
+          {
+            "excerpt": "9.99%. The issuance and exercise of the New Warrants are not subject to stockholder approval. The Company agreed to file a registration statement covering the resale of the shares of Common Stock issuable upon exercise of the New Warrants within 15 calendar days following the date of the Inducement Letter and to use commercially reasonable efforts to cause such registration statement to become e",
+            "qualifiers": [
+              "Non-binding / conditional wording"
+            ]
+          },
+          {
+            "excerpt": "and to use commercially reasonable efforts to cause such registration statement to become effective within the periods set forth in the Inducement Letter. The resale of the shares of Common Stock issuable upon exercise of the Existing Warrants has been registered pursuant to the Company’s effective registration statement on Form S-1 (File No. 333-297381). In the Inducement Letter, the Company al",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-09-23",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000161521926000019/dcoy-20260922.htm",
+        "accession": "0001615219-26-000019",
+        "file_number": "001-36812",
+        "hits": [
+          {
+            "excerpt": "general corporate purposes. As consideration for the immediate exercise of the Existing Warrants, on September 23, 2026, the Company issued to the Holder in a private placement new unregistered warrants (the “New Warrants”) to purchase up to 2,368,868 shares of Common Stock, representing 200% of the number of shares underlying the exercised Existing Warrants. The New Warrants have an exercise price of $",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-09-15",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000161521926000016/dcoy-20260914.htm",
+        "accession": "0001615219-26-000016",
+        "file_number": "001-36812",
+        "hits": [
+          {
+            "excerpt": "and: (1) approved the issuance of shares of the Company’s common stock, par value $0.0001 per share (the “Common Stock”), upon the exercise of Series A common warrants, Series B common warrants and Series C common warrants; and (2) approved an amendment to the Company’s Certificate of Incorporation to reduce the number of authorized shares of Common Stock by 10,000,000 to 90,000,000. Set forth",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "uance of shares of the Company’s common stock, par value $0.0001 per share (the “Common Stock”), upon the exercise of Series A common warrants, Series B common warrants and Series C common warrants; and (2) approved an amendment to the Company’s Certificate of Incorporation to reduce the number of authorized shares of Common Stock by 10,000,000 to 90,000,000. Set forth below are the final voting",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-09-15",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000161521926000016/dcoy-20260914.htm",
+        "accession": "0001615219-26-000016",
+        "file_number": "001-36812",
+        "hits": [
+          {
+            "excerpt": ", upon the exercise of the Series A common warrants, Series B common warrants and Series C common warrants (collectively, the “Milestone Warrants”) issued in a private placement, including the issuance of shares of Common Stock equal to 20% or more of the shares of Common Stock outstanding immediately prior to the issuance of such Milestone Warrants: Votes For Votes Against Abstentions 81,646 2,906 196 P",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-09-15",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1615219/000161521926000016/dcoy-20260914.htm",
+        "accession": "0001615219-26-000016",
+        "file_number": "001-36812",
+        "hits": [
+          {
+            "excerpt": ", upon the exercise of the Series A common warrants, Series B common warrants and Series C common warrants (collectively, the “Milestone Warrants”) issued in a private placement, including the issuance of shares of Common Stock equal to 20% or more of the shares of Common Stock outstanding immediately prior to the issuance of such Milestone Warrants: Votes For Votes Against Abstentions 81,646 2,906 196 P",
+            "qualifiers": []
+          }
+        ]
+      }
+    ],
+    "document_count": 6
   },
   "reviewed_context": [],
   "seo_noindex": true

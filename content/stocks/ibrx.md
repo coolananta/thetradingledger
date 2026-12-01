@@ -7,7 +7,7 @@
     "ticker": "IBRX",
     "cik": 1326110,
     "company": "ImmunityBio, Inc.",
-    "checked_at": "2026-11-29T17:35:30+00:00",
+    "checked_at": "2026-12-01T02:11:47+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326110.json",
     "shares_history": [
       {
@@ -325,7 +325,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1326110,
-    "checked_at": "2026-11-29T17:35:30+00:00",
+    "checked_at": "2026-12-01T02:11:47+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -1190,8 +1190,264 @@
         ]
       }
     ],
-    "evidence": [],
-    "document_count": 0
+    "evidence": [
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-11-23",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526471020/d206985d424b5.htm",
+        "accession": "0001193125-26-471020",
+        "file_number": "333-278770",
+        "hits": [
+          {
+            "excerpt": "te number of shares the Purchasers may acquire and sell over the term of the Equitization Option. In addition, we may sell shares of our common stock under our at-the-market sales agreement during the same period, which could add to these effects. S-7 Table of Contents The Equitization Option may be unavailable when the Purchasers would otherwise exercise it, and we remain subject to significant payment ob",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-23",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526471020/d206985d424b5.htm",
+        "accession": "0001193125-26-471020",
+        "file_number": "333-278770",
+        "hits": [
+          {
+            "excerpt": "rd-Looking Statements 7 Use of Proceeds 10 Description of Capital Stock 11 Description of Debt Securities 12 Description of Depositary Shares 20 Description of Warrants 23 Description of Subscription Rights 24 Description of Purchase Contracts 25 Description of Units 26 Plan of Distribution 27 Legal Matters 29 Experts 29 Where You Can Find More Information 29 Incorporation by Reference 29 For in",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "the vesting of restricted stock units (“RSUs”) that were outstanding as of September 30, 2026; • 1,638,000 shares of our common stock subject to an outstanding warrant that will become exercisable if certain performance conditions are satisfied at an exercise price of $3.24 per share; • approximately 48.1 million shares of our common stock that were available for future grants under the Immunit",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-23",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526471020/d206985d424b5.htm",
+        "accession": "0001193125-26-471020",
+        "file_number": "333-278770",
+        "hits": [
+          {
+            "excerpt": "a price per share of $5.4270; • 41,462,965 shares of our common stock issuable upon the exercise of outstanding warrants issued in our April 2025 and July 2025 registered direct offerings, at exercise prices ranging from $3.1010 per share to $3.2400 per share; • any shares of our common stock that may be issued upon the exercise of the $5.0 million option held by Oberland, for which the price per share shall be d",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "s of a particular series will describe the terms of the offering of the securities, including the following: • the name of the agent or any underwriters; • the public offering or purchase price; • any discounts and commissions to be allowed or paid to the agent or underwriters; • all other items constituting underwriting compensation; • any discounts and commissions to be allowed or paid to dealers; an",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Regulatory / clinical",
+        "filed": "2026-11-23",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526471020/d206985d424b5.htm",
+        "accession": "0001193125-26-471020",
+        "file_number": "333-278770",
+        "hits": [
+          {
+            "excerpt": "ts with BCG-unresponsive non-muscle invasive bladder cancer (“NMIBC”) with carcinoma in situ (“CIS”) with or without papillary tumors. On October 14, 2026, the FDA approved our supplemental Biologics License Application (“sBLA”) expanding the approved indication for ANKTIVA in combination with BCG to include adult patients with BCG-unresponsive NMIBC with high-grade papillary-only tumors. As of Nove",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-23",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526471020/d206985d424b5.htm",
+        "accession": "0001193125-26-471020",
+        "file_number": "333-278770",
+        "hits": [
+          {
+            "excerpt": "a price per share of $5.4270; • 41,462,965 shares of our common stock issuable upon the exercise of outstanding warrants issued in our April 2025 and July 2025 registered direct offerings, at exercise prices ranging from $3.1010 per share to $3.2400 per share; • any shares of our common stock that may be issued upon the exercise of the $5.0 million option held by Oberland, for which the price per share shall be d",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-11-09",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000099/ibrx-20260930.htm",
+        "accession": "0001326110-26-000099",
+        "file_number": "001-37507",
+        "hits": [
+          {
+            "excerpt": "ferred stock, debt securities, depositary shares, warrants, subscription rights, purchase contracts, or units, and an associated prospectus related to the ATM. At-the-Market Offering In 2021, we entered into the ATM under which we may offer and sell, from time to time at our sole discretion, shares of our common stock through our sales agent. In December 2025, we filed a prospectus supplement to our shelf reg",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-09",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000099/ibrx-20260930.htm",
+        "accession": "0001326110-26-000099",
+        "file_number": "001-37507",
+        "hits": [
+          {
+            "excerpt": "current portion 17,443 19,732 Operating lease liabilities, less current portion – related parties 9,827 13,715 Derivative liabilities ( Note 10 ) 25,502 19,722 Warrant liabilities ( Note 13 ) 341,688 84,417 Other liabilities 1,010 424 Total liabilities 1,754,831 1,001,472 The accompanying notes are an integral part of these condensed consolidated financial statements. 1 Table of Contents Immuni",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "6 ) ( 1,169 ) ( 393,175 ) ( 42,582 ) Interest expense related to revenue interest liability ( 17,357 ) ( 12,302 ) ( 48,420 ) ( 39,241 ) Change in fair value of warrant liabilities ( 15,835 ) 14,905 ( 355,438 ) 18,346 Interest expense – related party ( 14,634 ) ( 15,256 ) ( 43,225 ) ( 46,043 ) Change in fair value of derivative liabilities ( 1,496 ) 289 ( 1,080 ) 7,798 Interest expense ( 26 ) (",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-09",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000099/ibrx-20260930.htm",
+        "accession": "0001326110-26-000099",
+        "file_number": "001-37507",
+        "hits": [
+          {
+            "excerpt": "ter CRO contract research organization CVR contingent value right DGCL Delaware General Corporation Law December 2024 Convertible Promissory Note Related-party convertible note due December 31, 2027 between ImmunityBio, Inc. and Nant Capital Dunkirk Facility a leasehold interest in a cGMP ISO Class 5 pharmaceutical manufacturing space in western New York EAP Expanded Access Program EDE Emirates Drug Est",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "s 418,787 314,875 Property, plant and equipment, net 115,053 114,264 Goodwill and intangible assets, net 10,759 13,953 Long-term inventories, net 21,026 13,508 Convertible note receivable — 7,380 Operating lease right-of-use assets, net 18,542 19,808 Operating lease right-of-use assets, net – related parties 9,068 13,202 Other assets 15,778 4,530 Other assets – related parties 378 378 Total assets $ 609",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-09",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000099/ibrx-20260930.htm",
+        "accession": "0001326110-26-000099",
+        "file_number": "001-37507",
+        "hits": [
+          {
+            "excerpt": "m 10-Q for the three and nine months ended September 30, 2026 QUILT QUantum Integrative Lifelong Trial rBCG recombinant BCG RCT randomized controlled trial RDO registered direct offering REMS Risk Evaluation and Mitigation Strategy Revenue Interest Payments with respect to each calendar quarter during the revenue interest period, the amount payable by the company to Oberland equal to the net sales in the covered",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "IPA, we entered into a SPOA with Oberland pursuant to which we sold an aggregate of approximately $ 10.0 million of our common stock at $ 4.1103 per share in a private placement. Oberland also had an option to purchase up to an additional $ 10.0 million of our common stock, at a price per share to be determined by reference to the 30-day trailing volume weighted-average price of our common stock calculat",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-11-09",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000099/ibrx-20260930.htm",
+        "accession": "0001326110-26-000099",
+        "file_number": "001-37507",
+        "hits": [
+          {
+            "excerpt": "As a result of continuing anticipated operating cash outflows as we commercialize our approved product and accelerate our development efforts, we believe that substantial doubt exists regarding our ability to continue as a going concern without additional funding or financial support. However, we believe our existing cash and cash equivalents, and investments in marketable securities; sales of our approved product; capital to be raised through equity offerings;",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "g anticipated operating cash outflows as we commercialize our approved product in the U.S. and globally and accelerate our development efforts, we believe that substantial doubt exists regarding our ability to continue as a going concern without additional funding or financial support. However, we believe our existing cash and cash equivalents, and investments in marketable securities; sales of our approved product; capital to be raised through equity offerings,",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Regulatory / clinical",
+        "filed": "2026-11-09",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000099/ibrx-20260930.htm",
+        "accession": "0001326110-26-000099",
+        "file_number": "001-37507",
+        "hits": [
+          {
+            "excerpt": "idated statements of operations, as the future economic benefit was not probable. We began capitalizing inventory costs associated with ANKTIVA after receiving FDA approval in April 2024 when it was determined that the inventory had a probable future economic benefit. Inventory that is used for clinical development purposes is expensed in research and development expense , on the condensed consolida",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-11-09",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000099/ibrx-20260930.htm",
+        "accession": "0001326110-26-000099",
+        "file_number": "001-37507",
+        "hits": [
+          {
+            "excerpt": "in accordance with the terms of the respective third-party agreements as the payments become due. These are primarily related to capital expenditures and open purchase orders as of September 30, 2026 for the acquisition of goods and services in the ordinary course of business. As of September 30, 2026, the amounts of the contractual commitments that are expected to be paid are $75.7 million within on",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Acquisition / strategic transaction",
+        "filed": "2026-11-09",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000099/ibrx-20260930.htm",
+        "accession": "0001326110-26-000099",
+        "file_number": "001-37507",
+        "hits": [
+          {
+            "excerpt": "tayed the consolidated derivative action through the motion to dismiss phase of the related securities lawsuit. Dunkirk Facility Leasehold Interest In 2022, we completed the acquisition of the Dunkirk Facility (approximately 409,000 rentable square feet) from Athenex. We believe this facility has the potential to provide us with a state-of-the-art biotech production center that will expand and diversify our exis",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-09",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000099/ibrx-20260930.htm",
+        "accession": "0001326110-26-000099",
+        "file_number": "001-37507",
+        "hits": [
+          {
+            "excerpt": "m 10-Q for the three and nine months ended September 30, 2026 QUILT QUantum Integrative Lifelong Trial rBCG recombinant BCG RCT randomized controlled trial RDO registered direct offering REMS Risk Evaluation and Mitigation Strategy Revenue Interest Payments with respect to each calendar quarter during the revenue interest period, the amount payable by the company to Oberland equal to the net sales in the covered",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Results / guidance",
+        "filed": "2026-11-09",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000097/ibrx-20261109.htm",
+        "accession": "0001326110-26-000097",
+        "file_number": "001-37507",
+        "hits": [
+          {
+            "excerpt": "perations and Financial Condition. On November 9, 2026, ImmunityBio, Inc. (the “Company”) issued a press release providing a business update and announcing its financial results for the three and nine months ended September 30, 2026, and its financial position as of September 30, 2026. The full text of the Company’s press release is furnished as Exhibit 99.1 hereto. The information furnished pursuant to Item",
+            "qualifiers": []
+          }
+        ]
+      }
+    ],
+    "document_count": 6
   },
   "reviewed_context": [],
   "seo_noindex": true

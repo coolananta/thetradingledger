@@ -7,7 +7,7 @@
     "ticker": "RETO",
     "cik": 1687277,
     "company": "ReTo Eco-Solutions, Inc.",
-    "checked_at": "2026-11-29T17:35:55+00:00",
+    "checked_at": "2026-12-01T02:12:02+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001687277.json",
     "shares_history": [
       {
@@ -132,7 +132,7 @@
         "accession": "9999999995-26-002226",
         "file_number": "333-297016",
         "url": "https://www.sec.gov/Archives/edgar/data/1687277/999999999526002226/9999999995-26-002226-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1687277/999999999526002226/xslEFFECTX01%2Fprimary_doc.xml"
+        "document": "https://www.sec.gov/Archives/edgar/data/1687277/999999999526002226/xslEFFECTX01/primary_doc.xml"
       },
       {
         "form": "F-3/A",
@@ -140,7 +140,8 @@
         "accession": "0001213900-26-075775",
         "file_number": "333-297016",
         "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026075775/0001213900-26-075775-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026075775/ea0297237-f3a1_reto.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026075775/ea0297237-f3a1_reto.htm",
+        "effect_notice": "https://www.sec.gov/Archives/edgar/data/1687277/999999999526002226/9999999995-26-002226-index.html"
       },
       {
         "form": "F-3",
@@ -148,7 +149,8 @@
         "accession": "0001213900-26-071764",
         "file_number": "333-297016",
         "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026071764/0001213900-26-071764-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026071764/ea0292924-f3_reto.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026071764/ea0292924-f3_reto.htm",
+        "effect_notice": "https://www.sec.gov/Archives/edgar/data/1687277/999999999526002226/9999999995-26-002226-index.html"
       },
       {
         "form": "EFFECT",
@@ -156,7 +158,7 @@
         "accession": "9999999995-26-002096",
         "file_number": "333-267101",
         "url": "https://www.sec.gov/Archives/edgar/data/1687277/999999999526002096/9999999995-26-002096-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1687277/999999999526002096/xslEFFECTX01%2Fprimary_doc.xml"
+        "document": "https://www.sec.gov/Archives/edgar/data/1687277/999999999526002096/xslEFFECTX01/primary_doc.xml"
       },
       {
         "form": "POS AM",
@@ -332,7 +334,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1687277,
-    "checked_at": "2026-11-29T17:35:55+00:00",
+    "checked_at": "2026-12-01T02:12:02+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -910,8 +912,276 @@
         "items": []
       }
     ],
-    "evidence": [],
-    "document_count": 0
+    "evidence": [
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-13",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026119269/ea0311988-6k_reto.htm",
+        "accession": "0001213900-26-119269",
+        "file_number": "001-38307",
+        "hits": [
+          {
+            "excerpt": "ant files or will file annual reports under cover of Form 20-F or Form 40-F. Form 20-F ☒ Form 40-F ☐ INFORMATION CONTAINED IN THIS FORM 6-K REPORT Amendment to Securities Purchase Agreement As previously disclosed, on August 7, 2026 (the “Effective Date”), ReTo Eco-Solutions, Inc. (the “Company”) entered into a securities purchase agreement (the “SPA”) with an institutional investor (the “Investor”), pursuant to whi",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-12",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026118503/ea0311987-424b5_retoeco.htm",
+        "accession": "0001213900-26-118503",
+        "file_number": "333-297016",
+        "hits": [
+          {
+            "excerpt": "Class A shares of no par value (“Class A Shares”), directly to Mapie Wind Limited, a British Virgin Islands exempted company (“Mapie”), in connection with the Securities Purchase Agreement that we entered into with Mapie on August 7, 2026 (the “Securities Purchase Agreement”). In accordance with the terms of the Securities Purchase Agreement, we may request pre-paid purchases of up to $36,000,000 in the aggregate f",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-09-25",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026103587/ea0306668-6k_reto.htm",
+        "accession": "0001213900-26-103587",
+        "file_number": "001-38307",
+        "hits": [
+          {
+            "excerpt": ",000,000 Class A Shares of the Company, no par value per share (“Class A Shares”) at a purchase price of $1.50 per share, and 10,000,000 Class A Share purchase warrants (“Warrants”), at an exercise price of $2.75, in a registered direct offering (such offering, the “Initial Offering”). The Initial Offering closed on September 18, 2026. Pursuant to the Securities Purchase Agreement, during the te",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ass A Shares of the Company, no par value per share (“Class A Shares”) at a purchase price of $1.50 per share, and 10,000,000 Class A Share purchase warrants (“Warrants”), at an exercise price of $2.75, in a registered direct offering (such offering, the “Initial Offering”). The Initial Offering closed on September 18, 2026. Pursuant to the Securities Purchase Agreement, during the ten (10) cale",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-09-25",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026103587/ea0306668-6k_reto.htm",
+        "accession": "0001213900-26-103587",
+        "file_number": "001-38307",
+        "hits": [
+          {
+            "excerpt": "-Solutions, Inc. (the “Company”) entered into a securities purchase agreement (the “Securities Purchase Agreement”) with certain investors in connection with a registered direct offering for the offer and sale of 10,000,000 Class A Shares of the Company, no par value per share (“Class A Shares”) at a purchase price of $1.50 per share, and 10,000,000 Class A Share purchase warrants (“Warrants”), at an exercise pri",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          },
+          {
+            "excerpt": "are (“Class A Shares”) at a purchase price of $1.50 per share, and 10,000,000 Class A Share purchase warrants (“Warrants”), at an exercise price of $2.75, in a registered direct offering (such offering, the “Initial Offering”). The Initial Offering closed on September 18, 2026. Pursuant to the Securities Purchase Agreement, during the ten (10) calendar-day period immediately following the date of the Securities P",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-09-25",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026103587/ea0306668-6k_reto.htm",
+        "accession": "0001213900-26-103587",
+        "file_number": "001-38307",
+        "hits": [
+          {
+            "excerpt": "D IN THIS FORM 6-K REPORT Entry into Material Agreement As previously disclosed, on September 17, 2026, ReTo Eco-Solutions, Inc. (the “Company”) entered into a securities purchase agreement (the “Securities Purchase Agreement”) with certain investors in connection with a registered direct offering for the offer and sale of 10,000,000 Class A Shares of the Company, no par value per share (“Class A Shares”) at a purch",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-09-25",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026103264/ea0306662-424b5_retoeco.htm",
+        "accession": "0001213900-26-103264",
+        "file_number": "333-297016",
+        "hits": [
+          {
+            "excerpt": "b)(5) Registration No. 333-297016 PROSPECTUS SUPPLEMENT (To Prospectus Dated June 25, 2026) ReTo Eco-Solutions, Inc. 10,000,000 Class A Shares Up to 10,000,000 Warrants to Purchase Class A Shares Up to 90,000,000 Class A Shares Underlying 10,000,000 Warrants (which contains a zero exercise price exercise option) ReTo Eco-Solutions, Inc. (the “Company,” “we” or “us”) is offering (i) 10,000,000 Cl",
+            "qualifiers": []
+          },
+          {
+            "excerpt": ") ReTo Eco-Solutions, Inc. 10,000,000 Class A Shares Up to 10,000,000 Warrants to Purchase Class A Shares Up to 90,000,000 Class A Shares Underlying 10,000,000 Warrants (which contains a zero exercise price exercise option) ReTo Eco-Solutions, Inc. (the “Company,” “we” or “us”) is offering (i) 10,000,000 Class A share, no par value (the “Class A Share”), and (ii) 10,000,000 Class A share purchas",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-09-25",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026103264/ea0306662-424b5_retoeco.htm",
+        "accession": "0001213900-26-103264",
+        "file_number": "333-297016",
+        "hits": [
+          {
+            "excerpt": "issuance of 2,167,500 Class A Shares to acquire a new entity on February 7, 2026; (ii) the issuance of 396,542 Class A Shares in connection with conversion of convertible notes from January to April in 2026; (ii) the issuance of 3,125,000 Class A Shares at a per share price of $0.48 on May 12, 2026 in a private placement; (iii) the issuance of 2,968,747 Class A Shares and accompanying 5,937,494 warrants",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "if we believe we have sufficient funds for our current or future operating plans. To the extent that additional capital is raised through the sale of equity or convertible debt securities, the issuance of these securities may result in further dilution to our shareholders. S- 9 Description of Securities The securities offered in this Over-Allotment Closing will be issued pursuant to the Securities Purch",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-09-25",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026103264/ea0306662-424b5_retoeco.htm",
+        "accession": "0001213900-26-103264",
+        "file_number": "333-297016",
+        "hits": [
+          {
+            "excerpt": "ndirect subsidiaries of ReTo in China, including but not limited to Beijing REIT, REIT Ordos, and REIT Technology. In November 2017, ReTo completed its initial public offering (“IPO”) of 161 common shares at a public offering price of $11,000 per share. In connection with the IPO, the Company’s common shares began trading on the Nasdaq Capital Market beginning on November 29, 2017 under the symbol “RET",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ut not limited to Beijing REIT, REIT Ordos, and REIT Technology. In November 2017, ReTo completed its initial public offering (“IPO”) of 161 common shares at a public offering price of $11,000 per share. In connection with the IPO, the Company’s common shares began trading on the Nasdaq Capital Market beginning on November 29, 2017 under the symbol “RETO.” In November 2022, Honghe ReTo was incorporated",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-09-25",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026103264/ea0306662-424b5_retoeco.htm",
+        "accession": "0001213900-26-103264",
+        "file_number": "333-297016",
+        "hits": [
+          {
+            "excerpt": "be deemed to be an underwriter within the meaning of Section 2(a)(11) of the Securities Act, and any commissions received by it and any profit realized on the resale of the securities sold by it while acting as principal might be deemed to be underwriting discounts or commissions under the Securities Act. As an underwriter, the Placement Agent would be required to comply with the requirements of",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-09-25",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026103264/ea0306662-424b5_retoeco.htm",
+        "accession": "0001213900-26-103264",
+        "file_number": "333-297016",
+        "hits": [
+          {
+            "excerpt": "a; ● Our reliance on a limited number of vendors and the potential loss of any significant vendor; ● Failure to protect our intellectual property rights; ● The substantial doubt about our ability to continue as a going concern in the report of our independent registered public accounting firm on our financial statements for the years ended December 31, 2025, 2024 and 2023; ● Failure to maintain a reserve for warranty or defective products and installat",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Acquisition / strategic transaction",
+        "filed": "2026-09-25",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026103264/ea0306662-424b5_retoeco.htm",
+        "accession": "0001213900-26-103264",
+        "file_number": "333-297016",
+        "hits": [
+          {
+            "excerpt": "lass A Shares was changed from $0.1 per share to $1.0 per share, effective on March 7, 2025. Acquisition of MeinMalzeBier in April 2025 On April 25, 2025, ReTo completed the acquisition (the “MeinMalzeBier Acquisition”) of a 51% equity interest in MeinMalzeBier, a BVI business company, pursuant to a share exchange agreement, dated April 25, 2025 (the “Share Exchange Agreement”), by and among ReTo, MeinMalzeBier,",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-09-25",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026103264/ea0306662-424b5_retoeco.htm",
+        "accession": "0001213900-26-103264",
+        "file_number": "333-297016",
+        "hits": [
+          {
+            "excerpt": "ain investors pursuant to this prospectus supplement and the accompanying prospectus (the “Over-Allotment Closing” or the “Offering”). Pursuant to that certain securities purchase agreement (the “Securities Purchase Agreement”) dated September 17, 2026 by and between us and the investors named therein, during the ten (10) calendar-day period immediately following the closing of the initial offering under the Securit",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-09-18",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026101472/ea0305905-6k_reto.htm",
+        "accession": "0001213900-26-101472",
+        "file_number": "001-38307",
+        "hits": [
+          {
+            "excerpt": "10,000,000 Class A share of the Company, no par value per share (“Class A Share”) at a purchase price of $1.50 per share, and 10,000,000 Class A share purchase warrant (“Warrants”), at an exercise price of $2.75, in a registered direct offering (such offering, the “Offering”). The aggregate gross proceeds to the Company from the Offering were $15,000,000, before deducting placement agent fees a",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "Class A share of the Company, no par value per share (“Class A Share”) at a purchase price of $1.50 per share, and 10,000,000 Class A share purchase warrant (“Warrants”), at an exercise price of $2.75, in a registered direct offering (such offering, the “Offering”). The aggregate gross proceeds to the Company from the Offering were $15,000,000, before deducting placement agent fees and other of",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-09-18",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026101472/ea0305905-6k_reto.htm",
+        "accession": "0001213900-26-101472",
+        "file_number": "001-38307",
+        "hits": [
+          {
+            "excerpt": "-Solutions, Inc. (the “Company”) entered into a securities purchase agreement (the “Securities Purchase Agreement”) with certain investors in connection with a registered direct offering for the offer and sale of 10,000,000 Class A share of the Company, no par value per share (“Class A Share”) at a purchase price of $1.50 per share, and 10,000,000 Class A share purchase warrant (“Warrants”), at an exercise price",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          },
+          {
+            "excerpt": "share (“Class A Share”) at a purchase price of $1.50 per share, and 10,000,000 Class A share purchase warrant (“Warrants”), at an exercise price of $2.75, in a registered direct offering (such offering, the “Offering”). The aggregate gross proceeds to the Company from the Offering were $15,000,000, before deducting placement agent fees and other offering expenses and excluding any proceeds that may be received up",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-09-18",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026101472/ea0305905-6k_reto.htm",
+        "accession": "0001213900-26-101472",
+        "file_number": "001-38307",
+        "hits": [
+          {
+            "excerpt": "-F ☐ INFORMATION CONTAINED IN THIS FORM 6-K REPORT Entry into Material Agreement On September 17, 2026, ReTo Eco-Solutions, Inc. (the “Company”) entered into a securities purchase agreement (the “Securities Purchase Agreement”) with certain investors in connection with a registered direct offering for the offer and sale of 10,000,000 Class A share of the Company, no par value per share (“Class A Share”) at a purchas",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      }
+    ],
+    "document_count": 6
   },
   "reviewed_context": [],
   "seo_noindex": true
