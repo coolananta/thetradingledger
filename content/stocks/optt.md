@@ -7,7 +7,7 @@
     "ticker": "OPTT",
     "cik": 1378140,
     "company": "Ocean Power Technologies, Inc.",
-    "checked_at": "2026-11-29T17:37:28+00:00",
+    "checked_at": "2026-12-02T10:57:06+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001378140.json",
     "shares_history": [
       {
@@ -379,7 +379,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1378140,
-    "checked_at": "2026-11-29T17:37:28+00:00",
+    "checked_at": "2026-12-02T10:57:06+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -1177,8 +1177,419 @@
         ]
       }
     ],
-    "evidence": [],
-    "document_count": 0
+    "evidence": [
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-24",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226054056/form8-k.htm",
+        "accession": "0001493152-26-054056",
+        "file_number": "001-33417",
+        "hits": [
+          {
+            "excerpt": "ediately prior to such issuance in connection with the Exchange Agreements dated September 25, 2026 with certain investors who beneficially own Series D Senior Convertible Notes of the Company Number of Votes Voted For Number of Votes Voted Against Number of Votes Abstaining Number of Broker Non-Votes 692,489 478,825 47,345 2,842,077 - To authorize the Board of Directors of the Company (the “Board”), in",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-11-24",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226054056/form8-k.htm",
+        "accession": "0001493152-26-054056",
+        "file_number": "001-33417",
+        "hits": [
+          {
+            "excerpt": "authorize the Board of Directors of the Company (the “Board”), in its sole and absolute discretion, without further action of the stockholders, to implement a reverse stock split of our common stock at a ratio of not greater than 1-for-6.6, within one year from the date of the meeting, with the exact ratio to be determined by the Board Number of Votes Voted For Number of Votes Voted Against Number of Vote",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Acquisition / strategic transaction",
+        "filed": "2026-11-24",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226054056/form8-k.htm",
+        "accession": "0001493152-26-054056",
+        "file_number": "001-33417",
+        "hits": [
+          {
+            "excerpt": "r Non-Votes 2,627,847 1,355,038 77,851 0 Item 8.01 Other Events. On November 23, 2026, the Company issued a press release announcing execution of a non-binding letter of intent to sell its WAM-V business to Nauticus Robotics, Inc. and execution of a consulting agreement with Stratum Holdings Corp. to evaluate the use of PowerBuoy technology to power and connect offshore data centers. A copy of the press",
+            "qualifiers": [
+              "Non-binding / conditional wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-11-24",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226054056/form8-k.htm",
+        "accession": "0001493152-26-054056",
+        "file_number": "001-33417",
+        "hits": [
+          {
+            "excerpt": "authorize the Board of Directors of the Company (the “Board”), in its sole and absolute discretion, without further action of the stockholders, to implement a reverse stock split of our common stock at a ratio of not greater than 1-for-6.6, within one year from the date of the meeting, with the exact ratio to be determined by the Board Number of Votes Voted For Number of Votes Voted Against Number of Vote",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-16",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226051977/form8-k.htm",
+        "accession": "0001493152-26-051977",
+        "file_number": "001-33417",
+        "hits": [
+          {
+            "excerpt": "ereto (the “Purchasers”) pursuant to which the Company offered for sale to the Purchasers an aggregate of 6,000,000 shares of common stock together with common warrants to purchase up to 6,000,000 shares of its common stock. The combined purchase price per share of common stock and accompanying common warrant was $0.50. The offering was made pursuant to a registration statement on Form S-1 (File",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ther with common warrants to purchase up to 6,000,000 shares of its common stock. The combined purchase price per share of common stock and accompanying common warrant was $0.50. The offering was made pursuant to a registration statement on Form S-1 (File No. 333-298786), which was declared effective by the United States Securities and Exchange Commission (“SEC”) on November 12, 2026 and a rela",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-16",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226051977/form8-k.htm",
+        "accession": "0001493152-26-051977",
+        "file_number": "001-33417",
+        "hits": [
+          {
+            "excerpt": "nts within the meaning of Section 27A of the Securities Act of 1933 and Section 21E of the Securities Exchange Act of 1934, including statements related to the Registered Direct Offering. The words “may,” “will,” “could,” “would,” “should,” “expect,” “intend,” “plan,” “anticipate,” “believe,” “estimate,” “predict,” “project,” “potential,” “continue,” “ongoing” and similar expressions are intended to identify forw",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-16",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226051977/form8-k.htm",
+        "accession": "0001493152-26-051977",
+        "file_number": "001-33417",
+        "hits": [
+          {
+            "excerpt": "f the Exchange Act. ☐ Item 1.01 Entry into a Material Definitive Agreement. On November 12, 2026, Ocean Power Technologies, Inc. (the “Company”) entered into a securities purchase agreement (the “Securities Purchase Agreement”) with those institutional accredited investors identified on the signature page thereto (the “Purchasers”) pursuant to which the Company offered for sale to the Purchasers an aggregate of 6,00",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-16",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226051974/form424b4.htm",
+        "accession": "0001493152-26-051974",
+        "file_number": "333-298786",
+        "hits": [
+          {
+            "excerpt": "424B4 1 form424b4.htm 424B4 PROSPECTUS DATED NOVEMBER 12, 2026 File No. 333-298786 6,000,000 Shares of Common Stock Common Warrants to purchase up to 6,000,000 Shares of Common Stock Up to 6,000,000 Shares of Common Stock underlying the Common Warrants Pursuant to this prospectus, we are offering an aggregate of 6,000,000 shares of our common stock, par value",
+            "qualifiers": []
+          },
+          {
+            "excerpt": ",000,000 Shares of Common Stock Common Warrants to purchase up to 6,000,000 Shares of Common Stock Up to 6,000,000 Shares of Common Stock underlying the Common Warrants Pursuant to this prospectus, we are offering an aggregate of 6,000,000 shares of our common stock, par value $0.001 per share (the “common stock”), together with common warrants to purchase up to an aggregate of 6,000,000 shares",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-16",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226051974/form424b4.htm",
+        "accession": "0001493152-26-051974",
+        "file_number": "333-298786",
+        "hits": [
+          {
+            "excerpt": "ed and outstanding convertible securities, including shares issuable upon exercise of outstanding stock options and warrants, and conversion of our outstanding convertible notes. All information presented in this prospectus has been retrospectively restated to give effect to our 1-for-30 reverse split of our outstanding shares of common stock, and unless otherwise indicated, all such amounts and correspo",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "placement agent fees and estimated offering expenses, and assuming no exercise of any common warrants. Certain purchasers in this offering may surrender their convertible notes currently outstanding with the Company for cancellation and receive shares of common stock in the amount of such cancelled indebtedness. If this occurs, it will reduce the net proceeds that we receive in this offering. We intend",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-16",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226051974/form424b4.htm",
+        "accession": "0001493152-26-051974",
+        "file_number": "333-298786",
+        "hits": [
+          {
+            "excerpt": "lling to sell the shares of common stock. You will experience immediate dilution in the net tangible book value per share of the common stock you purchase. The public offering price per share of our common stock being offered is substantially higher than the net tangible book value per share of our outstanding common stock, and accordingly investors in this offering will experience immediate and substa",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ok value per share of our outstanding common stock, and accordingly investors in this offering will experience immediate and substantial dilution. Based on the public offering price of $0.50 per share of our common stock and accompanying common warrants, if you purchase securities in this offering you will experience immediate dilution of approximately $0.4572 per share, representing the difference bet",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-11-16",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226051974/form424b4.htm",
+        "accession": "0001493152-26-051974",
+        "file_number": "333-298786",
+        "hits": [
+          {
+            "excerpt": "effective registration statement registering, or the prospectus contained therein is not available for, the issuance of the warrant shares to the holder or the resale of the warrant shares by the holder, the holder may, in its sole discretion, elect a cashless exercise in lieu of payment of the aggregate exercise price in cash. The net number of shares of common stock deliverable upon such cashle",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ffective registration statement registering, or the prospectus contained therein, is not available for, the issuance of the warrant shares to the holder or the resale of the warrant shares by the holder, the holder may, in its sole discretion, elect a cashless exercise in lieu of payment of the aggregate exercise price in cash. The net number of shares of common stock deliverable upon such cashle",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-11-16",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226051974/form424b4.htm",
+        "accession": "0001493152-26-051974",
+        "file_number": "333-298786",
+        "hits": [
+          {
+            "excerpt": "On September 14, 2026, we effected a 1-for-30 reverse split of our outstanding shares of common stock. No fractional shares were issued in connection with the reverse stock split and all such fractional interests were rounded up to the nearest whole number of shares of common stock. The conversion and/or exercise prices of our issued and outstanding convertible securities, including shares issuable upon e",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ndicated, all such amounts and corresponding conversion price and/or exercise price data set forth in this prospectus have been adjusted to give effect to such reverse stock split . Our Company We are a Maritime Domain Awareness (MDA) company specializing in innovative intelligent maritime solutions. These solutions include a variety of “as a service” systems, including Data as a Service (DaaS), Robotics a",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-11-16",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226051974/form424b4.htm",
+        "accession": "0001493152-26-051974",
+        "file_number": "333-298786",
+        "hits": [
+          {
+            "excerpt": "al profit margins; and ● our recurring operating losses, negative cash flows, limited liquidity and unwaived event of default under our convertible notes raise substantial doubt about our ability to continue as a going concern. Many of these factors are beyond our ability to control or predict. These factors are not intended to represent a complete list of the general or specific factors that may affect us. In addition, management’s assumptions about f",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-16",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226051974/form424b4.htm",
+        "accession": "0001493152-26-051974",
+        "file_number": "333-298786",
+        "hits": [
+          {
+            "excerpt": "is not purchasing or selling any of the securities offered pursuant to this prospectus. The securities will be sold directly to the purchasers pursuant to the securities purchase agreement. There is no minimum number of securities or amount of proceeds required as a condition to closing in this offering. We will deliver all securities to be issued in connection with this offering upon receipt of investor funds rece",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-11-16",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226051974/form424b4.htm",
+        "accession": "0001493152-26-051974",
+        "file_number": "333-298786",
+        "hits": [
+          {
+            "excerpt": "On September 14, 2026, we effected a 1-for-30 reverse split of our outstanding shares of common stock. No fractional shares were issued in connection with the reverse stock split and all such fractional interests were rounded up to the nearest whole number of shares of common stock. The conversion and/or exercise prices of our issued and outstanding convertible securities, including shares issuable upon e",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-05",
+        "form": "S-1/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226050261/forms-1a.htm",
+        "accession": "0001493152-26-050261",
+        "file_number": "333-298786",
+        "hits": [
+          {
+            "excerpt": "ion where the offer or sale is not permitted. PRELIMINARY PROSPECTUS SUBJECT TO COMPLETION DATED NOVEMBER 5, 2026 Up to 9,375,000 Shares of Common Stock Common Warrants to purchase up to 9,375,000 Shares of Common Stock Up to 9,375,000 Shares of Common Stock underlying the Common Warrants Pursuant to this prospectus, we are offering an aggregate of up to 9,375,000 shares of our common stock, par",
+            "qualifiers": []
+          },
+          {
+            "excerpt": ",375,000 Shares of Common Stock Common Warrants to purchase up to 9,375,000 Shares of Common Stock Up to 9,375,000 Shares of Common Stock underlying the Common Warrants Pursuant to this prospectus, we are offering an aggregate of up to 9,375,000 shares of our common stock, par value $0.001 per share (the “common stock”), together with common warrants to purchase up to an aggregate of 9,375,000 s",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-05",
+        "form": "S-1/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226050261/forms-1a.htm",
+        "accession": "0001493152-26-050261",
+        "file_number": "333-298786",
+        "hits": [
+          {
+            "excerpt": "ed and outstanding convertible securities, including shares issuable upon exercise of outstanding stock options and warrants, and conversion of our outstanding convertible notes. All information presented in this prospectus has been retrospectively restated to give effect to our 1-for-30 reverse split of our outstanding shares of common stock, and unless otherwise indicated, all such amounts and correspo",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "placement agent fees and estimated offering expenses, and assuming no exercise of any common warrants. Certain purchasers in this offering may surrender their convertible notes currently outstanding with the Company for cancellation and receive shares of common stock in the amount of such cancelled indebtedness. If this occurs, it will reduce the net proceeds that we receive in this offering. We intend",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-05",
+        "form": "S-1/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226050261/forms-1a.htm",
+        "accession": "0001493152-26-050261",
+        "file_number": "333-298786",
+        "hits": [
+          {
+            "excerpt": "ing immediately after this offering Up to 19,961,732 shares (assuming the sale of the maximum number of shares of common stock in this offering, at the assumed public offering price of $0.64, the closing sale price of our common stock on the NYSE on October 22, 2026, and no exercise of any common warrants). Use of proceeds We estimate that our net proceeds from this offering will be approximately $5.65",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "lling to sell the shares of common stock. You will experience immediate dilution in the net tangible book value per share of the common stock you purchase. The public offering price per share of our common stock being offered is substantially higher than the net tangible book value per share of our outstanding common stock, and accordingly investors in this offering will experience immediate and substa",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-11-05",
+        "form": "S-1/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226050261/forms-1a.htm",
+        "accession": "0001493152-26-050261",
+        "file_number": "333-298786",
+        "hits": [
+          {
+            "excerpt": "effective registration statement registering, or the prospectus contained therein is not available for, the issuance of the warrant shares to the holder or the resale of the warrant shares by the holder, the holder may, in its sole discretion, elect a cashless exercise in lieu of payment of the aggregate exercise price in cash. The net number of shares of common stock deliverable upon such cashle",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ffective registration statement registering, or the prospectus contained therein, is not available for, the issuance of the warrant shares to the holder or the resale of the warrant shares by the holder, the holder may, in its sole discretion, elect a cashless exercise in lieu of payment of the aggregate exercise price in cash. The net number of shares of common stock deliverable upon such cashle",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-11-05",
+        "form": "S-1/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226050261/forms-1a.htm",
+        "accession": "0001493152-26-050261",
+        "file_number": "333-298786",
+        "hits": [
+          {
+            "excerpt": "On September 14, 2026, we effected a 1-for-30 reverse split of our outstanding shares of common stock. No fractional shares were issued in connection with the reverse stock split and all such fractional interests were rounded up to the nearest whole number of shares of common stock. The conversion and/or exercise prices of our issued and outstanding convertible securities, including shares issuable upon e",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ndicated, all such amounts and corresponding conversion price and/or exercise price data set forth in this prospectus have been adjusted to give effect to such reverse stock split . Our Company We are a Maritime Domain Awareness (MDA) company specializing in innovative intelligent maritime solutions. These solutions include a variety of “as a service” systems, including Data as a Service (DaaS), Robotics a",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-11-05",
+        "form": "S-1/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226050261/forms-1a.htm",
+        "accession": "0001493152-26-050261",
+        "file_number": "333-298786",
+        "hits": [
+          {
+            "excerpt": "al profit margins; and ● our recurring operating losses, negative cash flows, limited liquidity and unwaived event of default under our convertible notes raise substantial doubt about our ability to continue as a going concern. Many of these factors are beyond our ability to control or predict. These factors are not intended to represent a complete list of the general or specific factors that may affect us. In addition, management’s assumptions about f",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-05",
+        "form": "S-1/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226050261/forms-1a.htm",
+        "accession": "0001493152-26-050261",
+        "file_number": "333-298786",
+        "hits": [
+          {
+            "excerpt": "is not purchasing or selling any of the securities offered pursuant to this prospectus. The securities will be sold directly to the purchasers pursuant to the securities purchase agreement. There is no minimum number of securities or amount of proceeds required as a condition to closing in this offering. We will deliver all securities to be issued in connection with this offering upon receipt of investor funds rece",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-11-05",
+        "form": "S-1/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226050261/forms-1a.htm",
+        "accession": "0001493152-26-050261",
+        "file_number": "333-298786",
+        "hits": [
+          {
+            "excerpt": "On September 14, 2026, we effected a 1-for-30 reverse split of our outstanding shares of common stock. No fractional shares were issued in connection with the reverse stock split and all such fractional interests were rounded up to the nearest whole number of shares of common stock. The conversion and/or exercise prices of our issued and outstanding convertible securities, including shares issuable upon e",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-03",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226049788/form8-k.htm",
+        "accession": "0001493152-26-049788",
+        "file_number": "001-33417",
+        "hits": [
+          {
+            "excerpt": "of the Exchange Act. ☐ Item 1.01 Entry into a Material Definitive Agreement. On November 2, 2026, Ocean Power Technologies, Inc. (the “Company”) entered into a Securities Purchase Agreement (the “Purchase Agreement”) with Vanquish Funding Group Inc. (“Vanquish”), pursuant to which the Company issued a 12% promissory note in the aggregate principal amount of $373,750, which includes an original issue discount of $48,",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      }
+    ],
+    "document_count": 6
   },
   "reviewed_context": [],
   "seo_noindex": true

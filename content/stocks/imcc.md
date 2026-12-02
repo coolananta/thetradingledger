@@ -7,7 +7,7 @@
     "ticker": "IMCC",
     "cik": 1792030,
     "company": "IM Cannabis Corp.",
-    "checked_at": "2026-11-30T05:45:06+00:00",
+    "checked_at": "2026-12-02T10:57:32+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001792030.json",
     "shares_history": [
       {
@@ -330,7 +330,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1792030,
-    "checked_at": "2026-11-30T05:45:06+00:00",
+    "checked_at": "2026-12-02T10:57:32+00:00",
     "financial": {},
     "metrics": {},
     "events": [

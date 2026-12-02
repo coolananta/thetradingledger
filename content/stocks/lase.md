@@ -7,7 +7,7 @@
     "ticker": "LASE",
     "cik": 1807887,
     "company": "LASE Corp.",
-    "checked_at": "2026-11-29T17:36:59+00:00",
+    "checked_at": "2026-12-02T10:56:54+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001807887.json",
     "shares_history": [
       {
@@ -392,7 +392,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1807887,
-    "checked_at": "2026-11-29T17:36:59+00:00",
+    "checked_at": "2026-12-02T10:56:54+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -1072,8 +1072,212 @@
         ]
       }
     ],
-    "evidence": [],
-    "document_count": 0
+    "evidence": [
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226051194/form10-q.htm",
+        "accession": "0001493152-26-051194",
+        "file_number": "001-41515",
+        "hits": [
+          {
+            "excerpt": "5,608 ) $ ( 8,565,051 ) $ ( 8,110,233 ) Deemed dividend for common control acquisition - ( 7,766,850 ) - ( 7,766,850 ) Deemed dividend for cashless exercise of warrants - ( 6,312,971 ) - ( 6,312,971 ) Net Loss Attributable to Common Stockholders $ ( 2,516,509 ) $ ( 18,735,429 ) $ ( 8,565,051 ) $ ( 22,190,054 ) Loss per share - basic and diluted $ ( 0.05 ) $ ( 0.27 ) $ ( 0.22 ) $ ( 0.53 ) Loss pe",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "equipment ( 98,474 ) ( 22,560 ) Net cash used in investing activities ( 6,098,474 ) ( 22,560 ) FINANCING ACTIVITIES Proceeds from issuance of common stock and warrants, net of offering costs 11,286,130 3,487,353 Proceeds from warrant exercises 1,250,727 - Proceeds from warrant inducement exercise, net of offering costs 7,021,628 - Repayment of notes payable ( 5,612,396 ) ( 3,545,561 ) Repayment",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226051194/form10-q.htm",
+        "accession": "0001493152-26-051194",
+        "file_number": "001-41515",
+        "hits": [
+          {
+            "excerpt": "ween the Company and RBW, and repayment of principal and accrued and unpaid interest of $ 509,600 owed to Hudson Global Ventures, LLC (“Hudson Global”) under a convertible note in the principal amount of $ 455,000 issued under the term of a Securities Purchase Agreement dated August 27, 2025, (ii) due the earlier of three (3) months from the dates of the Notes which are all September 12, 2025, or in the",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226051194/form10-q.htm",
+        "accession": "0001493152-26-051194",
+        "file_number": "001-41515",
+        "hits": [
+          {
+            "excerpt": "853 - $ - $ ( 10,003 ) $ 20,160,923 $ ( 25,210,359 ) $ ( 5,036,586 ) Net loss for the three months ended March 31, 2026 - - - - - - ( 2,858,194 ) ( 2,858,194 ) Public offering of common stock and issuance of equity-classified warrants, net – February 2026 7,142,858 7,143 - - - 4,114,129 - 4,121,272 Issuance of common stock upon exercise of warrants – March 2026 1,075,844 1,076 - - - 752,015 - 753,091 I",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "2,180,804 - 2,183,333 Issuance of common stock and warrants from warrant inducement offering, net of issuance costs 2,528,572 2,529 - - - 2,180,804 - 2,183,333 Public offering of common stock and issuance of equity-classified warrants, net – September 2026 10,500,000 10,500 - - - 7,158,036 - 7,168,536 Public offering of common stock and issuance of equity-classified warrants, net 10,500,000 10,500 - -",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226051194/form10-q.htm",
+        "accession": "0001493152-26-051194",
+        "file_number": "001-41515",
+        "hits": [
+          {
+            "excerpt": "et loss per share, total stockholders’ equity or cash flows. The March inducement agreements required the Company to file a registration statement covering the resale of the shares underlying the Series A-3 and Series A-4 warrants by April 14, 2026, and to use commercially reasonable efforts to cause it to be declared effective by May 14, 2026. A failure to meet either deadline obligates the Comp",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "d twenty-four months, respectively, running from July 16, 2026, the later of the stockholder approval date and the date the registration statement covering the resale of the underlying shares was declared effective; they expire on July 16, 2031 and July 16, 2028, respectively. The Company also issued to the placement agent warrants to purchase up to 400,056 shares of common stock at an exercise p",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226051194/form10-q.htm",
+        "accession": "0001493152-26-051194",
+        "file_number": "001-41515",
+        "hits": [
+          {
+            "excerpt": "longer period. We may be eligible for an additional 180-day period if it satisfies the conditions in Listing Rule 5810(c)(3)(A), which may include effecting a reverse stock split. There can be no assurance that we will regain compliance or that our common stock will remain listed on The Nasdaq Capital Market. Receipt of the notice was reported on a Current Report on Form 8-K filed October 23, 2026. Net sa",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "Nasdaq requires. We may be eligible for an additional 180-day period if we satisfy the conditions in Listing Rule 5810(c)(3)(A), which may include effecting a reverse stock split. We cannot assure you that we will regain compliance or qualify for additional time. Delisting could reduce trading liquidity, impair our ability to raise capital and adversely affect the market for our common stock. 39 ITEM 2. U",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226051194/form10-q.htm",
+        "accession": "0001493152-26-051194",
+        "file_number": "001-41515",
+        "hits": [
+          {
+            "excerpt": "FASB Accounting Standards Codification (“ASC”) 205-40, Going Concern , the Company’s management has evaluated whether there are conditions or events that raise substantial doubt about its ability to continue as a going concern within one year after the date these financial statements are issued. In addition, the Company’s independent registered public accounting firm, in its report on the Company’s consolidated financial statements for the year ended D",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "in its report on the Company’s consolidated financial statements for the year ended December 31, 2025, included an explanatory paragraph regarding there being substantial doubt about the Company’s ability to continue as a going concern. These condensed consolidated financial statements do not include any adjustments that might result from this uncertainty. The Company has incurred recurring operating losses and experienced negative operating cash flows. For the",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226051194/form10-q.htm",
+        "accession": "0001493152-26-051194",
+        "file_number": "001-41515",
+        "hits": [
+          {
+            "excerpt": "m customers before satisfying the above criteria are recorded as unearned income on the consolidated balance sheets. Payments received as deposits for specific purchase orders or future laser equipment sales to customers are recognized as customer deposits and included in liabilities on the balance sheet. Customer deposits are recognized as revenue when control over the ordered equipment is transferre",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Acquisition / strategic transaction",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226051194/form10-q.htm",
+        "accession": "0001493152-26-051194",
+        "file_number": "001-41515",
+        "hits": [
+          {
+            "excerpt": "apply the short-term lease exception in ASC 842-20-25-2 to this lease, and no right-of-use asset or lease liability has been recognized with respect to it. 3. Letter of intent On October 19, 2026, the Company entered into a letter of intent with ICT Investments, LLC concerning the Company’s potential acquisition of Fonon Technologies, Inc. and related businesses affiliated with Executive Chairman Dmitr",
+            "qualifiers": [
+              "Non-binding / conditional wording",
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226051194/form10-q.htm",
+        "accession": "0001493152-26-051194",
+        "file_number": "001-41515",
+        "hits": [
+          {
+            "excerpt": "est of $ 509,600 owed to Hudson Global Ventures, LLC (“Hudson Global”) under a convertible note in the principal amount of $ 455,000 issued under the term of a Securities Purchase Agreement dated August 27, 2025, (ii) due the earlier of three (3) months from the dates of the Notes which are all September 12, 2025, or in the event of a prior subsequent financing by the Company, the Notes at the option of the holder m",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226051194/form10-q.htm",
+        "accession": "0001493152-26-051194",
+        "file_number": "001-41515",
+        "hits": [
+          {
+            "excerpt": "Market LLC advising that, based on the closing bid price of our common stock for the preceding 30 consecutive business days, we were not in compliance with the minimum bid price requirement of $1.00 per share under Nasdaq Listing Rule 5550(a)(2). The notice has no immediate effect on the listing or trading of our common stock. We have 180 calendar days, or until April 19, 2027, to regain compliance, which requires t",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Results / guidance",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226051194/form10-q.htm",
+        "accession": "0001493152-26-051194",
+        "file_number": "001-41515",
+        "hits": [
+          {
+            "excerpt": "common stockholders and the related basic and diluted loss per share. This matter is described in Note 2 to the condensed consolidated financial statements. 32 Financial Results For The Three Months Ended September 30, 2026 Net Sales increased $226,392, or 24.6%, to $1,145,676 for the three months ended September 30, 2026, compared with $919,284 in the same prior-year period. Management attributes the increa",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-10-23",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226048238/form8-k.htm",
+        "accession": "0001493152-26-048238",
+        "file_number": "001-41515",
+        "hits": [
+          {
+            "excerpt": "nded transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On October 20, 2026, Laser Photonics Corporation (the “Company”) received a letter (the “Notification Letter”) from The Nasdaq Stock Market LLC (“Na",
+            "qualifiers": []
+          }
+        ]
+      }
+    ],
+    "document_count": 6
   },
   "reviewed_context": [],
   "seo_noindex": true

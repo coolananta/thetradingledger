@@ -7,7 +7,7 @@
     "ticker": "SEAT",
     "cik": 1856031,
     "company": "Vivid Seats Inc.",
-    "checked_at": "2026-11-29T17:37:32+00:00",
+    "checked_at": "2026-12-02T10:57:08+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001856031.json",
     "shares_history": [
       {
@@ -249,7 +249,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1856031,
-    "checked_at": "2026-11-29T17:37:32+00:00",
+    "checked_at": "2026-12-02T10:57:08+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -944,8 +944,302 @@
         ]
       }
     ],
-    "evidence": [],
-    "document_count": 0
+    "evidence": [
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-19",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1856031/000114036126044808/ef20085996_8-k.htm",
+        "accession": "0001140361-26-044808",
+        "file_number": "001-40926",
+        "hits": [
+          {
+            "excerpt": "le of each class Trading Symbol(s) Name of each exchange on which registered Class A common stock, par value $0.0001 per share SEAT The Nasdaq Stock Market LLC Warrants to purchase Class A common stock SEATW The Nasdaq Stock Market LLC* * On October 16, 2026, The Nasdaq Stock Market LLC filed a Form 25 with the Securities and Exchange Commission (the “SEC”) to (i) delist these warrants from the",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "tock Market LLC* * On October 16, 2026, The Nasdaq Stock Market LLC filed a Form 25 with the Securities and Exchange Commission (the “SEC”) to (i) delist these warrants from the Nasdaq Global Select Market, which delisting became effective on October 26, 2026, and (ii) remove these warrants from registration under Section 12(b) of the Securities Exchange Act of 1934, which deregistration will be",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-09",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526452579/seat-20261109.htm",
+        "accession": "0001193125-26-452579",
+        "file_number": "001-40926",
+        "hits": [
+          {
+            "excerpt": "le of each class Trading Symbol(s) Name of each exchange on which registered Class A common stock, par value $0.0001 per share SEAT The Nasdaq Stock Market LLC Warrants to purchase Class A common stock SEATW The Nasdaq Stock Market LLC* * On October 16, 2026, The Nasdaq Stock Market LLC filed a Form 25 with the Securities and Exchange Commission (the “SEC”) to (i) delist these warrants from the",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "tock Market LLC* * On October 16, 2026, The Nasdaq Stock Market LLC filed a Form 25 with the Securities and Exchange Commission (the “SEC”) to (i) delist these warrants from the Nasdaq Global Select Market, which delisting became effective on October 26, 2026, and (ii) remove these warrants from registration under Section 12(b) of the Securities Exchange Act of 1934, which deregistration will be",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Results / guidance",
+        "filed": "2026-11-09",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526452579/seat-20261109.htm",
+        "accession": "0001193125-26-452579",
+        "file_number": "001-40926",
+        "hits": [
+          {
+            "excerpt": "on 13(a) of the Exchange Act. ☐ Item 2.02. Results of Operations and Financial Condition On November 9, 2026, Vivid Seats Inc. issued a press release providing financial results for the third quarter ended September 30, 2026, a copy of which is attached as Exhibit 99.1 hereto. The information set forth under this Item 2.02, including Exhibit 99.1 hereto, shall not be deemed “filed” for purposes of Section 18",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-09",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526452578/seat-20260930.htm",
+        "accession": "0001193125-26-452578",
+        "file_number": "001-40926",
+        "hits": [
+          {
+            "excerpt": "le of each class Trading Symbol(s) Name of each exchange on which registered Class A common stock, par value $0.0001 per share SEAT The Nasdaq Stock Market LLC Warrants to purchase Class A common stock SEATW The Nasdaq Stock Market LLC* * On October 16, 2026, The Nasdaq Stock Market LLC filed a Form 25 with the Securities and Exchange Commission (the “SEC”) to (i) delist these warrants from the",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "tock Market LLC* * On October 16, 2026, The Nasdaq Stock Market LLC filed a Form 25 with the Securities and Exchange Commission (the “SEC”) to (i) delist these warrants from the Nasdaq Global Select Market, which delisting became effective on October 26, 2026, and (ii) remove these warrants from registration under Section 12(b) of the Securities Exchange Act of 1934, which deregistration will be",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-09",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526452578/seat-20260930.htm",
+        "accession": "0001193125-26-452578",
+        "file_number": "001-40926",
+        "hits": [
+          {
+            "excerpt": "will remain an EGC until December 31, 2026 or such earlier date on which we have, during the preceding three-year period, issued more than $1.0 billion in non-convertible debt securities. We will cease to be eligible to qualify as an SRC beginning with the periodic report covering the first quarter of the fiscal year subsequent to our public float equaling or exceeding $250 million as of the last busin",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-11-09",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526452578/seat-20260930.htm",
+        "accession": "0001193125-26-452578",
+        "file_number": "001-40926",
+        "hits": [
+          {
+            "excerpt": "lders’ ability to sell their tickets on the secondary market. Certain jurisdictions have regulated ticket resale by enacting resale price caps, prohibiting the resale of tickets above their face value, and even banning ticket transferability. Some primary ticketing companies and rights holders have enacted policies that similarly restrict ticket resale, including using technology to limit where a",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ted by federal, state, and international governments. This can include requiring certain disclosures and refund practices, enacting price caps, prohibiting the resale of tickets above their face value, and even banning ticket transferability. For example, certain U.S. states and foreign jurisdictions have recently enacted, and additional U.S. states have proposed, price cap legislation. These law",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-11-09",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526452578/seat-20260930.htm",
+        "accession": "0001193125-26-452578",
+        "file_number": "001-40926",
+        "hits": [
+          {
+            "excerpt": "174 ) ( 174 ) Net settlement of equity incentive awards — ( 6,078 ) — — — ( 106 ) — — — — ( 106 ) Repurchase and retirement of fractional shares resulting from Reverse Stock Split — ( 189 ) — — — ( 5 ) — — — — ( 5 ) Subsequent remeasurement of redeemable noncontrolling interests ( 54,188 ) — — — — 54,188 — — — — 54,188 Balances at September 30, 2025 $ 63,344 7,456,747 $ 14 3,811,250 $ 8 $ 1,450,104 ( 949,6",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "4,005 ) Payments of 2024 First Lien Loan — ( 76,986 ) Proceeds from 2025 First Lien Loan — 76,986 Repurchase and retirement of fractional shares resulting from Reverse Stock Split — ( 5 ) Net cash used in financing activities ( 15,959 ) ( 29,465 ) Effect of exchange rate changes on cash, cash equivalents, and restricted cash ( 122 ) 188 Net decrease in cash, cash equivalents, and restricted cash ( 57,638 )",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-11-09",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526452578/seat-20260930.htm",
+        "accession": "0001193125-26-452578",
+        "file_number": "001-40926",
+        "hits": [
+          {
+            "excerpt": "ilar technology services. Martin Taylor, a former member of our Board, is a Senior Managing Director at Vista Equity Partners, which is an investor in Mabl. We entered into an agreement with Mabl while Mr. Taylor was on our Board. In connection with such agreement, we recognized an expense of less than $ 0.1 million and $ 0.1 million during the three and nine months ended September 30, 2026, respectively, and $",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-11-09",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526452578/seat-20260930.htm",
+        "accession": "0001193125-26-452578",
+        "file_number": "001-40926",
+        "hits": [
+          {
+            "excerpt": "174 ) ( 174 ) Net settlement of equity incentive awards — ( 6,078 ) — — — ( 106 ) — — — — ( 106 ) Repurchase and retirement of fractional shares resulting from Reverse Stock Split — ( 189 ) — — — ( 5 ) — — — — ( 5 ) Subsequent remeasurement of redeemable noncontrolling interests ( 54,188 ) — — — — 54,188 — — — — 54,188 Balances at September 30, 2025 $ 63,344 7,456,747 $ 14 3,811,250 $ 8 $ 1,450,104 ( 949,6",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-10-23",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526430446/seat-20261020.htm",
+        "accession": "0001193125-26-430446",
+        "file_number": "001-40926",
+        "hits": [
+          {
+            "excerpt": "le of each class Trading Symbol(s) Name of each exchange on which registered Class A common stock, par value $0.0001 per share SEAT The Nasdaq Stock Market LLC Warrants to purchase Class A common stock SEATW The Nasdaq Stock Market LLC* * On October 16, 2026, The Nasdaq Stock Market LLC filed a Form 25 with the Securities and Exchange Commission (the “SEC”) to (i) delist these warrants from the",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "tock Market LLC* * On October 16, 2026, The Nasdaq Stock Market LLC filed a Form 25 with the Securities and Exchange Commission (the “SEC”) to (i) delist these warrants from the Nasdaq Global Select Market, which delisting will become effective on October 26, 2026, and (ii) remove these warrants from registration under Section 12(b) of the Securities Exchange Act of 1934, which deregistration wi",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-08-04",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526331507/seat-20260630.htm",
+        "accession": "0001193125-26-331507",
+        "file_number": "001-40926",
+        "hits": [
+          {
+            "excerpt": "le of each class Trading Symbol(s) Name of each exchange on which registered Class A common stock, par value $0.0001 per share SEAT The Nasdaq Stock Market LLC Warrants to purchase Class A common stock SEATW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant (1) has filed all reports required to be filed by Section 13 or 15(d) of the Securities Exchange Act of 1934 during",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "xpense (benefit) ( 403 ) 76,707 Non-cash interest expense – net 269 334 Foreign currency loss (gain) – net 1,469 ( 3,574 ) Change in fair value of Intermediate Warrants — ( 4,849 ) Loss on extinguishment of debt — 801 Adjustment of liabilities under TRA — ( 149,172 ) Impairment charges — 320,449 Write-off of Sponsorship Loan — 2,024 Changes in operating assets and liabilities: Accounts receivabl",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-08-04",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526331507/seat-20260630.htm",
+        "accession": "0001193125-26-331507",
+        "file_number": "001-40926",
+        "hits": [
+          {
+            "excerpt": "will remain an EGC until December 31, 2026 or such earlier date on which we have, during the preceding three-year period, issued more than $1.0 billion in non-convertible debt securities. We will cease to be eligible to qualify as an SRC beginning with the periodic report covering the first quarter of the fiscal year subsequent to our public float equaling or exceeding $250 million as of the last busin",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-08-04",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526331507/seat-20260630.htm",
+        "accession": "0001193125-26-331507",
+        "file_number": "001-40926",
+        "hits": [
+          {
+            "excerpt": "lders’ ability to sell their tickets on the secondary market. Certain jurisdictions have regulated ticket resale by enacting resale price caps, prohibiting the resale of tickets above their face value, and even banning ticket transferability. Some primary ticketing companies and rights holders have enacted policies that similarly restrict ticket resale, including using technology to limit where a",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ted by federal, state, and international governments. This can include requiring certain disclosures and refund practices, enacting price caps, prohibiting the resale of tickets above their face value, and even banning ticket transferability. For example, certain U.S. states and foreign jurisdictions have recently enacted, and additional U.S. states have proposed, price cap legislation. These law",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-08-04",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526331507/seat-20260630.htm",
+        "accession": "0001193125-26-331507",
+        "file_number": "001-40926",
+        "hits": [
+          {
+            "excerpt": "nclude all of our accounts, including those of our consolidated subsidiaries. All intercompany transactions and balances have been eliminated in consolidation. Reverse Stock Split On August 5, 2025, we effected a 1-for-20 reverse stock split of our common stock, pursuant to which every 20 shares of Class A and Class B common stock were combined into one share of Class A and Class B common stock, respective",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "d subsidiaries. All intercompany transactions and balances have been eliminated in consolidation. Reverse Stock Split On August 5, 2025, we effected a 1-for-20 reverse stock split of our common stock, pursuant to which every 20 shares of Class A and Class B common stock were combined into one share of Class A and Class B common stock, respectively (the “ Reverse Stock Split ”). All share and per share amou",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-08-04",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526331507/seat-20260630.htm",
+        "accession": "0001193125-26-331507",
+        "file_number": "001-40926",
+        "hits": [
+          {
+            "excerpt": "nclude all of our accounts, including those of our consolidated subsidiaries. All intercompany transactions and balances have been eliminated in consolidation. Reverse Stock Split On August 5, 2025, we effected a 1-for-20 reverse stock split of our common stock, pursuant to which every 20 shares of Class A and Class B common stock were combined into one share of Class A and Class B common stock, respective",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-08-04",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526331453/seat-20260804.htm",
+        "accession": "0001193125-26-331453",
+        "file_number": "001-40926",
+        "hits": [
+          {
+            "excerpt": "le of each class Trading Symbol(s) Name of each exchange on which registered Class A common stock, par value $0.0001 per share SEAT The Nasdaq Stock Market LLC Warrants to purchase Class A common stock SEATW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§ 230.405 of this chapter) or Ru",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Results / guidance",
+        "filed": "2026-08-04",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526331453/seat-20260804.htm",
+        "accession": "0001193125-26-331453",
+        "file_number": "001-40926",
+        "hits": [
+          {
+            "excerpt": "tion 13(a) of the Exchange Act. ☐ Item 2.02. Results of Operations and Financial Condition On August 4, 2026, Vivid Seats Inc. issued a press release providing financial results for the second quarter ended June 30, 2026, a copy of which is attached as Exhibit 99.1 hereto. The information set forth under this Item 2.02, including Exhibit 99.1 hereto, shall not be deemed “filed” for purposes of Section 18 of",
+            "qualifiers": []
+          }
+        ]
+      }
+    ],
+    "document_count": 6
   },
   "reviewed_context": [],
   "seo_noindex": true

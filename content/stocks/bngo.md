@@ -7,7 +7,7 @@
     "ticker": "BNGO",
     "cik": 1411690,
     "company": "Bionano Genomics, Inc.",
-    "checked_at": "2026-11-29T17:37:39+00:00",
+    "checked_at": "2026-12-02T10:57:10+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001411690.json",
     "shares_history": [
       {
@@ -378,7 +378,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1411690,
-    "checked_at": "2026-11-29T17:37:39+00:00",
+    "checked_at": "2026-12-02T10:57:10+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -1108,8 +1108,579 @@
         ]
       }
     ],
-    "evidence": [],
-    "document_count": 0
+    "evidence": [
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-11-10",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000059/bngo-20260930.htm",
+        "accession": "0001411690-26-000059",
+        "file_number": "001-38613",
+        "hits": [
+          {
+            "excerpt": "d notice of its termination, effective February 14, 2025, of the Cowen ATM. Wainwright At-the-Market Facility On February 21, 2025, the Company entered into an At The Market Offering Agreement (the “ATM Agreement”) with H.C. Wainwright & Co., LLC (“Wainwright”), pursuant to which the Company may offer and sell, from time to time at its sole discretion, shares of its common stock having an aggregate offering p",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          },
+          {
+            "excerpt": "ruary 4, 2025, the Company provided notice of its termination, effective February 14, 2025, of the Cowen ATM. On February 21, 2025, the Company entered into an At The Market Offering Agreement (the “ATM Agreement”) with Wainwright, pursuant to which the Company may offer and sell, from time to time at its sole discretion, shares of its common stock having an aggregate offering price of up to $75.0 million, th",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-10",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000059/bngo-20260930.htm",
+        "accession": "0001411690-26-000059",
+        "file_number": "001-38613",
+        "hits": [
+          {
+            "excerpt": "uity Balance at January 1, 2025 1,865,400 $ — $ 728,573 $ ( 693,225 ) $ 27 $ 35,375 Stock-based compensation expense — — 1,587 — — 1,587 Issue common stock and warrants, net of issuance costs 934,000 — 13,982 — — 13,982 Issue stock for warrant exercises 280,000 — 9 — — 9 Issuance of common stock for convertible debentures payable 22,000 350 — — 350 Net loss — — — ( 3,102 ) — ( 3,102 ) Other comp",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "35,375 Stock-based compensation expense — — 1,587 — — 1,587 Issue common stock and warrants, net of issuance costs 934,000 — 13,982 — — 13,982 Issue stock for warrant exercises 280,000 — 9 — — 9 Issuance of common stock for convertible debentures payable 22,000 350 — — 350 Net loss — — — ( 3,102 ) — ( 3,102 ) Other comprehensive loss — — — — ( 13 ) ( 13 ) Balance at March 31, 2025 3,101,400 $",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-10",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000059/bngo-20260930.htm",
+        "accession": "0001411690-26-000059",
+        "file_number": "001-38613",
+        "hits": [
+          {
+            "excerpt": "Accounts payable $ 5,541 $ 5,590 Accrued expenses 4,782 5,460 Contract liabilities 1,123 967 Operating lease liability 621 697 Finance lease liability 240 249 Convertible debentures payable (at fair value) — 9,979 Total current liabilities 12,307 22,942 Operating lease liability, net of current portion 2,257 2,489 Finance lease liability, net of current portion 3,425 3,480 Long-term contract liabilities 92 2",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "e common stock and warrants, net of issuance costs 934,000 — 13,982 — — 13,982 Issue stock for warrant exercises 280,000 — 9 — — 9 Issuance of common stock for convertible debentures payable 22,000 350 — — 350 Net loss — — — ( 3,102 ) — ( 3,102 ) Other comprehensive loss — — — — ( 13 ) ( 13 ) Balance at March 31, 2025 3,101,400 $ — $ 744,501 $ ( 696,327 ) $ 14 $ 48,188 Stock-based compensation expense — — 1,0",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-10",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000059/bngo-20260930.htm",
+        "accession": "0001411690-26-000059",
+        "file_number": "001-38613",
+        "hits": [
+          {
+            "excerpt": "chase agreement with certain accredited investors (the “Holders”) and JGB Collateral LLC, as collateral agent for the Holders, for the sale by the Company in a private placement (the “JGB Debentures Offering”) of: • 38,000 shares (the “Shares”) of the Company’s common stock, and • Senior Secured Convertible Debentures in the aggregate principal amount of $ 20.0 million (the “Debentures”), for an aggregat",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "chase agreement with certain accredited investors (the “Holders”) and JGB Collateral LLC, as collateral agent for the Holders, for the sale by the Company in a private placement (the “JGB Debentures Offering”) of: • 38,000 shares of the Company’s common stock, par value $0.0001 per share (“Common Stock”), and • Senior Secured Convertible Debentures in the aggregate principal amount of $20.0 million (the",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-11-10",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000059/bngo-20260930.htm",
+        "accession": "0001411690-26-000059",
+        "file_number": "001-38613",
+        "hits": [
+          {
+            "excerpt": ". Through its wholly-owned subsidiary, Lineagen Inc. (doing business as Bionano Laboratories), the Company also provides OGM-based diagnostic testing services. Reverse Stock Split On January 24, 2025, the Company filed a Certificate of Amendment to its Amended and Restated Certificate of Incorporation with the Secretary of State of the State of Delaware to effect a reverse stock split of all issued and out",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "pany filed a Certificate of Amendment to its Amended and Restated Certificate of Incorporation with the Secretary of State of the State of Delaware to effect a reverse stock split of all issued and outstanding shares of the Company’s common stock at a ratio of 1-for-60. The reverse stock split did not change the par value or the authorized number of shares of the Company’s common stock. The Company’s conde",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-11-10",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000059/bngo-20260930.htm",
+        "accession": "0001411690-26-000059",
+        "file_number": "001-38613",
+        "hits": [
+          {
+            "excerpt": "on efforts. Management has prepared cash flows forecasts which indicate that based on the Company’s expected operating losses and negative cash flows, there is substantial doubt about the Company’s ability to continue as a going concern within twelve months after the date that the unaudited condensed consolidated financial statements for the nine months ended September 30, 2026, are issued. Management’s ability to continue as a going concern is dependent upon it",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "nception, the expectation of continued operating losses, and the need to raise additional capital to finance our future operations, we determined that there is substantial doubt about our ability to continue as a going concern within 12 months after the date that the financial statements included in this Quarterly Report are issued. We will continue to seek to raise additional capital, but without sufficient additional financing in the near term we wil",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-10",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000059/bngo-20260930.htm",
+        "accession": "0001411690-26-000059",
+        "file_number": "001-38613",
+        "hits": [
+          {
+            "excerpt": "2026 and December 31, 2025, respectively . Refer to Note 7 (Commitments and Contingencies). 5. Debt JGB Debentures On May 24, 2024, the Company entered into a securities purchase agreement with certain accredited investors (the “Holders”) and JGB Collateral LLC, as collateral agent for the Holders, for the sale by the Company in a private placement (the “JGB Debentures Offering”) of: • 38,000 shares (the “Shares”)",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-11-10",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000059/bngo-20260930.htm",
+        "accession": "0001411690-26-000059",
+        "file_number": "001-38613",
+        "hits": [
+          {
+            "excerpt": ". Through its wholly-owned subsidiary, Lineagen Inc. (doing business as Bionano Laboratories), the Company also provides OGM-based diagnostic testing services. Reverse Stock Split On January 24, 2025, the Company filed a Certificate of Amendment to its Amended and Restated Certificate of Incorporation with the Secretary of State of the State of Delaware to effect a reverse stock split of all issued and out",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Results / guidance",
+        "filed": "2026-11-10",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000058/bngo-20261110.htm",
+        "accession": "0001411690-26-000058",
+        "file_number": "001-38613",
+        "hits": [
+          {
+            "excerpt": "t. ☐ Item 2.02 Results of Operations and Financial Condition. On November 10, 2026, Bionano Genomics, Inc. (the “Company”) issued a press release reporting its financial results for the third quarter ended September 30, 2026. The full text of the press release is attached as Exhibit 99.1 to this Current Report on Form 8-K. In accordance with General Instruction B.2. of Form 8-K, the information contained or",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-11-05",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000053/bngo_424b3_prospectus_to.htm",
+        "accession": "0001411690-26-000053",
+        "file_number": "333-295699",
+        "hits": [
+          {
+            "excerpt": "at prices related to such prevailing market prices; or • at negotiated prices. We may also sell equity securities covered by this registration statement in an “at the market offering” as defined in Rule 415 under the Securities Act. Such offering may be made into an existing trading market for such securities in transactions at other than a fixed price, either: • on or through the facilities of the Nasdaq Cap",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "sale; and/or • to or through a market maker other than on the Nasdaq Capital Market or such other securities exchanges or quotation or trading services. Such “at-the-market offerings,” if any, may be conducted by underwriters acting as principal or agent. A prospectus supplement or supplements (and any related free writing prospectus that we may authorize to be provided to you) will describe the terms of the",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-05",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000053/bngo_424b3_prospectus_to.htm",
+        "accession": "0001411690-26-000053",
+        "file_number": "333-295699",
+        "hits": [
+          {
+            "excerpt": "prospectus_to.htm 424B3 424B3 Filed pursuant to Rule 424(b)(3) Registration No. 333-295699 PROSPECTUS $400,000,000 Common Stock Preferred Stock Debt Securities Warrants Units From time to time, we may offer and sell up to an aggregate amount of $400,000,000 of any combination of the securities described in this prospectus in one or more offerings. We may also offer securities as may be issuable",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "TORS 9 SPECIAL NOTE REGARDING FORWARD-LOOKING STATEMENTS 10 USE OF PROCEEDS 11 DESCRIPTION OF CAPITAL STOCK 12 DESCRIPTION OF DEBT SECURITIES 15 DESCRIPTION OF WARRANTS 21 DESCRIPTION OF UNITS 23 LEGAL OWNERSHIP OF SECURITIES 24 PLAN OF DISTRIBUTION 27 LEGAL MATTERS 29 EXPERTS 29 WHERE YOU CAN FIND MORE INFORMATION 29 INCORPORATION OF INFORMATION BY REFERENCE 30 ABOUT THIS PRO SPECTUS This prosp",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-05",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000053/bngo_424b3_prospectus_to.htm",
+        "accession": "0001411690-26-000053",
+        "file_number": "333-295699",
+        "hits": [
+          {
+            "excerpt": "eater than the rights of the common stock. To date, none of the 10,000,000 authorized shares of preferred stock have been designated by our board of directors. Convertible preferred stock will be convertible into our common stock or exchangeable for our other securities. Conversion may be mandatory or at the option of the holders of our preferred stock and would be at prescribed conversion rates. We will fix",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ock. Debt Securities. We may issue debt securities from time to time, in one or more series, as either senior or subordinated debt or as senior or subordinated convertible debt. The senior debt securities will rank equally with any other unsecured and unsubordinated debt. The subordinated debt securities will be subordinate and junior in right of payment, to the extent and in the manner described in the",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-05",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000053/bngo_424b3_prospectus_to.htm",
+        "accession": "0001411690-26-000053",
+        "file_number": "333-295699",
+        "hits": [
+          {
+            "excerpt": "nstitutions that will be the initial direct holders. PLAN OF DISTRIB UTION We may sell the securities covered hereby from time to time pursuant to underwritten public offerings, direct sales to the public, negotiated transactions, block trades or a combination of these methods. A distribution of these securities offered by this prospectus may also be effected through the issuance of derivative securiti",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "y purchase additional securities from us; • any agency fees or underwriting discounts and other items constituting agents’ or underwriters’ compensation; • any public offering price; • any discounts or concessions allowed or reallowed or paid to dealers; and • any securities exchange or market on which the securities may be listed. 27 Only underwriters named in the prospectus supplement will be underwr",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-11-05",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000053/bngo_424b3_prospectus_to.htm",
+        "accession": "0001411690-26-000053",
+        "file_number": "333-295699",
+        "hits": [
+          {
+            "excerpt": "nnot be certain that we will ever achieve or sustain profitability; • Our recurring losses, negative cash flows and significant accumulated deficit have raised substantial doubt regarding our ability to continue as a going concern. We will need to raise additional capital, which may not be available on acceptable terms, if at all, to fund our existing operations. If we are unable to raise sufficient additional capital in the very near term, we may be requi",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-05",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000053/bngo_424b3_prospectus_to.htm",
+        "accession": "0001411690-26-000053",
+        "file_number": "333-295699",
+        "hits": [
+          {
+            "excerpt": "at prices related to such prevailing market prices; or • at negotiated prices. We may also sell equity securities covered by this registration statement in an “at the market offering” as defined in Rule 415 under the Securities Act. Such offering may be made into an existing trading market for such securities in transactions at other than a fixed price, either: • on or through the facilities of the Nasdaq Cap",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-05",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000052/bngo_424b3_prospectus_to.htm",
+        "accession": "0001411690-26-000052",
+        "file_number": "333-299660",
+        "hits": [
+          {
+            "excerpt": "pectus_to.htm 424B3 424B3 Filed pursuant to Rule 424(b)(3) Registration No. 333-299660 PROSPECTUS Up to 1,332,632 Shares of Common Stock Underlying Outstanding Warrants This prospectus relates to the issuance of up to an aggregate of 1,332,632 shares of our common stock, par value $0.0001 per share (the “common stock”), that are issuable upon the exercise of certain currently outstanding warrant",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "of 1,332,632 shares of our common stock, par value $0.0001 per share (the “common stock”), that are issuable upon the exercise of certain currently outstanding warrants to purchase shares of common stock outstanding as of the date hereof that were initially offered and sold under our registration statement on Form S-3 (No. 333-270459), which became effective on May 10, 2023 and will expire on No",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-05",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000052/bngo_424b3_prospectus_to.htm",
+        "accession": "0001411690-26-000052",
+        "file_number": "333-299660",
+        "hits": [
+          {
+            "excerpt": "mmon stock to decline. See “ Use of Proceeds ” for further information on the anticipated use of proceeds from this offering. We may issue additional equity or convertible debt securities in the future, which may result in dilution to you. We have a significant number of outstanding stock options, restricted stock units, and warrants outstanding. To the extent that outstanding stock options, or warrants",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "e dilution. In addition, we may choose to raise additional capital in the future. To the extent that additional capital is raised through the sale of equity or convertible debt securities, the issuance of these securities could result in further dilution to our stockholders or result in downward pressure on the price of our common stock. Future sales of our common stock, or the perception that such futu",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-11-05",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000052/bngo_424b3_prospectus_to.htm",
+        "accession": "0001411690-26-000052",
+        "file_number": "333-299660",
+        "hits": [
+          {
+            "excerpt": "nce, the holder may elect a cashless exercise. If, at the time a holder exercises a 2023 Purchase Warrant, a registration statement registering the issuance or resale of the underlying shares under the Securities Act is not then effective or available, and an exemption from registration under the Securities Act is not available for that issuance or resale, the holder may likewise elect a cashless",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-11-02",
+        "form": "S-3/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000119312526442017/bngo-20261030.htm",
+        "accession": "0001193125-26-442017",
+        "file_number": "333-295699",
+        "hits": [
+          {
+            "excerpt": "at prices related to such prevailing market prices; or • at negotiated prices. We may also sell equity securities covered by this registration statement in an “at the market offering” as defined in Rule 415 under the Securities Act. Such offering may be made into an existing trading market for such securities in transactions at other than a fixed price, either: • on or through the facilities of the Nasdaq Cap",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "sale; and/or • to or through a market maker other than on the Nasdaq Capital Market or such other securities exchanges or quotation or trading services. Such “at-the-market offerings,” if any, may be conducted by underwriters acting as principal or agent. A prospectus supplement or supplements (and any related free writing prospectus that we may authorize to be provided to you) will describe the terms of the",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-02",
+        "form": "S-3/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000119312526442017/bngo-20261030.htm",
+        "accession": "0001193125-26-442017",
+        "file_number": "333-295699",
+        "hits": [
+          {
+            "excerpt": "e where such offer or sale is not permitted. SUBJECT TO COMPLETION, DATED OCTOBER 30, 2026 PROSPECTUS $400,000,000 Common Stock Preferred Stock Debt Securities Warrants Units From time to time, we may offer and sell up to an aggregate amount of $400,000,000 of any combination of the securities described in this prospectus in one or more offerings. We may also offer securities as may be issuable",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "TORS 9 SPECIAL NOTE REGARDING FORWARD-LOOKING STATEMENTS 10 USE OF PROCEEDS 11 DESCRIPTION OF CAPITAL STOCK 12 DESCRIPTION OF DEBT SECURITIES 15 DESCRIPTION OF WARRANTS 21 DESCRIPTION OF UNITS 23 LEGAL OWNERSHIP OF SECURITIES 24 PLAN OF DISTRIBUTION 27 LEGAL MATTERS 29 EXPERTS 29 WHERE YOU CAN FIND MORE INFORMATION 29 INCORPORATION OF INFORMATION BY REFERENCE 30 ABOUT THIS PRO SPECTUS This prosp",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-02",
+        "form": "S-3/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000119312526442017/bngo-20261030.htm",
+        "accession": "0001193125-26-442017",
+        "file_number": "333-295699",
+        "hits": [
+          {
+            "excerpt": "eater than the rights of the common stock. To date, none of the 10,000,000 authorized shares of preferred stock have been designated by our board of directors. Convertible preferred stock will be convertible into our common stock or exchangeable for our other securities. Conversion may be mandatory or at the option of the holders of our preferred stock and would be at prescribed conversion rates. We will fix",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ock. Debt Securities. We may issue debt securities from time to time, in one or more series, as either senior or subordinated debt or as senior or subordinated convertible debt. The senior debt securities will rank equally with any other unsecured and unsubordinated debt. The subordinated debt securities will be subordinate and junior in right of payment, to the extent and in the manner described in the",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-02",
+        "form": "S-3/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000119312526442017/bngo-20261030.htm",
+        "accession": "0001193125-26-442017",
+        "file_number": "333-295699",
+        "hits": [
+          {
+            "excerpt": "nstitutions that will be the initial direct holders. PLAN OF DISTRIB UTION We may sell the securities covered hereby from time to time pursuant to underwritten public offerings, direct sales to the public, negotiated transactions, block trades or a combination of these methods. A distribution of these securities offered by this prospectus may also be effected through the issuance of derivative securiti",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "y purchase additional securities from us; • any agency fees or underwriting discounts and other items constituting agents’ or underwriters’ compensation; • any public offering price; • any discounts or concessions allowed or reallowed or paid to dealers; and • any securities exchange or market on which the securities may be listed. 27 Only underwriters named in the prospectus supplement will be underwr",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-11-02",
+        "form": "S-3/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000119312526442017/bngo-20261030.htm",
+        "accession": "0001193125-26-442017",
+        "file_number": "333-295699",
+        "hits": [
+          {
+            "excerpt": "nnot be certain that we will ever achieve or sustain profitability; • Our recurring losses, negative cash flows and significant accumulated deficit have raised substantial doubt regarding our ability to continue as a going concern. We will need to raise additional capital, which may not be available on acceptable terms, if at all, to fund our existing operations. If we are unable to raise sufficient additional capital in the very near term, we may be requi",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-02",
+        "form": "S-3/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000119312526442017/bngo-20261030.htm",
+        "accession": "0001193125-26-442017",
+        "file_number": "333-295699",
+        "hits": [
+          {
+            "excerpt": "at prices related to such prevailing market prices; or • at negotiated prices. We may also sell equity securities covered by this registration statement in an “at the market offering” as defined in Rule 415 under the Securities Act. Such offering may be made into an existing trading market for such securities in transactions at other than a fixed price, either: • on or through the facilities of the Nasdaq Cap",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-10-27",
+        "form": "S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000119312526434439/bngo-20261027.htm",
+        "accession": "0001193125-26-434439",
+        "file_number": "333-299660",
+        "hits": [
+          {
+            "excerpt": "and BioDiscovery, Inc. (incorporated by reference to Exhibit 10.38 of the Registrant’s Annual Report on Form 10-K, filed with the SEC on March 1, 2022). 10.15 At the Market Offering Agreement, dated February 21, 2025, by and between the Company and H.C. Wainwright & Co, LLC (incorporated by reference to Exhibit 10.1 of the Registrant’s Current Report on Form 8-K filed with the SEC on February 21, 2025). 10.1",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-10-27",
+        "form": "S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000119312526434439/bngo-20261027.htm",
+        "accession": "0001193125-26-434439",
+        "file_number": "333-299660",
+        "hits": [
+          {
+            "excerpt": "ck”), the offer and sale of which are being registered hereunder consists of shares of common stock issuable upon the exercise of certain currently outstanding warrants (collectively, the “Warrants”) to purchase shares of common stock, initially offered and sold under our previous “shelf” registration statement on Form S-3 (No. 333-270459) (the “Prior Registration Statement”), that was declared",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "hich are being registered hereunder consists of shares of common stock issuable upon the exercise of certain currently outstanding warrants (collectively, the “Warrants”) to purchase shares of common stock, initially offered and sold under our previous “shelf” registration statement on Form S-3 (No. 333-270459) (the “Prior Registration Statement”), that was declared effective on May 10, 2023, an",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-10-27",
+        "form": "S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000119312526434439/bngo-20261027.htm",
+        "accession": "0001193125-26-434439",
+        "file_number": "333-299660",
+        "hits": [
+          {
+            "excerpt": "mmon stock to decline. See “ Use of Proceeds ” for further information on the anticipated use of proceeds from this offering. We may issue additional equity or convertible debt securities in the future, which may result in dilution to you. We have a significant number of outstanding stock options, restricted stock units, and warrants outstanding. To the extent that outstanding stock options, or warrants",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "e dilution. In addition, we may choose to raise additional capital in the future. To the extent that additional capital is raised through the sale of equity or convertible debt securities, the issuance of these securities could result in further dilution to our stockholders or result in downward pressure on the price of our common stock. Future sales of our common stock, or the perception that such futu",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-10-27",
+        "form": "S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000119312526434439/bngo-20261027.htm",
+        "accession": "0001193125-26-434439",
+        "file_number": "333-299660",
+        "hits": [
+          {
+            "excerpt": "ts forth information as to all unregistered securities sold by the Company in the three years preceding the date of this registration statement: II- 2 May 2024 Private Placement On May 24, 2024, we entered into a securities purchase agreement (the “May 2024 Purchase Agreement”) with certain accredited investors (the “May 2024 Investors”) and JGB Collateral LLC, as collateral agent, pursuant to which we i",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          },
+          {
+            "excerpt": "certain accredited investors (the “May 2024 Investors”) and JGB Collateral LLC, as collateral agent, pursuant to which we issued to the May 2024 Investors in a private placement (the “May 2024 Private Placement”): (i) 37,500 shares of our common stock (as adjusted for the reverse stock split) (the “May 2024 Shares”), and (ii) Senior Secured Convertible Debentures in the aggregate principal amount of $20,",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-10-27",
+        "form": "S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000119312526434439/bngo-20261027.htm",
+        "accession": "0001193125-26-434439",
+        "file_number": "333-299660",
+        "hits": [
+          {
+            "excerpt": "nce, the holder may elect a cashless exercise. If, at the time a holder exercises a 2023 Purchase Warrant, a registration statement registering the issuance or resale of the underlying shares under the Securities Act is not then effective or available, and an exemption from registration under the Securities Act is not available for that issuance or resale, the holder may likewise elect a cashless",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-10-27",
+        "form": "S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000119312526434439/bngo-20261027.htm",
+        "accession": "0001193125-26-434439",
+        "file_number": "333-299660",
+        "hits": [
+          {
+            "excerpt": "which we issued to the May 2024 Investors in a private placement (the “May 2024 Private Placement”): (i) 37,500 shares of our common stock (as adjusted for the reverse stock split) (the “May 2024 Shares”), and (ii) Senior Secured Convertible Debentures in the aggregate principal amount of $20,000,000 (the “May 2024 Debentures”), for an aggregate purchase price of $18,000,000. Canaccord Genuity LLC (“Canacc",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "offering priced at-the-market consistent with the rules of the Nasdaq Stock Market, (a) an aggregate of 195,000 shares of our common stock (as adjusted for the reverse stock split) and (b) pre-funded warrants to purchase up to an aggregate of 96,885 shares of our common stock (as adjusted for the reverse stock split); and (ii) in a concurrent private placement, Series A warrants to purchase up to an aggreg",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-10-27",
+        "form": "S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000119312526434439/bngo-20261027.htm",
+        "accession": "0001193125-26-434439",
+        "file_number": "333-299660",
+        "hits": [
+          {
+            "excerpt": "ts forth information as to all unregistered securities sold by the Company in the three years preceding the date of this registration statement: II- 2 May 2024 Private Placement On May 24, 2024, we entered into a securities purchase agreement (the “May 2024 Purchase Agreement”) with certain accredited investors (the “May 2024 Investors”) and JGB Collateral LLC, as collateral agent, pursuant to which we i",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-10-27",
+        "form": "S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000119312526434439/bngo-20261027.htm",
+        "accession": "0001193125-26-434439",
+        "file_number": "333-299660",
+        "hits": [
+          {
+            "excerpt": "which we issued to the May 2024 Investors in a private placement (the “May 2024 Private Placement”): (i) 37,500 shares of our common stock (as adjusted for the reverse stock split) (the “May 2024 Shares”), and (ii) Senior Secured Convertible Debentures in the aggregate principal amount of $20,000,000 (the “May 2024 Debentures”), for an aggregate purchase price of $18,000,000. Canaccord Genuity LLC (“Canacc",
+            "qualifiers": []
+          }
+        ]
+      }
+    ],
+    "document_count": 6
   },
   "reviewed_context": [],
   "seo_noindex": true

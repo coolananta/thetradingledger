@@ -7,7 +7,7 @@
     "ticker": "SNTI",
     "cik": 1854270,
     "company": "Senti Biosciences Holdings, Inc.",
-    "checked_at": "2026-11-30T05:45:15+00:00",
+    "checked_at": "2026-12-02T10:57:41+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001854270.json",
     "shares_history": [
       {
@@ -366,7 +366,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1854270,
-    "checked_at": "2026-11-30T05:45:15+00:00",
+    "checked_at": "2026-12-02T10:57:41+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

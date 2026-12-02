@@ -7,7 +7,7 @@
     "ticker": "DAIC",
     "cik": 2033770,
     "company": "CID Holdco, Inc.",
-    "checked_at": "2026-11-30T05:45:08+00:00",
+    "checked_at": "2026-12-02T10:57:33+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002033770.json",
     "shares_history": [
       {
@@ -54,6 +54,14 @@
       }
     ],
     "filings": [
+      {
+        "form": "8-K/A",
+        "filed": "2026-11-30",
+        "accession": "0001213900-26-125029",
+        "file_number": "001-42711",
+        "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026125029/0001213900-26-125029-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026125029/ea0313812-8ka1_cidhold.htm"
+      },
       {
         "form": "10-Q",
         "filed": "2026-11-23",
@@ -245,15 +253,6 @@
         "file_number": "001-42711",
         "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026050104/0001213900-26-050104-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026050104/ea028857701-8k_cidhold.htm"
-      },
-      {
-        "form": "S-1",
-        "filed": "2026-04-23",
-        "accession": "0001213900-26-047154",
-        "file_number": "333-295288",
-        "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026047154/0001213900-26-047154-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026047154/ea0287485-s1_cidhold.htm",
-        "effect_notice": "https://www.sec.gov/Archives/edgar/data/2033770/999999999526001414/9999999995-26-001414-index.html"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -280,12 +279,6 @@
       "latest_date": "2026-04-30",
       "events": [
         {
-          "form": "S-1",
-          "filed": "2026-04-23",
-          "accession": "0001213900-26-047154",
-          "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026047154/0001213900-26-047154-index.html"
-        },
-        {
           "form": "424B3",
           "filed": "2026-04-30",
           "accession": "0001213900-26-050382",
@@ -303,7 +296,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 2033770,
-    "checked_at": "2026-11-30T05:45:08+00:00",
+    "checked_at": "2026-12-02T10:57:33+00:00",
     "financial": {
       "assets": {
         "label": "Current assets",
@@ -573,6 +566,22 @@
       }
     },
     "events": [
+      {
+        "filed": "2026-11-30",
+        "form": "8-K/A",
+        "accession": "0001213900-26-125029",
+        "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026125029/ea0313812-8ka1_cidhold.htm",
+        "items": [
+          {
+            "code": "2.01",
+            "label": "Completion of acquisition or disposition"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
       {
         "filed": "2026-10-29",
         "form": "8-K",
@@ -955,6 +964,38 @@
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-30",
+        "form": "8-K/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026125029/ea0313812-8ka1_cidhold.htm",
+        "accession": "0001213900-26-125029",
+        "file_number": "001-42711",
+        "hits": [
+          {
+            "excerpt": "Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, par value $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share DAICW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-30",
+        "form": "8-K/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026125029/ea0313812-8ka1_cidhold.htm",
+        "accession": "0001213900-26-125029",
+        "file_number": "001-42711",
+        "hits": [
+          {
+            "excerpt": "ment dated December 4, 2025 (the “Loan Agreement”), originally entered into with J.J. Astor & Co. Under the Loan Agreement, the Company issued a Senior Secured Convertible Note dated December 4, 2025, in the original principal amount of $2,600,000 (the “Senior Note”). The Senior Note was secured by a Pledge and Security Agreement. On June 22, 2026, J.J. Astor & Co. sold and assigned the Senior Note, the",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "Warrants",
@@ -1461,7 +1502,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "reviewed_context": [],
   "journal_posts": [

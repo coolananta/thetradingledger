@@ -7,7 +7,7 @@
     "ticker": "SBFM",
     "cik": 1402328,
     "company": "Sunshine Biopharma Inc.",
-    "checked_at": "2026-11-29T17:37:18+00:00",
+    "checked_at": "2026-12-02T10:57:02+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001402328.json",
     "shares_history": [
       {
@@ -416,7 +416,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1402328,
-    "checked_at": "2026-11-29T17:37:18+00:00",
+    "checked_at": "2026-12-02T10:57:02+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -1103,8 +1103,522 @@
         ]
       }
     ],
-    "evidence": [],
-    "document_count": 0
+    "evidence": [
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-25",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826009144/sunshine_424b3.htm",
+        "accession": "0001683168-26-009144",
+        "file_number": "333-300133",
+        "hits": [
+          {
+            "excerpt": "Common Stock Sunshine Biopharma Inc. is offering 31,087,198 shares of common stock. The shares are or may become issuable upon exercise of outstanding Series B Warrants which were issued in our public offering that closed on February 15, 2024, have a current exercise price of $2.7674, and expire February 15, 2029. There are currently 11,233,359 Series B Warrants outstanding. The number of shares",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "blic offering that closed on February 15, 2024, have a current exercise price of $2.7674, and expire February 15, 2029. There are currently 11,233,359 Series B Warrants outstanding. The number of shares underlying the Series B Warrants and exercise price are subject to further adjustment. The 31,087,198 shares included in this prospectus represent our estimate of the number of shares that may be",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-25",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826009144/sunshine_424b3.htm",
+        "accession": "0001683168-26-009144",
+        "file_number": "333-300133",
+        "hits": [
+          {
+            "excerpt": "ital, we anticipate that we will need to issue additional shares of common stock or securities convertible or exercisable for shares of common stock, including convertible preferred stock, convertible notes, stock options or warrants. In addition, as of the date of this prospectus, we have approximately 12,526,050 outstanding warrants, subject to adjustment. The issuance of additional securities in the futur",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ill need to issue additional shares of common stock or securities convertible or exercisable for shares of common stock, including convertible preferred stock, convertible notes, stock options or warrants. In addition, as of the date of this prospectus, we have approximately 12,526,050 outstanding warrants, subject to adjustment. The issuance of additional securities in the future will dilute the percent",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-25",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826009144/sunshine_424b3.htm",
+        "accession": "0001683168-26-009144",
+        "file_number": "333-300133",
+        "hits": [
+          {
+            "excerpt": "c. is offering 31,087,198 shares of common stock. The shares are or may become issuable upon exercise of outstanding Series B Warrants which were issued in our public offering that closed on February 15, 2024, have a current exercise price of $2.7674, and expire February 15, 2029. There are currently 11,233,359 Series B Warrants outstanding. The number of shares underlying the Series B Warrants and exe",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ning on page 2 of this prospectus for a discussion of information that should be considered in connection with an investment in our securities. Per Share Total Public offering price (1) $ 2.7674 $ 31,087,198 Proceeds before expenses (2) $ 2.7674 $ 31,087,198 (1) Represents current exercise price of the Series B Warrants. (2) Assumes the exercise of all of the outstanding Series B Warrants for cash. The",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-11-25",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826009144/sunshine_424b3.htm",
+        "accession": "0001683168-26-009144",
+        "file_number": "333-300133",
+        "hits": [
+          {
+            "excerpt": "h requires that our common stock maintain a minimum bid price of at least $1.00 to maintain its listing on Nasdaq (the “Bid Price Rule”). Prior to our 20-for-1 reverse stock split that was effective on October 26, 2026, our common stock had recently traded at prices below the $1.00 Nasdaq required minimum bid price requirement. In addition, the Company is and will remain, until October 2027, subject to an",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ompliance with the Bid Price Rule for 30 consecutive business days, pursuant to Listing Rule 5810(c)(3)(A)(iv), due to the fact that the Company has effected a reverse stock split within the past year. In addition, on July 22, 2026, the SEC granted approval of a proposed rule change by Nasdaq to adopt a new Market Value of Listed Securities continued listing requirement of at least $5 million. On July 29,",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-11-25",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826009144/sunshine_424b3.htm",
+        "accession": "0001683168-26-009144",
+        "file_number": "333-300133",
+        "hits": [
+          {
+            "excerpt": "h requires that our common stock maintain a minimum bid price of at least $1.00 to maintain its listing on Nasdaq (the “Bid Price Rule”). Prior to our 20-for-1 reverse stock split that was effective on October 26, 2026, our common stock had recently traded at prices below the $1.00 Nasdaq required minimum bid price requirement. In addition, the Company is and will remain, until October 2027, subject to an",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-18",
+        "form": "S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826008932/sunshine_s1.htm",
+        "accession": "0001683168-26-008932",
+        "file_number": "333-300133",
+        "hits": [
+          {
+            "excerpt": "Common Stock Sunshine Biopharma Inc. is offering 31,087,198 shares of common stock. The shares are or may become issuable upon exercise of outstanding Series B Warrants which were issued in our public offering that closed on February 15, 2024, have a current exercise price of $2.7674, and expire February 15, 2029. There are currently 11,233,359 Series B Warrants outstanding. The number of shares",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "blic offering that closed on February 15, 2024, have a current exercise price of $2.7674, and expire February 15, 2029. There are currently 11,233,359 Series B Warrants outstanding. The number of shares underlying the Series B Warrants and exercise price are subject to further adjustment. The 31,087,198 shares included in this prospectus represent our estimate of the number of shares that may be",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-18",
+        "form": "S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826008932/sunshine_s1.htm",
+        "accession": "0001683168-26-008932",
+        "file_number": "333-300133",
+        "hits": [
+          {
+            "excerpt": "ital, we anticipate that we will need to issue additional shares of common stock or securities convertible or exercisable for shares of common stock, including convertible preferred stock, convertible notes, stock options or warrants. In addition, as of the date of this prospectus, we have approximately 12,526,050 outstanding warrants, subject to adjustment. The issuance of additional securities in the futur",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ill need to issue additional shares of common stock or securities convertible or exercisable for shares of common stock, including convertible preferred stock, convertible notes, stock options or warrants. In addition, as of the date of this prospectus, we have approximately 12,526,050 outstanding warrants, subject to adjustment. The issuance of additional securities in the future will dilute the percent",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-18",
+        "form": "S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826008932/sunshine_s1.htm",
+        "accession": "0001683168-26-008932",
+        "file_number": "333-300133",
+        "hits": [
+          {
+            "excerpt": "c. is offering 31,087,198 shares of common stock. The shares are or may become issuable upon exercise of outstanding Series B Warrants which were issued in our public offering that closed on February 15, 2024, have a current exercise price of $2.7674, and expire February 15, 2029. There are currently 11,233,359 Series B Warrants outstanding. The number of shares underlying the Series B Warrants and exe",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ning on page 2 of this prospectus for a discussion of information that should be considered in connection with an investment in our securities. Per Share Total Public offering price (1) $ 2.7674 $ 31,087,198 Proceeds before expenses (2) $ 2.7674 $ 31,087,198 (1) Represents current exercise price of the Series B Warrants. (2) Assumes the exercise of all of the outstanding Series B Warrants for cash. The",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-11-18",
+        "form": "S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826008932/sunshine_s1.htm",
+        "accession": "0001683168-26-008932",
+        "file_number": "333-300133",
+        "hits": [
+          {
+            "excerpt": "h requires that our common stock maintain a minimum bid price of at least $1.00 to maintain its listing on Nasdaq (the “Bid Price Rule”). Prior to our 20-for-1 reverse stock split that was effective on October 26, 2026, our common stock had recently traded at prices below the $1.00 Nasdaq required minimum bid price requirement. In addition, the Company is and will remain, until October 2027, subject to an",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ompliance with the Bid Price Rule for 30 consecutive business days, pursuant to Listing Rule 5810(c)(3)(A)(iv), due to the fact that the Company has effected a reverse stock split within the past year. In addition, on July 22, 2026, the SEC granted approval of a proposed rule change by Nasdaq to adopt a new Market Value of Listed Securities continued listing requirement of at least $5 million. On July 29,",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-11-18",
+        "form": "S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826008932/sunshine_s1.htm",
+        "accession": "0001683168-26-008932",
+        "file_number": "333-300133",
+        "hits": [
+          {
+            "excerpt": "h requires that our common stock maintain a minimum bid price of at least $1.00 to maintain its listing on Nasdaq (the “Bid Price Rule”). Prior to our 20-for-1 reverse stock split that was effective on October 26, 2026, our common stock had recently traded at prices below the $1.00 Nasdaq required minimum bid price requirement. In addition, the Company is and will remain, until October 2027, subject to an",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826008624/sunshine_i10q-093026.htm",
+        "accession": "0001683168-26-008624",
+        "file_number": "001-41282",
+        "hits": [
+          {
+            "excerpt": "ons of the Sales Agreement and the applicable placement notice, sales of the Company’s common stock may be made by any method permitted by law deemed to be an “at-the-market offering” as defined in Rule 415(a)(4) under the Securities Act of 1933, as amended, including sales made directly on or through the Nasdaq Capital Market or any other existing trading market for the Company’s common stock. The Agent will",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826008624/sunshine_i10q-093026.htm",
+        "accession": "0001683168-26-008624",
+        "file_number": "001-41282",
+        "hits": [
+          {
+            "excerpt": "egistered pursuant to Section 12(b) of the Act: Title of Each Class Trading Symbol Name of Each Exchange on Which Registered Common Stock Common Stock Purchase Warrants SBFM SBFMW The NASDAQ Stock Market LLC The NASDAQ Stock Market LLC Indicate by check mark whether the registrant (1) has filed all reports required to be filed by Section 13 or 15(d) of the Securities Exchange Act of 1934 during",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ting Activities ( 84,276 ) ( 786,097 ) Cash Flows From Financing Activities: Proceeds from public offering of common stock, net 7,316,895 1,828,596 Exercise of warrants 2,719,185 2,195,312 Net Cash Flows Provided by Financing Activities 10,036,080 4,023,908 Cash and Cash Equivalents at Beginning of Period 9,123,308 9,686,529 Net increase (decrease) in cash and cash equivalents 5,577,724 ( 477,59",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826008624/sunshine_i10q-093026.htm",
+        "accession": "0001683168-26-008624",
+        "file_number": "001-41282",
+        "hits": [
+          {
+            "excerpt": "sale of tangible assets 56,921 10,250 Net Cash Flows (Used In) Investing Activities ( 84,276 ) ( 786,097 ) Cash Flows From Financing Activities: Proceeds from public offering of common stock, net 7,316,895 1,828,596 Exercise of warrants 2,719,185 2,195,312 Net Cash Flows Provided by Financing Activities 10,036,080 4,023,908 Cash and Cash Equivalents at Beginning of Period 9,123,308 9,686,529 Net incre",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "( 75,015,126 ) $ 23,038,460 Exercise of Series B Warrants 13,066 13 808,022 – – – – 808,035 Exercise of Series C Warrants 19,112 19 1,911,131 – – – – 1,911,150 Public offering, net of issuance costs 60,000 60 5,084,940 – – – – 5,085,000 Common stock issued for services 3,415 3 169,189 – – – – 169,192 Common stock issued through ATM offering 93,174 93 2,231,802 – – – – 2,231,895 Reverse split share adju",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826008624/sunshine_i10q-093026.htm",
+        "accession": "0001683168-26-008624",
+        "file_number": "001-41282",
+        "hits": [
+          {
+            "excerpt": "d with the Securities and Exchange Commission (the “SEC”) on April 3, 2026. These financial statements should be read in conjunction with that report. Note 3 – Reverse Stock Splits Effective June 1, 2026 and October 26, 2026, the Company completed a 1-for-10 and a 1-for-20 reverse split of its common stock, respectively. The Company had previously completed five (5) reverse stock splits including a 1-for-2",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ctober 26, 2026, the Company completed a 1-for-10 and a 1-for-20 reverse split of its common stock, respectively. The Company had previously completed five (5) reverse stock splits including a 1-for-20 on August 8, 2024, a 1-for-100 on April 17, 2024, a 1-for-200 on February 9, 2022, and two 1-for-20 reverse splits, one in 2020 and the other in 2019. The Company’s financial statements included in this repo",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826008624/sunshine_i10q-093026.htm",
+        "accession": "0001683168-26-008624",
+        "file_number": "001-41282",
+        "hits": [
+          {
+            "excerpt": "). The updated prices are valid for three years and the agreement contains an option to extend for an additional two years. On June 11, 2026, the pCPA and CGPA announced an agreement to exercise the extension option and extended the 2023 Generic Drug Pricing Agreement for an additional two years, effective October 1, 2026. On February 10, 2024, the Canadian federal government joined the generic drug reimburse",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826008624/sunshine_i10q-093026.htm",
+        "accession": "0001683168-26-008624",
+        "file_number": "001-41282",
+        "hits": [
+          {
+            "excerpt": "ies B Warrants and received $ 1,840,014 in net proceeds. On April 3, 2025, the Company issued an aggregate of 5,942 shares of common stock in connection with a registered direct offering and received $ 1,828,596 in net proceeds. On October 16, 2025, the Company issued 1,750 shares of common stock upon the exercise of 1,750 Series B Warrants and received net proceeds of $ 724,500 . On April 14, 2026, the Company i",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826008624/sunshine_i10q-093026.htm",
+        "accession": "0001683168-26-008624",
+        "file_number": "001-41282",
+        "hits": [
+          {
+            "excerpt": "d with the Securities and Exchange Commission (the “SEC”) on April 3, 2026. These financial statements should be read in conjunction with that report. Note 3 – Reverse Stock Splits Effective June 1, 2026 and October 26, 2026, the Company completed a 1-for-10 and a 1-for-20 reverse split of its common stock, respectively. The Company had previously completed five (5) reverse stock splits including a 1-for-2",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-10-14",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826007845/sunshine_8k.htm",
+        "accession": "0001683168-26-007845",
+        "file_number": "001-41282",
+        "hits": [
+          {
+            "excerpt": "le of Each Class Trading Symbol Name of Each Exchange on Which Registered Common Stock, par value $0.001 SBFM The Nasdaq Stock Market LLC Common Stock Purchase Warrants SBFMW The Nasdaq Stock Market LLC Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communication",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "offering that closed on October 9, 2026 (the “Offering”). · to any adjustment to the exercise price or number of shares of common stock underlying the Series D Warrants issued in the Offering in the event of a Share Combination Event pursuant to Section 3.7 of the Series D Warrants. · to the voluntary adjustment, from time to time, of the exercise price of any and all currently outstanding Serie",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-10-14",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826007845/sunshine_8k.htm",
+        "accession": "0001683168-26-007845",
+        "file_number": "001-41282",
+        "hits": [
+          {
+            "excerpt": "to the Nasdaq Minimum Price (as defined in Nasdaq Listing Rule 5635(d)(1)(A)) immediately prior to execution of the Placement Agent Agreement for the Company’s public offering that closed on October 9, 2026 (the “Offering”). · to any adjustment to the exercise price or number of shares of common stock underlying the Series D Warrants issued in the Offering in the event of a Share Combination Event purs",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-10-09",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826007758/sunshine_8k.htm",
+        "accession": "0001683168-26-007758",
+        "file_number": "001-41282",
+        "hits": [
+          {
+            "excerpt": "le of Each Class Trading Symbol Name of Each Exchange on Which Registered Common Stock, par value $0.001 SBFM The Nasdaq Stock Market LLC Common Stock Purchase Warrants SBFMW The Nasdaq Stock Market LLC Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communication",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "units (the “Common Units”), each consisting of (i) one share of the Company’s common stock, par value $0.001 per share (“Common Stock”), and (ii) two Series D warrants (the “Series D Warrants”), each exercisable for one share of Common Stock; and (B) 400,000 pre-funded units (the “Pre-Funded Units”), each consisting of (i) one pre-funded warrant (the “Pre-Funded Warrants”) to purchase one share",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-10-09",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826007758/sunshine_8k.htm",
+        "accession": "0001683168-26-007758",
+        "file_number": "001-41282",
+        "hits": [
+          {
+            "excerpt": "entered into a placement agent agreement (the “Placement Agent Agreement”) with Aegis Capital Corp. (the “Placement Agent”), in connection with a best efforts public offering (the “Offering”) of (A) 10,509,082 common units (the “Common Units”), each consisting of (i) one share of the Company’s common stock, par value $0.001 per share (“Common Stock”), and (ii) two Series D warrants (the “Series D Warr",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          },
+          {
+            "excerpt": "closing of the Offering. The Series D Warrants are exercisable immediately upon issuance at an initial exercise price of $0.66 per share (equal to 120% of the public offering price per Common Unit) and will expire five years from the date of issuance. If the Company effects any share split, share dividend, share combination, recapitalization or other similar transaction involving the Company’s common",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-10-09",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826007757/sunshine_424b4.htm",
+        "accession": "0001683168-26-007757",
+        "file_number": "333-299274",
+        "hits": [
+          {
+            "excerpt": "basis, giving effect to (i) our sale, from July 27, 2026 through the date of this prospectus, of an aggregate of 1,863,485 shares of our common stock under our at-the-market offering for receipt of $2,232,527 in net proceeds, (ii) our issuance of 58,300 shares of common stock to a director for services on August 7, 2026, valued at $71,709, and (iii) the assumed sale by us of 10,509,082 Common Units in this of",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ed in March 2022, April 2022, May 2023, April 2025, and May 2026 for which it received compensation. The placement agent also acts as our sales agent under our at-the-market offering which we commenced in July 2026, for which it has received and may in the future receive compensation. Determination of Offering Price The public offering price of the securities we are offering was negotiated between us and the",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-10-09",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826007757/sunshine_424b4.htm",
+        "accession": "0001683168-26-007757",
+        "file_number": "333-299274",
+        "hits": [
+          {
+            "excerpt": "o Rule 424(b)(4) Registration No. 333-299274 $6,000,000 Up to 10,509,082 Common Units Each Common Unit Consisting of One Share of Common Stock and Two Series D Warrants Up to 400,000 Pre-Funded Units Each Pre-Funded Unit Consisting of One Pre-Funded Warrant to Purchase One Share of Common Stock and Two Series D Warrants Up to 10,509,082 Shares of Common Stock Included in the Common Units Up to 4",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "Common Unit Consisting of One Share of Common Stock and Two Series D Warrants Up to 400,000 Pre-Funded Units Each Pre-Funded Unit Consisting of One Pre-Funded Warrant to Purchase One Share of Common Stock and Two Series D Warrants Up to 10,509,082 Shares of Common Stock Included in the Common Units Up to 400,000 Pre-Funded Warrants Included in the Pre-Funded Units Up to 21,818,164 Series D War",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-10-09",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826007757/sunshine_424b4.htm",
+        "accession": "0001683168-26-007757",
+        "file_number": "333-299274",
+        "hits": [
+          {
+            "excerpt": "ital, we anticipate that we will need to issue additional shares of common stock or securities convertible or exercisable for shares of common stock, including convertible preferred stock, convertible notes, stock options or warrants. The issuance of additional securities in the future will dilute the percentage ownership of then current stockholders. If we are unable to continue to meet the listing requirem",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ill need to issue additional shares of common stock or securities convertible or exercisable for shares of common stock, including convertible preferred stock, convertible notes, stock options or warrants. The issuance of additional securities in the future will dilute the percentage ownership of then current stockholders. If we are unable to continue to meet the listing requirements of Nasdaq, our commo",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-10-09",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826007757/sunshine_424b4.htm",
+        "accession": "0001683168-26-007757",
+        "file_number": "333-299274",
+        "hits": [
+          {
+            "excerpt": "Series D Warrant exercisable for one share of common stock. The Series D Warrants will have an initial exercise price of $0.66 per share (equal to 120% of the public offering price per Common Unit), subject to adjustment, and will be exercisable for a period of five years commencing upon issuance. See “ Description of Capital Stock—Series D Warrants Offered in this Offering .” We are also offering to",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "comprising the Common Units or the Pre-Funded Units, as applicable, are immediately separable and will be issued separately in this offering. We have assumed a public offering price of $0.55 per Common Unit (or $0.54999 per Pre-Funded Unit), based on the last reported sale price of our common stock on October 9, 2026. The actual public offering price will be determined between us, Aegis Capital Corp. (",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-10-09",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826007757/sunshine_424b4.htm",
+        "accession": "0001683168-26-007757",
+        "file_number": "333-299274",
+        "hits": [
+          {
+            "excerpt": "be deemed to be an underwriter within the meaning of Section 2(a)(11) of the Securities Act, and any commissions received by it and any profit realized on the resale of the securities sold by it while acting as principal might be deemed to be underwriting discounts or commissions under the Securities Act. As an underwriter, the placement agent would be required to comply with the requirements of",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-10-09",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826007757/sunshine_424b4.htm",
+        "accession": "0001683168-26-007757",
+        "file_number": "333-299274",
+        "hits": [
+          {
+            "excerpt": "Nasdaq (the “Bid Price Rule”). Our common stock has recently traded at prices below the $1.00 required minimum bid price requirement, and prior to our 10-for-1 reverse stock split that was effective on June 1, 2026, our common stock had also traded at prices below the $1.00 Nasdaq required minimum bid price requirement. In addition, the Company is and will remain, until June 2027, subject to an immediate d",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ompliance with the Bid Price Rule for 30 consecutive business days, pursuant to Listing Rule 5810(c)(3)(A)(iv), due to the fact that the Company has effected a reverse stock split within the past year. In addition, on July 22, 2026, the SEC granted approval of a proposed rule change by Nasdaq to adopt a new Market Value of Listed Securities continued listing requirement of at least $5 million. On July 29,",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-10-09",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826007757/sunshine_424b4.htm",
+        "accession": "0001683168-26-007757",
+        "file_number": "333-299274",
+        "hits": [
+          {
+            "excerpt": "basis, giving effect to (i) our sale, from July 27, 2026 through the date of this prospectus, of an aggregate of 1,863,485 shares of our common stock under our at-the-market offering for receipt of $2,232,527 in net proceeds, (ii) our issuance of 58,300 shares of common stock to a director for services on August 7, 2026, valued at $71,709, and (iii) the assumed sale by us of 10,509,082 Common Units in this of",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-10-09",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826007757/sunshine_424b4.htm",
+        "accession": "0001683168-26-007757",
+        "file_number": "333-299274",
+        "hits": [
+          {
+            "excerpt": "m bid price of at least $1.00 to maintain its listing on Nasdaq (the “Bid Price Rule”). Our common stock has recently traded at prices below the $1.00 required minimum bid price requirement, and prior to our 10-for-1 reverse stock split that was effective on June 1, 2026, our common stock had also traded at prices below the $1.00 Nasdaq required minimum bid price requirement. In addition, the Company is and will rem",
+            "qualifiers": []
+          }
+        ]
+      }
+    ],
+    "document_count": 6
   },
   "reviewed_context": [],
   "seo_noindex": true

@@ -2,7 +2,7 @@
   "ticker": "POM",
   "company": "POMDOCTOR Ltd",
   "cik": 1877971,
-  "checked_at": "2026-11-29T17:37:00+00:00",
+  "checked_at": "2026-12-02T10:56:56+00:00",
   "shares_history": [],
   "filings": [
     {
@@ -254,7 +254,91 @@
     "0001213900-26-011829": []
   },
   "reviewed": [],
-  "documents": [],
+  "documents": [
+    {
+      "form": "6-K",
+      "filed": "2026-11-06",
+      "accession": "0001213900-26-116902",
+      "file_number": "001-42749",
+      "url": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026116902/0001213900-26-116902-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026116902/ea0311269-6k_pomdoctor.htm",
+      "financing": [],
+      "catalysts": [
+        {
+          "category": "Listing / capital structure",
+          "excerpt": "te by check mark whether the registrant files or will file annual reports under cover of Form 20-F or Form 40-F. Form 20-F ☒ Form 40-F ☐ Nasdaq Compliance with Minimum Bid Price Requirement On November 5, 2026, POMDOCTOR LIMITED (the “Company”) received written notification from the Listing Qualifications Staff of The Nasdaq Stock Market LLC (“Nasdaq”) confirming that the Company has regained compliance with the min",
+          "qualifiers": []
+        }
+      ]
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-11-04",
+      "accession": "0001213900-26-116021",
+      "file_number": "001-42749",
+      "url": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026116021/0001213900-26-116021-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026116021/ea0310863-6k_pomdoctor.htm",
+      "financing": [],
+      "catalysts": []
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-11-02",
+      "accession": "0001213900-26-114970",
+      "file_number": "001-42749",
+      "url": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026114970/0001213900-26-114970-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026114970/ea0310295-6k_pomdoctor.htm",
+      "financing": [],
+      "catalysts": []
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-10-19",
+      "accession": "0001213900-26-110501",
+      "file_number": "001-42749",
+      "url": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026110501/0001213900-26-110501-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026110501/ea0308609-6k_pomdoctor.htm",
+      "financing": [],
+      "catalysts": []
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-10-09",
+      "accession": "0001213900-26-108499",
+      "file_number": "001-42749",
+      "url": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026108499/0001213900-26-108499-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026108499/ea0308146-6k_pomdoctor.htm",
+      "financing": [
+        {
+          "category": "Reverse split",
+          "excerpt": "Bid Price Requirement. However, pursuant to Nasdaq Listing Rule 5810(c)(3)(A)(iv), a company is not eligible for such a compliance period if it has effected a reverse stock split during the prior one-year period. Because the Company effected a 1-for-18 reverse stock split on June 22, 2026, within the prior one-year period, the Company is not eligible for a compliance period and the Staff issued the delist",
+          "qualifiers": []
+        },
+        {
+          "category": "Reverse split",
+          "excerpt": "is not eligible for such a compliance period if it has effected a reverse stock split during the prior one-year period. Because the Company effected a 1-for-18 reverse stock split on June 22, 2026, within the prior one-year period, the Company is not eligible for a compliance period and the Staff issued the delisting determination. As a result, the Staff determined to delist the Company’s securities from T",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Listing / capital structure",
+          "excerpt": "ed below $1.00 per share for 30 consecutive business days, from August 24, 2026 through October 5, 2026. Accordingly, the Company is not in compliance with the minimum bid price requirement set forth in Nasdaq Listing Rule 5450(a)(1) (the “Minimum Bid Price Requirement”). Ordinarily, a Nasdaq-listed company would be afforded a 180-calendar-day compliance period to regain compliance with the Minimum Bid Price Require",
+          "qualifiers": []
+        }
+      ]
+    },
+    {
+      "form": "6-K",
+      "filed": "2026-10-02",
+      "accession": "0001213900-26-106373",
+      "file_number": "001-42749",
+      "url": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026106373/0001213900-26-106373-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026106373/ea0307400-6k_pomdoc.htm",
+      "financing": [],
+      "catalysts": []
+    }
+  ],
   "document_failures": [],
   "eligible_documents": 25,
   "coverage": "Primary documents only; no exhibit or live news coverage."

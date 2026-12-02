@@ -7,7 +7,7 @@
     "ticker": "NRSN",
     "cik": 1875091,
     "company": "NeuroSense Therapeutics Ltd.",
-    "checked_at": "2026-11-29T17:37:21+00:00",
+    "checked_at": "2026-12-02T10:57:04+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001875091.json",
     "shares_history": [
       {
@@ -40,6 +40,22 @@
       }
     ],
     "filings": [
+      {
+        "form": "6-K",
+        "filed": "2026-12-01",
+        "accession": "0001213900-26-125222",
+        "file_number": "001-41084",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026125222/0001213900-26-125222-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026125222/ea0313864-6k_neurosense.htm"
+      },
+      {
+        "form": "6-K",
+        "filed": "2026-11-30",
+        "accession": "0001213900-26-124702",
+        "file_number": "001-41084",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026124702/0001213900-26-124702-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026124702/ea0313830-6k_neurosense.htm"
+      },
       {
         "form": "6-K",
         "filed": "2026-11-18",
@@ -134,7 +150,7 @@
         "accession": "9999999995-26-002505",
         "file_number": "333-293060",
         "url": "https://www.sec.gov/Archives/edgar/data/1875091/999999999526002505/9999999995-26-002505-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1875091/999999999526002505/xslEFFECTX01%2Fprimary_doc.xml"
+        "document": "https://www.sec.gov/Archives/edgar/data/1875091/999999999526002505/xslEFFECTX01/primary_doc.xml"
       },
       {
         "form": "6-K",
@@ -158,7 +174,8 @@
         "accession": "0001213900-26-083328",
         "file_number": "333-293060",
         "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026083328/0001213900-26-083328-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026083328/ea0299339-f3a1_neurosense.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026083328/ea0299339-f3a1_neurosense.htm",
+        "effect_notice": "https://www.sec.gov/Archives/edgar/data/1875091/999999999526002505/9999999995-26-002505-index.html"
       },
       {
         "form": "6-K",
@@ -223,22 +240,6 @@
         "file_number": "001-41084",
         "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026047292/0001213900-26-047292-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026047292/ea0287630-6k_neurosense.htm"
-      },
-      {
-        "form": "6-K",
-        "filed": "2026-04-06",
-        "accession": "0001213900-26-040185",
-        "file_number": "001-41084",
-        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026040185/0001213900-26-040185-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026040185/ea0285169-6k_neuro.htm"
-      },
-      {
-        "form": "6-K",
-        "filed": "2026-04-03",
-        "accession": "0001213900-26-039734",
-        "file_number": "001-41084",
-        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026039734/0001213900-26-039734-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026039734/ea0285059-6k_neuro.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -269,7 +270,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1875091,
-    "checked_at": "2026-11-29T17:37:21+00:00",
+    "checked_at": "2026-12-02T10:57:04+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -562,6 +563,20 @@
     },
     "events": [
       {
+        "filed": "2026-12-01",
+        "form": "6-K",
+        "accession": "0001213900-26-125222",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026125222/ea0313864-6k_neurosense.htm",
+        "items": []
+      },
+      {
+        "filed": "2026-11-30",
+        "form": "6-K",
+        "accession": "0001213900-26-124702",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026124702/ea0313830-6k_neurosense.htm",
+        "items": []
+      },
+      {
         "filed": "2026-11-18",
         "form": "6-K",
         "accession": "0001213900-26-121806",
@@ -707,24 +722,96 @@
         "accession": "0001213900-26-047292",
         "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026047292/ea0287630-6k_neurosense.htm",
         "items": []
-      },
-      {
-        "filed": "2026-04-06",
-        "form": "6-K",
-        "accession": "0001213900-26-040185",
-        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026040185/ea0285169-6k_neuro.htm",
-        "items": []
-      },
-      {
-        "filed": "2026-04-03",
-        "form": "6-K",
-        "accession": "0001213900-26-039734",
-        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026039734/ea0285059-6k_neuro.htm",
-        "items": []
       }
     ],
-    "evidence": [],
-    "document_count": 0
+    "evidence": [
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-12-01",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026125222/ea0313864-6k_neurosense.htm",
+        "accession": "0001213900-26-125222",
+        "file_number": "001-41084",
+        "hits": [
+          {
+            "excerpt": "rm 20-F ☒ Form 40-F ☐ Explanatory Note On November 30, 2026, NeuroSense Therapeutics Ltd. (the “Company”) entered into Amendment No. 1 (the “Amendment”) to the Warrant Agency Agreement, dated December 13, 2021, between the Company and Equiniti Trust Company, LLC (f/k/a American Stock Transfer & Trust Company, LLC), as warrant agent, to extend the expiration date of the Company’s outstanding war",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          },
+          {
+            "excerpt": "Warrant Agency Agreement, dated December 13, 2021, between the Company and Equiniti Trust Company, LLC (f/k/a American Stock Transfer & Trust Company, LLC), as warrant agent, to extend the expiration date of the Company’s outstanding warrants issued in its December 2021 initial public offering (the “Warrants”), which are listed on The Nasdaq Capital Market under the symbol “NRSNW.” Pursuant to",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-12-01",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026125222/ea0313864-6k_neurosense.htm",
+        "accession": "0001213900-26-125222",
+        "file_number": "001-41084",
+        "hits": [
+          {
+            "excerpt": "Stock Transfer & Trust Company, LLC), as warrant agent, to extend the expiration date of the Company’s outstanding warrants issued in its December 2021 initial public offering (the “Warrants”), which are listed on The Nasdaq Capital Market under the symbol “NRSNW.” Pursuant to the Amendment, the expiration date of the Warrants has been extended from 5:00 p.m., New York City time, on December 14, 2026 t",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-11-30",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026124702/ea0313830-6k_neurosense.htm",
+        "accession": "0001213900-26-124702",
+        "file_number": "001-41084",
+        "hits": [
+          {
+            "excerpt": "ng with the U.S. Securities and Exchange Commission (the “SEC”). Since the Panel’s decision, the Company has raised $2.96 million in gross proceeds through its at-the-market offering program with JonesTrading. March 30, 2027, represents the full extent of the Panel’s discretion to grant continued listing while the Company remains non-compliant with Nasdaq Listing Rule 5550(b)(2). If the Company fails to satis",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-30",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026124702/ea0313830-6k_neurosense.htm",
+        "accession": "0001213900-26-124702",
+        "file_number": "001-41084",
+        "hits": [
+          {
+            "excerpt": "uirement under Nasdaq Listing Rule 5550(b)(1) (the “Equity Rule”). The Panel’s decision requires the Company to: (i) on or before December 31, 2026, complete a private placement or other equity financing resulting in gross proceeds of at least $3 million, and promptly inform the Panel upon its completion; and (ii) on or before March 30, 2027, demonstrate and sustain compliance with the Equity Rule, evide",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ugh not all forward-looking statements contain these words. Those statements include, without limitation, those related to: the Company’s ability to complete a private placement or other equity financing resulting in gross proceeds of at least $3 million by December 31, 2026; the Company’s ability to demonstrate compliance with the stockholders’ equity requirement under Nasdaq Listing Rule 5550(b)(1) by",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-30",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026124702/ea0313830-6k_neurosense.htm",
+        "accession": "0001213900-26-124702",
+        "file_number": "001-41084",
+        "hits": [
+          {
+            "excerpt": "uirement under Nasdaq Listing Rule 5550(b)(1) (the “Equity Rule”). The Panel’s decision requires the Company to: (i) on or before December 31, 2026, complete a private placement or other equity financing resulting in gross proceeds of at least $3 million, and promptly inform the Panel upon its completion; and (ii) on or before March 30, 2027, demonstrate and sustain compliance with the Equity Rule, evide",
+            "qualifiers": []
+          }
+        ]
+      }
+    ],
+    "document_count": 6
   },
   "reviewed_context": [],
   "seo_noindex": true

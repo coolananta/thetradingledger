@@ -7,7 +7,7 @@
     "ticker": "OMH",
     "cik": 1944902,
     "company": "Ohmyswift Ltd",
-    "checked_at": "2026-11-29T17:37:10+00:00",
+    "checked_at": "2026-12-02T10:57:00+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001944902.json",
     "shares_history": [
       {
@@ -40,6 +40,30 @@
       }
     ],
     "filings": [
+      {
+        "form": "6-K",
+        "filed": "2026-12-01",
+        "accession": "0001213900-26-125481",
+        "file_number": "001-41647",
+        "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026125481/0001213900-26-125481-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026125481/ea0314042-6k_ohmyswift.htm"
+      },
+      {
+        "form": "424B5",
+        "filed": "2026-12-01",
+        "accession": "0001213900-26-125231",
+        "file_number": "333-285637",
+        "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026125231/0001213900-26-125231-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026125231/ea0314041-424b5_ohmyswift.htm"
+      },
+      {
+        "form": "EFFECT",
+        "filed": "2026-11-30",
+        "accession": "9999999995-26-003649",
+        "file_number": "333-285637",
+        "url": "https://www.sec.gov/Archives/edgar/data/1944902/999999999526003649/9999999995-26-003649-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1944902/999999999526003649/xslEFFECTX01/primary_doc.xml"
+      },
       {
         "form": "6-K",
         "filed": "2026-11-24",
@@ -215,30 +239,6 @@
         "file_number": "001-41647",
         "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026068534/0001213900-26-068534-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026068534/ea0294763-6k_ohmyhome.htm"
-      },
-      {
-        "form": "20-F",
-        "filed": "2026-04-28",
-        "accession": "0001213900-26-048586",
-        "file_number": "001-41647",
-        "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026048586/0001213900-26-048586-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026048586/ea0286457-20f_ohmyhome.htm"
-      },
-      {
-        "form": "6-K",
-        "filed": "2026-04-24",
-        "accession": "0001213900-26-047239",
-        "file_number": "001-41647",
-        "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026047239/0001213900-26-047239-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026047239/ea0287625-6k_ohmyhome.htm"
-      },
-      {
-        "form": "6-K",
-        "filed": "2026-02-13",
-        "accession": "0001213900-26-015849",
-        "file_number": "001-41647",
-        "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026015849/0001213900-26-015849-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026015849/ea0277021-6k_ohmyhome.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -248,8 +248,8 @@
   "registration_timelines": [
     {
       "file_number": "333-285637",
-      "status": "No registration or effectiveness notice in captured window",
-      "latest_date": "2026-11-16",
+      "status": "Effectiveness notice observed; current applicability unverified",
+      "latest_date": "2026-12-01",
       "events": [
         {
           "form": "424B5",
@@ -268,6 +268,18 @@
           "filed": "2026-11-16",
           "accession": "0001213900-26-120786",
           "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026120786/0001213900-26-120786-index.html"
+        },
+        {
+          "form": "EFFECT",
+          "filed": "2026-11-30",
+          "accession": "9999999995-26-003649",
+          "url": "https://www.sec.gov/Archives/edgar/data/1944902/999999999526003649/9999999995-26-003649-index.html"
+        },
+        {
+          "form": "424B5",
+          "filed": "2026-12-01",
+          "accession": "0001213900-26-125231",
+          "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026125231/0001213900-26-125231-index.html"
         }
       ]
     }
@@ -275,7 +287,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1944902,
-    "checked_at": "2026-11-29T17:37:10+00:00",
+    "checked_at": "2026-12-02T10:57:00+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -574,6 +586,13 @@
     },
     "events": [
       {
+        "filed": "2026-12-01",
+        "form": "6-K",
+        "accession": "0001213900-26-125481",
+        "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026125481/ea0314042-6k_ohmyswift.htm",
+        "items": []
+      },
+      {
         "filed": "2026-11-24",
         "form": "6-K",
         "accession": "0001213900-26-123410",
@@ -705,24 +724,232 @@
         "accession": "0001213900-26-068534",
         "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026068534/ea0294763-6k_ohmyhome.htm",
         "items": []
-      },
-      {
-        "filed": "2026-04-24",
-        "form": "6-K",
-        "accession": "0001213900-26-047239",
-        "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026047239/ea0287625-6k_ohmyhome.htm",
-        "items": []
-      },
-      {
-        "filed": "2026-02-13",
-        "form": "6-K",
-        "accession": "0001213900-26-015849",
-        "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026015849/ea0277021-6k_ohmyhome.htm",
-        "items": []
       }
     ],
-    "evidence": [],
-    "document_count": 0
+    "evidence": [
+      {
+        "kind": "financing",
+        "category": "Equity line",
+        "filed": "2026-12-01",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026125481/ea0314042-6k_ohmyswift.htm",
+        "accession": "0001213900-26-125481",
+        "file_number": "001-41647",
+        "hits": [
+          {
+            "excerpt": "the Class A ordinary shares of no par value (the “Shares”) that the Company may issue and sell to Magnus Capital Ventures Limited (“Magnus”) under the Standby Equity Purchase Agreement, dated October 7, 2026, between the Company and Magnus (as amended, the “SEPA”), including the 200,000 Shares issuable to Magnus as commitment fee shares. The Shares are offered under the Company’s registration statement on Form",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-12-01",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026125231/ea0314041-424b5_ohmyswift.htm",
+        "accession": "0001213900-26-125231",
+        "file_number": "333-285637",
+        "hits": [
+          {
+            "excerpt": "atements iv Prospectus Summary 1 Risk Factors 5 Use of Proceeds 23 Dilution 24 Description of Share Capital 24 Description of Debt Securities 33 Description of Warrants 36 Description of Rights 38 Description of Units 38 Plan of Distribution 39 Legal Matters 41 Experts 41 Financial Information 41 Information Incorporated by Reference 41 Where You Can Find More Information 42 Enforceability of Ci",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "cess, we may, from time to time, in one or more offerings, offer and sell up to $300,000,000 of our Class A Ordinary Shares, preferred shares, debt securities, warrants, rights, either individually or as units composed of one or more of the other securities, as described in the accompanying prospectus. We are selling Class A Ordinary Shares in this offering. As of the date of this prospectus sup",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-12-01",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026125231/ea0314041-424b5_ohmyswift.htm",
+        "accession": "0001213900-26-125231",
+        "file_number": "333-285637",
+        "hits": [
+          {
+            "excerpt": "e right to receive, our Class A Ordinary Shares or substantially similar securities. To the extent that we raise additional funds through the sale of equity or convertible debt securities, the issuance of such securities will result in dilution to our shareholders. We may be restricted from issuing certain types of securities without the Investor’s consent. During the commitment period under the Purchas",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "on right varies with the market price of Class A Ordinary Shares; (ii) are or may become convertible into Class A Ordinary Shares (including without limitation convertible debt, warrants or convertible preferred shares), with a conversion price that varies with the market price of our Class A Ordinary Shares, even if such security only becomes convertible following an event of default, the passage of ti",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Equity line",
+        "filed": "2026-12-01",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026125231/ea0314041-424b5_ohmyswift.htm",
+        "accession": "0001213900-26-125231",
+        "file_number": "333-285637",
+        "hits": [
+          {
+            "excerpt": "s ”) by this prospectus supplement and the accompanying prospectus directly to Magnus Capital Ventures Limited (the “ Investor ”), in connection with a Standby Equity Purchase Agreement that we entered into with the Investor on October 7, 2026 (the “ Purchase Agreement ”). Under the Purchase Agreement, the Investor has agreed to purchase from us up to an aggregate of $40,000,000 of our Class A Ordinary Shares fr",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-12-01",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026125231/ea0314041-424b5_ohmyswift.htm",
+        "accession": "0001213900-26-125231",
+        "file_number": "333-285637",
+        "hits": [
+          {
+            "excerpt": "me (BVI). Upon completion of the reorganization, our Company became the holding company of our Group. S- 1 On March 23, 2023, the Company completed its initial public offering. The ordinary shares began trading on March 21, 2023 on the Nasdaq Capital Market under the ticker symbol “OMH.” On July 28, 2025, following shareholder approval, the Company re-designated its ordinary shares into Class A Ordinar",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "e issuance and sale of 106,667 Class A Ordinary Shares and 106,667 warrants, at a combined offering price of US$0.30 per share and one associated warrant, in a private placement offering on July 17, 2026; and (ii) the issuance of 960,000 Class A Ordinary Shares upon cashless exercise of the warrants, the as adjusted net tangible book value on December 31, 2025 would have been US$4 million, or US$2.61 per",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-12-01",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026125231/ea0314041-424b5_ohmyswift.htm",
+        "accession": "0001213900-26-125231",
+        "file_number": "333-285637",
+        "hits": [
+          {
+            "excerpt": "or. S- 13 In addition to our issuance of Class A Ordinary Shares to the Investor pursuant to the Purchase Agreement, this prospectus supplement also covers the resale of those shares from time to time by the Investor to the public. Although we have been advised by the Investor, and the Investor has represented in the Purchase Agreement, that it is purchasing the Class A Ordinary Shares for its ow",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-12-01",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026125231/ea0314041-424b5_ohmyswift.htm",
+        "accession": "0001213900-26-125231",
+        "file_number": "333-285637",
+        "hits": [
+          {
+            "excerpt": "ative exchange or markets. Risks Related to Our Finances and Capital Requirements Our losses, negative cash flows from operations and accumulated deficit raise substantial doubt about our ability to continue as a going concern absent obtaining adequate new debt or equity financing. As of December 31, 2025, we had a negative cash flow from operating activities of S$4,229,054 (US$3,288,791). We expect to continue to incur losses for the foreseeable futur",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ses for the foreseeable future as we continue our efforts to adapt to the evolving competitive environment. These factors, individually and collectively, raise substantial doubt about our ability to continue as a going concern, and therefore, could materially limit our ability to raise additional funds through an issuance of debt or equity securities or otherwise. There can be no assurance that we will be able to raise sufficient additional capital on",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-12-01",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026125231/ea0314041-424b5_ohmyswift.htm",
+        "accession": "0001213900-26-125231",
+        "file_number": "333-285637",
+        "hits": [
+          {
+            "excerpt": "acquired by the Investor, or the perception that such sales may occur, could cause the price of our Class A Ordinary Shares to decrease. On October 7, 2026, we entered into the Purchase Agreement with the Investor, pursuant to which the Investor has committed to purchase up to $40,000,000 of our Class A Ordinary Shares. The Class A Ordinary Shares that may be issued under the Purchase Agreement may be sold by us to the In",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-12-01",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026125231/ea0314041-424b5_ohmyswift.htm",
+        "accession": "0001213900-26-125231",
+        "file_number": "333-285637",
+        "hits": [
+          {
+            "excerpt": "e issuance and sale of 106,667 Class A Ordinary Shares and 106,667 warrants, at a combined offering price of US$0.30 per share and one associated warrant, in a private placement offering on July 17, 2026; and (ii) the issuance of 960,000 Class A Ordinary Shares upon cashless exercise of the warrants, the as adjusted net tangible book value on December 31, 2025 would have been US$4 million, or US$2.61 per",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-12-01",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026125231/ea0314041-424b5_ohmyswift.htm",
+        "accession": "0001213900-26-125231",
+        "file_number": "333-285637",
+        "hits": [
+          {
+            "excerpt": "29, 2024, the Company received a written notice from Nasdaq (the “October 2024 Notice”) stating that, although the Company had not regained compliance with the minimum bid price requirement by October 28, 2024, in accordance with Nasdaq Listing Rule 5810(c)(3)(A), the Company is eligible for an additional 180 calendar day period, or until April 28, 2025, to regain compliance with Nasdaq Listing Rule 5550(a)(2). To r",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-10-16",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026110319/ea0308849-6k_ohmyhome.htm",
+        "accession": "0001213900-26-110319",
+        "file_number": "001-41647",
+        "hits": [
+          {
+            "excerpt": "t (the “Offering”) of (i) 3,000,000 Class A ordinary shares (the “Shares”), par value of $0.000005 per share (the “Class A Ordinary Shares”) and (ii) 3,000,000 warrants (the “Warrants”, and the Class A Ordinary Shares underlying such Warrants, the “Warrant Shares”), with each Warrant to purchase one (1) Class A Ordinary Share, at a combined price of $1.30 per share and one associated Warrant. Th",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "g”) of (i) 3,000,000 Class A ordinary shares (the “Shares”), par value of $0.000005 per share (the “Class A Ordinary Shares”) and (ii) 3,000,000 warrants (the “Warrants”, and the Class A Ordinary Shares underlying such Warrants, the “Warrant Shares”), with each Warrant to purchase one (1) Class A Ordinary Share, at a combined price of $1.30 per share and one associated Warrant. The gross proceed",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-10-16",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026110319/ea0308849-6k_ohmyhome.htm",
+        "accession": "0001213900-26-110319",
+        "file_number": "001-41647",
+        "hits": [
+          {
+            "excerpt": "Securities Purchase Agreement”) with several “non-U.S. Persons” (as defined in Regulation S of the Securities Act of 1933, as amended) (the “Purchasers”) for a private placement (the “Offering”) of (i) 3,000,000 Class A ordinary shares (the “Shares”), par value of $0.000005 per share (the “Class A Ordinary Shares”) and (ii) 3,000,000 warrants (the “Warrants”, and the Class A Ordinary Shares underlying su",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-10-16",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026110319/ea0308849-6k_ohmyhome.htm",
+        "accession": "0001213900-26-110319",
+        "file_number": "001-41647",
+        "hits": [
+          {
+            "excerpt": "f Form 20-F or Form 40-F. Form 20-F ☒ Form 40-F ☐ Entry into Material Definitive Agreement On October 16, 2026, Ohmyhome Limited (the “Company”) entered into a securities purchase agreement (the “Securities Purchase Agreement”) with several “non-U.S. Persons” (as defined in Regulation S of the Securities Act of 1933, as amended) (the “Purchasers”) for a private placement (the “Offering”) of (i) 3,000,000 Class A ord",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      }
+    ],
+    "document_count": 6
   },
   "reviewed_context": [],
   "seo_noindex": true

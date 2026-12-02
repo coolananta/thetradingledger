@@ -2,7 +2,7 @@
   "ticker": "BIAF",
   "company": "bioAffinity Technologies, Inc.",
   "cik": 1712762,
-  "checked_at": "2026-11-29T17:38:05+00:00",
+  "checked_at": "2026-12-02T10:57:13+00:00",
   "shares_history": [
     {
       "asof": "2024-03-20",
@@ -91,12 +91,29 @@
   ],
   "filings": [
     {
+      "form": "8-K",
+      "filed": "2026-12-01",
+      "accession": "0001493152-26-054778",
+      "file_number": "001-41463",
+      "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054778/0001493152-26-054778-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054778/form8-k.htm"
+    },
+    {
+      "form": "EFFECT",
+      "filed": "2026-11-27",
+      "accession": "9999999995-26-003646",
+      "file_number": "333-300194",
+      "url": "https://www.sec.gov/Archives/edgar/data/1712762/999999999526003646/9999999995-26-003646-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/999999999526003646/xslEFFECTX01/primary_doc.xml"
+    },
+    {
       "form": "S-1/A",
       "filed": "2026-11-25",
       "accession": "0001493152-26-054208",
       "file_number": "333-300194",
       "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054208/0001493152-26-054208-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054208/forms-1a.htm"
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054208/forms-1a.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/1712762/999999999526003646/9999999995-26-003646-index.html"
     },
     {
       "form": "S-3",
@@ -120,7 +137,8 @@
       "accession": "0001493152-26-053519",
       "file_number": "333-300194",
       "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226053519/0001493152-26-053519-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226053519/forms-1.htm"
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226053519/forms-1.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/1712762/999999999526003646/9999999995-26-003646-index.html"
     },
     {
       "form": "8-K",
@@ -273,22 +291,6 @@
       "file_number": "001-41463",
       "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226041894/0001493152-26-041894-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226041894/form8-k.htm"
-    },
-    {
-      "form": "424B3",
-      "filed": "2026-09-08",
-      "accession": "0001493152-26-041786",
-      "file_number": "333-298597",
-      "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226041786/0001493152-26-041786-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226041786/form424b3.htm"
-    },
-    {
-      "form": "EFFECT",
-      "filed": "2026-09-04",
-      "accession": "9999999995-26-002900",
-      "file_number": "333-298597",
-      "url": "https://www.sec.gov/Archives/edgar/data/1712762/999999999526002900/9999999995-26-002900-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1712762/999999999526002900/xslEFFECTX01/primary_doc.xml"
     }
   ],
   "financials": {
@@ -313,8 +315,8 @@
   "registrations": [
     {
       "file_number": "333-300194",
-      "status": "Registration filing observed; effectiveness not established",
-      "latest_date": "2026-11-25",
+      "status": "Effectiveness notice observed; current applicability unverified",
+      "latest_date": "2026-11-27",
       "events": [
         {
           "form": "S-1",
@@ -327,6 +329,12 @@
           "filed": "2026-11-25",
           "accession": "0001493152-26-054208",
           "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054208/0001493152-26-054208-index.html"
+        },
+        {
+          "form": "EFFECT",
+          "filed": "2026-11-27",
+          "accession": "9999999995-26-003646",
+          "url": "https://www.sec.gov/Archives/edgar/data/1712762/999999999526003646/9999999995-26-003646-index.html"
         }
       ]
     },
@@ -373,28 +381,20 @@
           "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226049806/0001493152-26-049806-index.html"
         }
       ]
-    },
-    {
-      "file_number": "333-298597",
-      "status": "Effectiveness notice observed; current applicability unverified",
-      "latest_date": "2026-09-08",
-      "events": [
-        {
-          "form": "EFFECT",
-          "filed": "2026-09-04",
-          "accession": "9999999995-26-002900",
-          "url": "https://www.sec.gov/Archives/edgar/data/1712762/999999999526002900/9999999995-26-002900-index.html"
-        },
-        {
-          "form": "424B3",
-          "filed": "2026-09-08",
-          "accession": "0001493152-26-041786",
-          "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226041786/0001493152-26-041786-index.html"
-        }
-      ]
     }
   ],
   "filing_items": {
+    "0001493152-26-054778": [
+      {
+        "code": "8.01",
+        "label": "Other events"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "9999999995-26-003646": [],
     "0001493152-26-054208": [],
     "0001493152-26-054052": [],
     "0001493152-26-053534": [
@@ -564,12 +564,328 @@
         "code": "9.01",
         "label": "Financial statements and exhibits"
       }
-    ],
-    "0001493152-26-041786": [],
-    "9999999995-26-002900": []
+    ]
   },
   "reviewed": [],
-  "documents": [],
+  "documents": [
+    {
+      "form": "8-K",
+      "filed": "2026-12-01",
+      "accession": "0001493152-26-054778",
+      "file_number": "001-41463",
+      "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054778/0001493152-26-054778-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054778/form8-k.htm",
+      "financing": [
+        {
+          "category": "Warrants",
+          "excerpt": "ass Trading Symbols Name of each exchange on which registered Common Stock, par value $0.007 per share BIAF The Nasdaq Stock Market LLC (Nasdaq Capital Market) Warrants to purchase Common Stock BIAFW The Nasdaq Stock Market LLC (Nasdaq Capital Market) Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": []
+    },
+    {
+      "form": "S-1/A",
+      "filed": "2026-11-25",
+      "accession": "0001493152-26-054208",
+      "file_number": "333-300194",
+      "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054208/0001493152-26-054208-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054208/forms-1a.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/1712762/999999999526003646/9999999995-26-003646-index.html",
+      "financing": [
+        {
+          "category": "Warrants",
+          "excerpt": "of our common stock, par value $0.007 per share (“Common Stock”), which are comprised of (i) 980,072 shares of Common Stock issuable upon exercise of Series C warrants (the “Private Placement Warrants”) issued pursuant to a securities purchase agreement entered into by and between us and one of the selling stockholders dated October 8, 2026 (the “Purchase Agreement”), and (ii) 19,601 shares of",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "0.007 per share (“Common Stock”), which are comprised of (i) 980,072 shares of Common Stock issuable upon exercise of Series C warrants (the “Private Placement Warrants”) issued pursuant to a securities purchase agreement entered into by and between us and one of the selling stockholders dated October 8, 2026 (the “Purchase Agreement”), and (ii) 19,601 shares of Common Stock issuable upon exerci",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Convertible securities",
+          "excerpt": "l gross revenues exceed $1.235 billion, (3) the date on which we have, during the immediately preceding three-year period, issued more than $1.0 billion in non-convertible debt securities or (4) the date on which we are deemed to be a large accelerated filer under the rules of the SEC. We may choose to take advantage of some but not all of these reduced burdens. For example, we have taken advantage of t",
+          "qualifiers": []
+        },
+        {
+          "category": "Convertible securities",
+          "excerpt": "es of our Common Stock outstanding as of November 19, 2026, and excludes: ● 3,333 shares of Common Stock issuable upon the conversion of 150 shares of Series B Convertible Preferred Stock at an initial conversion price of $45.00 per share; ● 2,241,533 shares of Common Stock issuable upon exercise of outstanding warrants with a weighted average exercise price of $22.05; ● 23,229 shares of Common Stock issuabl",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "stock, par value $0.007 per share (“Common Stock”), which are comprised of (i) 980,072 shares of Common Stock issuable upon exercise of Series C warrants (the “Private Placement Warrants”) issued pursuant to a securities purchase agreement entered into by and between us and one of the selling stockholders dated October 8, 2026 (the “Purchase Agreement”), and (ii) 19,601 shares of Common Stock issuable up",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Offering",
+          "excerpt": "026 (the “Purchase Agreement”), and (ii) 19,601 shares of Common Stock issuable upon exercise of warrants (the “Placement Agent Warrants” and together with the Private Placement Warrants, the “Warrants”) issued pursuant to the placement agency agreement dated October 8, 2026, by and between us and WallachBeth Capital LLC (the “Placement Agent”). We are not selling any Common Stock under this prospectus a",
+          "qualifiers": []
+        },
+        {
+          "category": "Resale",
+          "excerpt": "on such date as the Commission, acting pursuant to said Section 8(a), may determine. The information in this prospectus is not complete and may be changed. The selling stockholders listed herein may not sell these securities until the registration statement filed with the U.S. Securities and Exchange Commission becomes effective. This prospectus is not an offer to sell the securities and it is not solicitin",
+          "qualifiers": []
+        },
+        {
+          "category": "Resale",
+          "excerpt": "in any state where offers or sales are not permitted. PRELIMINARY PROSPECTUS Subject to completion, dated November 20, 2026 999,673 Shares of Common Stock The selling stockholders named in this prospectus may use this prospectus to offer and resell from time to time an aggregate of 999,673 shares of our common stock, par value $0.007 per share (“Common Stock”), which are comprised of (i) 980,072 shares of",
+          "qualifiers": []
+        },
+        {
+          "category": "Reverse split",
+          "excerpt": "rsion rate of the Series A Preferred Stock. The conversion rate of Series A Preferred Stock into Common Stock is initially 1 for 7 (as adjusted for the 1-for-7 reverse stock split) but is subject to further adjustment in the event of a stock split, stock dividend or similar event. Following the automatic conversion of the Series A Preferred Stock shares into Common Stock immediately prior to the closing of",
+          "qualifiers": []
+        },
+        {
+          "category": "Reverse split",
+          "excerpt": "to purchase up to 564,136 shares of Common Stock at an original exercise price of $7.0905 per share, as adjusted to $4.9757 per share following our August 2026 reverse stock split; and (iii) Series B warrants to purchase up to 564,136 shares of Common Stock at an original exercise price of $7.0905 per share, as adjusted to $4.9757 per share following our August 2026 reverse stock split. On October 9, 2026,",
+          "qualifiers": []
+        },
+        {
+          "category": "Liquidity warning",
+          "excerpt": ", independent registered public accounting firm, as set forth in their report thereon (which contains an explanatory paragraph describing conditions that raise substantial doubt about bioAffinity Technologies, Inc.’s ability to continue as a going concern as described in Note 1 to the consolidated financial statements) appearing elsewhere in the documents incorporated by reference, and are included in reliance upon such report given on the authority of such firm as experts in acco",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Commercial agreement",
+          "excerpt": "on of its CyPath® Lung test for surveillance of lung cancer patients who have completed curative-intent treatment. - 4 - ● In August 2026, we announced that we entered into a distribution agreement with AvMEDICAL, a Service-Disabled Veteran-Owned Small Business (“SDVOSB”) and established distributor of premium medical-surgical and laboratory services, supplies and equipment to government agencies. ● In August 2026, we effec",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Financing",
+          "excerpt": "stock, par value $0.007 per share (“Common Stock”), which are comprised of (i) 980,072 shares of Common Stock issuable upon exercise of Series C warrants (the “Private Placement Warrants”) issued pursuant to a securities purchase agreement entered into by and between us and one of the selling stockholders dated October 8, 2026 (the “Purchase Agreement”), and (ii) 19,601 shares of Common Stock issuable up",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Listing / capital structure",
+          "excerpt": "rsion rate of the Series A Preferred Stock. The conversion rate of Series A Preferred Stock into Common Stock is initially 1 for 7 (as adjusted for the 1-for-7 reverse stock split) but is subject to further adjustment in the event of a stock split, stock dividend or similar event. Following the automatic conversion of the Series A Preferred Stock shares into Common Stock immediately prior to the closing of",
+          "qualifiers": []
+        }
+      ]
+    },
+    {
+      "form": "S-3",
+      "filed": "2026-11-24",
+      "accession": "0001493152-26-054052",
+      "file_number": "333-300264",
+      "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054052/0001493152-26-054052-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054052/forms-3.htm",
+      "financing": [
+        {
+          "category": "ATM",
+          "excerpt": "to such liabilities. Agents and underwriters may engage in transactions with, or perform services for, us in the ordinary course of business. We may engage in at-the-market offerings into an existing trading market in accordance with Rule 415(a)(4) under the Securities Act. In addition, we may enter into derivative transactions with third parties (including the writing of options) or sell securities not cove",
+          "qualifiers": []
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "d. PRELIMINARY PROSPECTUS SUBJECT TO COMPLETION DATED NOVEMBER 24, 2026 bioAffinity Technologies, Inc. $37,072,421 Common Stock Preferred Stock Debt Securities Warrants Units We may offer and sell, from time to time in one or more offerings, any combination of common stock, $0.007 par value (“Common Stock”), preferred stock, debt securities, warrants to purchase Common Stock, preferred stock or",
+          "qualifiers": []
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "fer and sell, from time to time in one or more offerings, any combination of common stock, $0.007 par value (“Common Stock”), preferred stock, debt securities, warrants to purchase Common Stock, preferred stock or debt securities, or any combination of the foregoing, either individually or as units comprised of one or more of the other securities, having an aggregate initial offering price not e",
+          "qualifiers": []
+        },
+        {
+          "category": "Convertible securities",
+          "excerpt": "ross revenue of $1.235 billion or more during such fiscal year (as indexed for inflation), (iii) the date on which we have issued more than $1.0 billion in non-convertible debt in the prior three-year period or (iv) December 31, 2027. We are also a smaller reporting company as defined in the Securities Exchange Act of 1934, as amended (the “Exchange Act”). We may continue to be a smaller reporting compa",
+          "qualifiers": []
+        },
+        {
+          "category": "Convertible securities",
+          "excerpt": "ving a par value per share of $0.001. As permitted by our Certificate of Incorporation, we have designated (i) 5,400,000 shares of preferred stock as “Series A Convertible Preferred Stock,” par value $0.001 per share (the “Series A Preferred Stock”), of which no shares are outstanding, and (ii) 990 shares of preferred stock as “Series B Convertible Preferred Stock,” par value $0.001 per share (the “Series B",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "of 3,558 shares of our Common Stock at an exercise price then in effect of $ 1,378.125 per share. As of November 20, 2026, we had 2,237,975 warrants issued in private placements outstanding to purchase an aggregate of 2,237,975 shares of our Common Stock, with a weighted average exercise price of $19.89 per share. Certain Anti-Takeover Provisions of Delaware Law and our Certificate of Incorporation and",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "se additional securities from us; ● any agency fees or underwriting discounts and other items constituting agents’ or underwriters’ compensation; ● any initial public offering price; ● any discounts or concessions allowed or re-allowed or paid to dealers; and ● any securities exchanges or markets on which such securities may be listed. Only underwriters named in an applicable prospectus supplement are",
+          "qualifiers": []
+        },
+        {
+          "category": "Resale",
+          "excerpt": "tock directly and then resell the securities, may be deemed to be underwriters, and any discounts or commissions received by them from us and any profit on the resale of the common stock by them may be deemed to be underwriting discounts and commissions under the Securities Act. We may provide agents and underwriters with indemnification against particular civil liabilities, including liabilities",
+          "qualifiers": []
+        },
+        {
+          "category": "Liquidity warning",
+          "excerpt": ", independent registered public accounting firm, as set forth in their report thereon (which contains an explanatory paragraph describing conditions that raise substantial doubt about bioAffinity Technologies, Inc.’s ability to continue as a going concern as described in Note 1 to the consolidated financial statements) appearing elsewhere in the documents incorporated by reference, and are included in reliance upon such report given on the authority of such firm as experts in acco",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Financing",
+          "excerpt": "of 3,558 shares of our Common Stock at an exercise price then in effect of $ 1,378.125 per share. As of November 20, 2026, we had 2,237,975 warrants issued in private placements outstanding to purchase an aggregate of 2,237,975 shares of our Common Stock, with a weighted average exercise price of $19.89 per share. Certain Anti-Takeover Provisions of Delaware Law and our Certificate of Incorporation and",
+          "qualifiers": []
+        }
+      ]
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-11-20",
+      "accession": "0001493152-26-053534",
+      "file_number": "001-41463",
+      "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226053534/0001493152-26-053534-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226053534/form8-k.htm",
+      "financing": [
+        {
+          "category": "Warrants",
+          "excerpt": "ass Trading Symbols Name of each exchange on which registered Common Stock, par value $0.007 per share BIAF The Nasdaq Stock Market LLC (Nasdaq Capital Market) Warrants to purchase Common Stock BIAFW The Nasdaq Stock Market LLC (Nasdaq Capital Market) Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this",
+          "qualifiers": []
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "to vote at the Special Meeting. The following are the final results of voting on each of the proposals presented at the Special Meeting: Proposal No. 1: August Warrant Exercise Proposal The stockholders approved the issuance, pursuant to Nasdaq listing rules, of up to an aggregate of 1,128,272 shares of Common Stock issuable upon exercise of Common Stock purchase warrants issued in connection w",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "listing rules, of up to an aggregate of 1,128,272 shares of Common Stock issuable upon exercise of Common Stock purchase warrants issued in connection with the private placement offering that closed on August 14, 2026. Votes For Votes Against Abstentions Broker Non-Votes 61,862 35,286 834 427,784 Proposal No. 2: October Warrant Exercise Proposal The stockholders approved the issuance, pursuant to Nasdaq",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "q listing rules, of up to an aggregate of 980,072 shares of Common Stock issuable upon exercise of Common Stock purchase warrants issued in connection with the private placement offering that closed on October 8, 2026. Votes For Votes Against Abstentions Broker Non-Votes 61,180 33,081 3,721 427,784 Proposal No. 3: Offering Proposal The stockholders approved the issuance of securities in one or more non-p",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Financing",
+          "excerpt": "listing rules, of up to an aggregate of 1,128,272 shares of Common Stock issuable upon exercise of Common Stock purchase warrants issued in connection with the private placement offering that closed on August 14, 2026. Votes For Votes Against Abstentions Broker Non-Votes 61,862 35,286 834 427,784 Proposal No. 2: October Warrant Exercise Proposal The stockholders approved the issuance, pursuant to Nasdaq",
+          "qualifiers": []
+        }
+      ]
+    },
+    {
+      "form": "S-1",
+      "filed": "2026-11-20",
+      "accession": "0001493152-26-053519",
+      "file_number": "333-300194",
+      "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226053519/0001493152-26-053519-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226053519/forms-1.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/1712762/999999999526003646/9999999995-26-003646-index.html",
+      "financing": [
+        {
+          "category": "Warrants",
+          "excerpt": "of our common stock, par value $0.007 per share (“Common Stock”), which are comprised of (i) 980,072 shares of Common Stock issuable upon exercise of Series C warrants (the “Private Placement Warrants”) issued pursuant to a securities purchase agreement entered into by and between us and one of the selling stockholders dated October 8, 2026 (the “Purchase Agreement”), and (ii) 19,601 shares of",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "0.007 per share (“Common Stock”), which are comprised of (i) 980,072 shares of Common Stock issuable upon exercise of Series C warrants (the “Private Placement Warrants”) issued pursuant to a securities purchase agreement entered into by and between us and one of the selling stockholders dated October 8, 2026 (the “Purchase Agreement”), and (ii) 19,601 shares of Common Stock issuable upon exerci",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Convertible securities",
+          "excerpt": "l gross revenues exceed $1.235 billion, (3) the date on which we have, during the immediately preceding three-year period, issued more than $1.0 billion in non-convertible debt securities or (4) the date on which we are deemed to be a large accelerated filer under the rules of the SEC. We may choose to take advantage of some but not all of these reduced burdens. For example, we have taken advantage of t",
+          "qualifiers": []
+        },
+        {
+          "category": "Convertible securities",
+          "excerpt": "es of our Common Stock outstanding as of November 19, 2026, and excludes: ● 3,333 shares of Common Stock issuable upon the conversion of 150 shares of Series B Convertible Preferred Stock at an initial conversion price of $45.00 per share; ● 2,241,533 shares of Common Stock issuable upon exercise of outstanding warrants with a weighted average exercise price of $22.05; ● 23,229 shares of Common Stock issuabl",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "stock, par value $0.007 per share (“Common Stock”), which are comprised of (i) 980,072 shares of Common Stock issuable upon exercise of Series C warrants (the “Private Placement Warrants”) issued pursuant to a securities purchase agreement entered into by and between us and one of the selling stockholders dated October 8, 2026 (the “Purchase Agreement”), and (ii) 19,601 shares of Common Stock issuable up",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Offering",
+          "excerpt": "026 (the “Purchase Agreement”), and (ii) 19,601 shares of Common Stock issuable upon exercise of warrants (the “Placement Agent Warrants” and together with the Private Placement Warrants, the “Warrants”) issued pursuant to the placement agency agreement dated October 8, 2026, by and between us and WallachBeth Capital LLC (the “Placement Agent”). We are not selling any Common Stock under this prospectus a",
+          "qualifiers": []
+        },
+        {
+          "category": "Resale",
+          "excerpt": "on such date as the Commission, acting pursuant to said Section 8(a), may determine. The information in this prospectus is not complete and may be changed. The selling stockholders listed herein may not sell these securities until the registration statement filed with the U.S. Securities and Exchange Commission becomes effective. This prospectus is not an offer to sell the securities and it is not solicitin",
+          "qualifiers": []
+        },
+        {
+          "category": "Resale",
+          "excerpt": "in any state where offers or sales are not permitted. PRELIMINARY PROSPECTUS Subject to completion, dated November 20, 2026 999,673 Shares of Common Stock The selling stockholders named in this prospectus may use this prospectus to offer and resell from time to time an aggregate of 999,673 shares of our common stock, par value $0.007 per share (“Common Stock”), which are comprised of (i) 980,072 shares of",
+          "qualifiers": []
+        },
+        {
+          "category": "Reverse split",
+          "excerpt": "rsion rate of the Series A Preferred Stock. The conversion rate of Series A Preferred Stock into Common Stock is initially 1 for 7 (as adjusted for the 1-for-7 reverse stock split) but is subject to further adjustment in the event of a stock split, stock dividend or similar event. Following the automatic conversion of the Series A Preferred Stock shares into Common Stock immediately prior to the closing of",
+          "qualifiers": []
+        },
+        {
+          "category": "Reverse split",
+          "excerpt": "to purchase up to 564,136 shares of Common Stock at an original exercise price of $7.0905 per share, as adjusted to $4.9757 per share following our August 2026 reverse stock split; and (iii) Series B warrants to purchase up to 564,136 shares of Common Stock at an original exercise price of $7.0905 per share, as adjusted to $4.9757 per share following our August 2026 reverse stock split. On October 9, 2026,",
+          "qualifiers": []
+        },
+        {
+          "category": "Liquidity warning",
+          "excerpt": ", independent registered public accounting firm, as set forth in their report thereon (which contains an explanatory paragraph describing conditions that raise substantial doubt about bioAffinity Technologies, Inc.’s ability to continue as a going concern as described in Note 1 to the consolidated financial statements) appearing elsewhere in the documents incorporated by reference, and are included in reliance upon such report given on the authority of such firm as experts in acco",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Commercial agreement",
+          "excerpt": "on of its CyPath® Lung test for surveillance of lung cancer patients who have completed curative-intent treatment. - 4 - ● In August 2026, we announced that we entered into a distribution agreement with AvMEDICAL, a Service-Disabled Veteran-Owned Small Business (“SDVOSB”) and established distributor of premium medical-surgical and laboratory services, supplies and equipment to government agencies. ● In August 2026, we effec",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Financing",
+          "excerpt": "stock, par value $0.007 per share (“Common Stock”), which are comprised of (i) 980,072 shares of Common Stock issuable upon exercise of Series C warrants (the “Private Placement Warrants”) issued pursuant to a securities purchase agreement entered into by and between us and one of the selling stockholders dated October 8, 2026 (the “Purchase Agreement”), and (ii) 19,601 shares of Common Stock issuable up",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Listing / capital structure",
+          "excerpt": "rsion rate of the Series A Preferred Stock. The conversion rate of Series A Preferred Stock into Common Stock is initially 1 for 7 (as adjusted for the 1-for-7 reverse stock split) but is subject to further adjustment in the event of a stock split, stock dividend or similar event. Following the automatic conversion of the Series A Preferred Stock shares into Common Stock immediately prior to the closing of",
+          "qualifiers": []
+        }
+      ]
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-11-19",
+      "accession": "0001493152-26-053172",
+      "file_number": "001-41463",
+      "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226053172/0001493152-26-053172-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226053172/form8-k.htm",
+      "financing": [
+        {
+          "category": "Warrants",
+          "excerpt": "ass Trading Symbols Name of each exchange on which registered Common Stock, par value $0.007 per share BIAF The Nasdaq Stock Market LLC (Nasdaq Capital Market) Warrants to purchase Common Stock BIAFW The Nasdaq Stock Market LLC (Nasdaq Capital Market) Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": []
+    }
+  ],
   "document_failures": [],
   "eligible_documents": 24,
   "coverage": "Primary documents only; no exhibit or live news coverage."

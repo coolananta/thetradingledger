@@ -7,7 +7,7 @@
     "ticker": "DARE",
     "cik": 1401914,
     "company": "Dare Bioscience, Inc.",
-    "checked_at": "2026-11-29T17:37:49+00:00",
+    "checked_at": "2026-12-02T10:57:12+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001401914.json",
     "shares_history": [
       {
@@ -345,7 +345,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1401914,
-    "checked_at": "2026-11-29T17:37:49+00:00",
+    "checked_at": "2026-12-02T10:57:12+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -1159,8 +1159,280 @@
         ]
       }
     ],
-    "evidence": [],
-    "document_count": 0
+    "evidence": [
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-11-25",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000059/dare-20261120.htm",
+        "accession": "0001401914-26-000059",
+        "file_number": "001-36395",
+        "hits": [
+          {
+            "excerpt": "Price Requirement, and we would need to provide written notice of our intention to cure the deficiency during the additional compliance period, by effecting a reverse stock split, if necessary. If we are not eligible for the additional compliance period or if it appears to the Staff that we will not be able to cure the deficiency, the Staff will provide written notice to us that our common stock will be s",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-11-25",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000059/dare-20261120.htm",
+        "accession": "0001401914-26-000059",
+        "file_number": "001-36395",
+        "hits": [
+          {
+            "excerpt": "nded transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ¨ Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. As previously reported, on July 13, 2026, in accordance with Nasdaq Listing Rule 5815(d)(4)(B), Daré Bioscience, Inc. (“Daré,” “we,” “us,” or “our”)",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Results / guidance",
+        "filed": "2026-11-16",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226052334/form8-k.htm",
+        "accession": "0001493152-26-052334",
+        "file_number": "001-36395",
+        "hits": [
+          {
+            "excerpt": "t. ☐ Item 2.02 Results of Operations and Financial Condition. On November 16, 2026, Daré Bioscience, Inc. (the “Company”) issued a press release announcing its financial results for the quarter ended September 30, 2026, a copy of which is furnished as Exhibit 99.1 to this report. The information in this Item 2.02 and in Exhibit 99.1 to this report is being furnished and shall not be deemed to be “filed” for",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000055/dare-20260930.htm",
+        "accession": "0001401914-26-000055",
+        "file_number": "001-36395",
+        "hits": [
+          {
+            "excerpt": "1,951,711 $ ( 421,623 ) $ ( 188,688,904 ) $ 2,842,634 Stock-based compensation — — — — 455,064 — — 455,064 Issuance of Series A Convertible Preferred Stock and warrants in connection with Regulation A financing, net of issuance costs 65,640 656 — — 296,557 — — 297,213 Issuance of common stock, net of issuance costs — — 60,000 6 94,881 — — 94,887 Net loss — — — — — — ( 2,999,889 ) ( 2,999,889 ) F",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "192,798,213 $ ( 377,081 ) $ ( 191,688,793 ) $ 734,451 Stock-based compensation — — — — 286,602 — — 286,602 Issuance of Series A Convertible Preferred Stock and warrants in connection with Regulation A financing, net of issuance costs 270,260 2,703 — — 1,229,992 — — 1,232,695 Conversion of Series A Preferred Stock into common stock ( 260,000 ) ( 2,600 ) 520,000 52 2,548 — — — Issuance of common s",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000055/dare-20260930.htm",
+        "accession": "0001401914-26-000055",
+        "file_number": "001-36395",
+        "hits": [
+          {
+            "excerpt": "Commitments and contingencies (Note 9) Stockholders' equity Preferred stock, $ 0.01 par value, 5,000,000 shares authorized; 4,999,620 and 0 designated Series A Convertible Preferred Stock at September 30, 2026 and December 31, 2025, respectively; 78,000 and 0 issued and outstanding at September 30, 2026 and December 31, 2025, respectively. Liquidation preference of $ 0.4 million and $ 0 at September 30, 2026",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ts. 2 Daré Bioscience, Inc. and Subsidiaries Condensed Consolidated Statements of Stockholders’ Equity ( Unaudited) Series A Additional Accumulated other Total Convertible Preferred Stock Common stock paid-in comprehensive Accumulated stockholders' Shares Amount Shares Amount capital loss deficit equity (deficit) Balance at December 31, 2025 — $ — 14,499,502 $ 1,450 $ 191,951,711 $ ( 421,623 ) $ ( 188,688,90",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Equity line",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000055/dare-20260930.htm",
+        "accession": "0001401914-26-000055",
+        "file_number": "001-36395",
+        "hits": [
+          {
+            "excerpt": "rrants is $ 2.12 per share, and such warrants will expire on August 14, 2031. Such warrants otherwise have substantially the same terms as the Common Warrants. Equity Line On October 21, 2024, the Company entered into a purchase agreement and registration rights agreement with Lincoln Park Capital Fund, LLC, or Lincoln Park. Under the terms and subject to the conditions of the purchase agreement, t",
+            "qualifiers": [
+              "Non-binding / conditional wording",
+              "Completed / executed wording"
+            ]
+          },
+          {
+            "excerpt": "reement for its remaining term. Accordingly, we do not expect to receive any additional proceeds under the purchase agreement. See Note 4 \"Stockholders' Equity—Equity Line\" to the accompanying condensed consolidated financial statements for additional information. During 2025, we sold 1,470,000 shares of our common stock under this purchase agreement and received net proceeds of approximately $3.1",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000055/dare-20260930.htm",
+        "accession": "0001401914-26-000055",
+        "file_number": "001-36395",
+        "hits": [
+          {
+            "excerpt": "of issuance costs 2,100 21 — — 8,959 — — 8,980 Issuance of common stock, net of issuance costs — — 120,000 12 219,635 — — 219,647 Issuance of common stock via public offering, net — — 4,379,581 438 5,374,202 — — 5,374,640 Net loss — — — — — — ( 3,157,936 ) ( 3,157,936 ) Foreign currency translation adjustments — — — — — 6,586 — 6,586 Balance at September 30, 2026 78,000 $ 780 19,669,083 $ 1,967 $ 200,",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "Cash flows from financing activities Net proceeds from issuance of common stock 514,590 19,791,176 Net proceeds from issuance of common stock and warrants via public offering 5,374,640 — Net proceeds from issuance of Series A Convertible Preferred Stock and warrants in connection with Regulation A financing 1,563,727 — Payments of deferred offering costs ( 28,500 ) — Issuance of note payable 376,650 4",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000055/dare-20260930.htm",
+        "accession": "0001401914-26-000055",
+        "file_number": "001-36395",
+        "hits": [
+          {
+            "excerpt": "illion, and net proceeds of approximately $ 5.4 million. The exercise price of the Common Warrants is $ 1.37 per share, subject to adjustment for stock splits, reverse stock splits, stock dividends and similar transactions. The right of a holder to exercise the Common Warrants was subject to obtaining approval of the Company's stockholders, which was obtained on November 10, 2026. The Common Warrants becam",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "Price Requirement, and we would need to provide written notice of our intention to cure the deficiency during the additional compliance period, by effecting a reverse stock split, if necessary. If we are not eligible for the additional compliance period or if it appears to the Staff that we will not be able to cure the deficiency, the Staff will provide written notice to us that our common stock will be s",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000055/dare-20260930.htm",
+        "accession": "0001401914-26-000055",
+        "file_number": "001-36395",
+        "hits": [
+          {
+            "excerpt": "ate sufficient revenues to finance its operations or achieve profitability. Based on the Company’s current analysis of the conditions described above, there is substantial doubt about the Company's ability to continue as a going concern within the 12 month period from the issuance date of the accompanying condensed consolidated financial statements given that the timing and amount of potential revenue the Company may generate remain uncertain. The accompanying c",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ever generate sufficient revenues to finance our operations or achieve profitability. Based on our current analysis of the conditions described above, there is substantial doubt about our ability to continue as a going concern within the 12-month period from the issuance date of the accompanying condensed consolidated financial statements. The accompanying condensed consolidated financial statements were 47 prepared on a going concern basis, which assu",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Regulatory / clinical",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000055/dare-20260930.htm",
+        "accession": "0001401914-26-000055",
+        "file_number": "001-36395",
+        "hits": [
+          {
+            "excerpt": "of our business model to include a dual-path approach to bringing new products to market. For select proprietary formulations, we are pursuing both traditional FDA approval and earlier market access via Section 503B compounding. We believe this strategy allows us to respond to clinician and patient demand for timely access while continuing to generate the data necessary to seek FDA approval and supp",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000055/dare-20260930.htm",
+        "accession": "0001401914-26-000055",
+        "file_number": "001-36395",
+        "hits": [
+          {
+            "excerpt": "-by-country basis at any time in Organon's sole discretion on 120 days' advance written notice. Bayer HealthCare License Agreement In January 2020, the Company entered into a license agreement with Bayer, regarding the further development and commercialization of Ovaprene in the U.S. In November 2025, the Company received notice from Bayer that it was terminating the license agreement. The Company and Bayer mutually ag",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000055/dare-20260930.htm",
+        "accession": "0001401914-26-000055",
+        "file_number": "001-36395",
+        "hits": [
+          {
+            "excerpt": "le to receive a single-digit percentage of that sublicense revenue. 4. STOCKHOLDERS’ EQUITY August 2026 Offering On August 14, 2026, the Company entered into a securities purchase agreement with certain institutional investors relating to the purchase and sale of (i) 4,085,687 shares of the Company's common stock, (ii) pre-funded warrants to purchase up to an aggregate of 293,894 shares of the Company's common stock",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000055/dare-20260930.htm",
+        "accession": "0001401914-26-000055",
+        "file_number": "001-36395",
+        "hits": [
+          {
+            "excerpt": "illion, and net proceeds of approximately $ 5.4 million. The exercise price of the Common Warrants is $ 1.37 per share, subject to adjustment for stock splits, reverse stock splits, stock dividends and similar transactions. The right of a holder to exercise the Common Warrants was subject to obtaining approval of the Company's stockholders, which was obtained on November 10, 2026. The Common Warrants becam",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-12",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226051235/form8-k.htm",
+        "accession": "0001493152-26-051235",
+        "file_number": "001-36395",
+        "hits": [
+          {
+            "excerpt": "ur stockholders approved, in accordance with Nasdaq listing rules, the potential future issuance of shares of our common stock upon the exercise of outstanding warrants by the votes set forth below. Votes For Votes Against Abstentions Broker Non-Votes 5,320,515 2,369,554 38,382 — Proposal 2 : Our stockholders approved an adjournment of the Meeting, if necessary or advisable, to solicit additiona",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-10-02",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000052/dare-20260928.htm",
+        "accession": "0001401914-26-000052",
+        "file_number": "001-36395",
+        "hits": [
+          {
+            "excerpt": "rice Requirement, and Daré would need to provide written notice of its intention to cure the deficiency during the additional compliance period, by effecting a reverse stock split, if necessary. If Daré is not eligible for the additional compliance period or if it appears to the Staff that Daré will not be able to cure the deficiency, the Staff will provide written notice to Daré that its common stock will",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-10-02",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000052/dare-20260928.htm",
+        "accession": "0001401914-26-000052",
+        "file_number": "001-36395",
+        "hits": [
+          {
+            "excerpt": "nded transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ¨ Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On September 28, 2026, Daré Bioscience, Inc. (“Daré”) received a letter from the Listing Qualifications Department (the “Staff”) of the Nasdaq Stock",
+            "qualifiers": []
+          }
+        ]
+      }
+    ],
+    "document_count": 6
   },
   "reviewed_context": [],
   "seo_noindex": true

@@ -2,7 +2,7 @@
   "ticker": "OMH",
   "cik": 1944902,
   "company": "Ohmyswift Ltd",
-  "checked_at": "2026-11-29T17:37:10+00:00",
+  "checked_at": "2026-12-02T10:57:00+00:00",
   "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001944902.json",
   "shares_history": [
     {
@@ -35,6 +35,30 @@
     }
   ],
   "filings": [
+    {
+      "form": "6-K",
+      "filed": "2026-12-01",
+      "accession": "0001213900-26-125481",
+      "file_number": "001-41647",
+      "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026125481/0001213900-26-125481-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026125481/ea0314042-6k_ohmyswift.htm"
+    },
+    {
+      "form": "424B5",
+      "filed": "2026-12-01",
+      "accession": "0001213900-26-125231",
+      "file_number": "333-285637",
+      "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026125231/0001213900-26-125231-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026125231/ea0314041-424b5_ohmyswift.htm"
+    },
+    {
+      "form": "EFFECT",
+      "filed": "2026-11-30",
+      "accession": "9999999995-26-003649",
+      "file_number": "333-285637",
+      "url": "https://www.sec.gov/Archives/edgar/data/1944902/999999999526003649/9999999995-26-003649-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1944902/999999999526003649/xslEFFECTX01/primary_doc.xml"
+    },
     {
       "form": "6-K",
       "filed": "2026-11-24",
@@ -210,30 +234,6 @@
       "file_number": "001-41647",
       "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026068534/0001213900-26-068534-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026068534/ea0294763-6k_ohmyhome.htm"
-    },
-    {
-      "form": "20-F",
-      "filed": "2026-04-28",
-      "accession": "0001213900-26-048586",
-      "file_number": "001-41647",
-      "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026048586/0001213900-26-048586-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026048586/ea0286457-20f_ohmyhome.htm"
-    },
-    {
-      "form": "6-K",
-      "filed": "2026-04-24",
-      "accession": "0001213900-26-047239",
-      "file_number": "001-41647",
-      "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026047239/0001213900-26-047239-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026047239/ea0287625-6k_ohmyhome.htm"
-    },
-    {
-      "form": "6-K",
-      "filed": "2026-02-13",
-      "accession": "0001213900-26-015849",
-      "file_number": "001-41647",
-      "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026015849/0001213900-26-015849-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026015849/ea0277021-6k_ohmyhome.htm"
     }
   ],
   "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."

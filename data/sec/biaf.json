@@ -2,7 +2,7 @@
   "ticker": "BIAF",
   "cik": 1712762,
   "company": "bioAffinity Technologies, Inc.",
-  "checked_at": "2026-11-29T17:38:05+00:00",
+  "checked_at": "2026-12-02T10:57:13+00:00",
   "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001712762.json",
   "shares_history": [
     {
@@ -92,12 +92,29 @@
   ],
   "filings": [
     {
+      "form": "8-K",
+      "filed": "2026-12-01",
+      "accession": "0001493152-26-054778",
+      "file_number": "001-41463",
+      "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054778/0001493152-26-054778-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054778/form8-k.htm"
+    },
+    {
+      "form": "EFFECT",
+      "filed": "2026-11-27",
+      "accession": "9999999995-26-003646",
+      "file_number": "333-300194",
+      "url": "https://www.sec.gov/Archives/edgar/data/1712762/999999999526003646/9999999995-26-003646-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/999999999526003646/xslEFFECTX01/primary_doc.xml"
+    },
+    {
       "form": "S-1/A",
       "filed": "2026-11-25",
       "accession": "0001493152-26-054208",
       "file_number": "333-300194",
       "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054208/0001493152-26-054208-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054208/forms-1a.htm"
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054208/forms-1a.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/1712762/999999999526003646/9999999995-26-003646-index.html"
     },
     {
       "form": "S-3",
@@ -121,7 +138,8 @@
       "accession": "0001493152-26-053519",
       "file_number": "333-300194",
       "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226053519/0001493152-26-053519-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226053519/forms-1.htm"
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226053519/forms-1.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/1712762/999999999526003646/9999999995-26-003646-index.html"
     },
     {
       "form": "8-K",
@@ -274,22 +292,6 @@
       "file_number": "001-41463",
       "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226041894/0001493152-26-041894-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226041894/form8-k.htm"
-    },
-    {
-      "form": "424B3",
-      "filed": "2026-09-08",
-      "accession": "0001493152-26-041786",
-      "file_number": "333-298597",
-      "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226041786/0001493152-26-041786-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226041786/form424b3.htm"
-    },
-    {
-      "form": "EFFECT",
-      "filed": "2026-09-04",
-      "accession": "9999999995-26-002900",
-      "file_number": "333-298597",
-      "url": "https://www.sec.gov/Archives/edgar/data/1712762/999999999526002900/9999999995-26-002900-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1712762/999999999526002900/xslEFFECTX01/primary_doc.xml"
     }
   ],
   "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
