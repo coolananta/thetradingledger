@@ -2,7 +2,7 @@
   "ticker": "PAVS",
   "company": "Paranovus Entertainment Technology Ltd.",
   "cik": 1751876,
-  "checked_at": "2026-12-01T02:12:04+00:00",
+  "checked_at": "2026-12-03T15:06:33+00:00",
   "shares_history": [
     {
       "asof": "2020-03-31",
@@ -41,6 +41,14 @@
     }
   ],
   "filings": [
+    {
+      "form": "6-K",
+      "filed": "2026-12-03",
+      "accession": "0001929980-26-000616",
+      "file_number": "001-39098",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000616/0001929980-26-000616-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000616/pavs_6k.htm"
+    },
     {
       "form": "20-F",
       "filed": "2026-08-14",
@@ -233,14 +241,6 @@
       "file_number": "001-39098",
       "url": "https://www.sec.gov/Archives/edgar/data/1751876/000192998025000740/0001929980-25-000740-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1751876/000192998025000740/pavs_6k.htm"
-    },
-    {
-      "form": "6-K",
-      "filed": "2025-11-19",
-      "accession": "0001929980-25-000726",
-      "file_number": "001-39098",
-      "url": "https://www.sec.gov/Archives/edgar/data/1751876/000192998025000726/0001929980-25-000726-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1751876/000192998025000726/pavs_6k.htm"
     }
   ],
   "financials": {
@@ -302,6 +302,7 @@
     }
   ],
   "filing_items": {
+    "0001929980-26-000616": [],
     "0001929980-26-000454": [],
     "0001929980-26-000415": [],
     "0001929980-26-000302": [],
@@ -325,11 +326,35 @@
     "0001929980-25-000749": [],
     "9999999995-25-003517": [],
     "0001929980-25-000743": [],
-    "0001929980-25-000740": [],
-    "0001929980-25-000726": []
+    "0001929980-25-000740": []
   },
   "reviewed": [],
   "documents": [
+    {
+      "form": "6-K",
+      "filed": "2026-12-03",
+      "accession": "0001929980-26-000616",
+      "file_number": "001-39098",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000616/0001929980-26-000616-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000616/pavs_6k.htm",
+      "financing": [
+        {
+          "category": "Resale",
+          "excerpt": "ll Option Certain shareholders of the Target, who collectively own 29% of the equity interests of the Target as of the date of the Acquisition Agreement (the “ Selling Shareholders ”) entered into an undertaking (the “ Selling Shareholders Undertaking ”), pursuant to which, for the twelve (12) months following the closing, ListCo will have the irrevocable right, but not the obligation, to purchase from the",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Resale",
+          "excerpt": "ely own 29% of the equity interests of the Target as of the date of the Acquisition Agreement (the “ Selling Shareholders ”) entered into an undertaking (the “ Selling Shareholders Undertaking ”), pursuant to which, for the twelve (12) months following the closing, ListCo will have the irrevocable right, but not the obligation, to purchase from the Selling Shareholders an aggregate number of capital shares",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        }
+      ],
+      "catalysts": []
+    },
     {
       "form": "20-F",
       "filed": "2026-08-14",

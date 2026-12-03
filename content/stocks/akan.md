@@ -7,7 +7,7 @@
     "ticker": "AKAN",
     "cik": 1888014,
     "company": "AKANDA CORP.",
-    "checked_at": "2026-12-01T02:11:44+00:00",
+    "checked_at": "2026-12-03T15:06:18+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001888014.json",
     "shares_history": [
       {
@@ -48,12 +48,21 @@
     ],
     "filings": [
       {
+        "form": "EFFECT",
+        "filed": "2026-12-01",
+        "accession": "9999999995-26-003669",
+        "file_number": "333-299253",
+        "url": "https://www.sec.gov/Archives/edgar/data/1888014/999999999526003669/9999999995-26-003669-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1888014/999999999526003669/xslEFFECTX01/primary_doc.xml"
+      },
+      {
         "form": "F-1/A",
         "filed": "2026-11-20",
         "accession": "0001213900-26-122719",
         "file_number": "333-299253",
         "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026122719/0001213900-26-122719-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026122719/ea0312840-f1a3_akanda.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026122719/ea0312840-f1a3_akanda.htm",
+        "effect_notice": "https://www.sec.gov/Archives/edgar/data/1888014/999999999526003669/9999999995-26-003669-index.html"
       },
       {
         "form": "F-1/A",
@@ -61,7 +70,8 @@
         "accession": "0001213900-26-116544",
         "file_number": "333-299253",
         "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026116544/0001213900-26-116544-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026116544/ea0311106-f1a2_akanda.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026116544/ea0311106-f1a2_akanda.htm",
+        "effect_notice": "https://www.sec.gov/Archives/edgar/data/1888014/999999999526003669/9999999995-26-003669-index.html"
       },
       {
         "form": "RW",
@@ -77,7 +87,8 @@
         "accession": "0001213900-26-110457",
         "file_number": "333-299253",
         "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026110457/0001213900-26-110457-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026110457/ea0308777-f1a1_akanda.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026110457/ea0308777-f1a1_akanda.htm",
+        "effect_notice": "https://www.sec.gov/Archives/edgar/data/1888014/999999999526003669/9999999995-26-003669-index.html"
       },
       {
         "form": "F-1",
@@ -85,7 +96,8 @@
         "accession": "0001213900-26-105921",
         "file_number": "333-299253",
         "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026105921/0001213900-26-105921-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026105921/ea0302976-f1_akanda.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026105921/ea0302976-f1_akanda.htm",
+        "effect_notice": "https://www.sec.gov/Archives/edgar/data/1888014/999999999526003669/9999999995-26-003669-index.html"
       },
       {
         "form": "6-K",
@@ -238,14 +250,6 @@
         "file_number": "333-292964",
         "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026023275/0001213900-26-023275-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026023275/ea0279475-f1a2_akanda.htm"
-      },
-      {
-        "form": "6-K",
-        "filed": "2026-02-27",
-        "accession": "0001213900-26-021516",
-        "file_number": "001-41324",
-        "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026021516/0001213900-26-021516-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026021516/ea0279025-6k_akanda.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -268,8 +272,8 @@
   "registration_timelines": [
     {
       "file_number": "333-299253",
-      "status": "Registration filing observed; effectiveness not established",
-      "latest_date": "2026-11-20",
+      "status": "Effectiveness notice observed; current applicability unverified",
+      "latest_date": "2026-12-01",
       "events": [
         {
           "form": "F-1",
@@ -294,6 +298,12 @@
           "filed": "2026-11-20",
           "accession": "0001213900-26-122719",
           "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026122719/0001213900-26-122719-index.html"
+        },
+        {
+          "form": "EFFECT",
+          "filed": "2026-12-01",
+          "accession": "9999999995-26-003669",
+          "url": "https://www.sec.gov/Archives/edgar/data/1888014/999999999526003669/9999999995-26-003669-index.html"
         }
       ]
     },
@@ -331,7 +341,7 @@
   ],
   "profile": {
     "cik": 1888014,
-    "checked_at": "2026-12-01T02:11:44+00:00",
+    "checked_at": "2026-12-03T15:06:18+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -750,13 +760,6 @@
         "form": "6-K",
         "accession": "0001213900-26-037156",
         "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026037156/ea0284265-6k_akanda.htm",
-        "items": []
-      },
-      {
-        "filed": "2026-02-27",
-        "form": "6-K",
-        "accession": "0001213900-26-021516",
-        "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026021516/ea0279025-6k_akanda.htm",
         "items": []
       }
     ],

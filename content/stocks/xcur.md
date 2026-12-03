@@ -7,7 +7,7 @@
     "ticker": "XCUR",
     "cik": 1698530,
     "company": "EXICURE, INC.",
-    "checked_at": "2026-12-01T02:11:36+00:00",
+    "checked_at": "2026-12-03T15:06:11+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001698530.json",
     "shares_history": [
       {
@@ -96,6 +96,14 @@
       }
     ],
     "filings": [
+      {
+        "form": "8-K",
+        "filed": "2026-12-02",
+        "accession": "0001193125-26-484116",
+        "file_number": "001-39011",
+        "url": "https://www.sec.gov/Archives/edgar/data/1698530/000119312526484116/0001193125-26-484116-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1698530/000119312526484116/xcur-20261201.htm"
+      },
       {
         "form": "8-K",
         "filed": "2026-11-30",
@@ -287,14 +295,6 @@
         "file_number": "001-39011",
         "url": "https://www.sec.gov/Archives/edgar/data/1698530/000169853025000076/0001698530-25-000076-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/1698530/000169853025000076/xcur-20250808.htm"
-      },
-      {
-        "form": "8-K",
-        "filed": "2025-08-04",
-        "accession": "0001698530-25-000071",
-        "file_number": "001-39011",
-        "url": "https://www.sec.gov/Archives/edgar/data/1698530/000169853025000071/0001698530-25-000071-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1698530/000169853025000071/xcur-20250804.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -305,7 +305,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1698530,
-    "checked_at": "2026-12-01T02:11:36+00:00",
+    "checked_at": "2026-12-03T15:06:11+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -830,6 +830,18 @@
     },
     "events": [
       {
+        "filed": "2026-12-02",
+        "form": "8-K",
+        "accession": "0001193125-26-484116",
+        "url": "https://www.sec.gov/Archives/edgar/data/1698530/000119312526484116/xcur-20261201.htm",
+        "items": [
+          {
+            "code": "7.01",
+            "label": "Regulation FD disclosure"
+          }
+        ]
+      },
+      {
         "filed": "2026-11-30",
         "form": "8-K",
         "accession": "0001193125-26-481733",
@@ -1088,18 +1100,6 @@
             "label": "Financial statements and exhibits"
           }
         ]
-      },
-      {
-        "filed": "2025-08-04",
-        "form": "8-K",
-        "accession": "0001698530-25-000071",
-        "url": "https://www.sec.gov/Archives/edgar/data/1698530/000169853025000071/xcur-20250804.htm",
-        "items": [
-          {
-            "code": "8.01",
-            "label": "Other events"
-          }
-        ]
       }
     ],
     "evidence": [
@@ -1295,7 +1295,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "reviewed_context": [],
   "seo_noindex": true

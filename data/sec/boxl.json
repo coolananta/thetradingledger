@@ -2,7 +2,7 @@
   "ticker": "BOXL",
   "cik": 1624512,
   "company": "Boxlight Corp",
-  "checked_at": "2026-11-30T05:45:38+00:00",
+  "checked_at": "2026-12-03T15:06:07+00:00",
   "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001624512.json",
   "shares_history": [
     {
@@ -91,6 +91,14 @@
     }
   ],
   "filings": [
+    {
+      "form": "8-K",
+      "filed": "2026-12-02",
+      "accession": "0001437749-26-038618",
+      "file_number": "001-37564",
+      "url": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926038618/0001437749-26-038618-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926038618/boxl20261202c_8k.htm"
+    },
     {
       "form": "424B3",
       "filed": "2026-11-20",
@@ -286,14 +294,6 @@
       "file_number": "001-37564",
       "url": "https://www.sec.gov/Archives/edgar/data/1624512/000162828026035636/0001628280-26-035636-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1624512/000162828026035636/boxl-20260515.htm"
-    },
-    {
-      "form": "8-K",
-      "filed": "2026-04-23",
-      "accession": "0001628280-26-026846",
-      "file_number": "001-37564",
-      "url": "https://www.sec.gov/Archives/edgar/data/1624512/000162828026026846/0001628280-26-026846-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1624512/000162828026026846/boxl-20260420.htm"
     }
   ],
   "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."

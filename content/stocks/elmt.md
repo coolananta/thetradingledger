@@ -7,7 +7,7 @@
     "ticker": "ELMT",
     "cik": 2101698,
     "company": "Elmet Group Co.",
-    "checked_at": "2026-12-01T02:11:40+00:00",
+    "checked_at": "2026-12-03T15:06:14+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002101698.json",
     "shares_history": [
       {
@@ -34,6 +34,22 @@
     ],
     "filings": [
       {
+        "form": "EFFECT",
+        "filed": "2026-12-01",
+        "accession": "9999999995-26-003671",
+        "file_number": "333-300247",
+        "url": "https://www.sec.gov/Archives/edgar/data/2101698/999999999526003671/9999999995-26-003671-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/2101698/999999999526003671/xslEFFECTX01/primary_doc.xml"
+      },
+      {
+        "form": "424B3",
+        "filed": "2026-12-01",
+        "accession": "0001213900-26-125551",
+        "file_number": "333-300247",
+        "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026125551/0001213900-26-125551-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026125551/ea0313848-424b3_elmet.htm"
+      },
+      {
         "form": "8-K",
         "filed": "2026-11-24",
         "accession": "0001213900-26-123746",
@@ -47,7 +63,8 @@
         "accession": "0001213900-26-123658",
         "file_number": "333-300247",
         "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026123658/0001213900-26-123658-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026123658/ea0313202-s1_elmet.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026123658/ea0313202-s1_elmet.htm",
+        "effect_notice": "https://www.sec.gov/Archives/edgar/data/2101698/999999999526003671/9999999995-26-003671-index.html"
       },
       {
         "form": "8-K",
@@ -227,14 +244,26 @@
   "registration_timelines": [
     {
       "file_number": "333-300247",
-      "status": "Registration filing observed; effectiveness not established",
-      "latest_date": "2026-11-24",
+      "status": "Effectiveness notice observed; current applicability unverified",
+      "latest_date": "2026-12-01",
       "events": [
         {
           "form": "S-1",
           "filed": "2026-11-24",
           "accession": "0001213900-26-123658",
           "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026123658/0001213900-26-123658-index.html"
+        },
+        {
+          "form": "424B3",
+          "filed": "2026-12-01",
+          "accession": "0001213900-26-125551",
+          "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026125551/0001213900-26-125551-index.html"
+        },
+        {
+          "form": "EFFECT",
+          "filed": "2026-12-01",
+          "accession": "9999999995-26-003671",
+          "url": "https://www.sec.gov/Archives/edgar/data/2101698/999999999526003671/9999999995-26-003671-index.html"
         }
       ]
     },
@@ -273,7 +302,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 2101698,
-    "checked_at": "2026-12-01T02:11:40+00:00",
+    "checked_at": "2026-12-03T15:06:14+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -755,6 +784,180 @@
       {
         "kind": "financing",
         "category": "Warrants",
+        "filed": "2026-12-01",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026125551/ea0313848-424b3_elmet.htm",
+        "accession": "0001213900-26-125551",
+        "file_number": "333-300247",
+        "hits": [
+          {
+            "excerpt": "m PROSPECTUS PROSPECTUS Filed pursuant to Rule 424(b)(3) Registration No. 333-300247 Up to 5,675,506 Shares of Common Stock Issuable upon Exercise of the Penny Warrant Up to 1,891,835 Shares of Common Stock Issuable upon Exercise of the Strike Price Warrant This prospectus relates to the resale from time to time of up to an aggregate of 7,567,341 shares of common stock, par value $0.001 (our “c",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "5,675,506 Shares of Common Stock Issuable upon Exercise of the Penny Warrant Up to 1,891,835 Shares of Common Stock Issuable upon Exercise of the Strike Price Warrant This prospectus relates to the resale from time to time of up to an aggregate of 7,567,341 shares of common stock, par value $0.001 (our “common stock”), of The Elmet Group Co., a Delaware corporation (which we refer to herein as",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-12-01",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026125551/ea0313848-424b3_elmet.htm",
+        "accession": "0001213900-26-125551",
+        "file_number": "333-300247",
+        "hits": [
+          {
+            "excerpt": "g $1.235 billion or more in annual gross revenues; (ii) the end of fiscal year 2031; (iii) our issuance, in a three year period, of more than $1 billion in non-convertible debt; and (iv) the end of the fiscal year in which the market value of our common stock held by non-affiliates exceeds $700 million on the last business day of our second fiscal quarter. We have elected to take advantage of certain of",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ng the fifth anniversary of our initial public offering; ● the date on which we have, during the previous three-year period, issued more than $1 billion in non-convertible debt; or ● the date on which we are deemed to be a “large accelerated filer” under the Exchange Act. 52 As a result of our “emerging growth company” status, we may use exemptions from various reporting requirements that would otherwis",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-12-01",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026125551/ea0313848-424b3_elmet.htm",
+        "accession": "0001213900-26-125551",
+        "file_number": "333-300247",
+        "hits": [
+          {
+            "excerpt": "strike price warrants (the “Strike Price Warrant,” and together with the Penny Warrant, the “Warrants”). We issued the Warrant to the Selling Stockholder in a private placement pursuant to an investment agreement, dated September 11, 2026 (the “Investment Agreement”), which closed on September 14, 2026. The Penny Warrants and Strike Price Warrant have an exercise price of $0.001 per share and $15.92 per",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "Reorganization (as defined in this prospectus) on January 2, 2026, did not conduct any activities other than those incidental to our formation and our initial public offering. Beginning with the consummation of the Reorganization on January 2, 2026, we conduct our business through our operating subsidiaries. Basis of Presentation Except as otherwise disclosed in this prospectus, the historical consoli",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-12-01",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026125551/ea0313848-424b3_elmet.htm",
+        "accession": "0001213900-26-125551",
+        "file_number": "333-300247",
+        "hits": [
+          {
+            "excerpt": "alue $0.001 (our “common stock”), of The Elmet Group Co., a Delaware corporation (which we refer to herein as “we,” “us,” “our,” or the “Company”), held by the selling stockholders identified in this prospectus or its permitted transferees (the “Selling Stockholder”). The shares of our common stock registered for resale pursuant to the registration statement of which this prospectus forms a part include (i)",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ther offering at a price per share that is equal to or greater than the price per share paid by the investors who purchase from the Selling Stockholder in this resale offering, and investors purchasing shares or other securities in the future could have rights superior to existing stockholders. Our stockholders will incur dilution upon the issuance of shares of common stock under our 2026 Plan or",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-12-01",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026125551/ea0313848-424b3_elmet.htm",
+        "accession": "0001213900-26-125551",
+        "file_number": "333-300247",
+        "hits": [
+          {
+            "excerpt": "price that is less than the exercise price of the original award. Equitable Adjustments In the event of a merger, consolidation, recapitalization, stock split, reverse stock split, reorganization, split-up, spin-off, combination, repurchase or other change in corporate structure affecting the Shares, the Administrator will adjust (i) the number and class of shares which may be delivered under the 2026 Plan",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "butions will be refunded. Adjustments upon recapitalization. If the number of outstanding Shares is changed by a stock dividend, recapitalization, stock split, reverse stock split, subdivision, combination, reclassification, or similar change in our capital structure without consideration, then the Administrator will proportionately adjust the number and class of Shares that are available under the ESPP, t",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-12-01",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026125551/ea0313848-424b3_elmet.htm",
+        "accession": "0001213900-26-125551",
+        "file_number": "333-300247",
+        "hits": [
+          {
+            "excerpt": "nating and Governance Committee but will continue to serve as a member of the Company’s Board. In connection with his appointment, the Company and Mr. Homiller entered into an agreement substantially in the form of the Company’s Form of Executive Employment Letter, whereby Mr. Homiller will receive an annual base salary of $300,000 and be eligible for an annual incentive bonus of between 50% and 100% of his base",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Acquisition / strategic transaction",
+        "filed": "2026-12-01",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026125551/ea0313848-424b3_elmet.htm",
+        "accession": "0001213900-26-125551",
+        "file_number": "333-300247",
+        "hits": [
+          {
+            "excerpt": "s LLC was formed under the laws of the State of Maine on January 2, 2015. Elmet Technologies LLC was formed to acquire the assets of Elmet Technologies Inc. We completed the acquisition of the assets pursuant to a Secured Party UCC Article 9 sale, saving two U.S. manufacturing facilities which had been in operation since 1929, and the approximately 200 jobs associated with them, from closure. We later became the",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-12-01",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026125551/ea0313848-424b3_elmet.htm",
+        "accession": "0001213900-26-125551",
+        "file_number": "333-300247",
+        "hits": [
+          {
+            "excerpt": "strike price warrants (the “Strike Price Warrant,” and together with the Penny Warrant, the “Warrants”). We issued the Warrant to the Selling Stockholder in a private placement pursuant to an investment agreement, dated September 11, 2026 (the “Investment Agreement”), which closed on September 14, 2026. The Penny Warrants and Strike Price Warrant have an exercise price of $0.001 per share and $15.92 per",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-12-01",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026125551/ea0313848-424b3_elmet.htm",
+        "accession": "0001213900-26-125551",
+        "file_number": "333-300247",
+        "hits": [
+          {
+            "excerpt": "price that is less than the exercise price of the original award. Equitable Adjustments In the event of a merger, consolidation, recapitalization, stock split, reverse stock split, reorganization, split-up, spin-off, combination, repurchase or other change in corporate structure affecting the Shares, the Administrator will adjust (i) the number and class of shares which may be delivered under the 2026 Plan",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Results / guidance",
+        "filed": "2026-12-01",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026125551/ea0313848-424b3_elmet.htm",
+        "accession": "0001213900-26-125551",
+        "file_number": "333-300247",
+        "hits": [
+          {
+            "excerpt": "rovide to the public, the market price of our common stock may decline. We may, but are not obligated to, provide public guidance on our expected operating and financial results for future periods. Any such guidance will be comprised of forward-looking statements subject to the risks and uncertainties described in this prospectus and in our other public filings and public statements. Our actual results may n",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
         "filed": "2026-11-24",
         "form": "S-1",
         "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026123658/ea0313202-s1_elmet.htm",
@@ -1080,7 +1283,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "reviewed_context": [],
   "journal_posts": [

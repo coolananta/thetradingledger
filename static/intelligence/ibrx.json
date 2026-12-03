@@ -2,7 +2,7 @@
   "ticker": "IBRX",
   "company": "ImmunityBio, Inc.",
   "cik": 1326110,
-  "checked_at": "2026-12-01T02:11:47+00:00",
+  "checked_at": "2026-12-03T15:06:19+00:00",
   "shares_history": [
     {
       "asof": "2024-03-14",
@@ -90,6 +90,14 @@
     }
   ],
   "filings": [
+    {
+      "form": "8-K",
+      "filed": "2026-12-01",
+      "accession": "0001193125-26-483057",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526483057/0001193125-26-483057-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526483057/d194503d8k.htm"
+    },
     {
       "form": "424B5",
       "filed": "2026-11-23",
@@ -281,14 +289,6 @@
       "file_number": "333-278770",
       "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312525331242/0001193125-25-331242-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1326110/000119312525331242/d19212d424b5.htm"
-    },
-    {
-      "form": "8-K",
-      "filed": "2025-12-15",
-      "accession": "0001326110-25-000146",
-      "file_number": "001-37507",
-      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611025000146/0001326110-25-000146-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000132611025000146/ibrx-20251210.htm"
     }
   ],
   "financials": {
@@ -332,6 +332,16 @@
     }
   ],
   "filing_items": {
+    "0001193125-26-483057": [
+      {
+        "code": "1.01",
+        "label": "Entry into a material definitive agreement"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
     "0001193125-26-471020": [],
     "0001193125-26-470955": [
       {
@@ -545,20 +555,26 @@
         "label": "Financial statements and exhibits"
       }
     ],
-    "0001193125-25-331242": [],
-    "0001326110-25-000146": [
-      {
-        "code": "5.02",
-        "label": "Departure or appointment of directors/officers"
-      },
-      {
-        "code": "9.01",
-        "label": "Financial statements and exhibits"
-      }
-    ]
+    "0001193125-25-331242": []
   },
   "reviewed": [],
   "documents": [
+    {
+      "form": "8-K",
+      "filed": "2026-12-01",
+      "accession": "0001193125-26-483057",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526483057/0001193125-26-483057-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526483057/d194503d8k.htm",
+      "financing": [
+        {
+          "category": "Resale",
+          "excerpt": "Act”), and applicable state securities laws, and upon compliance with applicable stock exchange rules. The Company is not obligated to register the issuance or resale of the Settlement Shares or to substitute cash or other consideration for the Settlement Shares if those conditions are not satisfied. Any amount not paid when due will accrue interest at the Delaware legal rate, compounded quarterl",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": []
+    },
     {
       "form": "424B5",
       "filed": "2026-11-23",

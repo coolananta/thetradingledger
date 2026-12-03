@@ -2,7 +2,7 @@
   "ticker": "XCUR",
   "company": "EXICURE, INC.",
   "cik": 1698530,
-  "checked_at": "2026-12-01T02:11:36+00:00",
+  "checked_at": "2026-12-03T15:06:11+00:00",
   "shares_history": [
     {
       "asof": "2024-05-31",
@@ -90,6 +90,14 @@
     }
   ],
   "filings": [
+    {
+      "form": "8-K",
+      "filed": "2026-12-02",
+      "accession": "0001193125-26-484116",
+      "file_number": "001-39011",
+      "url": "https://www.sec.gov/Archives/edgar/data/1698530/000119312526484116/0001193125-26-484116-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1698530/000119312526484116/xcur-20261201.htm"
+    },
     {
       "form": "8-K",
       "filed": "2026-11-30",
@@ -281,14 +289,6 @@
       "file_number": "001-39011",
       "url": "https://www.sec.gov/Archives/edgar/data/1698530/000169853025000076/0001698530-25-000076-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1698530/000169853025000076/xcur-20250808.htm"
-    },
-    {
-      "form": "8-K",
-      "filed": "2025-08-04",
-      "accession": "0001698530-25-000071",
-      "file_number": "001-39011",
-      "url": "https://www.sec.gov/Archives/edgar/data/1698530/000169853025000071/0001698530-25-000071-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1698530/000169853025000071/xcur-20250804.htm"
     }
   ],
   "financials": {
@@ -312,6 +312,12 @@
   },
   "registrations": [],
   "filing_items": {
+    "0001193125-26-484116": [
+      {
+        "code": "7.01",
+        "label": "Regulation FD disclosure"
+      }
+    ],
     "0001193125-26-481733": [
       {
         "code": "1.01",
@@ -469,16 +475,20 @@
         "code": "9.01",
         "label": "Financial statements and exhibits"
       }
-    ],
-    "0001698530-25-000071": [
-      {
-        "code": "8.01",
-        "label": "Other events"
-      }
     ]
   },
   "reviewed": [],
   "documents": [
+    {
+      "form": "8-K",
+      "filed": "2026-12-02",
+      "accession": "0001193125-26-484116",
+      "file_number": "001-39011",
+      "url": "https://www.sec.gov/Archives/edgar/data/1698530/000119312526484116/0001193125-26-484116-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1698530/000119312526484116/xcur-20261201.htm",
+      "financing": [],
+      "catalysts": []
+    },
     {
       "form": "8-K",
       "filed": "2026-11-30",

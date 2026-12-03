@@ -7,7 +7,7 @@
     "ticker": "BOXL",
     "cik": 1624512,
     "company": "Boxlight Corp",
-    "checked_at": "2026-11-30T05:45:38+00:00",
+    "checked_at": "2026-12-03T15:06:07+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001624512.json",
     "shares_history": [
       {
@@ -96,6 +96,14 @@
       }
     ],
     "filings": [
+      {
+        "form": "8-K",
+        "filed": "2026-12-02",
+        "accession": "0001437749-26-038618",
+        "file_number": "001-37564",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926038618/0001437749-26-038618-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926038618/boxl20261202c_8k.htm"
+      },
       {
         "form": "424B3",
         "filed": "2026-11-20",
@@ -291,14 +299,6 @@
         "file_number": "001-37564",
         "url": "https://www.sec.gov/Archives/edgar/data/1624512/000162828026035636/0001628280-26-035636-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/1624512/000162828026035636/boxl-20260515.htm"
-      },
-      {
-        "form": "8-K",
-        "filed": "2026-04-23",
-        "accession": "0001628280-26-026846",
-        "file_number": "001-37564",
-        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000162828026026846/0001628280-26-026846-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1624512/000162828026026846/boxl-20260420.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -353,7 +353,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1624512,
-    "checked_at": "2026-11-30T05:45:38+00:00",
+    "checked_at": "2026-12-03T15:06:07+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -877,6 +877,22 @@
     },
     "events": [
       {
+        "filed": "2026-12-02",
+        "form": "8-K",
+        "accession": "0001437749-26-038618",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926038618/boxl20261202c_8k.htm",
+        "items": [
+          {
+            "code": "8.01",
+            "label": "Other events"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
         "filed": "2026-11-20",
         "form": "8-K",
         "accession": "0001213900-26-122576",
@@ -1159,21 +1175,45 @@
             "label": "Financial statements and exhibits"
           }
         ]
-      },
-      {
-        "filed": "2026-04-23",
-        "form": "8-K",
-        "accession": "0001628280-26-026846",
-        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000162828026026846/boxl-20260420.htm",
-        "items": [
-          {
-            "code": "3.01",
-            "label": "Listing or transfer deficiency notice"
-          }
-        ]
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-12-02",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926038618/boxl20261202c_8k.htm",
+        "accession": "0001437749-26-038618",
+        "file_number": "001-37564",
+        "hits": [
+          {
+            "excerpt": "ration, a Nevada corporation (the “Company”), issued a press release announcing that the Company closed the second tranche of its previously announced Series D Convertible Preferred Stock financing and received $2.0 million in gross proceeds. Following the closing of the second tranche, the Company has received aggregate gross proceeds of $7.5 million under the Series D financing. Had the Company completed t",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Equity line",
+        "filed": "2026-12-02",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926038618/boxl20261202c_8k.htm",
+        "accession": "0001437749-26-038618",
+        "file_number": "001-37564",
+        "hits": [
+          {
+            "excerpt": "t to risks and uncertainties that could cause actual results to differ materially, including the Company's ability to satisfy the conditions to sales under the equity line of credit; the market price and trading volume of the Class A common stock, which may limit the proceeds available under the equity line of credit; dilution resulting from conversions of the Series D Preferred Stock and issuances",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ons to sales under the equity line of credit; the market price and trading volume of the Class A common stock, which may limit the proceeds available under the equity line of credit; dilution resulting from conversions of the Series D Preferred Stock and issuances of Class A common stock; the Company's ability to regain and maintain compliance with Nasdaq listing requirements, including the outcome",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "Warrants",
@@ -1877,7 +1917,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "reviewed_context": [],
   "journal_posts": [

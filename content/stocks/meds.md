@@ -7,7 +7,7 @@
     "ticker": "MEDS",
     "cik": 2030763,
     "company": "DataMeds AI, Inc.",
-    "checked_at": "2026-12-01T02:11:57+00:00",
+    "checked_at": "2026-12-03T15:06:27+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002030763.json",
     "shares_history": [
       {
@@ -70,6 +70,22 @@
     "filings": [
       {
         "form": "8-K",
+        "filed": "2026-12-02",
+        "accession": "0001493152-26-055021",
+        "file_number": "001-42530",
+        "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226055021/0001493152-26-055021-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226055021/form8-k.htm"
+      },
+      {
+        "form": "EFFECT",
+        "filed": "2026-11-30",
+        "accession": "9999999995-26-003651",
+        "file_number": "333-298154",
+        "url": "https://www.sec.gov/Archives/edgar/data/2030763/999999999526003651/9999999995-26-003651-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/2030763/999999999526003651/xslEFFECTX01/primary_doc.xml"
+      },
+      {
+        "form": "8-K",
         "filed": "2026-11-30",
         "accession": "0001493152-26-054680",
         "file_number": "001-42530",
@@ -82,7 +98,8 @@
         "accession": "0001493152-26-054462",
         "file_number": "333-298154",
         "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226054462/0001493152-26-054462-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226054462/forms-1a.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226054462/forms-1a.htm",
+        "effect_notice": "https://www.sec.gov/Archives/edgar/data/2030763/999999999526003651/9999999995-26-003651-index.html"
       },
       {
         "form": "8-K",
@@ -154,7 +171,8 @@
         "accession": "0001493152-26-050986",
         "file_number": "333-298154",
         "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226050986/0001493152-26-050986-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226050986/forms-1a.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226050986/forms-1a.htm",
+        "effect_notice": "https://www.sec.gov/Archives/edgar/data/2030763/999999999526003651/9999999995-26-003651-index.html"
       },
       {
         "form": "8-K",
@@ -202,7 +220,8 @@
         "accession": "0001493152-26-046608",
         "file_number": "333-298154",
         "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226046608/0001493152-26-046608-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226046608/forms-1a.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226046608/forms-1a.htm",
+        "effect_notice": "https://www.sec.gov/Archives/edgar/data/2030763/999999999526003651/9999999995-26-003651-index.html"
       },
       {
         "form": "8-K",
@@ -250,23 +269,8 @@
         "accession": "0001493152-26-036665",
         "file_number": "333-298154",
         "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226036665/0001493152-26-036665-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226036665/forms-1.htm"
-      },
-      {
-        "form": "8-K",
-        "filed": "2026-08-04",
-        "accession": "0001493152-26-036005",
-        "file_number": "001-42530",
-        "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226036005/0001493152-26-036005-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226036005/form8-k.htm"
-      },
-      {
-        "form": "8-K",
-        "filed": "2026-07-29",
-        "accession": "0001493152-26-035058",
-        "file_number": "001-42530",
-        "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226035058/0001493152-26-035058-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226035058/form8-k.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226036665/forms-1.htm",
+        "effect_notice": "https://www.sec.gov/Archives/edgar/data/2030763/999999999526003651/9999999995-26-003651-index.html"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -276,8 +280,8 @@
   "registration_timelines": [
     {
       "file_number": "333-298154",
-      "status": "Registration filing observed; effectiveness not established",
-      "latest_date": "2026-11-27",
+      "status": "Effectiveness notice observed; current applicability unverified",
+      "latest_date": "2026-11-30",
       "events": [
         {
           "form": "S-1",
@@ -302,6 +306,12 @@
           "filed": "2026-11-27",
           "accession": "0001493152-26-054462",
           "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226054462/0001493152-26-054462-index.html"
+        },
+        {
+          "form": "EFFECT",
+          "filed": "2026-11-30",
+          "accession": "9999999995-26-003651",
+          "url": "https://www.sec.gov/Archives/edgar/data/2030763/999999999526003651/9999999995-26-003651-index.html"
         }
       ]
     },
@@ -328,7 +338,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 2030763,
-    "checked_at": "2026-12-01T02:11:57+00:00",
+    "checked_at": "2026-12-03T15:06:27+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -699,6 +709,22 @@
     },
     "events": [
       {
+        "filed": "2026-12-02",
+        "form": "8-K",
+        "accession": "0001493152-26-055021",
+        "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226055021/form8-k.htm",
+        "items": [
+          {
+            "code": "1.01",
+            "label": "Entry into a material definitive agreement"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
         "filed": "2026-11-30",
         "form": "8-K",
         "accession": "0001493152-26-054680",
@@ -939,38 +965,6 @@
         "form": "8-K",
         "accession": "0001493152-26-038475",
         "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226038475/form8-k.htm",
-        "items": [
-          {
-            "code": "8.01",
-            "label": "Other events"
-          },
-          {
-            "code": "9.01",
-            "label": "Financial statements and exhibits"
-          }
-        ]
-      },
-      {
-        "filed": "2026-08-04",
-        "form": "8-K",
-        "accession": "0001493152-26-036005",
-        "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226036005/form8-k.htm",
-        "items": [
-          {
-            "code": "1.01",
-            "label": "Entry into a material definitive agreement"
-          },
-          {
-            "code": "9.01",
-            "label": "Financial statements and exhibits"
-          }
-        ]
-      },
-      {
-        "filed": "2026-07-29",
-        "form": "8-K",
-        "accession": "0001493152-26-035058",
-        "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226035058/form8-k.htm",
         "items": [
           {
             "code": "8.01",
@@ -1260,7 +1254,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "reviewed_context": [],
   "seo_noindex": true

@@ -2,7 +2,7 @@
   "ticker": "BNAI",
   "cik": 1838163,
   "company": "Brand Engagement Network Inc.",
-  "checked_at": "2026-11-30T05:45:21+00:00",
+  "checked_at": "2026-12-03T15:05:48+00:00",
   "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001838163.json",
   "shares_history": [
     {
@@ -91,6 +91,14 @@
     }
   ],
   "filings": [
+    {
+      "form": "8-K",
+      "filed": "2026-12-01",
+      "accession": "0001493152-26-054790",
+      "file_number": "001-40130",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226054790/0001493152-26-054790-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226054790/form8-k.htm"
+    },
     {
       "form": "8-K",
       "filed": "2026-11-24",
@@ -282,14 +290,6 @@
       "file_number": "001-40130",
       "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226024040/0001493152-26-024040-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226024040/form8-k.htm"
-    },
-    {
-      "form": "10-Q",
-      "filed": "2026-05-15",
-      "accession": "0001493152-26-023892",
-      "file_number": "001-40130",
-      "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226023892/0001493152-26-023892-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226023892/form10-q.htm"
     }
   ],
   "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."

@@ -7,7 +7,7 @@
     "ticker": "IBRX",
     "cik": 1326110,
     "company": "ImmunityBio, Inc.",
-    "checked_at": "2026-12-01T02:11:47+00:00",
+    "checked_at": "2026-12-03T15:06:19+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326110.json",
     "shares_history": [
       {
@@ -96,6 +96,14 @@
       }
     ],
     "filings": [
+      {
+        "form": "8-K",
+        "filed": "2026-12-01",
+        "accession": "0001193125-26-483057",
+        "file_number": "001-37507",
+        "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526483057/0001193125-26-483057-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526483057/d194503d8k.htm"
+      },
       {
         "form": "424B5",
         "filed": "2026-11-23",
@@ -287,14 +295,6 @@
         "file_number": "333-278770",
         "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312525331242/0001193125-25-331242-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/1326110/000119312525331242/d19212d424b5.htm"
-      },
-      {
-        "form": "8-K",
-        "filed": "2025-12-15",
-        "accession": "0001326110-25-000146",
-        "file_number": "001-37507",
-        "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611025000146/0001326110-25-000146-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1326110/000132611025000146/ibrx-20251210.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -325,7 +325,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1326110,
-    "checked_at": "2026-12-01T02:11:47+00:00",
+    "checked_at": "2026-12-03T15:06:19+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -858,6 +858,22 @@
     },
     "events": [
       {
+        "filed": "2026-12-01",
+        "form": "8-K",
+        "accession": "0001193125-26-483057",
+        "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526483057/d194503d8k.htm",
+        "items": [
+          {
+            "code": "1.01",
+            "label": "Entry into a material definitive agreement"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
         "filed": "2026-11-23",
         "form": "8-K",
         "accession": "0001193125-26-470955",
@@ -1172,25 +1188,24 @@
             "label": "Financial statements and exhibits"
           }
         ]
-      },
-      {
-        "filed": "2025-12-15",
-        "form": "8-K",
-        "accession": "0001326110-25-000146",
-        "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611025000146/ibrx-20251210.htm",
-        "items": [
-          {
-            "code": "5.02",
-            "label": "Departure or appointment of directors/officers"
-          },
-          {
-            "code": "9.01",
-            "label": "Financial statements and exhibits"
-          }
-        ]
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-12-01",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526483057/d194503d8k.htm",
+        "accession": "0001193125-26-483057",
+        "file_number": "001-37507",
+        "hits": [
+          {
+            "excerpt": "Act”), and applicable state securities laws, and upon compliance with applicable stock exchange rules. The Company is not obligated to register the issuance or resale of the Settlement Shares or to substitute cash or other consideration for the Settlement Shares if those conditions are not satisfied. Any amount not paid when due will accrue interest at the Delaware legal rate, compounded quarterl",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "ATM",
@@ -1447,7 +1462,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "reviewed_context": [],
   "seo_noindex": true

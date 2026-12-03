@@ -7,7 +7,7 @@
     "ticker": "BIVI",
     "cik": 1580149,
     "company": "BIOVIE INC.",
-    "checked_at": "2026-11-30T05:45:35+00:00",
+    "checked_at": "2026-12-03T15:06:03+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001580149.json",
     "shares_history": [
       {
@@ -97,12 +97,21 @@
     ],
     "filings": [
       {
+        "form": "EFFECT",
+        "filed": "2026-12-02",
+        "accession": "9999999995-26-003682",
+        "file_number": "333-300263",
+        "url": "https://www.sec.gov/Archives/edgar/data/1580149/999999999526003682/9999999995-26-003682-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1580149/999999999526003682/xslEFFECTX01/primary_doc.xml"
+      },
+      {
         "form": "S-1",
         "filed": "2026-11-24",
         "accession": "0001520138-26-000524",
         "file_number": "333-300263",
         "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000524/0001520138-26-000524-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000524/bivi_s1.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000524/bivi_s1.htm",
+        "effect_notice": "https://www.sec.gov/Archives/edgar/data/1580149/999999999526003682/9999999995-26-003682-index.html"
       },
       {
         "form": "8-K",
@@ -288,14 +297,6 @@
         "file_number": "333-288525",
         "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013825000294/0001520138-25-000294-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013825000294/bivi_posam.htm"
-      },
-      {
-        "form": "424B3",
-        "filed": "2025-10-06",
-        "accession": "0001520138-25-000292",
-        "file_number": "333-288525",
-        "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013825000292/0001520138-25-000292-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013825000292/bivi_424b3.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -305,14 +306,20 @@
   "registration_timelines": [
     {
       "file_number": "333-300263",
-      "status": "Registration filing observed; effectiveness not established",
-      "latest_date": "2026-11-24",
+      "status": "Effectiveness notice observed; current applicability unverified",
+      "latest_date": "2026-12-02",
       "events": [
         {
           "form": "S-1",
           "filed": "2026-11-24",
           "accession": "0001520138-26-000524",
           "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000524/0001520138-26-000524-index.html"
+        },
+        {
+          "form": "EFFECT",
+          "filed": "2026-12-02",
+          "accession": "9999999995-26-003682",
+          "url": "https://www.sec.gov/Archives/edgar/data/1580149/999999999526003682/9999999995-26-003682-index.html"
         }
       ]
     },
@@ -396,12 +403,6 @@
       "latest_date": "2025-11-18",
       "events": [
         {
-          "form": "424B3",
-          "filed": "2025-10-06",
-          "accession": "0001520138-25-000292",
-          "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013825000292/0001520138-25-000292-index.html"
-        },
-        {
           "form": "POS AM",
           "filed": "2025-10-06",
           "accession": "0001520138-25-000294",
@@ -419,7 +420,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1580149,
-    "checked_at": "2026-11-30T05:45:35+00:00",
+    "checked_at": "2026-12-03T15:06:03+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

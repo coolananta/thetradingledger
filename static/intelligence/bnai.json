@@ -2,7 +2,7 @@
   "ticker": "BNAI",
   "company": "Brand Engagement Network Inc.",
   "cik": 1838163,
-  "checked_at": "2026-11-30T05:45:21+00:00",
+  "checked_at": "2026-12-03T15:05:48+00:00",
   "shares_history": [
     {
       "asof": "2024-05-10",
@@ -90,6 +90,14 @@
     }
   ],
   "filings": [
+    {
+      "form": "8-K",
+      "filed": "2026-12-01",
+      "accession": "0001493152-26-054790",
+      "file_number": "001-40130",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226054790/0001493152-26-054790-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226054790/form8-k.htm"
+    },
     {
       "form": "8-K",
       "filed": "2026-11-24",
@@ -281,14 +289,6 @@
       "file_number": "001-40130",
       "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226024040/0001493152-26-024040-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226024040/form8-k.htm"
-    },
-    {
-      "form": "10-Q",
-      "filed": "2026-05-15",
-      "accession": "0001493152-26-023892",
-      "file_number": "001-40130",
-      "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226023892/0001493152-26-023892-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226023892/form10-q.htm"
     }
   ],
   "financials": {
@@ -312,6 +312,16 @@
   },
   "registrations": [],
   "filing_items": {
+    "0001493152-26-054790": [
+      {
+        "code": "1.01",
+        "label": "Entry into a material definitive agreement"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
     "0001493152-26-053892": [
       {
         "code": "1.01",
@@ -560,11 +570,31 @@
         "code": "9.01",
         "label": "Financial statements and exhibits"
       }
-    ],
-    "0001493152-26-023892": []
+    ]
   },
   "reviewed": [],
   "documents": [
+    {
+      "form": "8-K",
+      "filed": "2026-12-01",
+      "accession": "0001493152-26-054790",
+      "file_number": "001-40130",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226054790/0001493152-26-054790-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226054790/form8-k.htm",
+      "financing": [
+        {
+          "category": "Warrants",
+          "excerpt": "each class: Trading Symbol(s): Name of each exchange on which registered: Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in R",
+          "qualifiers": []
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "ymbol(s): Name of each exchange on which registered: Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Secur",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": []
+    },
     {
       "form": "8-K",
       "filed": "2026-11-24",

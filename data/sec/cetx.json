@@ -2,7 +2,7 @@
   "ticker": "CETX",
   "cik": 1435064,
   "company": "CEMTREX INC",
-  "checked_at": "2026-11-30T05:45:33+00:00",
+  "checked_at": "2026-12-03T15:06:01+00:00",
   "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001435064.json",
   "shares_history": [
     {
@@ -91,6 +91,14 @@
     }
   ],
   "filings": [
+    {
+      "form": "8-K",
+      "filed": "2026-12-01",
+      "accession": "0001437749-26-038564",
+      "file_number": "001-37464",
+      "url": "https://www.sec.gov/Archives/edgar/data/1435064/000143774926038564/0001437749-26-038564-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1435064/000143774926038564/cetx20261201_8k.htm"
+    },
     {
       "form": "8-K",
       "filed": "2026-10-09",
@@ -282,14 +290,6 @@
       "file_number": "001-37464",
       "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225027163/0001493152-25-027163-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225027163/form8-k.htm"
-    },
-    {
-      "form": "8-K",
-      "filed": "2025-11-19",
-      "accession": "0001493152-25-024257",
-      "file_number": "001-37464",
-      "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225024257/0001493152-25-024257-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225024257/form8-k.htm"
     }
   ],
   "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."

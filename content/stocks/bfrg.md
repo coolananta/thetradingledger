@@ -7,7 +7,7 @@
     "ticker": "BFRG",
     "cik": 1829247,
     "company": "BullFrog AI Holdings, Inc.",
-    "checked_at": "2026-12-01T02:11:51+00:00",
+    "checked_at": "2026-12-03T15:06:23+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001829247.json",
     "shares_history": [
       {
@@ -96,6 +96,14 @@
       }
     ],
     "filings": [
+      {
+        "form": "8-K",
+        "filed": "2026-12-03",
+        "accession": "0001628280-26-076909",
+        "file_number": "001-41600",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026076909/0001628280-26-076909-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026076909/bfrg-20261201.htm"
+      },
       {
         "form": "8-K",
         "filed": "2026-11-25",
@@ -288,15 +296,6 @@
         "file_number": "001-41600",
         "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315225019360/0001493152-25-019360-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/1829247/000149315225019360/form8-k.htm"
-      },
-      {
-        "form": "S-1",
-        "filed": "2025-10-10",
-        "accession": "0001493152-25-017809",
-        "file_number": "333-290840",
-        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315225017809/0001493152-25-017809-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1829247/000149315225017809/forms-1.htm",
-        "effect_notice": "https://www.sec.gov/Archives/edgar/data/1829247/999999999525003387/9999999995-25-003387-index.html"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -354,12 +353,6 @@
       "latest_date": "2025-12-01",
       "events": [
         {
-          "form": "S-1",
-          "filed": "2025-10-10",
-          "accession": "0001493152-25-017809",
-          "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315225017809/0001493152-25-017809-index.html"
-        },
-        {
           "form": "EFFECT",
           "filed": "2025-11-25",
           "accession": "9999999995-25-003387",
@@ -377,7 +370,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1829247,
-    "checked_at": "2026-12-01T02:11:51+00:00",
+    "checked_at": "2026-12-03T15:06:23+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -811,6 +804,22 @@
     },
     "events": [
       {
+        "filed": "2026-12-03",
+        "form": "8-K",
+        "accession": "0001628280-26-076909",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026076909/bfrg-20261201.htm",
+        "items": [
+          {
+            "code": "8.01",
+            "label": "Other events"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
         "filed": "2026-11-25",
         "form": "8-K",
         "accession": "0001493152-26-054121",
@@ -1012,6 +1021,21 @@
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-12-03",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026076909/bfrg-20261201.htm",
+        "accession": "0001628280-26-076909",
+        "file_number": "001-41600",
+        "hits": [
+          {
+            "excerpt": "bol Name of each exchange on which registered Common Stock, par value $0.00001 per share BFRG The Nasdaq Stock Market LLC (The Nasdaq Capital Market) Tradeable Warrants BFRGW The Nasdaq Stock Market LLC (The Nasdaq Capital Market) Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 12b-2 of the Exchange Act. Emerging growth company x If an emerging grow",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "Warrants",
@@ -1717,7 +1741,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "reviewed_context": [],
   "seo_noindex": true

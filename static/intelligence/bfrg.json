@@ -2,7 +2,7 @@
   "ticker": "BFRG",
   "company": "BullFrog AI Holdings, Inc.",
   "cik": 1829247,
-  "checked_at": "2026-12-01T02:11:51+00:00",
+  "checked_at": "2026-12-03T15:06:23+00:00",
   "shares_history": [
     {
       "asof": "2024-03-27",
@@ -90,6 +90,14 @@
     }
   ],
   "filings": [
+    {
+      "form": "8-K",
+      "filed": "2026-12-03",
+      "accession": "0001628280-26-076909",
+      "file_number": "001-41600",
+      "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026076909/0001628280-26-076909-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026076909/bfrg-20261201.htm"
+    },
     {
       "form": "8-K",
       "filed": "2026-11-25",
@@ -282,15 +290,6 @@
       "file_number": "001-41600",
       "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315225019360/0001493152-25-019360-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1829247/000149315225019360/form8-k.htm"
-    },
-    {
-      "form": "S-1",
-      "filed": "2025-10-10",
-      "accession": "0001493152-25-017809",
-      "file_number": "333-290840",
-      "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315225017809/0001493152-25-017809-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1829247/000149315225017809/forms-1.htm",
-      "effect_notice": "https://www.sec.gov/Archives/edgar/data/1829247/999999999525003387/9999999995-25-003387-index.html"
     }
   ],
   "financials": {
@@ -363,12 +362,6 @@
       "latest_date": "2025-12-01",
       "events": [
         {
-          "form": "S-1",
-          "filed": "2025-10-10",
-          "accession": "0001493152-25-017809",
-          "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315225017809/0001493152-25-017809-index.html"
-        },
-        {
           "form": "EFFECT",
           "filed": "2025-11-25",
           "accession": "9999999995-25-003387",
@@ -384,6 +377,16 @@
     }
   ],
   "filing_items": {
+    "0001628280-26-076909": [
+      {
+        "code": "8.01",
+        "label": "Other events"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
     "0001493152-26-054121": [
       {
         "code": "8.01",
@@ -523,11 +526,26 @@
         "code": "9.01",
         "label": "Financial statements and exhibits"
       }
-    ],
-    "0001493152-25-017809": []
+    ]
   },
   "reviewed": [],
   "documents": [
+    {
+      "form": "8-K",
+      "filed": "2026-12-03",
+      "accession": "0001628280-26-076909",
+      "file_number": "001-41600",
+      "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026076909/0001628280-26-076909-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026076909/bfrg-20261201.htm",
+      "financing": [
+        {
+          "category": "Warrants",
+          "excerpt": "bol Name of each exchange on which registered Common Stock, par value $0.00001 per share BFRG The Nasdaq Stock Market LLC (The Nasdaq Capital Market) Tradeable Warrants BFRGW The Nasdaq Stock Market LLC (The Nasdaq Capital Market) Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 12b-2 of the Exchange Act. Emerging growth company x If an emerging grow",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": []
+    },
     {
       "form": "8-K",
       "filed": "2026-11-25",

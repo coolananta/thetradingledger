@@ -7,7 +7,7 @@
     "ticker": "CETX",
     "cik": 1435064,
     "company": "CEMTREX INC",
-    "checked_at": "2026-11-30T05:45:33+00:00",
+    "checked_at": "2026-12-03T15:06:01+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001435064.json",
     "shares_history": [
       {
@@ -96,6 +96,14 @@
       }
     ],
     "filings": [
+      {
+        "form": "8-K",
+        "filed": "2026-12-01",
+        "accession": "0001437749-26-038564",
+        "file_number": "001-37464",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000143774926038564/0001437749-26-038564-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1435064/000143774926038564/cetx20261201_8k.htm"
+      },
       {
         "form": "8-K",
         "filed": "2026-10-09",
@@ -287,14 +295,6 @@
         "file_number": "001-37464",
         "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225027163/0001493152-25-027163-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225027163/form8-k.htm"
-      },
-      {
-        "form": "8-K",
-        "filed": "2025-11-19",
-        "accession": "0001493152-25-024257",
-        "file_number": "001-37464",
-        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225024257/0001493152-25-024257-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225024257/form8-k.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -337,7 +337,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1435064,
-    "checked_at": "2026-11-30T05:45:33+00:00",
+    "checked_at": "2026-12-03T15:06:01+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -825,6 +825,26 @@
     },
     "events": [
       {
+        "filed": "2026-12-01",
+        "form": "8-K",
+        "accession": "0001437749-26-038564",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000143774926038564/cetx20261201_8k.htm",
+        "items": [
+          {
+            "code": "3.03",
+            "label": "Material modification of security-holder rights"
+          },
+          {
+            "code": "5.03",
+            "label": "Amendments to charter or bylaws"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
         "filed": "2026-10-09",
         "form": "8-K",
         "accession": "0001437749-26-032398",
@@ -1099,25 +1119,58 @@
             "label": "Unregistered sales of equity securities"
           }
         ]
-      },
-      {
-        "filed": "2025-11-19",
-        "form": "8-K",
-        "accession": "0001493152-25-024257",
-        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225024257/form8-k.htm",
-        "items": [
-          {
-            "code": "1.01",
-            "label": "Entry into a material definitive agreement"
-          },
-          {
-            "code": "9.01",
-            "label": "Financial statements and exhibits"
-          }
-        ]
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-12-01",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000143774926038564/cetx20261201_8k.htm",
+        "accession": "0001437749-26-038564",
+        "file_number": "001-37464",
+        "hits": [
+          {
+            "excerpt": "lit will be that (i) the number of shares of common stock issued and outstanding will be reduced to one-sixth that amount, and (ii) all outstanding options and warrants (other than the Adjustable Warrants defined below) entitling the holders thereof to purchase shares of common stock will enable such holders to purchase, upon exercise of their options or warrants, one-sixth of the number of shar",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "hares of common stock issued and outstanding will be reduced to one-sixth that amount, and (ii) all outstanding options and warrants (other than the Adjustable Warrants defined below) entitling the holders thereof to purchase shares of common stock will enable such holders to purchase, upon exercise of their options or warrants, one-sixth of the number of shares of common stock which such holder",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-12-01",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000143774926038564/cetx20261201_8k.htm",
+        "accession": "0001437749-26-038564",
+        "file_number": "001-37464",
+        "hits": [
+          {
+            "excerpt": "to Articles of Incorporation or Bylaws; Change in Fiscal Year. The Board of Directors of Cemtrex, Inc., a Delaware corporation (the “Company”), has approved a reverse stock split of the Company’s issued and outstanding shares of common stock, par value $0.001 per share (“Common Stock”), at a ratio of 1-for-6 (the “Reverse Split”). The Reverse Split will become effective on Friday, December 11, 2026, at 12",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-12-01",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000143774926038564/cetx20261201_8k.htm",
+        "accession": "0001437749-26-038564",
+        "file_number": "001-37464",
+        "hits": [
+          {
+            "excerpt": "to Articles of Incorporation or Bylaws; Change in Fiscal Year. The Board of Directors of Cemtrex, Inc., a Delaware corporation (the “Company”), has approved a reverse stock split of the Company’s issued and outstanding shares of common stock, par value $0.001 per share (“Common Stock”), at a ratio of 1-for-6 (the “Reverse Split”). The Reverse Split will become effective on Friday, December 11, 2026, at 12",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "Warrants",
@@ -1413,7 +1466,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "reviewed_context": [],
   "seo_noindex": true

@@ -7,7 +7,7 @@
     "ticker": "BNAI",
     "cik": 1838163,
     "company": "Brand Engagement Network Inc.",
-    "checked_at": "2026-11-30T05:45:21+00:00",
+    "checked_at": "2026-12-03T15:05:48+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001838163.json",
     "shares_history": [
       {
@@ -96,6 +96,14 @@
       }
     ],
     "filings": [
+      {
+        "form": "8-K",
+        "filed": "2026-12-01",
+        "accession": "0001493152-26-054790",
+        "file_number": "001-40130",
+        "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226054790/0001493152-26-054790-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226054790/form8-k.htm"
+      },
       {
         "form": "8-K",
         "filed": "2026-11-24",
@@ -287,14 +295,6 @@
         "file_number": "001-40130",
         "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226024040/0001493152-26-024040-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226024040/form8-k.htm"
-      },
-      {
-        "form": "10-Q",
-        "filed": "2026-05-15",
-        "accession": "0001493152-26-023892",
-        "file_number": "001-40130",
-        "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226023892/0001493152-26-023892-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226023892/form10-q.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -305,7 +305,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1838163,
-    "checked_at": "2026-11-30T05:45:21+00:00",
+    "checked_at": "2026-12-03T15:05:48+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -802,6 +802,22 @@
     },
     "events": [
       {
+        "filed": "2026-12-01",
+        "form": "8-K",
+        "accession": "0001493152-26-054790",
+        "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226054790/form8-k.htm",
+        "items": [
+          {
+            "code": "1.01",
+            "label": "Entry into a material definitive agreement"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
         "filed": "2026-11-24",
         "form": "8-K",
         "accession": "0001493152-26-053892",
@@ -1175,6 +1191,25 @@
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-12-01",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226054790/form8-k.htm",
+        "accession": "0001493152-26-054790",
+        "file_number": "001-40130",
+        "hits": [
+          {
+            "excerpt": "each class: Trading Symbol(s): Name of each exchange on which registered: Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in R",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ymbol(s): Name of each exchange on which registered: Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Secur",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "Warrants",
@@ -1577,7 +1612,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "reviewed_context": [],
   "seo_noindex": true

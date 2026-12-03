@@ -7,7 +7,7 @@
     "ticker": "PAVS",
     "cik": 1751876,
     "company": "Paranovus Entertainment Technology Ltd.",
-    "checked_at": "2026-12-01T02:12:04+00:00",
+    "checked_at": "2026-12-03T15:06:33+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001751876.json",
     "shares_history": [
       {
@@ -47,6 +47,14 @@
       }
     ],
     "filings": [
+      {
+        "form": "6-K",
+        "filed": "2026-12-03",
+        "accession": "0001929980-26-000616",
+        "file_number": "001-39098",
+        "url": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000616/0001929980-26-000616-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000616/pavs_6k.htm"
+      },
       {
         "form": "20-F",
         "filed": "2026-08-14",
@@ -239,14 +247,6 @@
         "file_number": "001-39098",
         "url": "https://www.sec.gov/Archives/edgar/data/1751876/000192998025000740/0001929980-25-000740-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/1751876/000192998025000740/pavs_6k.htm"
-      },
-      {
-        "form": "6-K",
-        "filed": "2025-11-19",
-        "accession": "0001929980-25-000726",
-        "file_number": "001-39098",
-        "url": "https://www.sec.gov/Archives/edgar/data/1751876/000192998025000726/0001929980-25-000726-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1751876/000192998025000726/pavs_6k.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -295,7 +295,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1751876,
-    "checked_at": "2026-12-01T02:12:04+00:00",
+    "checked_at": "2026-12-03T15:06:33+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -781,6 +781,13 @@
     },
     "events": [
       {
+        "filed": "2026-12-03",
+        "form": "6-K",
+        "accession": "0001929980-26-000616",
+        "url": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000616/pavs_6k.htm",
+        "items": []
+      },
+      {
         "filed": "2026-08-05",
         "form": "6-K",
         "accession": "0001929980-26-000415",
@@ -905,16 +912,32 @@
         "accession": "0001929980-25-000740",
         "url": "https://www.sec.gov/Archives/edgar/data/1751876/000192998025000740/pavs_6k.htm",
         "items": []
-      },
-      {
-        "filed": "2025-11-19",
-        "form": "6-K",
-        "accession": "0001929980-25-000726",
-        "url": "https://www.sec.gov/Archives/edgar/data/1751876/000192998025000726/pavs_6k.htm",
-        "items": []
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-12-03",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000616/pavs_6k.htm",
+        "accession": "0001929980-26-000616",
+        "file_number": "001-39098",
+        "hits": [
+          {
+            "excerpt": "ll Option Certain shareholders of the Target, who collectively own 29% of the equity interests of the Target as of the date of the Acquisition Agreement (the “ Selling Shareholders ”) entered into an undertaking (the “ Selling Shareholders Undertaking ”), pursuant to which, for the twelve (12) months following the closing, ListCo will have the irrevocable right, but not the obligation, to purchase from the",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          },
+          {
+            "excerpt": "ely own 29% of the equity interests of the Target as of the date of the Acquisition Agreement (the “ Selling Shareholders ”) entered into an undertaking (the “ Selling Shareholders Undertaking ”), pursuant to which, for the twelve (12) months following the closing, ListCo will have the irrevocable right, but not the obligation, to purchase from the Selling Shareholders an aggregate number of capital shares",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "ATM",
@@ -1326,7 +1349,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "reviewed_context": [],
   "journal_posts": [

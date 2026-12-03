@@ -7,7 +7,7 @@
     "ticker": "OFAL",
     "cik": 2036307,
     "company": "OFA Group",
-    "checked_at": "2026-11-30T05:45:31+00:00",
+    "checked_at": "2026-12-03T15:05:59+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002036307.json",
     "shares_history": [
       {
@@ -296,7 +296,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 2036307,
-    "checked_at": "2026-11-30T05:45:31+00:00",
+    "checked_at": "2026-12-03T15:05:59+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

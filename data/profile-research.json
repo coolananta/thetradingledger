@@ -1040,7 +1040,7 @@
   },
   "AKAN": {
     "cik": 1888014,
-    "checked_at": "2026-12-01T02:11:44+00:00",
+    "checked_at": "2026-12-03T15:06:18+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -1459,13 +1459,6 @@
         "form": "6-K",
         "accession": "0001213900-26-037156",
         "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026037156/ea0284265-6k_akanda.htm",
-        "items": []
-      },
-      {
-        "filed": "2026-02-27",
-        "form": "6-K",
-        "accession": "0001213900-26-021516",
-        "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026021516/ea0279025-6k_akanda.htm",
         "items": []
       }
     ],
@@ -4630,7 +4623,7 @@
   },
   "BFRG": {
     "cik": 1829247,
-    "checked_at": "2026-12-01T02:11:51+00:00",
+    "checked_at": "2026-12-03T15:06:23+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -5064,6 +5057,22 @@
     },
     "events": [
       {
+        "filed": "2026-12-03",
+        "form": "8-K",
+        "accession": "0001628280-26-076909",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026076909/bfrg-20261201.htm",
+        "items": [
+          {
+            "code": "8.01",
+            "label": "Other events"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
         "filed": "2026-11-25",
         "form": "8-K",
         "accession": "0001493152-26-054121",
@@ -5265,6 +5274,21 @@
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-12-03",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026076909/bfrg-20261201.htm",
+        "accession": "0001628280-26-076909",
+        "file_number": "001-41600",
+        "hits": [
+          {
+            "excerpt": "bol Name of each exchange on which registered Common Stock, par value $0.00001 per share BFRG The Nasdaq Stock Market LLC (The Nasdaq Capital Market) Tradeable Warrants BFRGW The Nasdaq Stock Market LLC (The Nasdaq Capital Market) Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 12b-2 of the Exchange Act. Emerging growth company x If an emerging grow",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "Warrants",
@@ -5970,7 +5994,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "BIAF": {
     "cik": 1712762,
@@ -7221,7 +7245,7 @@
   },
   "BIVI": {
     "cik": 1580149,
-    "checked_at": "2026-11-30T05:45:35+00:00",
+    "checked_at": "2026-12-03T15:06:03+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -8391,7 +8415,7 @@
   },
   "BNAI": {
     "cik": 1838163,
-    "checked_at": "2026-11-30T05:45:21+00:00",
+    "checked_at": "2026-12-03T15:05:48+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -8888,6 +8912,22 @@
     },
     "events": [
       {
+        "filed": "2026-12-01",
+        "form": "8-K",
+        "accession": "0001493152-26-054790",
+        "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226054790/form8-k.htm",
+        "items": [
+          {
+            "code": "1.01",
+            "label": "Entry into a material definitive agreement"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
         "filed": "2026-11-24",
         "form": "8-K",
         "accession": "0001493152-26-053892",
@@ -9261,6 +9301,25 @@
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-12-01",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226054790/form8-k.htm",
+        "accession": "0001493152-26-054790",
+        "file_number": "001-40130",
+        "hits": [
+          {
+            "excerpt": "each class: Trading Symbol(s): Name of each exchange on which registered: Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in R",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ymbol(s): Name of each exchange on which registered: Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Secur",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "Warrants",
@@ -9663,7 +9722,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "BNGO": {
     "cik": 1411690,
@@ -10973,7 +11032,7 @@
   },
   "BOXL": {
     "cik": 1624512,
-    "checked_at": "2026-11-30T05:45:38+00:00",
+    "checked_at": "2026-12-03T15:06:07+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -11497,6 +11556,22 @@
     },
     "events": [
       {
+        "filed": "2026-12-02",
+        "form": "8-K",
+        "accession": "0001437749-26-038618",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926038618/boxl20261202c_8k.htm",
+        "items": [
+          {
+            "code": "8.01",
+            "label": "Other events"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
         "filed": "2026-11-20",
         "form": "8-K",
         "accession": "0001213900-26-122576",
@@ -11779,21 +11854,45 @@
             "label": "Financial statements and exhibits"
           }
         ]
-      },
-      {
-        "filed": "2026-04-23",
-        "form": "8-K",
-        "accession": "0001628280-26-026846",
-        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000162828026026846/boxl-20260420.htm",
-        "items": [
-          {
-            "code": "3.01",
-            "label": "Listing or transfer deficiency notice"
-          }
-        ]
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-12-02",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926038618/boxl20261202c_8k.htm",
+        "accession": "0001437749-26-038618",
+        "file_number": "001-37564",
+        "hits": [
+          {
+            "excerpt": "ration, a Nevada corporation (the “Company”), issued a press release announcing that the Company closed the second tranche of its previously announced Series D Convertible Preferred Stock financing and received $2.0 million in gross proceeds. Following the closing of the second tranche, the Company has received aggregate gross proceeds of $7.5 million under the Series D financing. Had the Company completed t",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Equity line",
+        "filed": "2026-12-02",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926038618/boxl20261202c_8k.htm",
+        "accession": "0001437749-26-038618",
+        "file_number": "001-37564",
+        "hits": [
+          {
+            "excerpt": "t to risks and uncertainties that could cause actual results to differ materially, including the Company's ability to satisfy the conditions to sales under the equity line of credit; the market price and trading volume of the Class A common stock, which may limit the proceeds available under the equity line of credit; dilution resulting from conversions of the Series D Preferred Stock and issuances",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ons to sales under the equity line of credit; the market price and trading volume of the Class A common stock, which may limit the proceeds available under the equity line of credit; dilution resulting from conversions of the Series D Preferred Stock and issuances of Class A common stock; the Company's ability to regain and maintain compliance with Nasdaq listing requirements, including the outcome",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "Warrants",
@@ -12497,11 +12596,11 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "CETX": {
     "cik": 1435064,
-    "checked_at": "2026-11-30T05:45:33+00:00",
+    "checked_at": "2026-12-03T15:06:01+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -12989,6 +13088,26 @@
     },
     "events": [
       {
+        "filed": "2026-12-01",
+        "form": "8-K",
+        "accession": "0001437749-26-038564",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000143774926038564/cetx20261201_8k.htm",
+        "items": [
+          {
+            "code": "3.03",
+            "label": "Material modification of security-holder rights"
+          },
+          {
+            "code": "5.03",
+            "label": "Amendments to charter or bylaws"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
         "filed": "2026-10-09",
         "form": "8-K",
         "accession": "0001437749-26-032398",
@@ -13263,25 +13382,58 @@
             "label": "Unregistered sales of equity securities"
           }
         ]
-      },
-      {
-        "filed": "2025-11-19",
-        "form": "8-K",
-        "accession": "0001493152-25-024257",
-        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225024257/form8-k.htm",
-        "items": [
-          {
-            "code": "1.01",
-            "label": "Entry into a material definitive agreement"
-          },
-          {
-            "code": "9.01",
-            "label": "Financial statements and exhibits"
-          }
-        ]
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-12-01",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000143774926038564/cetx20261201_8k.htm",
+        "accession": "0001437749-26-038564",
+        "file_number": "001-37464",
+        "hits": [
+          {
+            "excerpt": "lit will be that (i) the number of shares of common stock issued and outstanding will be reduced to one-sixth that amount, and (ii) all outstanding options and warrants (other than the Adjustable Warrants defined below) entitling the holders thereof to purchase shares of common stock will enable such holders to purchase, upon exercise of their options or warrants, one-sixth of the number of shar",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "hares of common stock issued and outstanding will be reduced to one-sixth that amount, and (ii) all outstanding options and warrants (other than the Adjustable Warrants defined below) entitling the holders thereof to purchase shares of common stock will enable such holders to purchase, upon exercise of their options or warrants, one-sixth of the number of shares of common stock which such holder",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-12-01",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000143774926038564/cetx20261201_8k.htm",
+        "accession": "0001437749-26-038564",
+        "file_number": "001-37464",
+        "hits": [
+          {
+            "excerpt": "to Articles of Incorporation or Bylaws; Change in Fiscal Year. The Board of Directors of Cemtrex, Inc., a Delaware corporation (the “Company”), has approved a reverse stock split of the Company’s issued and outstanding shares of common stock, par value $0.001 per share (“Common Stock”), at a ratio of 1-for-6 (the “Reverse Split”). The Reverse Split will become effective on Friday, December 11, 2026, at 12",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-12-01",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1435064/000143774926038564/cetx20261201_8k.htm",
+        "accession": "0001437749-26-038564",
+        "file_number": "001-37464",
+        "hits": [
+          {
+            "excerpt": "to Articles of Incorporation or Bylaws; Change in Fiscal Year. The Board of Directors of Cemtrex, Inc., a Delaware corporation (the “Company”), has approved a reverse stock split of the Company’s issued and outstanding shares of common stock, par value $0.001 per share (“Common Stock”), at a ratio of 1-for-6 (the “Reverse Split”). The Reverse Split will become effective on Friday, December 11, 2026, at 12",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "Warrants",
@@ -13577,11 +13729,11 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "CLRO": {
     "cik": 840715,
-    "checked_at": "2026-12-01T02:12:00+00:00",
+    "checked_at": "2026-12-03T15:06:29+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -18963,7 +19115,7 @@
   },
   "ELMT": {
     "cik": 2101698,
-    "checked_at": "2026-12-01T02:11:40+00:00",
+    "checked_at": "2026-12-03T15:06:14+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -19445,6 +19597,180 @@
       {
         "kind": "financing",
         "category": "Warrants",
+        "filed": "2026-12-01",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026125551/ea0313848-424b3_elmet.htm",
+        "accession": "0001213900-26-125551",
+        "file_number": "333-300247",
+        "hits": [
+          {
+            "excerpt": "m PROSPECTUS PROSPECTUS Filed pursuant to Rule 424(b)(3) Registration No. 333-300247 Up to 5,675,506 Shares of Common Stock Issuable upon Exercise of the Penny Warrant Up to 1,891,835 Shares of Common Stock Issuable upon Exercise of the Strike Price Warrant This prospectus relates to the resale from time to time of up to an aggregate of 7,567,341 shares of common stock, par value $0.001 (our “c",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "5,675,506 Shares of Common Stock Issuable upon Exercise of the Penny Warrant Up to 1,891,835 Shares of Common Stock Issuable upon Exercise of the Strike Price Warrant This prospectus relates to the resale from time to time of up to an aggregate of 7,567,341 shares of common stock, par value $0.001 (our “common stock”), of The Elmet Group Co., a Delaware corporation (which we refer to herein as",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-12-01",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026125551/ea0313848-424b3_elmet.htm",
+        "accession": "0001213900-26-125551",
+        "file_number": "333-300247",
+        "hits": [
+          {
+            "excerpt": "g $1.235 billion or more in annual gross revenues; (ii) the end of fiscal year 2031; (iii) our issuance, in a three year period, of more than $1 billion in non-convertible debt; and (iv) the end of the fiscal year in which the market value of our common stock held by non-affiliates exceeds $700 million on the last business day of our second fiscal quarter. We have elected to take advantage of certain of",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ng the fifth anniversary of our initial public offering; ● the date on which we have, during the previous three-year period, issued more than $1 billion in non-convertible debt; or ● the date on which we are deemed to be a “large accelerated filer” under the Exchange Act. 52 As a result of our “emerging growth company” status, we may use exemptions from various reporting requirements that would otherwis",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-12-01",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026125551/ea0313848-424b3_elmet.htm",
+        "accession": "0001213900-26-125551",
+        "file_number": "333-300247",
+        "hits": [
+          {
+            "excerpt": "strike price warrants (the “Strike Price Warrant,” and together with the Penny Warrant, the “Warrants”). We issued the Warrant to the Selling Stockholder in a private placement pursuant to an investment agreement, dated September 11, 2026 (the “Investment Agreement”), which closed on September 14, 2026. The Penny Warrants and Strike Price Warrant have an exercise price of $0.001 per share and $15.92 per",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "Reorganization (as defined in this prospectus) on January 2, 2026, did not conduct any activities other than those incidental to our formation and our initial public offering. Beginning with the consummation of the Reorganization on January 2, 2026, we conduct our business through our operating subsidiaries. Basis of Presentation Except as otherwise disclosed in this prospectus, the historical consoli",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-12-01",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026125551/ea0313848-424b3_elmet.htm",
+        "accession": "0001213900-26-125551",
+        "file_number": "333-300247",
+        "hits": [
+          {
+            "excerpt": "alue $0.001 (our “common stock”), of The Elmet Group Co., a Delaware corporation (which we refer to herein as “we,” “us,” “our,” or the “Company”), held by the selling stockholders identified in this prospectus or its permitted transferees (the “Selling Stockholder”). The shares of our common stock registered for resale pursuant to the registration statement of which this prospectus forms a part include (i)",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ther offering at a price per share that is equal to or greater than the price per share paid by the investors who purchase from the Selling Stockholder in this resale offering, and investors purchasing shares or other securities in the future could have rights superior to existing stockholders. Our stockholders will incur dilution upon the issuance of shares of common stock under our 2026 Plan or",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-12-01",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026125551/ea0313848-424b3_elmet.htm",
+        "accession": "0001213900-26-125551",
+        "file_number": "333-300247",
+        "hits": [
+          {
+            "excerpt": "price that is less than the exercise price of the original award. Equitable Adjustments In the event of a merger, consolidation, recapitalization, stock split, reverse stock split, reorganization, split-up, spin-off, combination, repurchase or other change in corporate structure affecting the Shares, the Administrator will adjust (i) the number and class of shares which may be delivered under the 2026 Plan",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "butions will be refunded. Adjustments upon recapitalization. If the number of outstanding Shares is changed by a stock dividend, recapitalization, stock split, reverse stock split, subdivision, combination, reclassification, or similar change in our capital structure without consideration, then the Administrator will proportionately adjust the number and class of Shares that are available under the ESPP, t",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-12-01",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026125551/ea0313848-424b3_elmet.htm",
+        "accession": "0001213900-26-125551",
+        "file_number": "333-300247",
+        "hits": [
+          {
+            "excerpt": "nating and Governance Committee but will continue to serve as a member of the Company’s Board. In connection with his appointment, the Company and Mr. Homiller entered into an agreement substantially in the form of the Company’s Form of Executive Employment Letter, whereby Mr. Homiller will receive an annual base salary of $300,000 and be eligible for an annual incentive bonus of between 50% and 100% of his base",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Acquisition / strategic transaction",
+        "filed": "2026-12-01",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026125551/ea0313848-424b3_elmet.htm",
+        "accession": "0001213900-26-125551",
+        "file_number": "333-300247",
+        "hits": [
+          {
+            "excerpt": "s LLC was formed under the laws of the State of Maine on January 2, 2015. Elmet Technologies LLC was formed to acquire the assets of Elmet Technologies Inc. We completed the acquisition of the assets pursuant to a Secured Party UCC Article 9 sale, saving two U.S. manufacturing facilities which had been in operation since 1929, and the approximately 200 jobs associated with them, from closure. We later became the",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-12-01",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026125551/ea0313848-424b3_elmet.htm",
+        "accession": "0001213900-26-125551",
+        "file_number": "333-300247",
+        "hits": [
+          {
+            "excerpt": "strike price warrants (the “Strike Price Warrant,” and together with the Penny Warrant, the “Warrants”). We issued the Warrant to the Selling Stockholder in a private placement pursuant to an investment agreement, dated September 11, 2026 (the “Investment Agreement”), which closed on September 14, 2026. The Penny Warrants and Strike Price Warrant have an exercise price of $0.001 per share and $15.92 per",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-12-01",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026125551/ea0313848-424b3_elmet.htm",
+        "accession": "0001213900-26-125551",
+        "file_number": "333-300247",
+        "hits": [
+          {
+            "excerpt": "price that is less than the exercise price of the original award. Equitable Adjustments In the event of a merger, consolidation, recapitalization, stock split, reverse stock split, reorganization, split-up, spin-off, combination, repurchase or other change in corporate structure affecting the Shares, the Administrator will adjust (i) the number and class of shares which may be delivered under the 2026 Plan",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Results / guidance",
+        "filed": "2026-12-01",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026125551/ea0313848-424b3_elmet.htm",
+        "accession": "0001213900-26-125551",
+        "file_number": "333-300247",
+        "hits": [
+          {
+            "excerpt": "rovide to the public, the market price of our common stock may decline. We may, but are not obligated to, provide public guidance on our expected operating and financial results for future periods. Any such guidance will be comprised of forward-looking statements subject to the risks and uncertainties described in this prospectus and in our other public filings and public statements. Our actual results may n",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
         "filed": "2026-11-24",
         "form": "S-1",
         "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026123658/ea0313202-s1_elmet.htm",
@@ -19770,7 +20096,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "FCUV": {
     "cik": 1590418,
@@ -20840,7 +21166,7 @@
   },
   "FTFT": {
     "cik": 1066923,
-    "checked_at": "2026-12-01T02:11:49+00:00",
+    "checked_at": "2026-12-03T15:06:22+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -22071,7 +22397,7 @@
   },
   "GNS": {
     "cik": 1847806,
-    "checked_at": "2026-11-30T05:45:36+00:00",
+    "checked_at": "2026-12-03T15:06:05+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -24940,7 +25266,7 @@
   },
   "HCTI": {
     "cik": 1839285,
-    "checked_at": "2026-11-30T05:45:27+00:00",
+    "checked_at": "2026-12-03T15:05:56+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -25904,7 +26230,7 @@
   },
   "IBRX": {
     "cik": 1326110,
-    "checked_at": "2026-12-01T02:11:47+00:00",
+    "checked_at": "2026-12-03T15:06:19+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -26437,6 +26763,22 @@
     },
     "events": [
       {
+        "filed": "2026-12-01",
+        "form": "8-K",
+        "accession": "0001193125-26-483057",
+        "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526483057/d194503d8k.htm",
+        "items": [
+          {
+            "code": "1.01",
+            "label": "Entry into a material definitive agreement"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
         "filed": "2026-11-23",
         "form": "8-K",
         "accession": "0001193125-26-470955",
@@ -26751,25 +27093,24 @@
             "label": "Financial statements and exhibits"
           }
         ]
-      },
-      {
-        "filed": "2025-12-15",
-        "form": "8-K",
-        "accession": "0001326110-25-000146",
-        "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611025000146/ibrx-20251210.htm",
-        "items": [
-          {
-            "code": "5.02",
-            "label": "Departure or appointment of directors/officers"
-          },
-          {
-            "code": "9.01",
-            "label": "Financial statements and exhibits"
-          }
-        ]
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-12-01",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526483057/d194503d8k.htm",
+        "accession": "0001193125-26-483057",
+        "file_number": "001-37507",
+        "hits": [
+          {
+            "excerpt": "Act”), and applicable state securities laws, and upon compliance with applicable stock exchange rules. The Company is not obligated to register the issuance or resale of the Settlement Shares or to substitute cash or other consideration for the Settlement Shares if those conditions are not satisfied. Any amount not paid when due will accrue interest at the Delaware legal rate, compounded quarterl",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "ATM",
@@ -27026,7 +27367,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "IMCC": {
     "cik": 1792030,
@@ -29295,7 +29636,7 @@
   },
   "JWEL": {
     "cik": 1805594,
-    "checked_at": "2026-11-30T05:45:19+00:00",
+    "checked_at": "2026-12-03T15:05:47+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -34668,7 +35009,7 @@
   },
   "MEDS": {
     "cik": 2030763,
-    "checked_at": "2026-12-01T02:11:57+00:00",
+    "checked_at": "2026-12-03T15:06:27+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -35039,6 +35380,22 @@
     },
     "events": [
       {
+        "filed": "2026-12-02",
+        "form": "8-K",
+        "accession": "0001493152-26-055021",
+        "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226055021/form8-k.htm",
+        "items": [
+          {
+            "code": "1.01",
+            "label": "Entry into a material definitive agreement"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
         "filed": "2026-11-30",
         "form": "8-K",
         "accession": "0001493152-26-054680",
@@ -35279,38 +35636,6 @@
         "form": "8-K",
         "accession": "0001493152-26-038475",
         "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226038475/form8-k.htm",
-        "items": [
-          {
-            "code": "8.01",
-            "label": "Other events"
-          },
-          {
-            "code": "9.01",
-            "label": "Financial statements and exhibits"
-          }
-        ]
-      },
-      {
-        "filed": "2026-08-04",
-        "form": "8-K",
-        "accession": "0001493152-26-036005",
-        "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226036005/form8-k.htm",
-        "items": [
-          {
-            "code": "1.01",
-            "label": "Entry into a material definitive agreement"
-          },
-          {
-            "code": "9.01",
-            "label": "Financial statements and exhibits"
-          }
-        ]
-      },
-      {
-        "filed": "2026-07-29",
-        "form": "8-K",
-        "accession": "0001493152-26-035058",
-        "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226035058/form8-k.htm",
         "items": [
           {
             "code": "8.01",
@@ -35600,7 +35925,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "NRSN": {
     "cik": 1875091,
@@ -36149,7 +36474,7 @@
   },
   "NXL": {
     "cik": 1527352,
-    "checked_at": "2026-12-01T02:11:34+00:00",
+    "checked_at": "2026-12-03T15:06:09+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -37576,7 +37901,7 @@
   },
   "OFAL": {
     "cik": 2036307,
-    "checked_at": "2026-11-30T05:45:31+00:00",
+    "checked_at": "2026-12-03T15:05:59+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -40147,7 +40472,7 @@
   },
   "PAVS": {
     "cik": 1751876,
-    "checked_at": "2026-12-01T02:12:04+00:00",
+    "checked_at": "2026-12-03T15:06:33+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -40633,6 +40958,13 @@
     },
     "events": [
       {
+        "filed": "2026-12-03",
+        "form": "6-K",
+        "accession": "0001929980-26-000616",
+        "url": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000616/pavs_6k.htm",
+        "items": []
+      },
+      {
         "filed": "2026-08-05",
         "form": "6-K",
         "accession": "0001929980-26-000415",
@@ -40757,16 +41089,32 @@
         "accession": "0001929980-25-000740",
         "url": "https://www.sec.gov/Archives/edgar/data/1751876/000192998025000740/pavs_6k.htm",
         "items": []
-      },
-      {
-        "filed": "2025-11-19",
-        "form": "6-K",
-        "accession": "0001929980-25-000726",
-        "url": "https://www.sec.gov/Archives/edgar/data/1751876/000192998025000726/pavs_6k.htm",
-        "items": []
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-12-03",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000616/pavs_6k.htm",
+        "accession": "0001929980-26-000616",
+        "file_number": "001-39098",
+        "hits": [
+          {
+            "excerpt": "ll Option Certain shareholders of the Target, who collectively own 29% of the equity interests of the Target as of the date of the Acquisition Agreement (the “ Selling Shareholders ”) entered into an undertaking (the “ Selling Shareholders Undertaking ”), pursuant to which, for the twelve (12) months following the closing, ListCo will have the irrevocable right, but not the obligation, to purchase from the",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          },
+          {
+            "excerpt": "ely own 29% of the equity interests of the Target as of the date of the Acquisition Agreement (the “ Selling Shareholders ”) entered into an undertaking (the “ Selling Shareholders Undertaking ”), pursuant to which, for the twelve (12) months following the closing, ListCo will have the irrevocable right, but not the obligation, to purchase from the Selling Shareholders an aggregate number of capital shares",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "ATM",
@@ -41178,7 +41526,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "PCLA": {
     "cik": 2018462,
@@ -41385,7 +41733,7 @@
   },
   "PLAG": {
     "cik": 1117057,
-    "checked_at": "2026-11-30T05:45:29+00:00",
+    "checked_at": "2026-12-03T15:05:57+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -41868,6 +42216,42 @@
     },
     "events": [
       {
+        "filed": "2026-12-03",
+        "form": "8-K",
+        "accession": "0001213900-26-126226",
+        "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026126226/ea0314402-8k_planet.htm",
+        "items": [
+          {
+            "code": "8.01",
+            "label": "Other events"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
+        "filed": "2026-12-01",
+        "form": "8-K",
+        "accession": "0001213900-26-125142",
+        "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026125142/ea0313887-8k_planet.htm",
+        "items": [
+          {
+            "code": "1.01",
+            "label": "Entry into a material definitive agreement"
+          },
+          {
+            "code": "8.01",
+            "label": "Other events"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
         "filed": "2026-11-25",
         "form": "8-K",
         "accession": "0001213900-26-123863",
@@ -42094,38 +42478,6 @@
             "label": "Financial statements and exhibits"
           }
         ]
-      },
-      {
-        "filed": "2025-12-09",
-        "form": "8-K",
-        "accession": "0001213900-25-119572",
-        "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390025119572/ea0268911-8k_planet.htm",
-        "items": [
-          {
-            "code": "3.01",
-            "label": "Listing or transfer deficiency notice"
-          },
-          {
-            "code": "9.01",
-            "label": "Financial statements and exhibits"
-          }
-        ]
-      },
-      {
-        "filed": "2025-12-01",
-        "form": "8-K",
-        "accession": "0001213900-25-116289",
-        "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390025116289/ea0267832-8k_planet.htm",
-        "items": [
-          {
-            "code": "7.01",
-            "label": "Regulation FD disclosure"
-          },
-          {
-            "code": "9.01",
-            "label": "Financial statements and exhibits"
-          }
-        ]
       }
     ],
     "evidence": [
@@ -42262,7 +42614,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 8
   },
   "POM": {
     "cik": 1877971,
@@ -42636,7 +42988,7 @@
   },
   "QNRX": {
     "cik": 1671502,
-    "checked_at": "2026-11-30T05:45:23+00:00",
+    "checked_at": "2026-12-03T15:05:51+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -43678,7 +44030,7 @@
   },
   "RETO": {
     "cik": 1687277,
-    "checked_at": "2026-12-01T02:12:02+00:00",
+    "checked_at": "2026-12-03T15:06:30+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -47885,7 +48237,7 @@
   },
   "SLS": {
     "cik": 1390478,
-    "checked_at": "2026-12-01T02:11:38+00:00",
+    "checked_at": "2026-12-03T15:06:12+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -54302,7 +54654,7 @@
   },
   "WHLR": {
     "cik": 1527541,
-    "checked_at": "2026-12-01T02:11:55+00:00",
+    "checked_at": "2026-12-03T15:06:25+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -55122,7 +55474,7 @@
   },
   "WXM": {
     "cik": 1979610,
-    "checked_at": "2026-11-30T05:45:25+00:00",
+    "checked_at": "2026-12-03T15:05:52+00:00",
     "financial": {
       "assets": {
         "label": "Current assets",
@@ -56732,7 +57084,7 @@
   },
   "XCUR": {
     "cik": 1698530,
-    "checked_at": "2026-12-01T02:11:36+00:00",
+    "checked_at": "2026-12-03T15:06:11+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -57257,6 +57609,18 @@
     },
     "events": [
       {
+        "filed": "2026-12-02",
+        "form": "8-K",
+        "accession": "0001193125-26-484116",
+        "url": "https://www.sec.gov/Archives/edgar/data/1698530/000119312526484116/xcur-20261201.htm",
+        "items": [
+          {
+            "code": "7.01",
+            "label": "Regulation FD disclosure"
+          }
+        ]
+      },
+      {
         "filed": "2026-11-30",
         "form": "8-K",
         "accession": "0001193125-26-481733",
@@ -57515,18 +57879,6 @@
             "label": "Financial statements and exhibits"
           }
         ]
-      },
-      {
-        "filed": "2025-08-04",
-        "form": "8-K",
-        "accession": "0001698530-25-000071",
-        "url": "https://www.sec.gov/Archives/edgar/data/1698530/000169853025000071/xcur-20250804.htm",
-        "items": [
-          {
-            "code": "8.01",
-            "label": "Other events"
-          }
-        ]
       }
     ],
     "evidence": [
@@ -57722,7 +58074,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "YXT": {
     "cik": 1872090,
