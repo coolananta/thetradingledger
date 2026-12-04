@@ -7,7 +7,7 @@
     "ticker": "BNGO",
     "cik": 1411690,
     "company": "Bionano Genomics, Inc.",
-    "checked_at": "2026-12-02T10:57:10+00:00",
+    "checked_at": "2026-12-04T20:54:05+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001411690.json",
     "shares_history": [
       {
@@ -96,6 +96,14 @@
       }
     ],
     "filings": [
+      {
+        "form": "8-K",
+        "filed": "2026-12-03",
+        "accession": "0001411690-26-000062",
+        "file_number": "001-38613",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000062/0001411690-26-000062-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000062/bngo-20261201.htm"
+      },
       {
         "form": "10-Q",
         "filed": "2026-11-10",
@@ -290,14 +298,6 @@
         "file_number": "001-38613",
         "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169025000092/0001411690-25-000092-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/1411690/000141169025000092/bngo-20251113.htm"
-      },
-      {
-        "form": "424B5",
-        "filed": "2025-10-17",
-        "accession": "0001140361-25-038488",
-        "file_number": "333-270459",
-        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000114036125038488/0001140361-25-038488-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1411690/000114036125038488/ef20057316_424b5.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -360,25 +360,12 @@
           "url": "https://www.sec.gov/Archives/edgar/data/1411690/999999999526003447/9999999995-26-003447-index.html"
         }
       ]
-    },
-    {
-      "file_number": "333-270459",
-      "status": "No registration or effectiveness notice in captured window",
-      "latest_date": "2025-10-17",
-      "events": [
-        {
-          "form": "424B5",
-          "filed": "2025-10-17",
-          "accession": "0001140361-25-038488",
-          "url": "https://www.sec.gov/Archives/edgar/data/1411690/000114036125038488/0001140361-25-038488-index.html"
-        }
-      ]
     }
   ],
   "reference_prices": [],
   "profile": {
     "cik": 1411690,
-    "checked_at": "2026-12-02T10:57:10+00:00",
+    "checked_at": "2026-12-04T20:54:05+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -920,6 +907,30 @@
     },
     "events": [
       {
+        "filed": "2026-12-03",
+        "form": "8-K",
+        "accession": "0001411690-26-000062",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000062/bngo-20261201.htm",
+        "items": [
+          {
+            "code": "1.01",
+            "label": "Entry into a material definitive agreement"
+          },
+          {
+            "code": "3.02",
+            "label": "Unregistered sales of equity securities"
+          },
+          {
+            "code": "8.01",
+            "label": "Other events"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
         "filed": "2026-11-10",
         "form": "8-K",
         "accession": "0001411690-26-000058",
@@ -1109,6 +1120,95 @@
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-12-03",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000062/bngo-20261201.htm",
+        "accession": "0001411690-26-000062",
+        "file_number": "001-38613",
+        "hits": [
+          {
+            "excerpt": "shares of Common Stock or other securities of the Company. Item 8.01 Other Events. The Company and H.C. Wainwright & Co., LLC mutually agreed to terminate the At the Market Offering Agreement, dated as of February 21, 2025, effective at the closing of the Private Placements. On December 2, 2026, the Company issued a press release announcing the Private Placements, a copy of which is attached hereto as Exhibi",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-12-03",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000062/bngo-20261201.htm",
+        "accession": "0001411690-26-000062",
+        "file_number": "001-38613",
+        "hits": [
+          {
+            "excerpt": "’s common stock, par value $0.0001 per share (“Common Stock”), at a purchase price of $0.871 per Investor Share, and (ii) an aggregate of 25,450,980 pre-funded warrants (the “Pre-Funded Warrants”) to purchase up to 25,450,980 shares of Common Stock (the “Pre-Funded Warrant Shares”), at a purchase price of $0.8709 per Pre-Funded Warrant, which equals the purchase price per Investor Share less the",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "$0.0001 per share (“Common Stock”), at a purchase price of $0.871 per Investor Share, and (ii) an aggregate of 25,450,980 pre-funded warrants (the “Pre-Funded Warrants”) to purchase up to 25,450,980 shares of Common Stock (the “Pre-Funded Warrant Shares”), at a purchase price of $0.8709 per Pre-Funded Warrant, which equals the purchase price per Investor Share less the $0.0001 per share exercis",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-12-03",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000062/bngo-20261201.htm",
+        "accession": "0001411690-26-000062",
+        "file_number": "001-38613",
+        "hits": [
+          {
+            "excerpt": "se Agreement”) with certain institutional accredited investors (the “Investors”), pursuant to which the Company agreed to issue and sell to the Investors, in a private placement (the “Investor Private Placement”), (i) an aggregate of 3,085,185 shares (the “Investor Shares”) of the Company’s common stock, par value $0.0001 per share (“Common Stock”), at a purchase price of $0.871 per Investor Share, and (",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "tutional accredited investors (the “Investors”), pursuant to which the Company agreed to issue and sell to the Investors, in a private placement (the “Investor Private Placement”), (i) an aggregate of 3,085,185 shares (the “Investor Shares”) of the Company’s common stock, par value $0.0001 per share (“Common Stock”), at a purchase price of $0.871 per Investor Share, and (ii) an aggregate of 25,450,980 pr",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-12-03",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000062/bngo-20261201.htm",
+        "accession": "0001411690-26-000062",
+        "file_number": "001-38613",
+        "hits": [
+          {
+            "excerpt": "The Pre-Funded Warrants may be exercised for cash or, if no effective registration statement under the Securities Act of 1933, as amended, is available for the resale of the underlying shares of Common Stock, on a cashless basis. A holder of Pre-Funded Warrants may not exercise any portion of its Pre-Funded Warrants to the extent that the holder, together with its affiliates, would beneficially o",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "Under the Registration Rights Agreement, the Company has agreed to file a registration statement with the Securities and Exchange Commission providing for the resale of the Investor Shares and the Pre-Funded Warrant Shares within 30 business days following the closing date of the Investor Private Placement, and to use commercially reasonable efforts to cause such registration statement to be dec",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-12-03",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000062/bngo-20261201.htm",
+        "accession": "0001411690-26-000062",
+        "file_number": "001-38613",
+        "hits": [
+          {
+            "excerpt": "n 13(a) of the Exchange Act. ☐ Item 1.01 Entry into a Material Definitive Agreement. On December 1, 2026, Bionano Genomics, Inc. (the “Company”) entered into a securities purchase agreement (the “Investor Purchase Agreement”) with certain institutional accredited investors (the “Investors”), pursuant to which the Company agreed to issue and sell to the Investors, in a private placement (the “Investor Private Placeme",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "ATM",
@@ -1680,7 +1780,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "reviewed_context": [],
   "seo_noindex": true

@@ -7,7 +7,7 @@
     "ticker": "OMH",
     "cik": 1944902,
     "company": "Ohmyswift Ltd",
-    "checked_at": "2026-12-02T10:57:00+00:00",
+    "checked_at": "2026-12-04T20:53:54+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001944902.json",
     "shares_history": [
       {
@@ -40,6 +40,14 @@
       }
     ],
     "filings": [
+      {
+        "form": "6-K",
+        "filed": "2026-12-04",
+        "accession": "0001213900-26-126674",
+        "file_number": "001-41647",
+        "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026126674/0001213900-26-126674-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026126674/ea0314284-6k_ohmyswift.htm"
+      },
       {
         "form": "6-K",
         "filed": "2026-12-01",
@@ -231,14 +239,6 @@
         "file_number": "001-41647",
         "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026070191/0001213900-26-070191-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026070191/ea0293604-6k_ohmyhome.htm"
-      },
-      {
-        "form": "6-K",
-        "filed": "2026-06-15",
-        "accession": "0001213900-26-068534",
-        "file_number": "001-41647",
-        "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026068534/0001213900-26-068534-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026068534/ea0294763-6k_ohmyhome.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -287,7 +287,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1944902,
-    "checked_at": "2026-12-02T10:57:00+00:00",
+    "checked_at": "2026-12-04T20:53:54+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -586,6 +586,13 @@
     },
     "events": [
       {
+        "filed": "2026-12-04",
+        "form": "6-K",
+        "accession": "0001213900-26-126674",
+        "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026126674/ea0314284-6k_ohmyswift.htm",
+        "items": []
+      },
+      {
         "filed": "2026-12-01",
         "form": "6-K",
         "accession": "0001213900-26-125481",
@@ -716,13 +723,6 @@
         "form": "6-K",
         "accession": "0001213900-26-070191",
         "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026070191/ea0293604-6k_ohmyhome.htm",
-        "items": []
-      },
-      {
-        "filed": "2026-06-15",
-        "form": "6-K",
-        "accession": "0001213900-26-068534",
-        "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026068534/ea0294763-6k_ohmyhome.htm",
         "items": []
       }
     ],
@@ -949,7 +949,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "reviewed_context": [],
   "seo_noindex": true

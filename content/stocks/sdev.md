@@ -7,7 +7,7 @@
     "ticker": "SDEV",
     "cik": 1389545,
     "company": "Stablecoin Development Corp",
-    "checked_at": "2026-12-01T02:12:30+00:00",
+    "checked_at": "2026-12-04T20:53:47+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001389545.json",
     "shares_history": [
       {
@@ -380,7 +380,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1389545,
-    "checked_at": "2026-12-01T02:12:30+00:00",
+    "checked_at": "2026-12-04T20:53:47+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

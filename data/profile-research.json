@@ -2210,7 +2210,7 @@
   },
   "AMIX": {
     "cik": 1617867,
-    "checked_at": "2026-12-02T10:57:15+00:00",
+    "checked_at": "2026-12-04T20:54:11+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -3295,7 +3295,7 @@
   },
   "APVO": {
     "cik": 1671584,
-    "checked_at": "2026-12-02T10:56:57+00:00",
+    "checked_at": "2026-12-04T20:53:52+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -4098,33 +4098,148 @@
             "label": "Financial statements and exhibits"
           }
         ]
-      },
-      {
-        "filed": "2026-05-27",
-        "form": "8-K",
-        "accession": "0001193125-26-241867",
-        "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526241867/apvo-20260525.htm",
-        "items": [
-          {
-            "code": "1.01",
-            "label": "Entry into a material definitive agreement"
-          },
-          {
-            "code": "3.02",
-            "label": "Unregistered sales of equity securities"
-          },
-          {
-            "code": "7.01",
-            "label": "Regulation FD disclosure"
-          },
-          {
-            "code": "9.01",
-            "label": "Financial statements and exhibits"
-          }
-        ]
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-12-03",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526486942/apvo-2026-_november_424b.htm",
+        "accession": "0001193125-26-486942",
+        "file_number": "333-300184",
+        "hits": [
+          {
+            "excerpt": "nts or other securities are exercised, converted or exchanged, stockholders may experience further dilution. For example, on April 28, 2025, we entered into an At The Market Offering Agreement (the “Sales Agreement”) with Roth Capital Partners (“Roth”). The Sales Agreement provides that, upon the terms and subject to the conditions set forth therein, we may issue and sell through Roth, acting as sales agent,",
+            "qualifiers": [
+              "Non-binding / conditional wording",
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-12-03",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526486942/apvo-2026-_november_424b.htm",
+        "accession": "0001193125-26-486942",
+        "file_number": "333-300184",
+        "hits": [
+          {
+            "excerpt": "424B4 Filed Pursuant to Rule 424(b)(3) Registration No. 333-300184 PROSPECTUS Up to 13,888,890 Shares of Common Stock Issuable Upon the Exercise of Inducement Warrants This prospectus relates to the resale from time to time by certain selling stockholders named herein (the “Selling Stockholders”) of up to 13,888,890 shares of Common Stock, par value $0.001 per share (“Common Stock”), of Aptevo",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "Stock, par value $0.001 per share (“Common Stock”), of Aptevo Therapeutics Inc. (the “Company,” “us” or “we”), issuable upon exercise of common stock purchase warrants to purchase up to 13,888,890 shares of Common Stock issued to certain holders of the Company’s existing warrants (the “Inducement Warrants,” and the shares of Common Stock issuable upon exercise thereof, the “Inducement Warrant S",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-12-03",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526486942/apvo-2026-_november_424b.htm",
+        "accession": "0001193125-26-486942",
+        "file_number": "333-300184",
+        "hits": [
+          {
+            "excerpt": "rants issued in 2024 with exercise prices ranging from $428.40 to $17,982 per share. 2025 Equity Offerings and Common Warrants On April 4, 2025, we completed a registered direct offering and a concurrent private placement (the “April 4, 2025 Offering”), in which we issued 4,901 shares of common stock and accompanying common warrants to purchase up to an aggregate of 9,803 shares of common stock at an exercise pri",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "nging from $428.40 to $17,982 per share. 2025 Equity Offerings and Common Warrants On April 4, 2025, we completed a registered direct offering and a concurrent private placement (the “April 4, 2025 Offering”), in which we issued 4,901 shares of common stock and accompanying common warrants to purchase up to an aggregate of 9,803 shares of common stock at an exercise price of $428.40 per share for a combi",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-12-03",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526486942/apvo-2026-_november_424b.htm",
+        "accession": "0001193125-26-486942",
+        "file_number": "333-300184",
+        "hits": [
+          {
+            "excerpt": "US Up to 13,888,890 Shares of Common Stock Issuable Upon the Exercise of Inducement Warrants This prospectus relates to the resale from time to time by certain selling stockholders named herein (the “Selling Stockholders”) of up to 13,888,890 shares of Common Stock, par value $0.001 per share (“Common Stock”), of Aptevo Therapeutics Inc. (the “Company,” “us” or “we”), issuable upon exercise of common stock",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ck Issuable Upon the Exercise of Inducement Warrants This prospectus relates to the resale from time to time by certain selling stockholders named herein (the “Selling Stockholders”) of up to 13,888,890 shares of Common Stock, par value $0.001 per share (“Common Stock”), of Aptevo Therapeutics Inc. (the “Company,” “us” or “we”), issuable upon exercise of common stock purchase warrants to purchase up to 13,8",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-12-03",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526486942/apvo-2026-_november_424b.htm",
+        "accession": "0001193125-26-486942",
+        "file_number": "333-300184",
+        "hits": [
+          {
+            "excerpt": "Form 10-Q for the quarter ended September 30, 2026 and we believe we are in compliance with the Stockholders’ Equity Rule. On December 29, 2025, we effected a reverse stock split of our Common Stock at the reverse split ratio of 1-for-18. Nasdaq requires that we maintain a minimum closing bid price of $1.00 per share, among other requirements. If the closing bid price of our Common Stock remains below $1.",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "“Bid Price Requirement”), we would not be eligible for a 180-day cure period from Nasdaq to regain compliance with such requirement because we have conducted a reverse stock split in the past year and thus we would be subject to immediate delisting. In addition, under Nasdaq Listing Rule 5810(c)(3)(A)(iv), if we fail to meet the Bid Price Requirement and we have effected one or more reverse stock splits ov",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Regulatory / clinical",
+        "filed": "2026-12-03",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526486942/apvo-2026-_november_424b.htm",
+        "accession": "0001193125-26-486942",
+        "file_number": "333-300184",
+        "hits": [
+          {
+            "excerpt": "f our product candidates, particularly in specific patient populations, our ability to develop and commercialize any product candidates, expectations regarding clinical trial data, statements regarding potential milestone payments, potential partnerships and collaborations, the advancement of our clinical and preclinical trials, our goals and milestones, our expectations regarding the size of the patient p",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-12-03",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526486942/apvo-2026-_november_424b.htm",
+        "accession": "0001193125-26-486942",
+        "file_number": "333-300184",
+        "hits": [
+          {
+            "excerpt": "rants issued in 2024 with exercise prices ranging from $428.40 to $17,982 per share. 2025 Equity Offerings and Common Warrants On April 4, 2025, we completed a registered direct offering and a concurrent private placement (the “April 4, 2025 Offering”), in which we issued 4,901 shares of common stock and accompanying common warrants to purchase up to an aggregate of 9,803 shares of common stock at an exercise pri",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-12-03",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526486942/apvo-2026-_november_424b.htm",
+        "accession": "0001193125-26-486942",
+        "file_number": "333-300184",
+        "hits": [
+          {
+            "excerpt": "Form 10-Q for the quarter ended September 30, 2026 and we believe we are in compliance with the Stockholders’ Equity Rule. On December 29, 2025, we effected a reverse stock split of our Common Stock at the reverse split ratio of 1-for-18. Nasdaq requires that we maintain a minimum closing bid price of $1.00 per share, among other requirements. If the closing bid price of our Common Stock remains below $1.",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "ATM",
@@ -4619,7 +4734,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "BFRG": {
     "cik": 1829247,
@@ -5998,7 +6113,7 @@
   },
   "BIAF": {
     "cik": 1712762,
-    "checked_at": "2026-12-02T10:57:13+00:00",
+    "checked_at": "2026-12-04T20:54:09+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -6675,41 +6790,172 @@
             "label": "Financial statements and exhibits"
           }
         ]
-      },
-      {
-        "filed": "2026-09-11",
-        "form": "8-K",
-        "accession": "0001493152-26-042304",
-        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226042304/form8-k.htm",
-        "items": [
-          {
-            "code": "7.01",
-            "label": "Regulation FD disclosure"
-          },
-          {
-            "code": "9.01",
-            "label": "Financial statements and exhibits"
-          }
-        ]
-      },
-      {
-        "filed": "2026-09-09",
-        "form": "8-K",
-        "accession": "0001493152-26-041894",
-        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226041894/form8-k.htm",
-        "items": [
-          {
-            "code": "8.01",
-            "label": "Other events"
-          },
-          {
-            "code": "9.01",
-            "label": "Financial statements and exhibits"
-          }
-        ]
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-12-03",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226055272/form424b3.htm",
+        "accession": "0001493152-26-055272",
+        "file_number": "333-300194",
+        "hits": [
+          {
+            "excerpt": "of our common stock, par value $0.007 per share (“Common Stock”), which are comprised of (i) 980,072 shares of Common Stock issuable upon exercise of Series C warrants (the “Private Placement Warrants”) issued pursuant to a securities purchase agreement entered into by and between us and one of the selling stockholders dated October 8, 2026 (the “Purchase Agreement”), and (ii) 19,601 shares of",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          },
+          {
+            "excerpt": "0.007 per share (“Common Stock”), which are comprised of (i) 980,072 shares of Common Stock issuable upon exercise of Series C warrants (the “Private Placement Warrants”) issued pursuant to a securities purchase agreement entered into by and between us and one of the selling stockholders dated October 8, 2026 (the “Purchase Agreement”), and (ii) 19,601 shares of Common Stock issuable upon exerci",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-12-03",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226055272/form424b3.htm",
+        "accession": "0001493152-26-055272",
+        "file_number": "333-300194",
+        "hits": [
+          {
+            "excerpt": "l gross revenues exceed $1.235 billion, (3) the date on which we have, during the immediately preceding three-year period, issued more than $1.0 billion in non-convertible debt securities or (4) the date on which we are deemed to be a large accelerated filer under the rules of the SEC. We may choose to take advantage of some but not all of these reduced burdens. For example, we have taken advantage of t",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "es of our Common Stock outstanding as of November 19, 2026, and excludes: ● 3,333 shares of Common Stock issuable upon the conversion of 150 shares of Series B Convertible Preferred Stock at an initial conversion price of $45.00 per share; ● 2,241,533 shares of Common Stock issuable upon exercise of outstanding warrants with a weighted average exercise price of $22.05; ● 23,229 shares of Common Stock issuabl",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-12-03",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226055272/form424b3.htm",
+        "accession": "0001493152-26-055272",
+        "file_number": "333-300194",
+        "hits": [
+          {
+            "excerpt": "stock, par value $0.007 per share (“Common Stock”), which are comprised of (i) 980,072 shares of Common Stock issuable upon exercise of Series C warrants (the “Private Placement Warrants”) issued pursuant to a securities purchase agreement entered into by and between us and one of the selling stockholders dated October 8, 2026 (the “Purchase Agreement”), and (ii) 19,601 shares of Common Stock issuable up",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          },
+          {
+            "excerpt": "026 (the “Purchase Agreement”), and (ii) 19,601 shares of Common Stock issuable upon exercise of warrants (the “Placement Agent Warrants” and together with the Private Placement Warrants, the “Warrants”) issued pursuant to the placement agency agreement dated October 8, 2026, by and between us and WallachBeth Capital LLC (the “Placement Agent”). We are not selling any Common Stock under this prospectus a",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-12-03",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226055272/form424b3.htm",
+        "accession": "0001493152-26-055272",
+        "file_number": "333-300194",
+        "hits": [
+          {
+            "excerpt": "424B3 1 form424b3.htm 424B3 PROSPECTUS Filed Pursuant to Rule 424(b)(3) Registration No. 333-300194 999,673 Shares of Common Stock The selling stockholders named in this prospectus may use this prospectus to offer and resell from time to time an aggregate of 999,673 shares of our common stock, par value $0.007 per share (“Common Stock”), which are comprised of (i) 980,072 shares of",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ercise of Series C warrants (the “Private Placement Warrants”) issued pursuant to a securities purchase agreement entered into by and between us and one of the selling stockholders dated October 8, 2026 (the “Purchase Agreement”), and (ii) 19,601 shares of Common Stock issuable upon exercise of warrants (the “Placement Agent Warrants” and together with the Private Placement Warrants, the “Warrants”) issued",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-12-03",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226055272/form424b3.htm",
+        "accession": "0001493152-26-055272",
+        "file_number": "333-300194",
+        "hits": [
+          {
+            "excerpt": "rsion rate of the Series A Preferred Stock. The conversion rate of Series A Preferred Stock into Common Stock is initially 1 for 7 (as adjusted for the 1-for-7 reverse stock split) but is subject to further adjustment in the event of a stock split, stock dividend or similar event. Following the automatic conversion of the Series A Preferred Stock shares into Common Stock immediately prior to the closing of",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-12-03",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226055272/form424b3.htm",
+        "accession": "0001493152-26-055272",
+        "file_number": "333-300194",
+        "hits": [
+          {
+            "excerpt": ", independent registered public accounting firm, as set forth in their report thereon (which contains an explanatory paragraph describing conditions that raise substantial doubt about bioAffinity Technologies, Inc.’s ability to continue as a going concern as described in Note 1 to the consolidated financial statements) appearing elsewhere in the documents incorporated by reference, and are included in reliance upon such report given on the authority of such firm as experts in acco",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-12-03",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226055272/form424b3.htm",
+        "accession": "0001493152-26-055272",
+        "file_number": "333-300194",
+        "hits": [
+          {
+            "excerpt": "on of its CyPath® Lung test for surveillance of lung cancer patients who have completed curative-intent treatment. - 4 - ● In August 2026, we announced that we entered into a distribution agreement with AvMEDICAL, a Service-Disabled Veteran-Owned Small Business (“SDVOSB”) and established distributor of premium medical-surgical and laboratory services, supplies and equipment to government agencies. ● In August 2026, we effec",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-12-03",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226055272/form424b3.htm",
+        "accession": "0001493152-26-055272",
+        "file_number": "333-300194",
+        "hits": [
+          {
+            "excerpt": "stock, par value $0.007 per share (“Common Stock”), which are comprised of (i) 980,072 shares of Common Stock issuable upon exercise of Series C warrants (the “Private Placement Warrants”) issued pursuant to a securities purchase agreement entered into by and between us and one of the selling stockholders dated October 8, 2026 (the “Purchase Agreement”), and (ii) 19,601 shares of Common Stock issuable up",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-12-03",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226055272/form424b3.htm",
+        "accession": "0001493152-26-055272",
+        "file_number": "333-300194",
+        "hits": [
+          {
+            "excerpt": "rsion rate of the Series A Preferred Stock. The conversion rate of Series A Preferred Stock into Common Stock is initially 1 for 7 (as adjusted for the 1-for-7 reverse stock split) but is subject to further adjustment in the event of a stock split, stock dividend or similar event. Following the automatic conversion of the Series A Preferred Stock shares into Common Stock immediately prior to the closing of",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "Warrants",
@@ -7241,7 +7487,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "BIVI": {
     "cik": 1580149,
@@ -9726,7 +9972,7 @@
   },
   "BNGO": {
     "cik": 1411690,
-    "checked_at": "2026-12-02T10:57:10+00:00",
+    "checked_at": "2026-12-04T20:54:05+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -10268,6 +10514,30 @@
     },
     "events": [
       {
+        "filed": "2026-12-03",
+        "form": "8-K",
+        "accession": "0001411690-26-000062",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000062/bngo-20261201.htm",
+        "items": [
+          {
+            "code": "1.01",
+            "label": "Entry into a material definitive agreement"
+          },
+          {
+            "code": "3.02",
+            "label": "Unregistered sales of equity securities"
+          },
+          {
+            "code": "8.01",
+            "label": "Other events"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
         "filed": "2026-11-10",
         "form": "8-K",
         "accession": "0001411690-26-000058",
@@ -10457,6 +10727,95 @@
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-12-03",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000062/bngo-20261201.htm",
+        "accession": "0001411690-26-000062",
+        "file_number": "001-38613",
+        "hits": [
+          {
+            "excerpt": "shares of Common Stock or other securities of the Company. Item 8.01 Other Events. The Company and H.C. Wainwright & Co., LLC mutually agreed to terminate the At the Market Offering Agreement, dated as of February 21, 2025, effective at the closing of the Private Placements. On December 2, 2026, the Company issued a press release announcing the Private Placements, a copy of which is attached hereto as Exhibi",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-12-03",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000062/bngo-20261201.htm",
+        "accession": "0001411690-26-000062",
+        "file_number": "001-38613",
+        "hits": [
+          {
+            "excerpt": "’s common stock, par value $0.0001 per share (“Common Stock”), at a purchase price of $0.871 per Investor Share, and (ii) an aggregate of 25,450,980 pre-funded warrants (the “Pre-Funded Warrants”) to purchase up to 25,450,980 shares of Common Stock (the “Pre-Funded Warrant Shares”), at a purchase price of $0.8709 per Pre-Funded Warrant, which equals the purchase price per Investor Share less the",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "$0.0001 per share (“Common Stock”), at a purchase price of $0.871 per Investor Share, and (ii) an aggregate of 25,450,980 pre-funded warrants (the “Pre-Funded Warrants”) to purchase up to 25,450,980 shares of Common Stock (the “Pre-Funded Warrant Shares”), at a purchase price of $0.8709 per Pre-Funded Warrant, which equals the purchase price per Investor Share less the $0.0001 per share exercis",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-12-03",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000062/bngo-20261201.htm",
+        "accession": "0001411690-26-000062",
+        "file_number": "001-38613",
+        "hits": [
+          {
+            "excerpt": "se Agreement”) with certain institutional accredited investors (the “Investors”), pursuant to which the Company agreed to issue and sell to the Investors, in a private placement (the “Investor Private Placement”), (i) an aggregate of 3,085,185 shares (the “Investor Shares”) of the Company’s common stock, par value $0.0001 per share (“Common Stock”), at a purchase price of $0.871 per Investor Share, and (",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "tutional accredited investors (the “Investors”), pursuant to which the Company agreed to issue and sell to the Investors, in a private placement (the “Investor Private Placement”), (i) an aggregate of 3,085,185 shares (the “Investor Shares”) of the Company’s common stock, par value $0.0001 per share (“Common Stock”), at a purchase price of $0.871 per Investor Share, and (ii) an aggregate of 25,450,980 pr",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-12-03",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000062/bngo-20261201.htm",
+        "accession": "0001411690-26-000062",
+        "file_number": "001-38613",
+        "hits": [
+          {
+            "excerpt": "The Pre-Funded Warrants may be exercised for cash or, if no effective registration statement under the Securities Act of 1933, as amended, is available for the resale of the underlying shares of Common Stock, on a cashless basis. A holder of Pre-Funded Warrants may not exercise any portion of its Pre-Funded Warrants to the extent that the holder, together with its affiliates, would beneficially o",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "Under the Registration Rights Agreement, the Company has agreed to file a registration statement with the Securities and Exchange Commission providing for the resale of the Investor Shares and the Pre-Funded Warrant Shares within 30 business days following the closing date of the Investor Private Placement, and to use commercially reasonable efforts to cause such registration statement to be dec",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-12-03",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000062/bngo-20261201.htm",
+        "accession": "0001411690-26-000062",
+        "file_number": "001-38613",
+        "hits": [
+          {
+            "excerpt": "n 13(a) of the Exchange Act. ☐ Item 1.01 Entry into a Material Definitive Agreement. On December 1, 2026, Bionano Genomics, Inc. (the “Company”) entered into a securities purchase agreement (the “Investor Purchase Agreement”) with certain institutional accredited investors (the “Investors”), pursuant to which the Company agreed to issue and sell to the Investors, in a private placement (the “Investor Private Placeme",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "ATM",
@@ -11028,7 +11387,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "BOXL": {
     "cik": 1624512,
@@ -16220,7 +16579,7 @@
   },
   "DARE": {
     "cik": 1401914,
-    "checked_at": "2026-12-02T10:57:12+00:00",
+    "checked_at": "2026-12-04T20:54:07+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -17311,7 +17670,7 @@
   },
   "DCOY": {
     "cik": 1615219,
-    "checked_at": "2026-12-01T02:12:20+00:00",
+    "checked_at": "2026-12-04T20:53:40+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -20100,7 +20459,7 @@
   },
   "FCUV": {
     "cik": 1590418,
-    "checked_at": "2026-12-01T02:12:09+00:00",
+    "checked_at": "2026-12-04T20:53:30+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -22893,7 +23252,7 @@
   },
   "GOVX": {
     "cik": 832489,
-    "checked_at": "2026-12-01T02:12:07+00:00",
+    "checked_at": "2026-12-04T20:53:28+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -27862,7 +28221,7 @@
   },
   "INAB": {
     "cik": 1740279,
-    "checked_at": "2026-12-01T02:12:18+00:00",
+    "checked_at": "2026-12-04T20:53:38+00:00",
     "financial": {
       "assets": {
         "label": "Current assets",
@@ -28970,7 +29329,7 @@
   },
   "INLF": {
     "cik": 1991592,
-    "checked_at": "2026-12-01T02:12:15+00:00",
+    "checked_at": "2026-12-04T20:53:35+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -31427,7 +31786,7 @@
   },
   "LASE": {
     "cik": 1807887,
-    "checked_at": "2026-12-02T10:56:54+00:00",
+    "checked_at": "2026-12-04T20:53:48+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -33946,7 +34305,7 @@
   },
   "LUCY": {
     "cik": 1808377,
-    "checked_at": "2026-12-01T02:12:28+00:00",
+    "checked_at": "2026-12-04T20:53:45+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -34407,6 +34766,22 @@
     },
     "events": [
       {
+        "filed": "2026-12-01",
+        "form": "8-K",
+        "accession": "0001829126-26-013006",
+        "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626013006/innovativeeye_8k.htm",
+        "items": [
+          {
+            "code": "8.01",
+            "label": "Other events"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
         "filed": "2026-11-18",
         "form": "8-K",
         "accession": "0001829126-26-012567",
@@ -34596,6 +34971,81 @@
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-12-01",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626013006/innovativeeye_8k.htm",
+        "accession": "0001829126-26-013006",
+        "file_number": "001-41392",
+        "hits": [
+          {
+            "excerpt": "pectus supplement to increase the maximum number of shares (the “Shares”) of the Company’s common stock, par value $0.00001 per share, issuable pursuant to the At The Market Offering Agreement between the Company and H.C. Wainwright & Co., dated April 15, 2024. Attached hereto as Exhibit 5.1 to this Current Report is the opinion of Ellenoff Grossman & Schole LLP relating to the legality of the issuance and sa",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-12-01",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626013006/innovativeeye_8k.htm",
+        "accession": "0001829126-26-013006",
+        "file_number": "001-41392",
+        "hits": [
+          {
+            "excerpt": "ct: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, par value $0.00001 per share LUCY The Nasdaq Stock Market LLC Warrants to purchase Common Stock LUCYW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-12-01",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626013006/innovativeeye_8k.htm",
+        "accession": "0001829126-26-013006",
+        "file_number": "001-41392",
+        "hits": [
+          {
+            "excerpt": "pectus supplement to increase the maximum number of shares (the “Shares”) of the Company’s common stock, par value $0.00001 per share, issuable pursuant to the At The Market Offering Agreement between the Company and H.C. Wainwright & Co., dated April 15, 2024. Attached hereto as Exhibit 5.1 to this Current Report is the opinion of Ellenoff Grossman & Schole LLP relating to the legality of the issuance and sa",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-12-01",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626013005/innovativeeye_424b5.htm",
+        "accession": "0001829126-26-013005",
+        "file_number": "333-276938",
+        "hits": [
+          {
+            "excerpt": "fering, issuance and sale by us of our common stock, par value $0.00001 per share, or the Common Stock, from time to time that may be issued and sold under the at the market offering agreement, or the Sales Agreement, dated April 15, 2024, by and between us and H.C. Wainwright & Co., LLC, or Wainwright, as sales agent. This prospectus supplement should be read in conjunction with the Prior Prospectuses, and i",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-12-01",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626013005/innovativeeye_424b5.htm",
+        "accession": "0001829126-26-013005",
+        "file_number": "333-276938",
+        "hits": [
+          {
+            "excerpt": "fering, issuance and sale by us of our common stock, par value $0.00001 per share, or the Common Stock, from time to time that may be issued and sold under the at the market offering agreement, or the Sales Agreement, dated April 15, 2024, by and between us and H.C. Wainwright & Co., LLC, or Wainwright, as sales agent. This prospectus supplement should be read in conjunction with the Prior Prospectuses, and i",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "Warrants",
@@ -35005,7 +35455,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 8
   },
   "MEDS": {
     "cik": 2030763,
@@ -35929,7 +36379,7 @@
   },
   "NRSN": {
     "cik": 1875091,
-    "checked_at": "2026-12-02T10:57:04+00:00",
+    "checked_at": "2026-12-04T20:53:59+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -36367,23 +36817,219 @@
         "accession": "0001213900-26-066077",
         "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026066077/ea0293928-6k_neurosense.htm",
         "items": []
-      },
-      {
-        "filed": "2026-04-28",
-        "form": "6-K",
-        "accession": "0001213900-26-048513",
-        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026048513/ea0288103-6k_neurosense.htm",
-        "items": []
-      },
-      {
-        "filed": "2026-04-24",
-        "form": "6-K",
-        "accession": "0001213900-26-047292",
-        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026047292/ea0287630-6k_neurosense.htm",
-        "items": []
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-12-02",
+        "form": "F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/ea0313828-f1_neuro.htm",
+        "accession": "0001213900-26-126046",
+        "file_number": "333-300379",
+        "hits": [
+          {
+            "excerpt": "onstrating our ability to sustain compliance. As of the date hereof, and since the Panel’s decision, we have raised $2.96 million in gross proceeds through our at-the-market offering program. In addition, as of the date hereof, we have reached the maximum aggregate offering price of securities permitted to be sold pursuant to General Instruction I.B.5 of Form F-3 and, accordingly, are not currently able to ma",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "f securities permitted to be sold pursuant to General Instruction I.B.5 of Form F-3 and, accordingly, are not currently able to make additional sales under our at-the-market offering program. If we fail to satisfy either condition, our ordinary shares will be subject to delisting. See “Risk Factors—If we fail to maintain compliance with Nasdaq’s continued listing requirements, our ordinary shares may be delis",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-12-02",
+        "form": "F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/ea0313828-f1_neuro.htm",
+        "accession": "0001213900-26-126046",
+        "file_number": "333-300379",
+        "hits": [
+          {
+            "excerpt": "the Securities Act the offer and sale of the shares included in this prospectus by the Selling Shareholder. See “Plan of Distribution.” Our ordinary shares and warrants to purchase ordinary shares are listed on the Nasdaq Capital Market, or Nasdaq, under the symbol “NRSN” and “NRSNW.” On December 1, 2026, the last reported sale price of our ordinary shares on Nasdaq was $1.12 per ordinary share",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "l “NRSN” and “NRSNW.” On December 1, 2026, the last reported sale price of our ordinary shares on Nasdaq was $1.12 per ordinary share and the closing price for warrants to purchase our ordinary shares was $0.0148. We are an “emerging growth company” and a “foreign private issuer” as defined under the U.S. federal securities laws, and as such, will be eligible for reduced public company disclosur",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-12-02",
+        "form": "F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/ea0313828-f1_neuro.htm",
+        "accession": "0001213900-26-126046",
+        "file_number": "333-300379",
+        "hits": [
+          {
+            "excerpt": "e last day of the first fiscal year in which our annual gross revenues exceed $1.235 billion; (ii) the date on which we have issued more than $1 billion in non-convertible debt securities during the previous three years; (iii) the date on which we are deemed to be a “large accelerated filer” as defined in Rule 12b-2 under the Exchange Act; or (iv) the last day of the fiscal year following the fifth anni",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Equity line",
+        "filed": "2026-12-02",
+        "form": "F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/ea0313828-f1_neuro.htm",
+        "accession": "0001213900-26-126046",
+        "file_number": "333-300379",
+        "hits": [
+          {
+            "excerpt": "xempt limited partnership. The ordinary shares represented by ordinary shares being offered by the Selling Shareholder are to be issued pursuant to the Standby Equity Purchase Agreement dated October 31, 2024 that we entered into with YA, or the Purchase Agreement. We are not selling any securities under this prospectus and will not receive any of the proceeds from the sale of our ordinary shares by the Selling",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          },
+          {
+            "excerpt": "D, providing preliminary evidence consistent with potential target engagement. The following chart represents our current product development pipeline: Standby Equity Purchase Agreement with YA On October 31, 2024, we entered into the Purchase Agreement with YA, pursuant to which YA has committed to purchase up to $30.0 million of Advance Shares, such amount the Commitment Amount, at our direction from time to t",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-12-02",
+        "form": "F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/ea0313828-f1_neuro.htm",
+        "accession": "0001213900-26-126046",
+        "file_number": "333-300379",
+        "hits": [
+          {
+            "excerpt": "re incorporated on February 13, 2017 and were registered as a private company limited by shares under the laws of the State of Israel. We completed our initial public offering on the Nasdaq in December 2021. Our ordinary shares and warrants to purchase our ordinary shares are traded on the Nasdaq under the symbol “NRSN” and “NRSNW,” respectively. Our principal executive offices are located at 2 Ha-Tidh",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "arge accelerated filer” as defined in Rule 12b-2 under the Exchange Act; or (iv) the last day of the fiscal year following the fifth anniversary of our initial public offering, or December 31, 2026. 6 Implications of Being a Foreign Private Issuer We are also a non-U.S. company with foreign private issuer status. Even after we no longer qualify as an emerging growth company, as long as we continue to q",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-12-02",
+        "form": "F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/ea0313828-f1_neuro.htm",
+        "accession": "0001213900-26-126046",
+        "file_number": "333-300379",
+        "hits": [
+          {
+            "excerpt": "As of the date of this prospectus, we have sold 12,304 Advance Shares to YA for aggregate gross proceeds of approximately $383,781. This prospectus covers the resale of up to 26,443,053 ordinary shares as Advance Shares that we have reserved for issuance and sale to YA under the Purchase Agreement from time to time during the Commitment Period, subject to the restrictions and satisfaction of the",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "hat we will need additional capital to fully implement our business plan. The sale of a substantial amount of our ordinary shares or ordinary shares, including resale of the held by the selling shareholder in the public market could adversely affect the prevailing market price of our ordinary shares. We are registering for resale 26,443,053 ordinary shares. Sales of substantial amounts of shares",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-12-02",
+        "form": "F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/ea0313828-f1_neuro.htm",
+        "accession": "0001213900-26-126046",
+        "file_number": "333-300379",
+        "hits": [
+          {
+            "excerpt": "ary shares for resale by YA under a registration statement on Form F-1 (File No. 333-283338), or the Prior Registration Statement, as adjusted for our 1-for-20 reverse share split that was effective September 14, 2026. The Advance Shares covered by this prospectus were not registered under that prior registration statement. The Selling Shareholder may sell the ordinary shares included in this prospectus in",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ich are beyond our control. See “Risk Factors” and “Cautionary Note Regarding Forward-Looking Statements.” Effective September 14, 2026, we effected a 1-for-20 reverse share split, or the Reverse Split, of our issued and outstanding ordinary shares, such that each twenty (20) ordinary shares, no par value, were consolidated into one (1) ordinary share, no par value. Unless otherwise indicated, all informat",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-12-02",
+        "form": "F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/ea0313828-f1_neuro.htm",
+        "accession": "0001213900-26-126046",
+        "file_number": "333-300379",
+        "hits": [
+          {
+            "excerpt": "curring losses, equity deficit, negative working capital, negative cash flows from operations, and its expectation to incur significant additional losses raise substantial doubt about the entity’s ability to continue as a going concern. The consolidated financial statements do not include any adjustments that might result from the outcome of that uncertainty. EXPENSES Set forth below is an itemization of the total expenses, excluding placement agent discounts,",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Regulatory / clinical",
+        "filed": "2026-12-02",
+        "form": "F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/ea0313828-f1_neuro.htm",
+        "accession": "0001213900-26-126046",
+        "file_number": "333-300379",
+        "hits": [
+          {
+            "excerpt": ", and Canada. In December 2023, we reported that we met the primary safety and tolerability endpoints and achieved secondary clinical efficacy endpoints in the top-line results of our 6-month double-blind phase of PARADIGM. In May 2024, we announced new positive data analysis from PARADIGM clinical trial demonstrating statistically significant slowing of disease progression in high-risk ALS patients. In",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-12-02",
+        "form": "F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/ea0313828-f1_neuro.htm",
+        "accession": "0001213900-26-126046",
+        "file_number": "333-300379",
+        "hits": [
+          {
+            "excerpt": "l target engagement. The following chart represents our current product development pipeline: Standby Equity Purchase Agreement with YA On October 31, 2024, we entered into the Purchase Agreement with YA, pursuant to which YA has committed to purchase up to $30.0 million of Advance Shares, such amount the Commitment Amount, at our direction from time to time, subject to the restrictions and satisfaction of the conditions",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-12-02",
+        "form": "F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/ea0313828-f1_neuro.htm",
+        "accession": "0001213900-26-126046",
+        "file_number": "333-300379",
+        "hits": [
+          {
+            "excerpt": "onstrating our ability to sustain compliance. As of the date hereof, and since the Panel’s decision, we have raised $2.96 million in gross proceeds through our at-the-market offering program. In addition, as of the date hereof, we have reached the maximum aggregate offering price of securities permitted to be sold pursuant to General Instruction I.B.5 of Form F-3 and, accordingly, are not currently able to ma",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-12-02",
+        "form": "F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/ea0313828-f1_neuro.htm",
+        "accession": "0001213900-26-126046",
+        "file_number": "333-300379",
+        "hits": [
+          {
+            "excerpt": "ary shares for resale by YA under a registration statement on Form F-1 (File No. 333-283338), or the Prior Registration Statement, as adjusted for our 1-for-20 reverse share split that was effective September 14, 2026. The Advance Shares covered by this prospectus were not registered under that prior registration statement. The Selling Shareholder may sell the ordinary shares included in this prospectus in",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "Warrants",
@@ -36470,7 +37116,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "NXL": {
     "cik": 1527352,
@@ -38592,7 +39238,7 @@
   },
   "OMH": {
     "cik": 1944902,
-    "checked_at": "2026-12-02T10:57:00+00:00",
+    "checked_at": "2026-12-04T20:53:54+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -38891,6 +39537,13 @@
     },
     "events": [
       {
+        "filed": "2026-12-04",
+        "form": "6-K",
+        "accession": "0001213900-26-126674",
+        "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026126674/ea0314284-6k_ohmyswift.htm",
+        "items": []
+      },
+      {
         "filed": "2026-12-01",
         "form": "6-K",
         "accession": "0001213900-26-125481",
@@ -39021,13 +39674,6 @@
         "form": "6-K",
         "accession": "0001213900-26-070191",
         "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026070191/ea0293604-6k_ohmyhome.htm",
-        "items": []
-      },
-      {
-        "filed": "2026-06-15",
-        "form": "6-K",
-        "accession": "0001213900-26-068534",
-        "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026068534/ea0294763-6k_ohmyhome.htm",
         "items": []
       }
     ],
@@ -39254,11 +39900,11 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "OPTT": {
     "cik": 1378140,
-    "checked_at": "2026-12-02T10:57:06+00:00",
+    "checked_at": "2026-12-04T20:54:01+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -42618,7 +43264,7 @@
   },
   "POM": {
     "cik": 1877971,
-    "checked_at": "2026-12-02T10:56:56+00:00",
+    "checked_at": "2026-12-04T20:53:50+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -44881,7 +45527,7 @@
   },
   "SBFM": {
     "cik": 1402328,
-    "checked_at": "2026-12-02T10:57:02+00:00",
+    "checked_at": "2026-12-04T20:53:57+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -46087,7 +46733,7 @@
   },
   "SDEV": {
     "cik": 1389545,
-    "checked_at": "2026-12-01T02:12:30+00:00",
+    "checked_at": "2026-12-04T20:53:47+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -47243,7 +47889,7 @@
   },
   "SEAT": {
     "cik": 1856031,
-    "checked_at": "2026-12-02T10:57:08+00:00",
+    "checked_at": "2026-12-04T20:54:03+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -50687,7 +51333,7 @@
   },
   "TOVX": {
     "cik": 894158,
-    "checked_at": "2026-12-01T02:12:23+00:00",
+    "checked_at": "2026-12-04T20:53:41+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -51238,6 +51884,26 @@
     },
     "events": [
       {
+        "filed": "2026-12-02",
+        "form": "8-K",
+        "accession": "0001104659-26-133811",
+        "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465926133811/tm2630928d1_8k.htm",
+        "items": [
+          {
+            "code": "3.03",
+            "label": "Material modification of security-holder rights"
+          },
+          {
+            "code": "5.03",
+            "label": "Amendments to charter or bylaws"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
         "filed": "2026-11-23",
         "form": "8-K",
         "accession": "0001104659-26-131095",
@@ -51580,21 +52246,58 @@
             "label": "Financial statements and exhibits"
           }
         ]
-      },
-      {
-        "filed": "2025-12-15",
-        "form": "8-K",
-        "accession": "0001104659-25-121246",
-        "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465925121246/tm2533572d1_8k.htm",
-        "items": [
-          {
-            "code": "8.01",
-            "label": "Other events"
-          }
-        ]
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-12-02",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465926133811/tm2630928d1_8k.htm",
+        "accession": "0001104659-26-133811",
+        "file_number": "001-12584",
+        "hits": [
+          {
+            "excerpt": "a proportionate adjustment will be made to the per share exercise price and number of shares issuable under all of the Company’s outstanding stock options and warrants to purchase shares of Common Stock, and the number of shares authorized and reserved for issuance pursuant to the Company’s equity incentive plans will be reduced proportionately. Trading Symbol; New CUSIP After the Reverse Stock",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-12-02",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465926133811/tm2630928d1_8k.htm",
+        "accession": "0001104659-26-133811",
+        "file_number": "001-12584",
+        "hits": [
+          {
+            "excerpt": "he Exchange Act. ¨ Item 3.03 Material Modification to Rights of Security Holders To the extent required by Item 3.03 of Form 8-K, the information regarding the Reverse Stock Split (as defined below) contained in Item 5.03 of this Current Report on Form 8-K is incorporated by reference herein. Item 5.03 Amendments to Articles of Incorporation or Bylaws As previously announced, on November 13, 2026, the Boar",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "on or Bylaws As previously announced, on November 13, 2026, the Board of Directors of Theriva Biologics, Inc., a Nevada corporation (the “Company”), approved a reverse stock split of the Company’s authorized, issued and outstanding shares of common stock, par value $0.001 per share (“Common Stock”), at a ratio of one (1) share of Common Stock for every thirty (30) shares of Common Stock (the “Reverse Stock",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-12-02",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465926133811/tm2630928d1_8k.htm",
+        "accession": "0001104659-26-133811",
+        "file_number": "001-12584",
+        "hits": [
+          {
+            "excerpt": "he Exchange Act. ¨ Item 3.03 Material Modification to Rights of Security Holders To the extent required by Item 3.03 of Form 8-K, the information regarding the Reverse Stock Split (as defined below) contained in Item 5.03 of this Current Report on Form 8-K is incorporated by reference herein. Item 5.03 Amendments to Articles of Incorporation or Bylaws As previously announced, on November 13, 2026, the Boar",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "Reverse split",
@@ -51842,11 +52545,11 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "VEEA": {
     "cik": 1840317,
-    "checked_at": "2026-12-02T10:57:17+00:00",
+    "checked_at": "2026-12-04T20:54:13+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -53819,7 +54522,7 @@
   },
   "WFF": {
     "cik": 1980210,
-    "checked_at": "2026-12-01T02:12:25+00:00",
+    "checked_at": "2026-12-04T20:53:43+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -56057,7 +56760,7 @@
   },
   "XBIO": {
     "cik": 1534525,
-    "checked_at": "2026-12-01T02:12:13+00:00",
+    "checked_at": "2026-12-04T20:53:34+00:00",
     "financial": {
       "assets": {
         "label": "Current assets",
@@ -58078,7 +58781,7 @@
   },
   "YXT": {
     "cik": 1872090,
-    "checked_at": "2026-12-01T02:12:11+00:00",
+    "checked_at": "2026-12-04T20:53:31+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

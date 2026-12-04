@@ -2,7 +2,7 @@
   "ticker": "NRSN",
   "cik": 1875091,
   "company": "NeuroSense Therapeutics Ltd.",
-  "checked_at": "2026-12-02T10:57:04+00:00",
+  "checked_at": "2026-12-04T20:53:59+00:00",
   "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001875091.json",
   "shares_history": [
     {
@@ -35,6 +35,22 @@
     }
   ],
   "filings": [
+    {
+      "form": "POS AM",
+      "filed": "2026-12-02",
+      "accession": "0001213900-26-126051",
+      "file_number": "333-273375",
+      "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126051/0001213900-26-126051-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126051/ea0314252-posam5_neuro.htm"
+    },
+    {
+      "form": "F-1",
+      "filed": "2026-12-02",
+      "accession": "0001213900-26-126046",
+      "file_number": "333-300379",
+      "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/0001213900-26-126046-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/ea0313828-f1_neuro.htm"
+    },
     {
       "form": "6-K",
       "filed": "2026-12-01",
@@ -219,22 +235,6 @@
       "file_number": "001-41084",
       "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026066077/0001213900-26-066077-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026066077/ea0293928-6k_neurosense.htm"
-    },
-    {
-      "form": "6-K",
-      "filed": "2026-04-28",
-      "accession": "0001213900-26-048513",
-      "file_number": "001-41084",
-      "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026048513/0001213900-26-048513-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026048513/ea0288103-6k_neurosense.htm"
-    },
-    {
-      "form": "6-K",
-      "filed": "2026-04-24",
-      "accession": "0001213900-26-047292",
-      "file_number": "001-41084",
-      "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026047292/0001213900-26-047292-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026047292/ea0287630-6k_neurosense.htm"
     }
   ],
   "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."

@@ -2,7 +2,7 @@
   "ticker": "TOVX",
   "cik": 894158,
   "company": "Theriva Biologics, Inc.",
-  "checked_at": "2026-12-01T02:12:23+00:00",
+  "checked_at": "2026-12-04T20:53:41+00:00",
   "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000894158.json",
   "shares_history": [
     {
@@ -91,6 +91,14 @@
     }
   ],
   "filings": [
+    {
+      "form": "8-K",
+      "filed": "2026-12-02",
+      "accession": "0001104659-26-133811",
+      "file_number": "001-12584",
+      "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465926133811/0001104659-26-133811-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/894158/000110465926133811/tm2630928d1_8k.htm"
+    },
     {
       "form": "8-K",
       "filed": "2026-11-23",
@@ -282,14 +290,6 @@
       "file_number": "001-12584",
       "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465925124523/0001104659-25-124523-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/894158/000110465925124523/tm2534356d1_8k.htm"
-    },
-    {
-      "form": "8-K",
-      "filed": "2025-12-15",
-      "accession": "0001104659-25-121246",
-      "file_number": "001-12584",
-      "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465925121246/0001104659-25-121246-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/894158/000110465925121246/tm2533572d1_8k.htm"
     }
   ],
   "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."

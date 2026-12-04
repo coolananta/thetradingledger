@@ -2,7 +2,7 @@
   "ticker": "APVO",
   "cik": 1671584,
   "company": "Aptevo Therapeutics Inc.",
-  "checked_at": "2026-12-02T10:56:57+00:00",
+  "checked_at": "2026-12-04T20:53:52+00:00",
   "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001671584.json",
   "shares_history": [
     {
@@ -92,12 +92,29 @@
   ],
   "filings": [
     {
+      "form": "424B4",
+      "filed": "2026-12-03",
+      "accession": "0001193125-26-486942",
+      "file_number": "333-300184",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526486942/0001193125-26-486942-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526486942/apvo-2026-_november_424b.htm"
+    },
+    {
+      "form": "EFFECT",
+      "filed": "2026-12-02",
+      "accession": "9999999995-26-003679",
+      "file_number": "333-300184",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671584/999999999526003679/9999999995-26-003679-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671584/999999999526003679/xslEFFECTX01/primary_doc.xml"
+    },
+    {
       "form": "S-1",
       "filed": "2026-11-20",
       "accession": "0001193125-26-470268",
       "file_number": "333-300184",
       "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526470268/0001193125-26-470268-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526470268/apvo-20261120.htm"
+      "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526470268/apvo-20261120.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/1671584/999999999526003679/9999999995-26-003679-index.html"
     },
     {
       "form": "10-Q",
@@ -275,22 +292,6 @@
       "file_number": "001-37746",
       "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526290473/0001193125-26-290473-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526290473/apvo-20260629.htm"
-    },
-    {
-      "form": "8-K",
-      "filed": "2026-05-27",
-      "accession": "0001193125-26-241867",
-      "file_number": "001-37746",
-      "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526241867/0001193125-26-241867-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526241867/apvo-20260525.htm"
-    },
-    {
-      "form": "10-Q",
-      "filed": "2026-05-13",
-      "accession": "0001193125-26-221661",
-      "file_number": "001-37746",
-      "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526221661/0001193125-26-221661-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526221661/apvo-20260331.htm"
     }
   ],
   "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."

@@ -7,7 +7,7 @@
     "ticker": "BIAF",
     "cik": 1712762,
     "company": "bioAffinity Technologies, Inc.",
-    "checked_at": "2026-12-02T10:57:13+00:00",
+    "checked_at": "2026-12-04T20:54:09+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001712762.json",
     "shares_history": [
       {
@@ -97,6 +97,22 @@
     ],
     "filings": [
       {
+        "form": "EFFECT",
+        "filed": "2026-12-03",
+        "accession": "9999999995-26-003696",
+        "file_number": "333-300264",
+        "url": "https://www.sec.gov/Archives/edgar/data/1712762/999999999526003696/9999999995-26-003696-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1712762/999999999526003696/xslEFFECTX01/primary_doc.xml"
+      },
+      {
+        "form": "424B3",
+        "filed": "2026-12-03",
+        "accession": "0001493152-26-055272",
+        "file_number": "333-300194",
+        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226055272/0001493152-26-055272-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226055272/form424b3.htm"
+      },
+      {
         "form": "8-K",
         "filed": "2026-12-01",
         "accession": "0001493152-26-054778",
@@ -127,7 +143,8 @@
         "accession": "0001493152-26-054052",
         "file_number": "333-300264",
         "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054052/0001493152-26-054052-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054052/forms-3.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054052/forms-3.htm",
+        "effect_notice": "https://www.sec.gov/Archives/edgar/data/1712762/999999999526003696/9999999995-26-003696-index.html"
       },
       {
         "form": "8-K",
@@ -281,22 +298,6 @@
         "file_number": "001-41463",
         "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226043052/0001493152-26-043052-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226043052/form8-k.htm"
-      },
-      {
-        "form": "8-K",
-        "filed": "2026-09-11",
-        "accession": "0001493152-26-042304",
-        "file_number": "001-41463",
-        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226042304/0001493152-26-042304-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226042304/form8-k.htm"
-      },
-      {
-        "form": "8-K",
-        "filed": "2026-09-09",
-        "accession": "0001493152-26-041894",
-        "file_number": "001-41463",
-        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226041894/0001493152-26-041894-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226041894/form8-k.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -305,9 +306,28 @@
   "reviewed_financing": [],
   "registration_timelines": [
     {
+      "file_number": "333-300264",
+      "status": "Effectiveness notice observed; current applicability unverified",
+      "latest_date": "2026-12-03",
+      "events": [
+        {
+          "form": "S-3",
+          "filed": "2026-11-24",
+          "accession": "0001493152-26-054052",
+          "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054052/0001493152-26-054052-index.html"
+        },
+        {
+          "form": "EFFECT",
+          "filed": "2026-12-03",
+          "accession": "9999999995-26-003696",
+          "url": "https://www.sec.gov/Archives/edgar/data/1712762/999999999526003696/9999999995-26-003696-index.html"
+        }
+      ]
+    },
+    {
       "file_number": "333-300194",
       "status": "Effectiveness notice observed; current applicability unverified",
-      "latest_date": "2026-11-27",
+      "latest_date": "2026-12-03",
       "events": [
         {
           "form": "S-1",
@@ -326,19 +346,12 @@
           "filed": "2026-11-27",
           "accession": "9999999995-26-003646",
           "url": "https://www.sec.gov/Archives/edgar/data/1712762/999999999526003646/9999999995-26-003646-index.html"
-        }
-      ]
-    },
-    {
-      "file_number": "333-300264",
-      "status": "Registration filing observed; effectiveness not established",
-      "latest_date": "2026-11-24",
-      "events": [
+        },
         {
-          "form": "S-3",
-          "filed": "2026-11-24",
-          "accession": "0001493152-26-054052",
-          "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054052/0001493152-26-054052-index.html"
+          "form": "424B3",
+          "filed": "2026-12-03",
+          "accession": "0001493152-26-055272",
+          "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226055272/0001493152-26-055272-index.html"
         }
       ]
     },
@@ -377,7 +390,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1712762,
-    "checked_at": "2026-12-02T10:57:13+00:00",
+    "checked_at": "2026-12-04T20:54:09+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -1054,41 +1067,172 @@
             "label": "Financial statements and exhibits"
           }
         ]
-      },
-      {
-        "filed": "2026-09-11",
-        "form": "8-K",
-        "accession": "0001493152-26-042304",
-        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226042304/form8-k.htm",
-        "items": [
-          {
-            "code": "7.01",
-            "label": "Regulation FD disclosure"
-          },
-          {
-            "code": "9.01",
-            "label": "Financial statements and exhibits"
-          }
-        ]
-      },
-      {
-        "filed": "2026-09-09",
-        "form": "8-K",
-        "accession": "0001493152-26-041894",
-        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226041894/form8-k.htm",
-        "items": [
-          {
-            "code": "8.01",
-            "label": "Other events"
-          },
-          {
-            "code": "9.01",
-            "label": "Financial statements and exhibits"
-          }
-        ]
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-12-03",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226055272/form424b3.htm",
+        "accession": "0001493152-26-055272",
+        "file_number": "333-300194",
+        "hits": [
+          {
+            "excerpt": "of our common stock, par value $0.007 per share (“Common Stock”), which are comprised of (i) 980,072 shares of Common Stock issuable upon exercise of Series C warrants (the “Private Placement Warrants”) issued pursuant to a securities purchase agreement entered into by and between us and one of the selling stockholders dated October 8, 2026 (the “Purchase Agreement”), and (ii) 19,601 shares of",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          },
+          {
+            "excerpt": "0.007 per share (“Common Stock”), which are comprised of (i) 980,072 shares of Common Stock issuable upon exercise of Series C warrants (the “Private Placement Warrants”) issued pursuant to a securities purchase agreement entered into by and between us and one of the selling stockholders dated October 8, 2026 (the “Purchase Agreement”), and (ii) 19,601 shares of Common Stock issuable upon exerci",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-12-03",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226055272/form424b3.htm",
+        "accession": "0001493152-26-055272",
+        "file_number": "333-300194",
+        "hits": [
+          {
+            "excerpt": "l gross revenues exceed $1.235 billion, (3) the date on which we have, during the immediately preceding three-year period, issued more than $1.0 billion in non-convertible debt securities or (4) the date on which we are deemed to be a large accelerated filer under the rules of the SEC. We may choose to take advantage of some but not all of these reduced burdens. For example, we have taken advantage of t",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "es of our Common Stock outstanding as of November 19, 2026, and excludes: ● 3,333 shares of Common Stock issuable upon the conversion of 150 shares of Series B Convertible Preferred Stock at an initial conversion price of $45.00 per share; ● 2,241,533 shares of Common Stock issuable upon exercise of outstanding warrants with a weighted average exercise price of $22.05; ● 23,229 shares of Common Stock issuabl",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-12-03",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226055272/form424b3.htm",
+        "accession": "0001493152-26-055272",
+        "file_number": "333-300194",
+        "hits": [
+          {
+            "excerpt": "stock, par value $0.007 per share (“Common Stock”), which are comprised of (i) 980,072 shares of Common Stock issuable upon exercise of Series C warrants (the “Private Placement Warrants”) issued pursuant to a securities purchase agreement entered into by and between us and one of the selling stockholders dated October 8, 2026 (the “Purchase Agreement”), and (ii) 19,601 shares of Common Stock issuable up",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          },
+          {
+            "excerpt": "026 (the “Purchase Agreement”), and (ii) 19,601 shares of Common Stock issuable upon exercise of warrants (the “Placement Agent Warrants” and together with the Private Placement Warrants, the “Warrants”) issued pursuant to the placement agency agreement dated October 8, 2026, by and between us and WallachBeth Capital LLC (the “Placement Agent”). We are not selling any Common Stock under this prospectus a",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-12-03",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226055272/form424b3.htm",
+        "accession": "0001493152-26-055272",
+        "file_number": "333-300194",
+        "hits": [
+          {
+            "excerpt": "424B3 1 form424b3.htm 424B3 PROSPECTUS Filed Pursuant to Rule 424(b)(3) Registration No. 333-300194 999,673 Shares of Common Stock The selling stockholders named in this prospectus may use this prospectus to offer and resell from time to time an aggregate of 999,673 shares of our common stock, par value $0.007 per share (“Common Stock”), which are comprised of (i) 980,072 shares of",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ercise of Series C warrants (the “Private Placement Warrants”) issued pursuant to a securities purchase agreement entered into by and between us and one of the selling stockholders dated October 8, 2026 (the “Purchase Agreement”), and (ii) 19,601 shares of Common Stock issuable upon exercise of warrants (the “Placement Agent Warrants” and together with the Private Placement Warrants, the “Warrants”) issued",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-12-03",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226055272/form424b3.htm",
+        "accession": "0001493152-26-055272",
+        "file_number": "333-300194",
+        "hits": [
+          {
+            "excerpt": "rsion rate of the Series A Preferred Stock. The conversion rate of Series A Preferred Stock into Common Stock is initially 1 for 7 (as adjusted for the 1-for-7 reverse stock split) but is subject to further adjustment in the event of a stock split, stock dividend or similar event. Following the automatic conversion of the Series A Preferred Stock shares into Common Stock immediately prior to the closing of",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-12-03",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226055272/form424b3.htm",
+        "accession": "0001493152-26-055272",
+        "file_number": "333-300194",
+        "hits": [
+          {
+            "excerpt": ", independent registered public accounting firm, as set forth in their report thereon (which contains an explanatory paragraph describing conditions that raise substantial doubt about bioAffinity Technologies, Inc.’s ability to continue as a going concern as described in Note 1 to the consolidated financial statements) appearing elsewhere in the documents incorporated by reference, and are included in reliance upon such report given on the authority of such firm as experts in acco",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-12-03",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226055272/form424b3.htm",
+        "accession": "0001493152-26-055272",
+        "file_number": "333-300194",
+        "hits": [
+          {
+            "excerpt": "on of its CyPath® Lung test for surveillance of lung cancer patients who have completed curative-intent treatment. - 4 - ● In August 2026, we announced that we entered into a distribution agreement with AvMEDICAL, a Service-Disabled Veteran-Owned Small Business (“SDVOSB”) and established distributor of premium medical-surgical and laboratory services, supplies and equipment to government agencies. ● In August 2026, we effec",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-12-03",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226055272/form424b3.htm",
+        "accession": "0001493152-26-055272",
+        "file_number": "333-300194",
+        "hits": [
+          {
+            "excerpt": "stock, par value $0.007 per share (“Common Stock”), which are comprised of (i) 980,072 shares of Common Stock issuable upon exercise of Series C warrants (the “Private Placement Warrants”) issued pursuant to a securities purchase agreement entered into by and between us and one of the selling stockholders dated October 8, 2026 (the “Purchase Agreement”), and (ii) 19,601 shares of Common Stock issuable up",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-12-03",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226055272/form424b3.htm",
+        "accession": "0001493152-26-055272",
+        "file_number": "333-300194",
+        "hits": [
+          {
+            "excerpt": "rsion rate of the Series A Preferred Stock. The conversion rate of Series A Preferred Stock into Common Stock is initially 1 for 7 (as adjusted for the 1-for-7 reverse stock split) but is subject to further adjustment in the event of a stock split, stock dividend or similar event. Following the automatic conversion of the Series A Preferred Stock shares into Common Stock immediately prior to the closing of",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "Warrants",
@@ -1620,7 +1764,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "reviewed_context": [],
   "seo_noindex": true

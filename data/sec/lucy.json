@@ -2,7 +2,7 @@
   "ticker": "LUCY",
   "cik": 1808377,
   "company": "Innovative Eyewear Inc",
-  "checked_at": "2026-12-01T02:12:28+00:00",
+  "checked_at": "2026-12-04T20:53:45+00:00",
   "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001808377.json",
   "shares_history": [
     {
@@ -91,6 +91,22 @@
     }
   ],
   "filings": [
+    {
+      "form": "8-K",
+      "filed": "2026-12-01",
+      "accession": "0001829126-26-013006",
+      "file_number": "001-41392",
+      "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626013006/0001829126-26-013006-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626013006/innovativeeye_8k.htm"
+    },
+    {
+      "form": "424B5",
+      "filed": "2026-12-01",
+      "accession": "0001829126-26-013005",
+      "file_number": "333-276938",
+      "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626013005/0001829126-26-013005-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626013005/innovativeeye_424b5.htm"
+    },
     {
       "form": "8-K",
       "filed": "2026-11-18",
@@ -276,22 +292,6 @@
       "file_number": "001-41392",
       "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912625004680/0001829126-25-004680-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1808377/000182912625004680/innovativeeyewear_8k.htm"
-    },
-    {
-      "form": "EFFECT",
-      "filed": "2025-05-19",
-      "accession": "9999999995-25-001655",
-      "file_number": "333-287142",
-      "url": "https://www.sec.gov/Archives/edgar/data/1808377/999999999525001655/9999999995-25-001655-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1808377/999999999525001655/xslEFFECTX01/primary_doc.xml"
-    },
-    {
-      "form": "10-Q",
-      "filed": "2025-05-13",
-      "accession": "0001829126-25-003623",
-      "file_number": "001-41392",
-      "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912625003623/0001829126-25-003623-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1808377/000182912625003623/innovative_10q.htm"
     }
   ],
   "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."

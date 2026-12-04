@@ -7,7 +7,7 @@
     "ticker": "LASE",
     "cik": 1807887,
     "company": "LASE Corp.",
-    "checked_at": "2026-12-02T10:56:54+00:00",
+    "checked_at": "2026-12-04T20:53:48+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001807887.json",
     "shares_history": [
       {
@@ -392,7 +392,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1807887,
-    "checked_at": "2026-12-02T10:56:54+00:00",
+    "checked_at": "2026-12-04T20:53:48+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

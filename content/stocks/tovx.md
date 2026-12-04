@@ -7,7 +7,7 @@
     "ticker": "TOVX",
     "cik": 894158,
     "company": "Theriva Biologics, Inc.",
-    "checked_at": "2026-12-01T02:12:23+00:00",
+    "checked_at": "2026-12-04T20:53:41+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000894158.json",
     "shares_history": [
       {
@@ -96,6 +96,14 @@
       }
     ],
     "filings": [
+      {
+        "form": "8-K",
+        "filed": "2026-12-02",
+        "accession": "0001104659-26-133811",
+        "file_number": "001-12584",
+        "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465926133811/0001104659-26-133811-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/894158/000110465926133811/tm2630928d1_8k.htm"
+      },
       {
         "form": "8-K",
         "filed": "2026-11-23",
@@ -287,14 +295,6 @@
         "file_number": "001-12584",
         "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465925124523/0001104659-25-124523-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/894158/000110465925124523/tm2534356d1_8k.htm"
-      },
-      {
-        "form": "8-K",
-        "filed": "2025-12-15",
-        "accession": "0001104659-25-121246",
-        "file_number": "001-12584",
-        "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465925121246/0001104659-25-121246-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/894158/000110465925121246/tm2533572d1_8k.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -305,7 +305,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 894158,
-    "checked_at": "2026-12-01T02:12:23+00:00",
+    "checked_at": "2026-12-04T20:53:41+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -856,6 +856,26 @@
     },
     "events": [
       {
+        "filed": "2026-12-02",
+        "form": "8-K",
+        "accession": "0001104659-26-133811",
+        "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465926133811/tm2630928d1_8k.htm",
+        "items": [
+          {
+            "code": "3.03",
+            "label": "Material modification of security-holder rights"
+          },
+          {
+            "code": "5.03",
+            "label": "Amendments to charter or bylaws"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
         "filed": "2026-11-23",
         "form": "8-K",
         "accession": "0001104659-26-131095",
@@ -1198,21 +1218,58 @@
             "label": "Financial statements and exhibits"
           }
         ]
-      },
-      {
-        "filed": "2025-12-15",
-        "form": "8-K",
-        "accession": "0001104659-25-121246",
-        "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465925121246/tm2533572d1_8k.htm",
-        "items": [
-          {
-            "code": "8.01",
-            "label": "Other events"
-          }
-        ]
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-12-02",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465926133811/tm2630928d1_8k.htm",
+        "accession": "0001104659-26-133811",
+        "file_number": "001-12584",
+        "hits": [
+          {
+            "excerpt": "a proportionate adjustment will be made to the per share exercise price and number of shares issuable under all of the Company’s outstanding stock options and warrants to purchase shares of Common Stock, and the number of shares authorized and reserved for issuance pursuant to the Company’s equity incentive plans will be reduced proportionately. Trading Symbol; New CUSIP After the Reverse Stock",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-12-02",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465926133811/tm2630928d1_8k.htm",
+        "accession": "0001104659-26-133811",
+        "file_number": "001-12584",
+        "hits": [
+          {
+            "excerpt": "he Exchange Act. ¨ Item 3.03 Material Modification to Rights of Security Holders To the extent required by Item 3.03 of Form 8-K, the information regarding the Reverse Stock Split (as defined below) contained in Item 5.03 of this Current Report on Form 8-K is incorporated by reference herein. Item 5.03 Amendments to Articles of Incorporation or Bylaws As previously announced, on November 13, 2026, the Boar",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "on or Bylaws As previously announced, on November 13, 2026, the Board of Directors of Theriva Biologics, Inc., a Nevada corporation (the “Company”), approved a reverse stock split of the Company’s authorized, issued and outstanding shares of common stock, par value $0.001 per share (“Common Stock”), at a ratio of one (1) share of Common Stock for every thirty (30) shares of Common Stock (the “Reverse Stock",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-12-02",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465926133811/tm2630928d1_8k.htm",
+        "accession": "0001104659-26-133811",
+        "file_number": "001-12584",
+        "hits": [
+          {
+            "excerpt": "he Exchange Act. ¨ Item 3.03 Material Modification to Rights of Security Holders To the extent required by Item 3.03 of Form 8-K, the information regarding the Reverse Stock Split (as defined below) contained in Item 5.03 of this Current Report on Form 8-K is incorporated by reference herein. Item 5.03 Amendments to Articles of Incorporation or Bylaws As previously announced, on November 13, 2026, the Boar",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "Reverse split",
@@ -1460,7 +1517,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "reviewed_context": [],
   "seo_noindex": true

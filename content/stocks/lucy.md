@@ -7,7 +7,7 @@
     "ticker": "LUCY",
     "cik": 1808377,
     "company": "Innovative Eyewear Inc",
-    "checked_at": "2026-12-01T02:12:28+00:00",
+    "checked_at": "2026-12-04T20:53:45+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001808377.json",
     "shares_history": [
       {
@@ -96,6 +96,22 @@
       }
     ],
     "filings": [
+      {
+        "form": "8-K",
+        "filed": "2026-12-01",
+        "accession": "0001829126-26-013006",
+        "file_number": "001-41392",
+        "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626013006/0001829126-26-013006-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626013006/innovativeeye_8k.htm"
+      },
+      {
+        "form": "424B5",
+        "filed": "2026-12-01",
+        "accession": "0001829126-26-013005",
+        "file_number": "333-276938",
+        "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626013005/0001829126-26-013005-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626013005/innovativeeye_424b5.htm"
+      },
       {
         "form": "8-K",
         "filed": "2026-11-18",
@@ -281,22 +297,6 @@
         "file_number": "001-41392",
         "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912625004680/0001829126-25-004680-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/1808377/000182912625004680/innovativeeyewear_8k.htm"
-      },
-      {
-        "form": "EFFECT",
-        "filed": "2025-05-19",
-        "accession": "9999999995-25-001655",
-        "file_number": "333-287142",
-        "url": "https://www.sec.gov/Archives/edgar/data/1808377/999999999525001655/9999999995-25-001655-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1808377/999999999525001655/xslEFFECTX01/primary_doc.xml"
-      },
-      {
-        "form": "10-Q",
-        "filed": "2025-05-13",
-        "accession": "0001829126-25-003623",
-        "file_number": "001-41392",
-        "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912625003623/0001829126-25-003623-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1808377/000182912625003623/innovative_10q.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -304,6 +304,25 @@
   "editorial_status": "SEC disclosure snapshot; not live data or a verified active financing inventory.",
   "reviewed_financing": [],
   "registration_timelines": [
+    {
+      "file_number": "333-276938",
+      "status": "No registration or effectiveness notice in captured window",
+      "latest_date": "2026-12-01",
+      "events": [
+        {
+          "form": "424B5",
+          "filed": "2025-08-15",
+          "accession": "0001829126-25-006384",
+          "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912625006384/0001829126-25-006384-index.html"
+        },
+        {
+          "form": "424B5",
+          "filed": "2026-12-01",
+          "accession": "0001829126-26-013005",
+          "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626013005/0001829126-26-013005-index.html"
+        }
+      ]
+    },
     {
       "file_number": "333-297659",
       "status": "Effectiveness notice observed; current applicability unverified",
@@ -320,19 +339,6 @@
           "filed": "2026-08-07",
           "accession": "9999999995-26-002585",
           "url": "https://www.sec.gov/Archives/edgar/data/1808377/999999999526002585/9999999995-26-002585-index.html"
-        }
-      ]
-    },
-    {
-      "file_number": "333-276938",
-      "status": "No registration or effectiveness notice in captured window",
-      "latest_date": "2025-08-15",
-      "events": [
-        {
-          "form": "424B5",
-          "filed": "2025-08-15",
-          "accession": "0001829126-25-006384",
-          "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912625006384/0001829126-25-006384-index.html"
         }
       ]
     },
@@ -354,25 +360,12 @@
           "url": "https://www.sec.gov/Archives/edgar/data/1808377/999999999525002375/9999999995-25-002375-index.html"
         }
       ]
-    },
-    {
-      "file_number": "333-287142",
-      "status": "Effectiveness notice observed; current applicability unverified",
-      "latest_date": "2025-05-19",
-      "events": [
-        {
-          "form": "EFFECT",
-          "filed": "2025-05-19",
-          "accession": "9999999995-25-001655",
-          "url": "https://www.sec.gov/Archives/edgar/data/1808377/999999999525001655/9999999995-25-001655-index.html"
-        }
-      ]
     }
   ],
   "reference_prices": [],
   "profile": {
     "cik": 1808377,
-    "checked_at": "2026-12-01T02:12:28+00:00",
+    "checked_at": "2026-12-04T20:53:45+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -833,6 +826,22 @@
     },
     "events": [
       {
+        "filed": "2026-12-01",
+        "form": "8-K",
+        "accession": "0001829126-26-013006",
+        "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626013006/innovativeeye_8k.htm",
+        "items": [
+          {
+            "code": "8.01",
+            "label": "Other events"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
         "filed": "2026-11-18",
         "form": "8-K",
         "accession": "0001829126-26-012567",
@@ -1022,6 +1031,81 @@
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-12-01",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626013006/innovativeeye_8k.htm",
+        "accession": "0001829126-26-013006",
+        "file_number": "001-41392",
+        "hits": [
+          {
+            "excerpt": "pectus supplement to increase the maximum number of shares (the “Shares”) of the Company’s common stock, par value $0.00001 per share, issuable pursuant to the At The Market Offering Agreement between the Company and H.C. Wainwright & Co., dated April 15, 2024. Attached hereto as Exhibit 5.1 to this Current Report is the opinion of Ellenoff Grossman & Schole LLP relating to the legality of the issuance and sa",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-12-01",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626013006/innovativeeye_8k.htm",
+        "accession": "0001829126-26-013006",
+        "file_number": "001-41392",
+        "hits": [
+          {
+            "excerpt": "ct: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, par value $0.00001 per share LUCY The Nasdaq Stock Market LLC Warrants to purchase Common Stock LUCYW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-12-01",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626013006/innovativeeye_8k.htm",
+        "accession": "0001829126-26-013006",
+        "file_number": "001-41392",
+        "hits": [
+          {
+            "excerpt": "pectus supplement to increase the maximum number of shares (the “Shares”) of the Company’s common stock, par value $0.00001 per share, issuable pursuant to the At The Market Offering Agreement between the Company and H.C. Wainwright & Co., dated April 15, 2024. Attached hereto as Exhibit 5.1 to this Current Report is the opinion of Ellenoff Grossman & Schole LLP relating to the legality of the issuance and sa",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-12-01",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626013005/innovativeeye_424b5.htm",
+        "accession": "0001829126-26-013005",
+        "file_number": "333-276938",
+        "hits": [
+          {
+            "excerpt": "fering, issuance and sale by us of our common stock, par value $0.00001 per share, or the Common Stock, from time to time that may be issued and sold under the at the market offering agreement, or the Sales Agreement, dated April 15, 2024, by and between us and H.C. Wainwright & Co., LLC, or Wainwright, as sales agent. This prospectus supplement should be read in conjunction with the Prior Prospectuses, and i",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-12-01",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626013005/innovativeeye_424b5.htm",
+        "accession": "0001829126-26-013005",
+        "file_number": "333-276938",
+        "hits": [
+          {
+            "excerpt": "fering, issuance and sale by us of our common stock, par value $0.00001 per share, or the Common Stock, from time to time that may be issued and sold under the at the market offering agreement, or the Sales Agreement, dated April 15, 2024, by and between us and H.C. Wainwright & Co., LLC, or Wainwright, as sales agent. This prospectus supplement should be read in conjunction with the Prior Prospectuses, and i",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "Warrants",
@@ -1431,7 +1515,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 8
   },
   "reviewed_context": [],
   "seo_noindex": true

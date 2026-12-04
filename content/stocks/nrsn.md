@@ -7,7 +7,7 @@
     "ticker": "NRSN",
     "cik": 1875091,
     "company": "NeuroSense Therapeutics Ltd.",
-    "checked_at": "2026-12-02T10:57:04+00:00",
+    "checked_at": "2026-12-04T20:53:59+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001875091.json",
     "shares_history": [
       {
@@ -40,6 +40,22 @@
       }
     ],
     "filings": [
+      {
+        "form": "POS AM",
+        "filed": "2026-12-02",
+        "accession": "0001213900-26-126051",
+        "file_number": "333-273375",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126051/0001213900-26-126051-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126051/ea0314252-posam5_neuro.htm"
+      },
+      {
+        "form": "F-1",
+        "filed": "2026-12-02",
+        "accession": "0001213900-26-126046",
+        "file_number": "333-300379",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/0001213900-26-126046-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/ea0313828-f1_neuro.htm"
+      },
       {
         "form": "6-K",
         "filed": "2026-12-01",
@@ -224,22 +240,6 @@
         "file_number": "001-41084",
         "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026066077/0001213900-26-066077-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026066077/ea0293928-6k_neurosense.htm"
-      },
-      {
-        "form": "6-K",
-        "filed": "2026-04-28",
-        "accession": "0001213900-26-048513",
-        "file_number": "001-41084",
-        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026048513/0001213900-26-048513-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026048513/ea0288103-6k_neurosense.htm"
-      },
-      {
-        "form": "6-K",
-        "filed": "2026-04-24",
-        "accession": "0001213900-26-047292",
-        "file_number": "001-41084",
-        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026047292/0001213900-26-047292-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026047292/ea0287630-6k_neurosense.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -247,6 +247,32 @@
   "editorial_status": "SEC disclosure snapshot; not live data or a verified active financing inventory.",
   "reviewed_financing": [],
   "registration_timelines": [
+    {
+      "file_number": "333-300379",
+      "status": "Registration filing observed; effectiveness not established",
+      "latest_date": "2026-12-02",
+      "events": [
+        {
+          "form": "F-1",
+          "filed": "2026-12-02",
+          "accession": "0001213900-26-126046",
+          "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/0001213900-26-126046-index.html"
+        }
+      ]
+    },
+    {
+      "file_number": "333-273375",
+      "status": "No registration or effectiveness notice in captured window",
+      "latest_date": "2026-12-02",
+      "events": [
+        {
+          "form": "POS AM",
+          "filed": "2026-12-02",
+          "accession": "0001213900-26-126051",
+          "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126051/0001213900-26-126051-index.html"
+        }
+      ]
+    },
     {
       "file_number": "333-293060",
       "status": "Effectiveness notice observed; current applicability unverified",
@@ -270,7 +296,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1875091,
-    "checked_at": "2026-12-02T10:57:04+00:00",
+    "checked_at": "2026-12-04T20:53:59+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -708,23 +734,219 @@
         "accession": "0001213900-26-066077",
         "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026066077/ea0293928-6k_neurosense.htm",
         "items": []
-      },
-      {
-        "filed": "2026-04-28",
-        "form": "6-K",
-        "accession": "0001213900-26-048513",
-        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026048513/ea0288103-6k_neurosense.htm",
-        "items": []
-      },
-      {
-        "filed": "2026-04-24",
-        "form": "6-K",
-        "accession": "0001213900-26-047292",
-        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026047292/ea0287630-6k_neurosense.htm",
-        "items": []
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-12-02",
+        "form": "F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/ea0313828-f1_neuro.htm",
+        "accession": "0001213900-26-126046",
+        "file_number": "333-300379",
+        "hits": [
+          {
+            "excerpt": "onstrating our ability to sustain compliance. As of the date hereof, and since the Panel’s decision, we have raised $2.96 million in gross proceeds through our at-the-market offering program. In addition, as of the date hereof, we have reached the maximum aggregate offering price of securities permitted to be sold pursuant to General Instruction I.B.5 of Form F-3 and, accordingly, are not currently able to ma",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "f securities permitted to be sold pursuant to General Instruction I.B.5 of Form F-3 and, accordingly, are not currently able to make additional sales under our at-the-market offering program. If we fail to satisfy either condition, our ordinary shares will be subject to delisting. See “Risk Factors—If we fail to maintain compliance with Nasdaq’s continued listing requirements, our ordinary shares may be delis",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-12-02",
+        "form": "F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/ea0313828-f1_neuro.htm",
+        "accession": "0001213900-26-126046",
+        "file_number": "333-300379",
+        "hits": [
+          {
+            "excerpt": "the Securities Act the offer and sale of the shares included in this prospectus by the Selling Shareholder. See “Plan of Distribution.” Our ordinary shares and warrants to purchase ordinary shares are listed on the Nasdaq Capital Market, or Nasdaq, under the symbol “NRSN” and “NRSNW.” On December 1, 2026, the last reported sale price of our ordinary shares on Nasdaq was $1.12 per ordinary share",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "l “NRSN” and “NRSNW.” On December 1, 2026, the last reported sale price of our ordinary shares on Nasdaq was $1.12 per ordinary share and the closing price for warrants to purchase our ordinary shares was $0.0148. We are an “emerging growth company” and a “foreign private issuer” as defined under the U.S. federal securities laws, and as such, will be eligible for reduced public company disclosur",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-12-02",
+        "form": "F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/ea0313828-f1_neuro.htm",
+        "accession": "0001213900-26-126046",
+        "file_number": "333-300379",
+        "hits": [
+          {
+            "excerpt": "e last day of the first fiscal year in which our annual gross revenues exceed $1.235 billion; (ii) the date on which we have issued more than $1 billion in non-convertible debt securities during the previous three years; (iii) the date on which we are deemed to be a “large accelerated filer” as defined in Rule 12b-2 under the Exchange Act; or (iv) the last day of the fiscal year following the fifth anni",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Equity line",
+        "filed": "2026-12-02",
+        "form": "F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/ea0313828-f1_neuro.htm",
+        "accession": "0001213900-26-126046",
+        "file_number": "333-300379",
+        "hits": [
+          {
+            "excerpt": "xempt limited partnership. The ordinary shares represented by ordinary shares being offered by the Selling Shareholder are to be issued pursuant to the Standby Equity Purchase Agreement dated October 31, 2024 that we entered into with YA, or the Purchase Agreement. We are not selling any securities under this prospectus and will not receive any of the proceeds from the sale of our ordinary shares by the Selling",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          },
+          {
+            "excerpt": "D, providing preliminary evidence consistent with potential target engagement. The following chart represents our current product development pipeline: Standby Equity Purchase Agreement with YA On October 31, 2024, we entered into the Purchase Agreement with YA, pursuant to which YA has committed to purchase up to $30.0 million of Advance Shares, such amount the Commitment Amount, at our direction from time to t",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-12-02",
+        "form": "F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/ea0313828-f1_neuro.htm",
+        "accession": "0001213900-26-126046",
+        "file_number": "333-300379",
+        "hits": [
+          {
+            "excerpt": "re incorporated on February 13, 2017 and were registered as a private company limited by shares under the laws of the State of Israel. We completed our initial public offering on the Nasdaq in December 2021. Our ordinary shares and warrants to purchase our ordinary shares are traded on the Nasdaq under the symbol “NRSN” and “NRSNW,” respectively. Our principal executive offices are located at 2 Ha-Tidh",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "arge accelerated filer” as defined in Rule 12b-2 under the Exchange Act; or (iv) the last day of the fiscal year following the fifth anniversary of our initial public offering, or December 31, 2026. 6 Implications of Being a Foreign Private Issuer We are also a non-U.S. company with foreign private issuer status. Even after we no longer qualify as an emerging growth company, as long as we continue to q",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-12-02",
+        "form": "F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/ea0313828-f1_neuro.htm",
+        "accession": "0001213900-26-126046",
+        "file_number": "333-300379",
+        "hits": [
+          {
+            "excerpt": "As of the date of this prospectus, we have sold 12,304 Advance Shares to YA for aggregate gross proceeds of approximately $383,781. This prospectus covers the resale of up to 26,443,053 ordinary shares as Advance Shares that we have reserved for issuance and sale to YA under the Purchase Agreement from time to time during the Commitment Period, subject to the restrictions and satisfaction of the",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "hat we will need additional capital to fully implement our business plan. The sale of a substantial amount of our ordinary shares or ordinary shares, including resale of the held by the selling shareholder in the public market could adversely affect the prevailing market price of our ordinary shares. We are registering for resale 26,443,053 ordinary shares. Sales of substantial amounts of shares",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-12-02",
+        "form": "F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/ea0313828-f1_neuro.htm",
+        "accession": "0001213900-26-126046",
+        "file_number": "333-300379",
+        "hits": [
+          {
+            "excerpt": "ary shares for resale by YA under a registration statement on Form F-1 (File No. 333-283338), or the Prior Registration Statement, as adjusted for our 1-for-20 reverse share split that was effective September 14, 2026. The Advance Shares covered by this prospectus were not registered under that prior registration statement. The Selling Shareholder may sell the ordinary shares included in this prospectus in",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ich are beyond our control. See “Risk Factors” and “Cautionary Note Regarding Forward-Looking Statements.” Effective September 14, 2026, we effected a 1-for-20 reverse share split, or the Reverse Split, of our issued and outstanding ordinary shares, such that each twenty (20) ordinary shares, no par value, were consolidated into one (1) ordinary share, no par value. Unless otherwise indicated, all informat",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-12-02",
+        "form": "F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/ea0313828-f1_neuro.htm",
+        "accession": "0001213900-26-126046",
+        "file_number": "333-300379",
+        "hits": [
+          {
+            "excerpt": "curring losses, equity deficit, negative working capital, negative cash flows from operations, and its expectation to incur significant additional losses raise substantial doubt about the entity’s ability to continue as a going concern. The consolidated financial statements do not include any adjustments that might result from the outcome of that uncertainty. EXPENSES Set forth below is an itemization of the total expenses, excluding placement agent discounts,",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Regulatory / clinical",
+        "filed": "2026-12-02",
+        "form": "F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/ea0313828-f1_neuro.htm",
+        "accession": "0001213900-26-126046",
+        "file_number": "333-300379",
+        "hits": [
+          {
+            "excerpt": ", and Canada. In December 2023, we reported that we met the primary safety and tolerability endpoints and achieved secondary clinical efficacy endpoints in the top-line results of our 6-month double-blind phase of PARADIGM. In May 2024, we announced new positive data analysis from PARADIGM clinical trial demonstrating statistically significant slowing of disease progression in high-risk ALS patients. In",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-12-02",
+        "form": "F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/ea0313828-f1_neuro.htm",
+        "accession": "0001213900-26-126046",
+        "file_number": "333-300379",
+        "hits": [
+          {
+            "excerpt": "l target engagement. The following chart represents our current product development pipeline: Standby Equity Purchase Agreement with YA On October 31, 2024, we entered into the Purchase Agreement with YA, pursuant to which YA has committed to purchase up to $30.0 million of Advance Shares, such amount the Commitment Amount, at our direction from time to time, subject to the restrictions and satisfaction of the conditions",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-12-02",
+        "form": "F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/ea0313828-f1_neuro.htm",
+        "accession": "0001213900-26-126046",
+        "file_number": "333-300379",
+        "hits": [
+          {
+            "excerpt": "onstrating our ability to sustain compliance. As of the date hereof, and since the Panel’s decision, we have raised $2.96 million in gross proceeds through our at-the-market offering program. In addition, as of the date hereof, we have reached the maximum aggregate offering price of securities permitted to be sold pursuant to General Instruction I.B.5 of Form F-3 and, accordingly, are not currently able to ma",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-12-02",
+        "form": "F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/ea0313828-f1_neuro.htm",
+        "accession": "0001213900-26-126046",
+        "file_number": "333-300379",
+        "hits": [
+          {
+            "excerpt": "ary shares for resale by YA under a registration statement on Form F-1 (File No. 333-283338), or the Prior Registration Statement, as adjusted for our 1-for-20 reverse share split that was effective September 14, 2026. The Advance Shares covered by this prospectus were not registered under that prior registration statement. The Selling Shareholder may sell the ordinary shares included in this prospectus in",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "Warrants",
@@ -811,7 +1033,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "reviewed_context": [],
   "seo_noindex": true

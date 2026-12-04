@@ -2,7 +2,7 @@
   "ticker": "BNGO",
   "cik": 1411690,
   "company": "Bionano Genomics, Inc.",
-  "checked_at": "2026-12-02T10:57:10+00:00",
+  "checked_at": "2026-12-04T20:54:05+00:00",
   "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001411690.json",
   "shares_history": [
     {
@@ -91,6 +91,14 @@
     }
   ],
   "filings": [
+    {
+      "form": "8-K",
+      "filed": "2026-12-03",
+      "accession": "0001411690-26-000062",
+      "file_number": "001-38613",
+      "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000062/0001411690-26-000062-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000062/bngo-20261201.htm"
+    },
     {
       "form": "10-Q",
       "filed": "2026-11-10",
@@ -285,14 +293,6 @@
       "file_number": "001-38613",
       "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169025000092/0001411690-25-000092-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1411690/000141169025000092/bngo-20251113.htm"
-    },
-    {
-      "form": "424B5",
-      "filed": "2025-10-17",
-      "accession": "0001140361-25-038488",
-      "file_number": "333-270459",
-      "url": "https://www.sec.gov/Archives/edgar/data/1411690/000114036125038488/0001140361-25-038488-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1411690/000114036125038488/ef20057316_424b5.htm"
     }
   ],
   "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."

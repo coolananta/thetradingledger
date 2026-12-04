@@ -7,7 +7,7 @@
     "ticker": "APVO",
     "cik": 1671584,
     "company": "Aptevo Therapeutics Inc.",
-    "checked_at": "2026-12-02T10:56:57+00:00",
+    "checked_at": "2026-12-04T20:53:52+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001671584.json",
     "shares_history": [
       {
@@ -97,12 +97,29 @@
     ],
     "filings": [
       {
+        "form": "424B4",
+        "filed": "2026-12-03",
+        "accession": "0001193125-26-486942",
+        "file_number": "333-300184",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526486942/0001193125-26-486942-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526486942/apvo-2026-_november_424b.htm"
+      },
+      {
+        "form": "EFFECT",
+        "filed": "2026-12-02",
+        "accession": "9999999995-26-003679",
+        "file_number": "333-300184",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671584/999999999526003679/9999999995-26-003679-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1671584/999999999526003679/xslEFFECTX01/primary_doc.xml"
+      },
+      {
         "form": "S-1",
         "filed": "2026-11-20",
         "accession": "0001193125-26-470268",
         "file_number": "333-300184",
         "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526470268/0001193125-26-470268-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526470268/apvo-20261120.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526470268/apvo-20261120.htm",
+        "effect_notice": "https://www.sec.gov/Archives/edgar/data/1671584/999999999526003679/9999999995-26-003679-index.html"
       },
       {
         "form": "10-Q",
@@ -280,22 +297,6 @@
         "file_number": "001-37746",
         "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526290473/0001193125-26-290473-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526290473/apvo-20260629.htm"
-      },
-      {
-        "form": "8-K",
-        "filed": "2026-05-27",
-        "accession": "0001193125-26-241867",
-        "file_number": "001-37746",
-        "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526241867/0001193125-26-241867-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526241867/apvo-20260525.htm"
-      },
-      {
-        "form": "10-Q",
-        "filed": "2026-05-13",
-        "accession": "0001193125-26-221661",
-        "file_number": "001-37746",
-        "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526221661/0001193125-26-221661-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526221661/apvo-20260331.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -305,14 +306,26 @@
   "registration_timelines": [
     {
       "file_number": "333-300184",
-      "status": "Registration filing observed; effectiveness not established",
-      "latest_date": "2026-11-20",
+      "status": "Effectiveness notice observed; current applicability unverified",
+      "latest_date": "2026-12-03",
       "events": [
         {
           "form": "S-1",
           "filed": "2026-11-20",
           "accession": "0001193125-26-470268",
           "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526470268/0001193125-26-470268-index.html"
+        },
+        {
+          "form": "EFFECT",
+          "filed": "2026-12-02",
+          "accession": "9999999995-26-003679",
+          "url": "https://www.sec.gov/Archives/edgar/data/1671584/999999999526003679/9999999995-26-003679-index.html"
+        },
+        {
+          "form": "424B4",
+          "filed": "2026-12-03",
+          "accession": "0001193125-26-486942",
+          "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526486942/0001193125-26-486942-index.html"
         }
       ]
     },
@@ -358,7 +371,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1671584,
-    "checked_at": "2026-12-02T10:56:57+00:00",
+    "checked_at": "2026-12-04T20:53:52+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -1161,33 +1174,148 @@
             "label": "Financial statements and exhibits"
           }
         ]
-      },
-      {
-        "filed": "2026-05-27",
-        "form": "8-K",
-        "accession": "0001193125-26-241867",
-        "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526241867/apvo-20260525.htm",
-        "items": [
-          {
-            "code": "1.01",
-            "label": "Entry into a material definitive agreement"
-          },
-          {
-            "code": "3.02",
-            "label": "Unregistered sales of equity securities"
-          },
-          {
-            "code": "7.01",
-            "label": "Regulation FD disclosure"
-          },
-          {
-            "code": "9.01",
-            "label": "Financial statements and exhibits"
-          }
-        ]
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-12-03",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526486942/apvo-2026-_november_424b.htm",
+        "accession": "0001193125-26-486942",
+        "file_number": "333-300184",
+        "hits": [
+          {
+            "excerpt": "nts or other securities are exercised, converted or exchanged, stockholders may experience further dilution. For example, on April 28, 2025, we entered into an At The Market Offering Agreement (the “Sales Agreement”) with Roth Capital Partners (“Roth”). The Sales Agreement provides that, upon the terms and subject to the conditions set forth therein, we may issue and sell through Roth, acting as sales agent,",
+            "qualifiers": [
+              "Non-binding / conditional wording",
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-12-03",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526486942/apvo-2026-_november_424b.htm",
+        "accession": "0001193125-26-486942",
+        "file_number": "333-300184",
+        "hits": [
+          {
+            "excerpt": "424B4 Filed Pursuant to Rule 424(b)(3) Registration No. 333-300184 PROSPECTUS Up to 13,888,890 Shares of Common Stock Issuable Upon the Exercise of Inducement Warrants This prospectus relates to the resale from time to time by certain selling stockholders named herein (the “Selling Stockholders”) of up to 13,888,890 shares of Common Stock, par value $0.001 per share (“Common Stock”), of Aptevo",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "Stock, par value $0.001 per share (“Common Stock”), of Aptevo Therapeutics Inc. (the “Company,” “us” or “we”), issuable upon exercise of common stock purchase warrants to purchase up to 13,888,890 shares of Common Stock issued to certain holders of the Company’s existing warrants (the “Inducement Warrants,” and the shares of Common Stock issuable upon exercise thereof, the “Inducement Warrant S",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-12-03",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526486942/apvo-2026-_november_424b.htm",
+        "accession": "0001193125-26-486942",
+        "file_number": "333-300184",
+        "hits": [
+          {
+            "excerpt": "rants issued in 2024 with exercise prices ranging from $428.40 to $17,982 per share. 2025 Equity Offerings and Common Warrants On April 4, 2025, we completed a registered direct offering and a concurrent private placement (the “April 4, 2025 Offering”), in which we issued 4,901 shares of common stock and accompanying common warrants to purchase up to an aggregate of 9,803 shares of common stock at an exercise pri",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "nging from $428.40 to $17,982 per share. 2025 Equity Offerings and Common Warrants On April 4, 2025, we completed a registered direct offering and a concurrent private placement (the “April 4, 2025 Offering”), in which we issued 4,901 shares of common stock and accompanying common warrants to purchase up to an aggregate of 9,803 shares of common stock at an exercise price of $428.40 per share for a combi",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-12-03",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526486942/apvo-2026-_november_424b.htm",
+        "accession": "0001193125-26-486942",
+        "file_number": "333-300184",
+        "hits": [
+          {
+            "excerpt": "US Up to 13,888,890 Shares of Common Stock Issuable Upon the Exercise of Inducement Warrants This prospectus relates to the resale from time to time by certain selling stockholders named herein (the “Selling Stockholders”) of up to 13,888,890 shares of Common Stock, par value $0.001 per share (“Common Stock”), of Aptevo Therapeutics Inc. (the “Company,” “us” or “we”), issuable upon exercise of common stock",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ck Issuable Upon the Exercise of Inducement Warrants This prospectus relates to the resale from time to time by certain selling stockholders named herein (the “Selling Stockholders”) of up to 13,888,890 shares of Common Stock, par value $0.001 per share (“Common Stock”), of Aptevo Therapeutics Inc. (the “Company,” “us” or “we”), issuable upon exercise of common stock purchase warrants to purchase up to 13,8",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-12-03",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526486942/apvo-2026-_november_424b.htm",
+        "accession": "0001193125-26-486942",
+        "file_number": "333-300184",
+        "hits": [
+          {
+            "excerpt": "Form 10-Q for the quarter ended September 30, 2026 and we believe we are in compliance with the Stockholders’ Equity Rule. On December 29, 2025, we effected a reverse stock split of our Common Stock at the reverse split ratio of 1-for-18. Nasdaq requires that we maintain a minimum closing bid price of $1.00 per share, among other requirements. If the closing bid price of our Common Stock remains below $1.",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "“Bid Price Requirement”), we would not be eligible for a 180-day cure period from Nasdaq to regain compliance with such requirement because we have conducted a reverse stock split in the past year and thus we would be subject to immediate delisting. In addition, under Nasdaq Listing Rule 5810(c)(3)(A)(iv), if we fail to meet the Bid Price Requirement and we have effected one or more reverse stock splits ov",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Regulatory / clinical",
+        "filed": "2026-12-03",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526486942/apvo-2026-_november_424b.htm",
+        "accession": "0001193125-26-486942",
+        "file_number": "333-300184",
+        "hits": [
+          {
+            "excerpt": "f our product candidates, particularly in specific patient populations, our ability to develop and commercialize any product candidates, expectations regarding clinical trial data, statements regarding potential milestone payments, potential partnerships and collaborations, the advancement of our clinical and preclinical trials, our goals and milestones, our expectations regarding the size of the patient p",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-12-03",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526486942/apvo-2026-_november_424b.htm",
+        "accession": "0001193125-26-486942",
+        "file_number": "333-300184",
+        "hits": [
+          {
+            "excerpt": "rants issued in 2024 with exercise prices ranging from $428.40 to $17,982 per share. 2025 Equity Offerings and Common Warrants On April 4, 2025, we completed a registered direct offering and a concurrent private placement (the “April 4, 2025 Offering”), in which we issued 4,901 shares of common stock and accompanying common warrants to purchase up to an aggregate of 9,803 shares of common stock at an exercise pri",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-12-03",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526486942/apvo-2026-_november_424b.htm",
+        "accession": "0001193125-26-486942",
+        "file_number": "333-300184",
+        "hits": [
+          {
+            "excerpt": "Form 10-Q for the quarter ended September 30, 2026 and we believe we are in compliance with the Stockholders’ Equity Rule. On December 29, 2025, we effected a reverse stock split of our Common Stock at the reverse split ratio of 1-for-18. Nasdaq requires that we maintain a minimum closing bid price of $1.00 per share, among other requirements. If the closing bid price of our Common Stock remains below $1.",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "ATM",
@@ -1682,7 +1810,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "reviewed_context": [],
   "seo_noindex": true
