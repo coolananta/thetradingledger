@@ -25,7 +25,7 @@
     "ticker": "GRML",
     "cik": 1907223,
     "company": "Greenland Mines Ltd",
-    "checked_at": "2026-12-02T10:57:19+00:00",
+    "checked_at": "2026-12-05T15:24:31+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001907223.json",
     "shares_history": [
       {
@@ -395,7 +395,7 @@
   ],
   "profile": {
     "cik": 1907223,
-    "checked_at": "2026-12-02T10:57:19+00:00",
+    "checked_at": "2026-12-05T15:24:31+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

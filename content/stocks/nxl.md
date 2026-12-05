@@ -33,7 +33,7 @@
     "ticker": "NXL",
     "cik": 1527352,
     "company": "Nexalin Technology, Inc.",
-    "checked_at": "2026-12-03T15:06:09+00:00",
+    "checked_at": "2026-12-05T15:25:15+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001527352.json",
     "shares_history": [
       {
@@ -122,6 +122,14 @@
       }
     ],
     "filings": [
+      {
+        "form": "8-K",
+        "filed": "2026-12-04",
+        "accession": "0001829126-26-013154",
+        "file_number": "001-41507",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013154/0001829126-26-013154-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013154/nexalintec_8k.htm"
+      },
       {
         "form": "10-Q",
         "filed": "2026-11-12",
@@ -315,14 +323,6 @@
         "file_number": "001-41507",
         "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626000513/0001829126-26-000513-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626000513/nexalintech_8k.htm"
-      },
-      {
-        "form": "8-K",
-        "filed": "2025-12-05",
-        "accession": "0001829126-25-009755",
-        "file_number": "001-41507",
-        "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912625009755/0001829126-25-009755-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912625009755/nexalintech_8k.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -426,7 +426,7 @@
   ],
   "profile": {
     "cik": 1527352,
-    "checked_at": "2026-12-03T15:06:09+00:00",
+    "checked_at": "2026-12-05T15:25:15+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -887,6 +887,22 @@
     },
     "events": [
       {
+        "filed": "2026-12-04",
+        "form": "8-K",
+        "accession": "0001829126-26-013154",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013154/nexalintec_8k.htm",
+        "items": [
+          {
+            "code": "8.01",
+            "label": "Other events"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
         "filed": "2026-10-01",
         "form": "8-K",
         "accession": "0001829126-26-010686",
@@ -1149,25 +1165,24 @@
             "label": "Financial statements and exhibits"
           }
         ]
-      },
-      {
-        "filed": "2025-12-05",
-        "form": "8-K",
-        "accession": "0001829126-25-009755",
-        "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912625009755/nexalintech_8k.htm",
-        "items": [
-          {
-            "code": "8.01",
-            "label": "Other events"
-          },
-          {
-            "code": "9.01",
-            "label": "Financial statements and exhibits"
-          }
-        ]
       }
     ],
     "evidence": [
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-12-04",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013154/nexalintec_8k.htm",
+        "accession": "0001829126-26-013154",
+        "file_number": "001-41507",
+        "hits": [
+          {
+            "excerpt": "and Section 21E of the Exchange Act, including statements regarding the anticipated benefits and performance of the Agreement, the placement and fulfillment of purchase orders, the timing of the clinical pilot program, the establishment of local manufacturing in Brazil, the Distributor’s ability to satisfy the performance requirements, and the transfer, maintenance or receipt of regulatory approvals i",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "ATM",
@@ -1849,7 +1864,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "reviewed_context": [],
   "journal_posts": [

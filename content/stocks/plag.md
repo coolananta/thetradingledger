@@ -7,7 +7,7 @@
     "ticker": "PLAG",
     "cik": 1117057,
     "company": "Planet Green Holdings Corp.",
-    "checked_at": "2026-12-03T15:05:57+00:00",
+    "checked_at": "2026-12-05T15:25:03+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001117057.json",
     "shares_history": [
       {
@@ -345,7 +345,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1117057,
-    "checked_at": "2026-12-03T15:05:57+00:00",
+    "checked_at": "2026-12-05T15:25:03+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

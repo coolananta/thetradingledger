@@ -2,7 +2,7 @@
   "ticker": "IMCC",
   "cik": 1792030,
   "company": "IM Cannabis Corp.",
-  "checked_at": "2026-12-02T10:57:32+00:00",
+  "checked_at": "2026-12-05T15:24:43+00:00",
   "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001792030.json",
   "shares_history": [
     {
@@ -49,6 +49,14 @@
     }
   ],
   "filings": [
+    {
+      "form": "6-K",
+      "filed": "2026-12-02",
+      "accession": "0001178913-26-005464",
+      "file_number": "001-40065",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005464/0001178913-26-005464-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005464/zk2636528.htm"
+    },
     {
       "form": "6-K",
       "filed": "2026-11-20",
@@ -242,14 +250,6 @@
       "file_number": "001-40065",
       "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326003246/0001178913-26-003246-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326003246/zk2635570.htm"
-    },
-    {
-      "form": "EFFECT",
-      "filed": "2026-06-16",
-      "accession": "9999999995-26-002025",
-      "file_number": "333-296637",
-      "url": "https://www.sec.gov/Archives/edgar/data/1792030/999999999526002025/9999999995-26-002025-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1792030/999999999526002025/xslEFFECTX01/primary_doc.xml"
     }
   ],
   "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."

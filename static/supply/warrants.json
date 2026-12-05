@@ -48,6 +48,14 @@
     "evidence": "Unreviewed text match"
   },
   {
+    "ticker": "IMCC",
+    "date": "2026-12-02",
+    "kind": "Warrants",
+    "detail": "Purchase Price ”). The Purchase Price will be satisfied at closing through the issuance of Company common shares (the “ Consideration Shares ”), and pre-funded warrants issued in lieu of the Consideration Shares (the “ Pre-Funded Warrants ”, together with the Consideration Shares and the common shares issuable on exercise of the Pre-Funded Warrants, the “ Consideration Securities ”). The Conside",
+    "source": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005464/zk2636528.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
     "ticker": "OMH",
     "date": "2026-12-01",
     "kind": "Warrants",
