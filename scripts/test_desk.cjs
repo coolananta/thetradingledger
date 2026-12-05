@@ -1,0 +1,18 @@
+const fs=require('fs'),assert=require('assert'),vm=require('vm');
+const root=process.argv[2]||'public', html=fs.readFileSync(root+'/tools/intelligence-desk/index.html','utf8');
+const data=JSON.parse(fs.readFileSync('data/desk-activity.json'));
+assert.equal((html.match(/data-d30=/g)||[]).length,Object.keys(data.issuers).length);
+assert(html.includes('market-movers-pre-market-gainers'));
+assert(html.includes('market-movers-active-pre-market-stocks'));
+assert(html.includes('noindex, follow'));
+assert(!html.includes('src=https://s3.tradingview.com'));
+const nxl=fs.readFileSync(root+'/stocks/nxl/index.html','utf8');
+assert(nxl.includes('Financing reference price ladder'));
+assert(nxl.includes('Reviewed supply terms'));
+const node=()=>({value:'',handlers:{},addEventListener(k,f){this.handlers[k]=f}});
+const rows=[{dataset:{ticker:'AAA',d30:'1'}},{dataset:{ticker:'ZZZ',d30:'3'}}];
+const ids={'desk-search':node(),'desk-sort':node(),'desk-count':node(),'desk-widget-load':node(),'desk-rows':{rows,append(r){this.last=r}}};
+ids['desk-sort'].value='30';vm.runInNewContext(fs.readFileSync('assets/js/desk-v13.js','utf8'),{document:{getElementById:k=>ids[k]}});
+assert(ids['desk-rows'].last.dataset.ticker==='AAA');assert.equal(ids['desk-count'].textContent,'2 covered issuers');
+ids['desk-search'].value='ZZ';ids['desk-search'].handlers.input();assert(rows[0].hidden&&!rows[1].hidden);
+console.log('PASS: desk data, noindex, source links, lazy widget and filtering');

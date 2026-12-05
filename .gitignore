@@ -8,3 +8,5 @@ resources/
 .sec-cache/
 .sec-review/
 __pycache__/
+
+.market-cache/

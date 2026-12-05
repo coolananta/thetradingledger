@@ -67,7 +67,7 @@ def plan(lookup,snapshots,events,attempts,today,config):
 
 def load_config(path):
     import json
-    c=json.loads(path.read_text())
+    c=json.loads(path.read_text(encoding="utf-8"))
     for k,lo,hi in [('target_issuers',1,5000),('new_per_run',0,50),('refresh_per_run',1,100),('lookback_days',3,30),('manual_per_run',1,50)]:
         if type(c.get(k)) is not int or not lo<=c[k]<=hi: raise ValueError(f'Invalid {k}: expected {lo}–{hi}')
     if type(c.get('enabled')) is not bool: raise ValueError('enabled must be boolean')

@@ -1,0 +1,24 @@
+{{ define "main" }}
+{{ $d := (index hugo.Data "historical-summary") }}
+{{ $css := resources.Get "css/supply.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+<article class="supply">
+<p class="eyebrow"><a href="/research/">Research</a> / Quantitative research</p>
+<h1>{{ .Title }}</h1><p>{{ .Description }}</p>
+<div class="supply-metrics"><div><strong>{{ $d.total }}</strong><span>Dated SEC event records</span></div><div><strong>{{ $d.issuers }}</strong><span>Issuers represented</span></div><div><strong>{{ with $d.results.through_date }}{{ . }}{{ else }}Not available{{ end }}</strong><span>Price-study data through</span></div></div>
+<p class="supply-note">Archive dates: {{ $d.earliest }} to {{ $d.last }}. These are SEC filing dates, not necessarily the first time a market participant learned of an event. The archive includes captured filings rather than a complete historical universe.</p>
+<h2>Event coverage</h2><div class="supply-hubs">{{ range $key,$n := $d.counts }}<div class="supply-hub"><strong>{{ index $d.groups $key }}</strong><span class="supply-hub-number">{{ $n }}</span><small>Archived records</small></div>{{ end }}</div>
+<h2>Historical price response</h2>
+<p>For each filing, the study begins at the open of the first US trading session strictly after its filing date and measures the close after 1, 5, 10 or 20 sessions. Prices must be split-adjusted. SPY is an optional same-window benchmark, not a risk-adjusted control.</p>
+{{ with $d.results }}
+<p class="supply-note">Price data: {{ .source }} · through {{ .through_date }} · study archive {{ .event_count }} records. Updated SEC records may not yet be represented in this dated study.</p>
+<label>Horizon <select id="study-horizon"><option value="all">All horizons</option>{{ range slice 1 5 10 20 }}<option value="{{ . }}">{{ . }} sessions</option>{{ end }}</select></label>
+<div class="supply-table"><table><thead><tr><th>Event / horizon</th><th>Coverage</th><th>Median return</th><th>Positive share</th><th>Median excess vs SPY</th></tr></thead><tbody>
+{{ range .stats }}<tr data-study-horizon="{{ .horizon }}"><td><strong>{{ index $d.groups .group }}</strong><small>{{ .horizon }} sessions</small></td><td>{{ .n }}/ {{ .eligible }} eligible · {{ .issuers }} issuers<small>{{ .missing }} missing · {{ .overlap }} overlap · {{ .immature }} immature</small></td><td>{{ if .sufficient }}<strong>{{ printf "%v" .median }}%</strong><small>Mean {{ printf "%v" .mean }}%</small>{{ else }}Insufficient sample{{ end }}</td><td>{{ if .sufficient }}{{ printf "%v" .positive_pct }}%{{ else }}—{{ end }}</td><td>{{ if ne .median_excess nil }}{{ printf "%v" .median_excess }}%<small>{{ .benchmark_n }} matched</small>{{ else }}—{{ end }}</td></tr>{{ end }}
+</tbody></table></div>
+{{ else }}<div class="supply-hub"><strong>Price outcomes not yet available</strong><p>The SEC event archive is operational. No licensed, split-adjusted market price data has been connected for public research. Returns, success rates and benchmark comparisons are intentionally withheld rather than estimated.</p></div>{{ end }}
+<h2>Method and limitations</h2><ul><li>Same issuer, group and filing date are collapsed; overlapping windows within each issuer and event group are excluded separately for each horizon.</li><li>Missing daily bars, halts, and incomplete horizons are not interpolated. At least 10 observed events from five issuers are required before aggregate statistics are shown.</li><li>Returns are simple open-to-close price changes, excluding fees, dividends, slippage, borrow cost and trading constraints. Benchmark differences are percentage points, not alpha.</li><li>Coverage is selected from the current research universe, so survivorship, selection, retrospective review and overlapping cross-group events remain limitations. These descriptive studies do not establish causality or a tradeable edge.</li><li>Reviewed facts are anchored to the dated source filing where an accession match exists, not their earlier reporting or effective dates.</li></ul>
+<h2>Latest archived disclosures</h2><div class="supply-feed">{{ range $d.latest }}<div><small>{{ .date }} · {{ .form }}</small><strong>{{ .ticker }} · {{ index $d.groups .group }}</strong><span>{{ .detail }}</span><small><a href="{{ .source }}">Original SEC source</a></small></div>{{ end }}</div>
+<p><a href="/research/">Research dashboard</a> · <a href="/methodology/">General methodology</a> · <a href="/disclaimer/">Disclaimer</a></p>
+</article>
+<script src="{{ (resources.Get "js/historical.js" | minify | fingerprint).RelPermalink }}" defer></script>
+{{ end }}

@@ -44,11 +44,15 @@ jobs:
           python scripts/check_site.py public
           node scripts/check_interactions.cjs public
           node scripts/test_market_research.cjs public
+          node scripts/test_supply.cjs public
+          node scripts/test_historical.cjs public
+          node scripts/test_desk.cjs public
+          node scripts/test_calculators.cjs public
       - name: Save reviewed-source metadata and generated pages
         run: |
           git config user.name "Trading Ledger SEC refresh"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/journal-universe.json data/discovery-state.json data/sec data/profile-research.json content/stocks static/intelligence
+          git add data/journal-universe.json data/discovery-state.json data/sec data/profile-research.json content/stocks content/research data/supply-summary.json data/supply-recent.json data/historical-events.json data/historical-summary.json data/desk-activity.json static/supply static/intelligence
           git diff --cached --quiet || git commit -m "Refresh SEC disclosure snapshots"
           git push
       - name: Preserve private review queue

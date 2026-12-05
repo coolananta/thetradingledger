@@ -1,0 +1,46 @@
+name: Historical event research
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 15 * * 6'
+permissions:
+  contents: write
+concurrency:
+  group: sec-refresh
+  cancel-in-progress: false
+jobs:
+  research:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch) && vars.HISTORICAL_PUBLICATION_PERMITTED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Generate current SEC archive
+        run: python scripts/generate_stocks.py
+      - name: Acquire licensed market data
+        env:
+          MASSIVE_API_KEY: ${{ secrets.MASSIVE_API_KEY }}
+          HISTORICAL_PUBLICATION_PERMITTED: ${{ vars.HISTORICAL_PUBLICATION_PERMITTED }}
+          HISTORICAL_LICENSE_REFERENCE: ${{ secrets.HISTORICAL_LICENSE_REFERENCE }}
+          HISTORICAL_MAX_TICKERS: ${{ vars.HISTORICAL_MAX_TICKERS || '20' }}
+        run: python scripts/fetch_historical_prices.py
+      - name: Compute studies
+        run: |
+          python scripts/generate_historical.py --prices .market-cache/prices.csv --sessions .market-cache/sessions.csv --manifest .market-cache/manifest.json
+          python -m unittest discover -s tests
+      - name: Validate and commit aggregate results
+        run: |
+          curl -fsSL https://github.com/gohugoio/hugo/releases/download/v0.170.1/hugo_extended_0.170.1_linux-amd64.tar.gz | tar -xz hugo
+          ./hugo --gc --minify --cleanDestinationDir --panicOnWarning
+          python scripts/check_site.py public
+          node scripts/test_historical.cjs public
+          git config user.name "Trading Ledger research"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/historical-events.json data/historical-summary.json data/historical-results.json content/research/historical.md
+          git diff --cached --quiet || git commit -m "Refresh licensed historical event studies"
+          git push

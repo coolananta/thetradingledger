@@ -4,7 +4,7 @@ from pathlib import Path
 root=Path(__file__).resolve().parents[1]
 rows=[]
 for file in sorted((root/'.sec-review').glob('*.json')):
- for item in json.loads(file.read_text()):
+ for item in json.loads(file.read_text(encoding="utf-8")):
   rows.append(dict(ticker=file.stem.upper(),**item))
 out=root/'.sec-review'/'review.csv';out.parent.mkdir(exist_ok=True)
 fields=['ticker','filed','type','status','amount_candidates','excerpt','accession','url']

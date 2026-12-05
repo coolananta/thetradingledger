@@ -1,0 +1,92 @@
+[
+  {
+    "ticker": "BIAF",
+    "date": "2026-12-03",
+    "kind": "EFFECT",
+    "detail": "Notice of effectiveness; file 333-300264",
+    "source": "https://www.sec.gov/Archives/edgar/data/1712762/999999999526003696/9999999995-26-003696-index.html",
+    "evidence": "Filing metadata",
+    "hub": "effect"
+  },
+  {
+    "ticker": "BIAF",
+    "date": "2026-12-03",
+    "kind": "424B3",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226055272/0001493152-26-055272-index.html",
+    "evidence": "Filing metadata",
+    "hub": "offerings"
+  },
+  {
+    "ticker": "APVO",
+    "date": "2026-12-03",
+    "kind": "424B4",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526486942/0001193125-26-486942-index.html",
+    "evidence": "Filing metadata",
+    "hub": "offerings"
+  },
+  {
+    "ticker": "NRSN",
+    "date": "2026-12-02",
+    "kind": "F-1",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/0001213900-26-126046-index.html",
+    "evidence": "Filing metadata",
+    "hub": "offerings"
+  },
+  {
+    "ticker": "BIVI",
+    "date": "2026-12-02",
+    "kind": "EFFECT",
+    "detail": "Notice of effectiveness; file 333-300263",
+    "source": "https://www.sec.gov/Archives/edgar/data/1580149/999999999526003682/9999999995-26-003682-index.html",
+    "evidence": "Filing metadata",
+    "hub": "effect"
+  },
+  {
+    "ticker": "APVO",
+    "date": "2026-12-02",
+    "kind": "EFFECT",
+    "detail": "Notice of effectiveness; file 333-300184",
+    "source": "https://www.sec.gov/Archives/edgar/data/1671584/999999999526003679/9999999995-26-003679-index.html",
+    "evidence": "Filing metadata",
+    "hub": "effect"
+  },
+  {
+    "ticker": "OMH",
+    "date": "2026-12-01",
+    "kind": "424B5",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026125231/0001213900-26-125231-index.html",
+    "evidence": "Filing metadata",
+    "hub": "offerings"
+  },
+  {
+    "ticker": "LUCY",
+    "date": "2026-12-01",
+    "kind": "424B5",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626013005/0001829126-26-013005-index.html",
+    "evidence": "Filing metadata",
+    "hub": "offerings"
+  },
+  {
+    "ticker": "ELMT",
+    "date": "2026-12-01",
+    "kind": "EFFECT",
+    "detail": "Notice of effectiveness; file 333-300247",
+    "source": "https://www.sec.gov/Archives/edgar/data/2101698/999999999526003671/9999999995-26-003671-index.html",
+    "evidence": "Filing metadata",
+    "hub": "effect"
+  },
+  {
+    "ticker": "ELMT",
+    "date": "2026-12-01",
+    "kind": "424B3",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026125551/0001213900-26-125551-index.html",
+    "evidence": "Filing metadata",
+    "hub": "offerings"
+  }
+]

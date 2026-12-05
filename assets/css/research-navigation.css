@@ -1,0 +1,38 @@
+/* Focused navigation and research entry points. */
+.nav-links{gap:clamp(.65rem,1.25vw,1.2rem)}
+.nav-links .nav-biotech{color:#f2d69a;font-weight:700;opacity:1}
+.research-intro{color:#58665e;max-width:68ch}
+.biotech-feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(130px,190px);gap:1.5rem;align-items:center;padding:clamp(1.25rem,3vw,2rem);margin:1.35rem 0 2rem;background:#18353b;border-radius:13px;color:#f8f6ee!important;text-decoration:none!important;border:1px solid #335b59}
+.biotech-feature:hover,.biotech-feature:focus-visible{border-color:#d7b66a;outline:2px solid #d7b66a;outline-offset:3px}
+.biotech-kicker{font-size:.7rem;letter-spacing:.12em;font-weight:700;color:#e9cc8c}
+.biotech-feature h2{font-size:clamp(1.45rem,3vw,2.05rem);line-height:1.2;margin:.55rem 0;color:#fff}
+.biotech-feature p{font-size:.95rem;color:#dce9e3;margin:.5rem 0 1rem;max-width:55ch}
+.biotech-cta{font-weight:700;color:#f3d58e}
+.biotech-feature-metrics{display:grid;gap:.65rem}
+.biotech-feature-metrics>div{border:1px solid #66827d;border-radius:8px;padding:.7rem .9rem}
+.biotech-feature-metrics strong{display:block;font-size:1.65rem;line-height:1.2;color:#fff;font-variant-numeric:tabular-nums}
+.biotech-feature-metrics span{font-size:.75rem;color:#dce9e3}
+.research-directory,.research-workspaces{margin:2rem 0}
+.research-directory-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;margin:1rem 0}
+.research-destination{display:flex;flex-direction:column;gap:.5rem;padding:1.15rem;background:#fffdf8;border:1px solid #d0d8d2;border-radius:10px;color:#29463e;text-decoration:none!important;min-width:0}
+.research-destination:hover,.research-destination:focus-visible{border-color:#488278;outline:1px solid #488278}
+.research-destination strong{font-size:1.12rem;line-height:1.3}
+.research-destination>span:not(.research-tag){font-size:.87rem;color:#53645c}
+.research-tag{font-size:.67rem;font-weight:700;letter-spacing:.07em;color:#50756c}
+.research-destination small{font-weight:700;color:#377267;margin-top:auto;padding-top:.25rem}
+.research-workspace{padding:0!important;overflow:hidden;border:1px solid #cbd7d0;border-radius:10px;margin:.75rem 0}
+.research-workspace>summary{display:flex;align-items:center;justify-content:space-between;gap:.75rem;padding:1.1rem 1.2rem;cursor:pointer;font-weight:700;list-style:none;color:#274b42;background:#f5f6ef}
+.research-workspace>summary::-webkit-details-marker{display:none}
+.research-workspace>summary:focus-visible{outline:2px solid #477f74;outline-offset:-3px}
+.research-expand::after{content:"+";font-size:1.4rem;font-weight:400}
+.research-workspace[open] .research-expand::after{content:"−"}
+.research-workspace-content{padding:1rem 1.2rem}
+.research-workspace[open]>summary{border-bottom:1px solid #cbd7d0}
+.research-workspace{scroll-margin-top:1rem}
+.supply-overview .supply-hubs{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:800px){.research-directory-grid,.supply-overview .supply-hubs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.biotech-feature{grid-template-columns:1fr;gap:1rem}.biotech-feature-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.research-directory-grid,.supply-overview .supply-hubs{grid-template-columns:1fr}.research-workspace-content{padding:.8rem}.nav-links{gap:.65rem}}
+.biotech-metrics{margin-bottom:1rem}
+#milestones .research-table,.research-workspace-content .research-table{overflow-x:auto;max-width:100%}
+#milestones .research-table table,.research-workspace-content .research-table table{min-width:560px}
+#milestones .research-table td small,.research-workspace-content .research-table td small{display:block}

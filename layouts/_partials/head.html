@@ -30,4 +30,6 @@
 {{ $style := resources.Get "css/main.css" | minify | fingerprint }}
 <link rel="stylesheet" href="{{ $style.RelPermalink }}" integrity="{{ $style.Data.Integrity }}">
 
+{{ $navigation := resources.Get "css/research-navigation.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $navigation.RelPermalink }}" integrity="{{ $navigation.Data.Integrity }}">
 {{ partial "analytics.html" . }}

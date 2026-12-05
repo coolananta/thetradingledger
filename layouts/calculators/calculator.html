@@ -1,0 +1,17 @@
+{{ define "main" }}
+<article class="calc"><p><a href="/calculators/">Calculators</a></p><h1>{{ .Title }}</h1><p>{{ .Description }}</p>
+{{ $css := resources.Get "css/calculators.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+<form data-calculator="{{ .Params.calc }}" class="calc-panel">
+{{ if in (slice "share-dilution" "atm-offering" "warrant-overhang" "convertible-debt") .Params.calc }}
+<label for="calc-source">Optional SEC reported share-count input</label><select id="calc-source"><option value="">Choose a covered issuer</option>{{ range where site.RegularPages "Section" "stocks" }}{{ $ticker := .Params.ticker }}{{ with .Params.sec.shares_history }}{{ $s := index . (sub (len .) 1) }}<option value="{{ $ticker }}" data-shares="{{ $s.shares }}" data-source="{{ $s.url }}">{{ $ticker }} · {{ $s.asof }} · {{ $s.shares }} shares</option>{{ end }}{{ end }}</select><p id="calc-source-note">Only the dated reported share count is populated; other assumptions remain manual.</p><p><a id="calc-source-link" href="/stocks/">Verify the SEC filing and share reporting basis</a></p>
+{{ end }}
+<div class="calc-inputs">{{ range .Params.fields }}<label for="calc-{{ .id }}">{{ .label }}<input id="calc-{{ .id }}" data-field="{{ .id }}" data-example="{{ .example }}" type="number" min="0" step="any" required placeholder="{{ .example }}"></label>{{ end }}</div>
+{{ if eq .Params.calc "baby-shelf" }}<label><input type="checkbox" data-confirm> I am modelling an eligible issuer actually subject to the one-third limitation, with the correct public float, counted sales and verified available registered capacity.</label>{{ end }}
+<div class="calc-actions"><button type="submit">Calculate</button> <button type="button" id="calc-example">Load worked example</button></div><p id="calc-error" role="alert"></p><div id="calc-results" class="calc-results" aria-live="polite"></div></form>
+<h2>Formula</h2><p>{{ .Params.formula }}</p><h2>Worked example</h2><p>{{ .Params.example }}</p><h2>Interpretation and limitations</h2><p>{{ .Params.limitations }}</p>
+{{ if eq .Params.calc "baby-shelf" }}<p>Official references: <a href="https://www.sec.gov/about/forms/forms-3.pdf">SEC Form S-3</a> · <a href="https://www.sec.gov/resources-small-businesses/small-business-compliance-guides/eligibility-smaller-companies-use-form-s-3-or-f-3-primary-securities-offerings">SEC eligibility guidance</a>. This is educational arithmetic, not legal advice.</p>{{ end }}
+{{ if eq .Params.calc "days-to-cover" }}<p><a href="https://syndication.finra.org/content/short-interest-what-it-what-it-not">FINRA: what short interest is and is not</a>.</p>{{ end }}
+<p>Calculations use only supplied assumptions and run locally in your browser. No market quote feed is connected. <a href="/methodology/">Research methodology</a> · <a href="/disclaimer/">Disclaimer</a>.</p>
+<h2>Related calculators</h2><ul>{{ $current := .RelPermalink }}{{ range .CurrentSection.RegularPages.ByTitle }}{{ if ne .RelPermalink $current }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}{{ end }}</ul><p><a href="/research/">SEC research dashboard</a> · <a href="/tools/intelligence-desk/">Intelligence desk</a></p></article>
+{{ $js := resources.Get "js/calculators.js" | minify | fingerprint }}<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+{{ end }}

@@ -128,12 +128,12 @@ def main():
  p=argparse.ArgumentParser();p.add_argument('--online',action='store_true');p.add_argument('--documents',type=int,default=6);p.add_argument('--selection',type=Path);a=p.parse_args()
  if not 1<=a.documents<=25:p.error('documents must be 1–25')
  client=Client(os.environ.get('SEC_USER_AGENT','')) if a.online else None
- selected=set(json.loads(a.selection.read_text())) if a.selection else None
- reviewed=json.loads((ROOT/'data/reviewed-financing.json').read_text())
+ selected=set(json.loads(a.selection.read_text(encoding="utf-8"))) if a.selection else None
+ reviewed=json.loads((ROOT/'data/reviewed-financing.json').read_text(encoding="utf-8"))
  index=[]
  for path in sorted((ROOT/'data/sec').glob('*.json')):
-  snapshot=json.loads(path.read_text());target=OUT/(snapshot['ticker'].lower()+'.json')
-  previous=json.loads(target.read_text()) if target.exists() else {}
+  snapshot=json.loads(path.read_text(encoding="utf-8"));target=OUT/(snapshot['ticker'].lower()+'.json')
+  previous=json.loads(target.read_text(encoding="utf-8")) if target.exists() else {}
   result=build(snapshot,reviewed,previous,client if selected is None or snapshot['ticker'] in selected else None,a.documents);atomic(target,result)
   index.append({'ticker':result['ticker'],'company':result['company'],'checked_at':result['checked_at'],'documents':len(result['documents']),'reviewed':len(result['reviewed'])})
  atomic(OUT/'index.json',index)

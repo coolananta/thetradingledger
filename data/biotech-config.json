@@ -1,0 +1,61 @@
+{
+  "APVO": {
+    "cik": 1671584,
+    "sponsor": "Aptevo Therapeutics Inc."
+  },
+  "BIVI": {
+    "cik": 1580149,
+    "sponsor": "BIOVIE INC."
+  },
+  "DARE": {
+    "cik": 1401914,
+    "sponsor": "Dare Bioscience, Inc."
+  },
+  "GOVX": {
+    "cik": 832489,
+    "sponsor": "GeoVax Labs, Inc."
+  },
+  "IBRX": {
+    "cik": 1326110,
+    "sponsor": "ImmunityBio, Inc.",
+    "fda_applications": [
+      {
+        "application": "BLA761336",
+        "sponsor": "ALTOR BIOSCIENCE, LLC, AN INDIRECT WHOLLY-OWNED SU",
+        "relationship_source": "https://purplebooksearch.fda.gov/index.cfm?blaNo=761336&event=productdetails"
+      }
+    ]
+  },
+  "INAB": {
+    "cik": 1740279,
+    "sponsor": "IN8BIO, INC."
+  },
+  "LPCN": {
+    "cik": 1535955,
+    "sponsor": "Lipocine Inc."
+  },
+  "NRSN": {
+    "cik": 1875091,
+    "sponsor": "NeuroSense Therapeutics Ltd."
+  },
+  "QNRX": {
+    "cik": 1671502,
+    "sponsor": "Quoin Pharmaceuticals Ltd."
+  },
+  "SLS": {
+    "cik": 1390478,
+    "sponsor": "SELLAS Life Sciences Group, Inc."
+  },
+  "TOVX": {
+    "cik": 894158,
+    "sponsor": "Theriva Biologics, Inc."
+  },
+  "XBIO": {
+    "cik": 1534525,
+    "sponsor": "Xenetic Biosciences, Inc."
+  },
+  "SBFM": {
+    "cik": 1402328,
+    "sponsor": "Sunshine Biopharma Inc."
+  }
+}

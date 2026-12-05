@@ -1,0 +1,35 @@
+name: Refresh biotech registry research
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 14 * * 0'
+permissions:
+  contents: write
+concurrency:
+  group: sec-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Refresh and validate
+        run: |
+          python -m engine.biotech
+          python -m unittest discover -s tests -v
+          python scripts/generate_stocks.py
+          curl -fsSL https://github.com/gohugoio/hugo/releases/download/v0.170.1/hugo_extended_0.170.1_linux-amd64.tar.gz | tar -xz hugo
+          ./hugo --gc --minify --cleanDestinationDir --panicOnWarning
+          python scripts/check_site.py public
+      - name: Save changed snapshot
+        run: |
+          git config user.name "Trading Ledger biotech research"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/biotech-snapshot.json
+          git diff --cached --quiet || git commit -m "Refresh biotech registry research"
+          git push

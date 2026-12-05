@@ -1,0 +1,22 @@
+{{ define "main" }}
+{{ $slug := .Params.supply_slug }}{{ $summary := index (index hugo.Data "supply-summary") $slug }}
+{{ $css := resources.Get "css/supply.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+<article class="supply">
+<p class="eyebrow"><a href="/research/">Research</a> / Supply intelligence</p>
+<h1>{{ .Title }}</h1><p>{{ .Description }}</p>
+<div class="supply-metrics"><div><strong>{{ $summary.verified }}</strong><span>Source-backed records</span></div><div><strong>{{ $summary.issuers }}</strong><span>Issuers represented</span></div><div><strong>{{ $summary.recent }}</strong><span>Source-backed records dated within 30 days</span></div></div>
+<p class="supply-note">Coverage is limited to the available Trading Ledger SEC snapshots. Dates are filing or observation dates, not live signals. Unreviewed text matches are research leads, not verified events or terms.</p>
+{{ if eq $slug "share-expansion" }}<p class="supply-note">Raw changes are not split-adjusted and must not be interpreted as net issuance, dilution percentages or current float. Both observation sources are provided.</p>{{ end }}
+<section data-supply data-url="/supply/{{ $slug }}.json">
+<h2>Evidence records</h2>
+<div class="supply-controls" hidden data-controls><label>Ticker or keyword<input data-search type="search" placeholder="Search records"></label><label>Evidence<select data-filter><option value="verified">Source-backed only</option><option value="all">All evidence</option><option value="Source reviewed">Source reviewed</option><option value="Filing metadata">Filing metadata</option><option value="Reported share facts">Reported share facts</option><option value="Unreviewed text match">Unreviewed text matches</option></select></label><label>From date<input type="date" data-date></label><label>Sort<select data-sort><option value="date">Newest first</option><option value="ticker">Ticker A–Z</option></select></label></div>
+<p data-count aria-live="polite">Showing up to 15 source-backed records first ({{ $summary.count }} total including review leads).</p>
+<div class="supply-table"><table><thead><tr><th>Date / ticker</th><th>Evidence and disclosure</th><th>Reference / source</th></tr></thead><tbody data-rows>
+{{ range .Params.preview }}<tr><td><strong><a href="/stocks/{{ lower .ticker }}/">{{ .ticker }}</a></strong><small>{{ .date }}</small></td><td><span class="supply-tag">{{ .evidence }}</span><strong>{{ .kind }}</strong><p>{{ .detail }}</p></td><td>{{ with .price }}<strong>${{ printf "%v" . }}</strong>{{ end }}{{ with .status }}<small>{{ . | humanize }}</small>{{ end }}{{ with .basis }}<small>{{ . }}</small>{{ end }}<a href="{{ .source }}">SEC source</a>{{ with .previous_source }}<small><a href="{{ . }}">Earlier observation</a></small>{{ end }}</td></tr>{{ else }}<tr><td colspan="3">No evidence records available.</td></tr>{{ end }}
+</tbody></table></div>
+<div class="supply-pager"><button type="button" data-load>Load all records &amp; filters</button><button type="button" data-prev hidden>Previous</button><button type="button" data-next hidden>Next</button><span data-page aria-live="polite"></span></div>
+</section>
+<p><a href="/methodology/">Methodology &amp; limitations</a> · <a href="/research/">All research trackers</a></p>
+</article>
+{{ $js := resources.Get "js/supply.js" | minify | fingerprint }}<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+{{ end }}

@@ -11,14 +11,14 @@ sys.path.insert(0, str(ROOT))
 from engine.analytics import review_reference
 from engine.lifecycle import registration_timelines
 from engine.seo import apply_stock_policy
-reviewed = json.loads((ROOT / "data/reviewed-financing.json").read_text())
+reviewed = json.loads((ROOT / "data/reviewed-financing.json").read_text(encoding="utf-8"))
 for ticker, instruments in reviewed.items():
     ids = [review_reference(r)["id"] for r in instruments]
     if len(ids) != len(set(ids)): raise ValueError(f"Duplicate instrument ID for {ticker}")
-research = json.loads((ROOT / "data/profile-research.json").read_text())
-context = json.loads((ROOT / "data/reviewed-context.json").read_text())
+research = json.loads((ROOT / "data/profile-research.json").read_text(encoding="utf-8"))
+context = json.loads((ROOT / "data/reviewed-context.json").read_text(encoding="utf-8"))
 journal_path = ROOT / "data/journal-universe.json"
-journal = json.loads(journal_path.read_text()).get("entries", {}) if journal_path.exists() else {}
+journal = json.loads(journal_path.read_text(encoding="utf-8")).get("entries", {}) if journal_path.exists() else {}
 def enrich(meta):
     ticker = meta["ticker"]
     sec = meta.get("sec", {})
@@ -60,7 +60,7 @@ for r in records:
                 editorial_status="Historical journal snapshot; not independently verified or live.")
     snapshot = ROOT / "data/sec" / (ticker.lower() + ".json")
     if snapshot.exists():
-        sec = json.loads(snapshot.read_text())
+        sec = json.loads(snapshot.read_text(encoding="utf-8"))
         if sec["ticker"] != ticker: raise ValueError("Snapshot ticker mismatch")
         meta["sec"] = sec
         meta["registration_timelines"] = registration_timelines(sec["filings"])
@@ -72,7 +72,7 @@ for r in records:
     target.write_text(json.dumps(enrich(meta), indent=2, ensure_ascii=False) + "\n\n", encoding="utf-8")
 # SEC-only records: publish only if the issuer has verifiable dated share facts and filings.
 for snapshot in sorted((ROOT / "data/sec").glob("*.json")):
-    sec = json.loads(snapshot.read_text())
+    sec = json.loads(snapshot.read_text(encoding="utf-8"))
     ticker = sec["ticker"]
     if ticker in seen: continue
     if not re.fullmatch(r"[A-Z][A-Z0-9.-]{0,9}",ticker):raise ValueError("Invalid SEC ticker")
@@ -101,3 +101,13 @@ for p in out.glob("*.md"):
     if data.get("editorial_status") in ("Historical journal snapshot; not independently verified or live.", "SEC disclosure snapshot; not live data or a verified active financing inventory."):
         p.unlink()
 print(f"Generated {len(seen)} stock research pages.")
+
+# Keep the supply research hubs synchronized with the generated stock universe.
+from scripts.generate_supply import main as generate_supply
+generate_supply()
+
+from scripts.generate_historical import main as generate_historical
+generate_historical()
+
+from scripts.generate_desk import main as generate_desk
+generate_desk()

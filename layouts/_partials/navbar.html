@@ -1,9 +1,10 @@
 <header class="site-navbar">
   <div class="nav-inner">
     <a class="navbar-brand" href="/">{{ .Site.Title }}</a>
-    <nav class="nav-links">
+    <nav class="nav-links" aria-label="Main navigation">
       {{ range .Site.Menus.main }}
-        <a href="{{ .URL }}"{{ if or (eq $.RelPermalink .URL) (and (ne .URL "/") (hasPrefix $.RelPermalink .URL)) }} aria-current="page"{{ end }}>{{ .Name }}</a>
+        <a href="{{ .URL }}"{{ if or (eq $.RelPermalink .URL) (and (ne .URL "/") (hasPrefix $.RelPermalink .URL) (ne $.RelPermalink "/research/biotech/")) }} aria-current="page"{{ end }}>{{ .Name }}</a>
+      {{ if eq .URL "/research/" }}{{ with site.GetPage "/research/biotech" }}<a class="nav-biotech" href="{{ .RelPermalink }}"{{ if eq $.RelPermalink .RelPermalink }} aria-current="page"{{ end }}>Biotech</a>{{ end }}{{ end }}
       {{ end }}
       <a class="nav-icon-link" href="mailto:{{ .Site.Params.email }}" aria-label="Email the author" title="Email">&#9993;</a>
       <a class="nav-icon-link" href="/posts/index.xml" aria-label="RSS feed" title="RSS">&#8635;</a>

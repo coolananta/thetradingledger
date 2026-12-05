@@ -1,0 +1,44 @@
+{{ define "main" }}
+{{ $css := resources.Get "css/market-research.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+{{ $config := index hugo.Data "biotech-config" }}
+{{ $snapshot := index hugo.Data "biotech-snapshot" }}
+<div class="page-title-block"><p class="eyebrow">CLINICAL &amp; SEC RESEARCH</p><h1>{{ .Title }}</h1>{{ .Content }}</div>
+<p><a href="/research/">← Market research</a></p>
+
+{{ $upcoming := slice }}
+{{ $month := now.Format "2006-01" }}
+{{ range $ticker, $record := $snapshot.issuers }}{{ range $record.trials }}
+{{ if and (eq .primary_type "ESTIMATED") (ge .primary_date $month) (in (slice "RECRUITING" "ACTIVE_NOT_RECRUITING" "NOT_YET_RECRUITING" "ENROLLING_BY_INVITATION") .status) }}
+{{ $upcoming = $upcoming | append (merge . (dict "ticker" $ticker)) }}
+{{ end }}{{ end }}{{ end }}
+{{ $trialCount := 0 }}{{ $actionCount := 0 }}
+{{ range $snapshot.issuers }}{{ $trialCount = add $trialCount (len .trials) }}{{ $actionCount = add $actionCount (len .actions) }}{{ end }}
+<div class="product-metrics biotech-metrics" aria-label="Biotech research coverage"><div><strong>{{ len $config }}</strong><span>Configured issuers</span></div><div><strong>{{ $trialCount }}</strong><span>Matched trial records</span></div><div><strong>{{ len $upcoming }}</strong><span>Estimated milestones</span></div><div><strong>{{ $actionCount }}</strong><span>Historical FDA actions</span></div></div>
+<nav class="market-nav" aria-label="Biotech workspace sections"><a href="#milestones">Estimated milestones</a><a href="#issuer-directory">Issuer directory</a><a href="#biotech-methodology">Sources and coverage</a></nav>
+<p class="market-note">{{ with $snapshot.checked_at }}Last changed snapshot: {{ . }}.{{ else }}Registry refresh pending.{{ end }} Estimated primary completion is not a guaranteed catalyst or results-release date.</p>
+<section class="market-panel" id="milestones"><h2>Estimated primary completion watchlist</h2><p>Registry estimates from the current month onward for active or planned studies. Dates can be revised; this is not an earnings, results-release or FDA decision calendar.</p>
+{{ if $upcoming }}<div class="research-table"><table><thead><tr><th>Estimated date</th><th>Issuer</th><th>Study</th><th>Status</th></tr></thead><tbody>{{ range sort $upcoming "primary_date" "asc" }}<tr><td>{{ .primary_date }}</td><td><a href="#{{ lower .ticker }}">{{ .ticker }}</a></td><td><a href="{{ .url }}">{{ .id }}</a> · {{ .title }}</td><td>{{ replace .status "_" " " }}</td></tr>{{ end }}</tbody></table></div>{{ else }}<p>No matched estimates in this snapshot.</p>{{ end }}</section>
+<h2 id="issuer-directory">Explore individual issuers</h2><p class="market-note">Select a ticker to jump directly to its clinical and financing research.</p><nav aria-label="Biotech ticker navigation" class="market-nav">{{ range $ticker, $entry := $config }}<a href="#{{ lower $ticker }}">{{ $ticker }}</a> {{ end }}</nav>
+{{ range $ticker, $entry := $config }}
+{{ $stock := site.GetPage (printf "/stocks/%s" (lower $ticker)) }}
+{{ $record := index $snapshot.issuers $ticker }}
+<details class="market-panel research-workspace" id="{{ lower $ticker }}"><summary><span>{{ $ticker }} · {{ $entry.sponsor }}</span><span class="research-expand" aria-hidden="true"></span></summary><div class="research-workspace-content">
+{{ with $stock }}<p><a href="{{ .RelPermalink }}">SEC stock profile and financing archive →</a></p>
+{{ with .Params.profile.metrics.runway }}<p>Historical operating-burn runway estimate: <strong>{{ .value }} months</strong> ({{ .asof }}). {{ range .sources }}<a href="{{ . }}">SEC source</a> {{ end }} Not a forecast.</p>{{ else }}<p>Comparable runway estimate unavailable.</p>{{ end }}
+{{ with .Params.reviewed_financing }}<p>{{ len . }} source-reviewed financing record(s); see linked stock profile for terms.</p>{{ end }}
+{{ end }}
+{{ with $record }}
+<h3>Clinical development milestones ({{ len .trials }})</h3>
+{{ if .trials }}<details><summary>View all matched studies</summary><div class="research-table"><table><thead><tr><th>Study</th><th>Status / phase</th><th>Primary completion</th><th>Registry update</th></tr></thead><tbody>{{ range .trials }}<tr><td><a href="{{ .url }}">{{ .id }}</a> · {{ .title }}<small>Lead sponsor: {{ .sponsor }}</small></td><td>{{ replace .status "_" " " }}{{ with .phases }} · {{ delimit . ", " }}{{ end }}</td><td>{{ with .primary_date }}{{ . }}{{ else }}Not listed{{ end }} · {{ .primary_type }}</td><td>{{ .updated }}</td></tr>{{ end }}</tbody></table></div></details>{{ else }}<p>No matched lead-sponsor studies returned by the registry.</p>{{ end }}
+<h3>Historical FDA application actions ({{ len .actions }})</h3>
+{{ if .actions }}<details><summary>View approved submission actions</summary><ul>{{ range .actions }}<li>{{ .date }} · <a href="{{ .url }}">{{ .application }}</a> · {{ .type }} {{ .number }} · {{ .sponsor }}{{ with .relationship_source }} · <a href="{{ . }}">FDA source for issuer relationship</a>{{ end }}</li>{{ end }}</ul></details>{{ else }}<p>No matched approved submission actions returned by Drugs@FDA.</p>{{ end }}
+{{ else }}<p>Registry data pending first successful refresh.</p>{{ end }}
+</div></details>
+{{ end }}
+<details class="market-panel research-workspace" id="biotech-methodology"><summary><span>Sources, coverage &amp; limitations</span><span class="research-expand" aria-hidden="true"></span></summary><div class="research-workspace-content">
+<p>{{ len $config }} configured issuers. {{ with $snapshot.checked_at }}Last changed registry snapshot: {{ . }}.{{ else }}Registry refresh pending; no trial or FDA data has been validated by the automated refresh yet.{{ end }}</p>
+<p>{{ with $snapshot.clinical_data_timestamp }}ClinicalTrials.gov dataset processing timestamp: {{ . }}. {{ end }}Clinical trial dates are sponsor-reported primary completion dates, not guaranteed result releases. Estimated dates may change. FDA records below are historical approved submission actions, including supplements, not upcoming PDUFA dates. Exact normalized sponsor-name matches only (punctuation, accents and final legal suffix ignored); corporate relationships, acquired programs and subsidiaries are not inferred; explicitly source-verified FDA application mappings are labeled separately. Missing records do not mean no trials or approvals exist.</p>
+<p>Sources: <a href="https://clinicaltrials.gov/">ClinicalTrials.gov</a> (NLM) · <a href="https://open.fda.gov/apis/drug/drugsfda/">openFDA Drugs@FDA</a> · individual SEC filings. See <a href="https://clinicaltrials.gov/terms-conditions">ClinicalTrials.gov terms</a>. NLM does not endorse this site. No medical or trading recommendations.</p>
+</div></details>
+{{ $navigation := resources.Get "js/research-navigation.js" | minify | fingerprint }}<script src="{{ $navigation.RelPermalink }}" integrity="{{ $navigation.Data.Integrity }}" defer></script>
+{{ end }}

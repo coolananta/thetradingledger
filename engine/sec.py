@@ -112,7 +112,7 @@ def collect(client,ticker,cik,documents,automatic=False):
   raise ValueError('Insufficient dated SEC evidence for automatic onboarding')
  oldpath=OUT/(ticker.lower()+'.json')
  if oldpath.exists():
-  old=json.loads(oldpath.read_text())
+  old=json.loads(oldpath.read_text(encoding="utf-8"))
   if (len(old.get('shares_history',[]))>=2 and len(old.get('filings',[]))>=3 and (len(hist)<2 or len(rows)<3)) or (old.get('filings') and not rows):
    raise ValueError('Refresh would remove existing source coverage; previous snapshot preserved')
  for r in hist:r['url']=f"https://www.sec.gov/Archives/edgar/data/{cik}/{r['accession'].replace('-','')}/{r['accession']}-index.html"
@@ -144,17 +144,17 @@ def main():
  for r in mapping.values():lookup.setdefault(r['ticker'].upper(),set()).add(int(r['cik_str']))
  snapshots={}; old_records={}
  for path in OUT.glob('*.json'):
-  old=json.loads(path.read_text())
+  old=json.loads(path.read_text(encoding="utf-8"))
   snapshots[old['ticker']]=old['cik'];old_records[old['ticker']]=old
  target=ROOT/'data/journal-universe.json'
- previous=json.loads(target.read_text()) if target.exists() else {}
+ previous=json.loads(target.read_text(encoding="utf-8")) if target.exists() else {}
  candidates,issues=discover(ROOT/'content/posts',lookup,datetime.now(timezone.utc).date().isoformat())
  state=registry(candidates,lookup,previous,snapshots,issues)
  atomic(target,state)
  journal=[t for t,r in state['entries'].items() if r['status']=='validated']
  print(f'Journal discovery: {len(journal)} validated tickers; {len(state["entries"])-len(journal)} unresolved/conflicting; {len(issues)} parse issues')
  if a.offline_discovery:return
- base=json.loads((ROOT/'data/watchlist.json').read_text())
+ base=json.loads((ROOT/'data/watchlist.json').read_text(encoding="utf-8"))
  tickers=a.tickers or (journal if a.journal_only else list(dict.fromkeys(base+journal+list(snapshots))))
  auto={}; attempts={}; success=[]
  if a.expand:
@@ -162,7 +162,7 @@ def main():
   day=datetime.now(timezone.utc).date()
   cfg=load_config(ROOT/'data/discovery-config.json')
   discovery_path=ROOT/'data/discovery-state.json'
-  attempts=json.loads(discovery_path.read_text()).get('attempts',{}) if discovery_path.exists() else {}
+  attempts=json.loads(discovery_path.read_text(encoding="utf-8")).get('attempts',{}) if discovery_path.exists() else {}
   events={}; discovery_error=None
   if cfg['enabled']:
    try:events=scan(client,day,cfg['lookback_days'])

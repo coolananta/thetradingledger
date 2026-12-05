@@ -93,12 +93,12 @@ def research(snapshot,intel,financial):
 def main():
     p=argparse.ArgumentParser();p.add_argument('--online',action='store_true');p.add_argument('--selection',type=Path);a=p.parse_args()
     client=Client(os.environ.get('SEC_USER_AGENT','')) if a.online else None
-    selected=set(json.loads(a.selection.read_text())) if a.selection else None
-    previous=json.loads(OUT.read_text()) if OUT.exists() else {}
+    selected=set(json.loads(a.selection.read_text(encoding="utf-8"))) if a.selection else None
+    previous=json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
     result={}
     for path in sorted((ROOT/'data/sec').glob('*.json')):
-        s=json.loads(path.read_text());t=s['ticker'];ip=ROOT/'static/intelligence'/(t.lower()+'.json')
-        intel=json.loads(ip.read_text()) if ip.exists() else {}
+        s=json.loads(path.read_text(encoding="utf-8"));t=s['ticker'];ip=ROOT/'static/intelligence'/(t.lower()+'.json')
+        intel=json.loads(ip.read_text(encoding="utf-8")) if ip.exists() else {}
         old=previous.get(t,{})
         financial=old.get('financial',{}) if old.get('cik')==s['cik'] else {}
         try:

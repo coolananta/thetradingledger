@@ -4,12 +4,8 @@
 {{ with .Params.sec }}<p class="desk-actions"><a href="/tools/dilution/?ticker={{ $.Params.ticker }}">Dilution intelligence →</a> · <a href="/tools/catalysts/?ticker={{ $.Params.ticker }}">Catalyst intelligence →</a></p>{{ end }}
 {{ $css := resources.Get "css/profile-research.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
 {{ partial "profile-summary.html" . }}
-{{ with .Params.reviewed_financing }}
-<section class="profile-block" id="financing-reference"><h2>Reviewed financing terms</h2><p class="profile-muted">Dated terms, not live selling pressure. Quantities may overlap; do not sum them. Prices use the stated reporting basis.</p>
-<div class="research-table"><table><thead><tr><th>Reference price</th><th>Disclosure and status</th><th>Source</th></tr></thead><tbody>
-{{ range . }}<tr><td>{{ if isset . "price" }}<strong>${{ lang.FormatNumber 2 .price }}</strong>{{ else }}—{{ end }}</td><td><span class="profile-tag">{{ .status | humanize }} · {{ .asof }}</span><p>{{ .label }}</p><small>{{ .basis }}</small></td><td><a href="{{ .source }}">SEC filing</a></td></tr>{{ end }}
-</tbody></table></div></section>
-{{ else }}<p class="research-notice">Financing terms have not yet been source-reviewed for this issuer. Registration and disclosure evidence below should not be interpreted as available share supply.</p>{{ end }}
+{{ if index (index hugo.Data "biotech-config") .Params.ticker }}<p><a href="/research/biotech/#{{ lower .Params.ticker }}">Clinical milestones and FDA application research →</a></p>{{ end }}
+{{ if .Params.sec }}{{ partial "desk-v13.html" . }}{{ end }}
 {{ with .Params.reviewed_context }}
 <section class="profile-block"><h2>Reviewed corporate developments</h2>{{ range . }}<div class="profile-event"><strong>{{ .date }} · {{ .category }}</strong><p>{{ .detail }} <a href="{{ .source }}">Original disclosure</a></p></div>{{ end }}</section>
 {{ end }}

@@ -1,0 +1,8 @@
+{{ $config := index hugo.Data "biotech-config" }}
+{{ $snapshot := index hugo.Data "biotech-snapshot" }}
+{{ $trials := 0 }}
+{{ range $snapshot.issuers }}{{ $trials = add $trials (len .trials) }}{{ end }}
+<a class="biotech-feature" href="/research/biotech/">
+  <div><span class="biotech-kicker">BIOTECH INTELLIGENCE · DEDICATED WORKSPACE</span><h2>Biotech Catalyst &amp; Financing Monitor</h2><p>Explore registry-reported clinical milestones, historical FDA actions and SEC financing context in one place.</p><span class="biotech-cta">Open biotech intelligence →</span></div>
+  <div class="biotech-feature-metrics"><div><strong>{{ len $config }}</strong><span>Configured issuers</span></div><div><strong>{{ $trials }}</strong><span>Matched trial records</span></div></div>
+</a>

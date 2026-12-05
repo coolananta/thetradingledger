@@ -39,7 +39,7 @@ posts=list((root/"posts").glob("*/index.html")); cats=list((root/"categories").g
 if len(cats)>len(posts):errors.append("More categories than posts")
 if sitemap != indexable: errors.append("Sitemap must contain exactly the indexable HTML URLs")
 project=Path(__file__).resolve().parents[1]
-redirects={r['from']:r for r in tomllib.loads((project/'netlify.toml').read_text())['redirects']}
+redirects={r['from']:r for r in tomllib.loads((project/'netlify.toml').read_text(encoding="utf-8"))['redirects']}
 baseline=list(csv.DictReader((project/'tests/fixtures/indexed-baseline.csv').open()))
 direct=0; redirected=0
 for row in baseline:
@@ -63,15 +63,15 @@ from engine.seo import stock_indexable
 import json
 # Prevent the clutter removed in v7 from reappearing in any stock page.
 for page in stocks:
-    html=page.read_text()
+    html=page.read_text(encoding="utf-8")
     for unwanted in ('Current effective float','Verified current float','Actual intraday issuance','Hypothetical share dilution calculator'):
         if unwanted in html:errors.append(f"Retired field on {page}: {unwanted}")
 for p in (project/'content/stocks').glob('*.md'):
     if p.stem=='_index':continue
-    meta=json.loads(p.read_text());u=f'https://{host}/stocks/{p.stem}/'
+    meta=json.loads(p.read_text(encoding="utf-8"));u=f'https://{host}/stocks/{p.stem}/'
     if (u in indexable)!=stock_indexable(meta) or (u in excluded)==stock_indexable(meta):
         errors.append(f"Indexing policy mismatch: {u}")
-robots=(root/'robots.txt').read_text()
+robots=(root/'robots.txt').read_text(encoding="utf-8")
 if 'Allow: /' not in robots or 'Disallow:' in robots or f'Sitemap: https://{host}/sitemap.xml' not in robots:errors.append('robots.txt must allow crawling of noindex pages and advertise canonical sitemap')
 if errors:raise SystemExit("\n".join(errors))
 print(f"PASS: {len(pages)} pages, {len(posts)} posts, {len(cats)} populated categories, {len(stocks)} stock pages; internal links/canonicals/sitemap valid.")

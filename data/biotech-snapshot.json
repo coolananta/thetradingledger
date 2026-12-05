@@ -1,0 +1,1863 @@
+{
+  "checked_at": "2026-12-04T22:17:57+00:00",
+  "clinical_data_timestamp": "2026-12-04T10:00:05",
+  "issuers": {
+    "APVO": {
+      "trials": [
+        {
+          "id": "NCT06634394",
+          "sponsor": "Aptevo Therapeutics",
+          "title": "APVO436 Phase 1b/2 Study in Patients With Newly Diagnosed AML",
+          "status": "RECRUITING",
+          "phases": [
+            "PHASE1"
+          ],
+          "primary_date": "2027-10",
+          "primary_type": "ESTIMATED",
+          "updated": "2025-05-11",
+          "url": "https://clinicaltrials.gov/study/NCT06634394"
+        },
+        {
+          "id": "NCT04973618",
+          "sponsor": "Aptevo Therapeutics",
+          "title": "Study of APVO436 in Elderly or Unfit Patients With Newly Diagnosed AML",
+          "status": "WITHDRAWN",
+          "phases": [
+            "PHASE1"
+          ],
+          "primary_date": "2026-01",
+          "primary_type": "ESTIMATED",
+          "updated": "2021-12-01",
+          "url": "https://clinicaltrials.gov/study/NCT04973618"
+        },
+        {
+          "id": "NCT05934539",
+          "sponsor": "Aptevo Therapeutics",
+          "title": "ALG.APV-527 First-in-human Study",
+          "status": "UNKNOWN",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "primary_date": "2024-01-01",
+          "primary_type": "ESTIMATED",
+          "updated": "2023-07-07",
+          "url": "https://clinicaltrials.gov/study/NCT05934539"
+        },
+        {
+          "id": "NCT03768219",
+          "sponsor": "Aptevo Therapeutics",
+          "title": "Study to Evaluate APVO210 in Healthy Subjects, Patients With Psoriasis, and Patients With Ulcerative Colitis",
+          "status": "TERMINATED",
+          "phases": [
+            "PHASE1"
+          ],
+          "primary_date": "2020-06-30",
+          "primary_type": "ACTUAL",
+          "updated": "2021-05-19",
+          "url": "https://clinicaltrials.gov/study/NCT03768219"
+        },
+        {
+          "id": "NCT01644253",
+          "sponsor": "Aptevo Therapeutics",
+          "title": "Phase 1b Safety and Efficacy Study of TRU-016",
+          "status": "TERMINATED",
+          "phases": [
+            "PHASE1"
+          ],
+          "primary_date": "2020-02-24",
+          "primary_type": "ACTUAL",
+          "updated": "2021-05-20",
+          "url": "https://clinicaltrials.gov/study/NCT01644253"
+        },
+        {
+          "id": "NCT02262910",
+          "sponsor": "Aptevo Therapeutics",
+          "title": "Study of ES414 in Metastatic Castration-Resistant Prostate Cancer",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE1"
+          ],
+          "primary_date": "2018-12",
+          "primary_type": "ACTUAL",
+          "updated": "2019-08-28",
+          "url": "https://clinicaltrials.gov/study/NCT02262910"
+        },
+        {
+          "id": "NCT01188681",
+          "sponsor": "Aptevo Therapeutics",
+          "title": "Safety and Efficacy Study of TRU-016 Plus Bendamustine vs. Bendamustine in Relapsed Chronic Lymphocytic Leukemia",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "primary_date": "2014-12",
+          "primary_type": "ACTUAL",
+          "updated": "2021-06-10",
+          "url": "https://clinicaltrials.gov/study/NCT01188681"
+        },
+        {
+          "id": "NCT01317901",
+          "sponsor": "Aptevo Therapeutics",
+          "title": "A Study of TRU-016 in Combination With Rituximab and Bendamustine in Subjects With Relapsed Indolent Lymphoma",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE1"
+          ],
+          "primary_date": "2013-04",
+          "primary_type": "ACTUAL",
+          "updated": "2017-06-28",
+          "url": "https://clinicaltrials.gov/study/NCT01317901"
+        },
+        {
+          "id": "NCT00614042",
+          "sponsor": "Aptevo Therapeutics",
+          "title": "Phase 1/1b Study of TRU-016 in Patients With Previously Treated CLL or Select Subtypes of Non-Hodgkin's Lymphoma",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE1"
+          ],
+          "primary_date": "2011-12",
+          "primary_type": "ACTUAL",
+          "updated": "2017-06-28",
+          "url": "https://clinicaltrials.gov/study/NCT00614042"
+        }
+      ],
+      "actions": []
+    },
+    "BIVI": {
+      "trials": [
+        {
+          "id": "NCT06847191",
+          "sponsor": "BioVie Inc.",
+          "title": "NE3107 in Adults With Neurological Symptoms of Long COVID",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2026-08-06",
+          "primary_type": "ACTUAL",
+          "updated": "2026-09-22",
+          "url": "https://clinicaltrials.gov/study/NCT06847191"
+        },
+        {
+          "id": "NCT06757010",
+          "sponsor": "BioVie Inc.",
+          "title": "A Study of NE3107 in Early Parkinson's",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2026-05-01",
+          "primary_type": "ACTUAL",
+          "updated": "2026-08-11",
+          "url": "https://clinicaltrials.gov/study/NCT06757010"
+        },
+        {
+          "id": "NCT04669028",
+          "sponsor": "BioVie Inc.",
+          "title": "A Phase 3 Study of NE3107 in Probable Alzheimer's Disease",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE3"
+          ],
+          "primary_date": "2023-09-30",
+          "primary_type": "ACTUAL",
+          "updated": "2023-11-21",
+          "url": "https://clinicaltrials.gov/study/NCT04669028"
+        },
+        {
+          "id": "NCT04112199",
+          "sponsor": "BioVie Inc.",
+          "title": "A Study for Evaluation of BIV201 to Reduce Ascites and Complications in Patients With Cirrhosis and Refractory Ascites",
+          "status": "TERMINATED",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2023-05-08",
+          "primary_type": "ACTUAL",
+          "updated": "2024-05-08",
+          "url": "https://clinicaltrials.gov/study/NCT04112199"
+        },
+        {
+          "id": "NCT05083260",
+          "sponsor": "BioVie Inc.",
+          "title": "NE3107 Activity and Safety in Patients With Parkinson's Disease Using Levodopa",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "primary_date": "2022-11-21",
+          "primary_type": "ACTUAL",
+          "updated": "2023-02-08",
+          "url": "https://clinicaltrials.gov/study/NCT05083260"
+        },
+        {
+          "id": "NCT03107091",
+          "sponsor": "BioVie Inc.",
+          "title": "Continuous Infusion Terlipressin for Patients With Cirrhosis and Refractory Ascites",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2019-04-01",
+          "primary_type": "ACTUAL",
+          "updated": "2021-07-13",
+          "url": "https://clinicaltrials.gov/study/NCT03107091"
+        }
+      ],
+      "actions": []
+    },
+    "DARE": {
+      "trials": [],
+      "actions": []
+    },
+    "GOVX": {
+      "trials": [],
+      "actions": []
+    },
+    "IBRX": {
+      "trials": [
+        {
+          "id": "NCT05981131",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "Follow up of Intravesical N-803 Plus BCG in BCG-Naive Non-Muscle Invasive Bladder Cancer (NMIBC)",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "phases": [],
+          "primary_date": "2033-08-30",
+          "primary_type": "ESTIMATED",
+          "updated": "2026-04-29",
+          "url": "https://clinicaltrials.gov/study/NCT05981131"
+        },
+        {
+          "id": "NCT07551544",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "ANKTIVA Plus BCG Versus BCG Monotherapy In Participants With BCG-Naïve/BCG-Exposed High-Grade Non-Muscle Invasive Papillary Bladder Cancer",
+          "status": "WITHDRAWN",
+          "phases": [
+            "PHASE3"
+          ],
+          "primary_date": "2032-05",
+          "primary_type": "ESTIMATED",
+          "updated": "2026-05-19",
+          "url": "https://clinicaltrials.gov/study/NCT07551544"
+        },
+        {
+          "id": "NCT06765954",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "Immunotherapy With N 803, ETBX-071, and M-CENK in Combination With Radiation for Participants With High-Risk Prostate Cancer.",
+          "status": "WITHDRAWN",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2031-01-31",
+          "primary_type": "ESTIMATED",
+          "updated": "2026-05-05",
+          "url": "https://clinicaltrials.gov/study/NCT06765954"
+        },
+        {
+          "id": "NCT06765902",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "Immunotherapy Before and After Surgery",
+          "status": "WITHDRAWN",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2031-01-31",
+          "primary_type": "ESTIMATED",
+          "updated": "2026-05-05",
+          "url": "https://clinicaltrials.gov/study/NCT06765902"
+        },
+        {
+          "id": "NCT07628062",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "Phase 2 Study of NAI, HPV Vaccine, and Nab-Paclitaxel in HPV-Positive Oropharyngeal Cancer Followed by De-Intensified Radiation Compared With Standard Chemoradiation",
+          "status": "NOT_YET_RECRUITING",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2030-12-31",
+          "primary_type": "ESTIMATED",
+          "updated": "2026-06-04",
+          "url": "https://clinicaltrials.gov/study/NCT07628062"
+        },
+        {
+          "id": "NCT06061809",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "N-803 and PD-L1 t-haNK Combined With Bevacizumab for Recurrent or Progressive Glioblastoma",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2029-12-31",
+          "primary_type": "ESTIMATED",
+          "updated": "2026-11-27",
+          "url": "https://clinicaltrials.gov/study/NCT06061809"
+        },
+        {
+          "id": "NCT03228667",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "QUILT-3.055: A Study of Combination Immunotherapies in Patients Who Have Previously Received Treatment With Immune Checkpoint Inhibitors",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2029-08-31",
+          "primary_type": "ESTIMATED",
+          "updated": "2026-01-14",
+          "url": "https://clinicaltrials.gov/study/NCT03228667"
+        },
+        {
+          "id": "NCT07524257",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "Phase 3 Study of Nogapendekin Alfa Inbakicept Plus Standard of Care vs Standard of Care in First-Line Advanced or Metastatic NSCLC",
+          "status": "WITHDRAWN",
+          "phases": [
+            "PHASE3"
+          ],
+          "primary_date": "2029-05-15",
+          "primary_type": "ESTIMATED",
+          "updated": "2026-06-22",
+          "url": "https://clinicaltrials.gov/study/NCT07524257"
+        },
+        {
+          "id": "NCT07492875",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "Study of Nogapendekin Alfa Inbakicept and iNKT Cells in Critically Ill Adults With Severe Community-Acquired Pneumonia",
+          "status": "WITHDRAWN",
+          "phases": [
+            "PHASE3"
+          ],
+          "primary_date": "2029-04-15",
+          "primary_type": "ESTIMATED",
+          "updated": "2026-05-08",
+          "url": "https://clinicaltrials.gov/study/NCT07492875"
+        },
+        {
+          "id": "NCT06745908",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "Clinical Trial of N-803 Plus Tislelizumab or Prior Failed Immune Checkpoint Inhibitor and Docetaxel Versus Docetaxel Monotherapy in Participants With Advanced or Metastatic Non-Small Cell Lung Cancer Who Have Acquired Resistance to Immune Checkpoint Inhibitor Therapy",
+          "status": "RECRUITING",
+          "phases": [
+            "PHASE3"
+          ],
+          "primary_date": "2028-09",
+          "primary_type": "ESTIMATED",
+          "updated": "2026-11-02",
+          "url": "https://clinicaltrials.gov/study/NCT06745908"
+        },
+        {
+          "id": "NCT07783789",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "NAI Plus Standard of Care Compared To SOC Alone Plus Standard of Care in Critically Ill Adults With Sepsis",
+          "status": "NOT_YET_RECRUITING",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2028-05-12",
+          "primary_type": "ESTIMATED",
+          "updated": "2026-11-17",
+          "url": "https://clinicaltrials.gov/study/NCT07783789"
+        },
+        {
+          "id": "NCT06800963",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "ResQ133A-NMIBC: Intravesical Recombinant Mycobacterium (rMBCG) in Participants With NMIBC Eligible to Receive Intravesical Tice BCG",
+          "status": "RECRUITING",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "primary_date": "2028-02",
+          "primary_type": "ESTIMATED",
+          "updated": "2026-03-27",
+          "url": "https://clinicaltrials.gov/study/NCT06800963"
+        },
+        {
+          "id": "NCT07217496",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "N-803 in Combination With Pembrolizumab and Enfortumab Vedotin for Treatment of Urothelial Cancer",
+          "status": "NOT_YET_RECRUITING",
+          "phases": [
+            "PHASE1"
+          ],
+          "primary_date": "2028-01",
+          "primary_type": "ESTIMATED",
+          "updated": "2026-09-24",
+          "url": "https://clinicaltrials.gov/study/NCT07217496"
+        },
+        {
+          "id": "NCT07477366",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "Study of CD19 t-haNK and NAI With Rituximab in Participants With Indolent Non-Hodgkin Lymphoma",
+          "status": "NOT_YET_RECRUITING",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2027-12",
+          "primary_type": "ESTIMATED",
+          "updated": "2026-03-17",
+          "url": "https://clinicaltrials.gov/study/NCT07477366"
+        },
+        {
+          "id": "NCT06334991",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "Study for Participants With Relapsed/Refractory Non-Hodgkin Lymphoma",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "phases": [
+            "PHASE1"
+          ],
+          "primary_date": "2027-10",
+          "primary_type": "ESTIMATED",
+          "updated": "2026-07-10",
+          "url": "https://clinicaltrials.gov/study/NCT06334991"
+        },
+        {
+          "id": "NCT05976828",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "IBRX-042 In Participants With HPV-Associated Tumors",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "phases": [
+            "PHASE1"
+          ],
+          "primary_date": "2027-09-02",
+          "primary_type": "ESTIMATED",
+          "updated": "2026-08-31",
+          "url": "https://clinicaltrials.gov/study/NCT05976828"
+        },
+        {
+          "id": "NCT07578558",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "NAI for Sepsis With Persistent Lymphopenia",
+          "status": "WITHDRAWN",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2027-08-03",
+          "primary_type": "ESTIMATED",
+          "updated": "2026-11-17",
+          "url": "https://clinicaltrials.gov/study/NCT07578558"
+        },
+        {
+          "id": "NCT07488884",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "Open-Label, Phase 1 Clinical Trial of Neoadjuvant Nogapendekin Alfa Inbakicept, Sotevtamab, and Zabadinostat in Combination With Gemcitabine and Nab-Paclitaxel for Participants With Borderline Resectable or Locally Advanced Pancreatic Cancer",
+          "status": "WITHDRAWN",
+          "phases": [
+            "PHASE1"
+          ],
+          "primary_date": "2027-06-01",
+          "primary_type": "ESTIMATED",
+          "updated": "2026-08-28",
+          "url": "https://clinicaltrials.gov/study/NCT07488884"
+        },
+        {
+          "id": "NCT07125872",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "Study of Relapsed/ Refractory B-cell Non- Hodgkin Lymphoma",
+          "status": "RECRUITING",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2027-05-25",
+          "primary_type": "ESTIMATED",
+          "updated": "2026-05-04",
+          "url": "https://clinicaltrials.gov/study/NCT07125872"
+        },
+        {
+          "id": "NCT06710288",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "A Phase 2, Open-label, Single-arm Study Of Autologous M-CENK Adoptive Cell Therapy And N-803 (IL-15 Superagonist) In Combination With Gemcitabine In Participants With Recurrent Platinum-Resistant High-Grade Ovarian Cancer",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2027-05",
+          "primary_type": "ESTIMATED",
+          "updated": "2026-12-01",
+          "url": "https://clinicaltrials.gov/study/NCT06710288"
+        },
+        {
+          "id": "NCT07123727",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "A Study to Examine Anktiva for the Treatment of COVID-19.",
+          "status": "RECRUITING",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2027-03",
+          "primary_type": "ESTIMATED",
+          "updated": "2026-09-24",
+          "url": "https://clinicaltrials.gov/study/NCT07123727"
+        },
+        {
+          "id": "NCT07492888",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "Nogapendekin Alfa-Inbakicept and iNKT Cells for Critically Ill Adults With Severe Community-Acquired Pneumonia (With or Without Sepsis/ARDS)",
+          "status": "WITHDRAWN",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2026-11-15",
+          "primary_type": "ESTIMATED",
+          "updated": "2026-05-08",
+          "url": "https://clinicaltrials.gov/study/NCT07492888"
+        },
+        {
+          "id": "NCT06829823",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "Clinical Trial of Ablation Therapy in Participants With Intermediate-Risk Non-Muscle Invasive Papillary Bladder Cancer",
+          "status": "NOT_YET_RECRUITING",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2026-11",
+          "primary_type": "ESTIMATED",
+          "updated": "2025-10-16",
+          "url": "https://clinicaltrials.gov/study/NCT06829823"
+        },
+        {
+          "id": "NCT07108036",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "A Study to Assess Anktiva in Patients With Long Covid-19.",
+          "status": "RECRUITING",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2026-10",
+          "primary_type": "ESTIMATED",
+          "updated": "2026-05-11",
+          "url": "https://clinicaltrials.gov/study/NCT07108036"
+        },
+        {
+          "id": "NCT02138734",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "A Study of Intravesical BCG in Combination With ALT-803 in Patients With Non-Muscle Invasive Bladder Cancer",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "primary_date": "2026-09-30",
+          "primary_type": "ESTIMATED",
+          "updated": "2026-03-31",
+          "url": "https://clinicaltrials.gov/study/NCT02138734"
+        },
+        {
+          "id": "NCT07556757",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "A Safety and Efficacy Study of CD-19 t-haNK in Patients With B-cell Acute Lymphoblastic Leukemia",
+          "status": "TERMINATED",
+          "phases": [
+            "PHASE1"
+          ],
+          "primary_date": "2026-07-01",
+          "primary_type": "ACTUAL",
+          "updated": "2026-08-19",
+          "url": "https://clinicaltrials.gov/study/NCT07556757"
+        },
+        {
+          "id": "NCT05618925",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "Study for Subjects With Relapsed/Refractory Non- Hodgkin Lymphoma",
+          "status": "RECRUITING",
+          "phases": [
+            "PHASE1"
+          ],
+          "primary_date": "2026-05-15",
+          "primary_type": "ESTIMATED",
+          "updated": "2026-04-01",
+          "url": "https://clinicaltrials.gov/study/NCT05618925"
+        },
+        {
+          "id": "NCT04898543",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "QUILT-3.076: Study of Autologous M-CENK in Subjects With Locally Advanced or Metastatic Solid Tumors",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "phases": [
+            "PHASE1"
+          ],
+          "primary_date": "2026-02-02",
+          "primary_type": "ACTUAL",
+          "updated": "2026-11-02",
+          "url": "https://clinicaltrials.gov/study/NCT04898543"
+        },
+        {
+          "id": "NCT04390399",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "Combination Immunotherapy Plus Standard-of-Care Chemotherapy Versus Standard-of-Care Chemotherapy for the Treatment of Locally Advanced or Metastatic Pancreatic Cancer",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2025-10-13",
+          "primary_type": "ACTUAL",
+          "updated": "2026-11-02",
+          "url": "https://clinicaltrials.gov/study/NCT04390399"
+        },
+        {
+          "id": "NCT03520686",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "Nogapendekin Alfa Inbakicept for Advanced Non-Small Cell Lung Cancer",
+          "status": "TERMINATED",
+          "phases": [
+            "PHASE3"
+          ],
+          "primary_date": "2025-10-13",
+          "primary_type": "ACTUAL",
+          "updated": "2026-05-26",
+          "url": "https://clinicaltrials.gov/study/NCT03520686"
+        },
+        {
+          "id": "NCT05304936",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "HCW9218 for Advanced Pancreatic Cancer",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "primary_date": "2025-02-15",
+          "primary_type": "ACTUAL",
+          "updated": "2026-04-15",
+          "url": "https://clinicaltrials.gov/study/NCT05304936"
+        },
+        {
+          "id": "NCT03022825",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "QUILT-3.032: A Multicenter Clinical Trial of Intravesical Bacillus Calmette-Guerin (BCG) in Combination With ALT-803 (N-803) in Patients With BCG Unresponsive High Grade Non-Muscle Invasive Bladder Cancer",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "phases": [
+            "PHASE2",
+            "PHASE3"
+          ],
+          "primary_date": "2024-10-01",
+          "primary_type": "ACTUAL",
+          "updated": "2025-10-16",
+          "url": "https://clinicaltrials.gov/study/NCT03022825"
+        },
+        {
+          "id": "NCT06040918",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "Single Center Study Of N-803 Stimulation On Expansion, Enrichment, Proliferation Of Natural Killer Cells Collected By Apheresis",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE1"
+          ],
+          "primary_date": "2024-09-03",
+          "primary_type": "ACTUAL",
+          "updated": "2025-10-14",
+          "url": "https://clinicaltrials.gov/study/NCT06040918"
+        },
+        {
+          "id": "NCT05370040",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "THEMBA II T-Cell Vaccine: Vaccination With saRNA COVID-19 Vaccines",
+          "status": "TERMINATED",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "primary_date": "2024-03-11",
+          "primary_type": "ACTUAL",
+          "updated": "2025-03-11",
+          "url": "https://clinicaltrials.gov/study/NCT05370040"
+        },
+        {
+          "id": "NCT04927884",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "A Study of Sacituzumab With Chemoimmunotherapy to Treat Advanced Triple-Negative Breast Cancer After Prior Therapies",
+          "status": "TERMINATED",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "primary_date": "2022-09-13",
+          "primary_type": "ACTUAL",
+          "updated": "2024-06-12",
+          "url": "https://clinicaltrials.gov/study/NCT04927884"
+        },
+        {
+          "id": "NCT04710303",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "COVID-19 Vaccination Using a 2nd Generation (E1/E2B/E3-Deleted) Adenoviral Platform in Healthy South African Adults",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE1"
+          ],
+          "primary_date": "2022-08-02",
+          "primary_type": "ACTUAL",
+          "updated": "2024-11-15",
+          "url": "https://clinicaltrials.gov/study/NCT04710303"
+        },
+        {
+          "id": "NCT04732468",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "COVID-19 Oral and Subcutaneous Vaccination Using a 2nd Generation (E1/E2B/E3-Deleted) Adenovirus Platform in Healthy Volunteers in USA",
+          "status": "TERMINATED",
+          "phases": [
+            "PHASE1"
+          ],
+          "primary_date": "2022-07-11",
+          "primary_type": "ACTUAL",
+          "updated": "2024-10-15",
+          "url": "https://clinicaltrials.gov/study/NCT04732468"
+        },
+        {
+          "id": "NCT06022224",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "A 2nd Generation E1/E2B/E3-Deleted Adenoviral COVID-19 Vaccine: The TCELL VACCINE TRIAL",
+          "status": "TERMINATED",
+          "phases": [
+            "PHASE2",
+            "PHASE3"
+          ],
+          "primary_date": "2022-06-23",
+          "primary_type": "ACTUAL",
+          "updated": "2024-06-07",
+          "url": "https://clinicaltrials.gov/study/NCT06022224"
+        },
+        {
+          "id": "NCT04591717",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "COVID-19 Vaccination Using a 2nd Generation (E1/E2B/E3-Deleted) Adenoviral-COVID-19 in Normal Healthy Volunteers",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE1"
+          ],
+          "primary_date": "2022-04-20",
+          "primary_type": "ACTUAL",
+          "updated": "2023-02-28",
+          "url": "https://clinicaltrials.gov/study/NCT04591717"
+        },
+        {
+          "id": "NCT04845191",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "COVID-19 Subcutaneously and Orally Administered Supplemental Vaccine Boost to Enhance T Cell Protection in Those Who Have Already Received EUA S-Based Vaccines",
+          "status": "WITHDRAWN",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "primary_date": "2021-12",
+          "primary_type": "ESTIMATED",
+          "updated": "2025-02-21",
+          "url": "https://clinicaltrials.gov/study/NCT04845191"
+        },
+        {
+          "id": "NCT04843722",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "COVID-19 Supplemental Vaccine Boost to Enhance T Cell Protection in Those Who Have Already Received EUA S-Based Vaccines",
+          "status": "WITHDRAWN",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "primary_date": "2021-12",
+          "primary_type": "ESTIMATED",
+          "updated": "2025-02-21",
+          "url": "https://clinicaltrials.gov/study/NCT04843722"
+        },
+        {
+          "id": "NCT03853317",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "QUILT-3.063: A Study of N-803, haNK and Avelumab in Patients With Merkel Cell Carcinoma That Has Progressed After Checkpoint Therapy",
+          "status": "TERMINATED",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2021-09-29",
+          "primary_type": "ACTUAL",
+          "updated": "2024-08-09",
+          "url": "https://clinicaltrials.gov/study/NCT03853317"
+        },
+        {
+          "id": "NCT04052061",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "QUILT-3.061: CD19 t-haNK in Subjects With Diffuse Large B-Cell Lymphoma",
+          "status": "WITHDRAWN",
+          "phases": [
+            "PHASE1"
+          ],
+          "primary_date": "2021-09-18",
+          "primary_type": "ESTIMATED",
+          "updated": "2025-02-21",
+          "url": "https://clinicaltrials.gov/study/NCT04052061"
+        },
+        {
+          "id": "NCT04050709",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "QUILT-3.064: PD-L1 t-haNK In Subjects With Locally Advanced Or Metastatic Solid Cancers",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE1"
+          ],
+          "primary_date": "2021-03-30",
+          "primary_type": "ACTUAL",
+          "updated": "2026-04-01",
+          "url": "https://clinicaltrials.gov/study/NCT04050709"
+        },
+        {
+          "id": "NCT03387085",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "QUILT-3.067: NANT Triple Negative Breast Cancer (TNBC) Vaccine: Molecularly Informed Integrated Immunotherapy in Subjects With TNBC Who Have Progressed on or After Standard-of-care Therapy.",
+          "status": "TERMINATED",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "primary_date": "2020-09-11",
+          "primary_type": "ACTUAL",
+          "updated": "2024-08-09",
+          "url": "https://clinicaltrials.gov/study/NCT03387085"
+        },
+        {
+          "id": "NCT04397796",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "Study of the Safety of Therapeutic Tx With Immunomodulatory MSC in Adults With COVID-19 Infection Requiring Mechanical Ventilation",
+          "status": "TERMINATED",
+          "phases": [
+            "PHASE1"
+          ],
+          "primary_date": "2020-09-06",
+          "primary_type": "ACTUAL",
+          "updated": "2024-09-05",
+          "url": "https://clinicaltrials.gov/study/NCT04397796"
+        },
+        {
+          "id": "NCT03647423",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "QUILT-3.091 NANT Chordoma Vaccine vs Radiation in Subjects With Unresectable Chordoma.",
+          "status": "WITHDRAWN",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "primary_date": "2020-08-31",
+          "primary_type": "ESTIMATED",
+          "updated": "2025-02-21",
+          "url": "https://clinicaltrials.gov/study/NCT03647423"
+        },
+        {
+          "id": "NCT04385849",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "Study of the Safety of Therapeutic Treatment With an Immunomodulatory Agent (N-803) in Adults With COVID-19",
+          "status": "TERMINATED",
+          "phases": [
+            "PHASE1"
+          ],
+          "primary_date": "2020-07-25",
+          "primary_type": "ACTUAL",
+          "updated": "2024-09-05",
+          "url": "https://clinicaltrials.gov/study/NCT04385849"
+        },
+        {
+          "id": "NCT03554109",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "QUILT-3.057: NANT Neoadjuvant Triple- Negative Breast Cancer (TNBC) Vaccine",
+          "status": "WITHDRAWN",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2020-06",
+          "primary_type": "ESTIMATED",
+          "updated": "2025-02-21",
+          "url": "https://clinicaltrials.gov/study/NCT03554109"
+        },
+        {
+          "id": "NCT03563144",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "QUILT-3.088: NANT Pancreatic Cancer Vaccine",
+          "status": "WITHDRAWN",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2019-12-30",
+          "primary_type": "ESTIMATED",
+          "updated": "2025-02-21",
+          "url": "https://clinicaltrials.gov/study/NCT03563144"
+        },
+        {
+          "id": "NCT03563170",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "QUILT-3.072: NANT Hepatocellular Carcinoma (HCC) Vaccine",
+          "status": "WITHDRAWN",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "primary_date": "2019-08-23",
+          "primary_type": "ACTUAL",
+          "updated": "2021-03-18",
+          "url": "https://clinicaltrials.gov/study/NCT03563170"
+        },
+        {
+          "id": "NCT03027128",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "QUILT-3.028: Study of haNK™ for Infusion in Subjects With Metastatic or Locally Advanced Solid Tumors",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE1"
+          ],
+          "primary_date": "2019-05-06",
+          "primary_type": "ACTUAL",
+          "updated": "2024-11-20",
+          "url": "https://clinicaltrials.gov/study/NCT03027128"
+        },
+        {
+          "id": "NCT03563157",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "QUILT 3.071: NANT Colorectal Cancer (CRC) Vaccine",
+          "status": "TERMINATED",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "primary_date": "2019-04-21",
+          "primary_type": "ACTUAL",
+          "updated": "2024-12-11",
+          "url": "https://clinicaltrials.gov/study/NCT03563157"
+        },
+        {
+          "id": "NCT03586869",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "QUILT-3.080: NANT Pancreatic Cancer Vaccine",
+          "status": "TERMINATED",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "primary_date": "2019-04-17",
+          "primary_type": "ACTUAL",
+          "updated": "2024-08-27",
+          "url": "https://clinicaltrials.gov/study/NCT03586869"
+        },
+        {
+          "id": "NCT03387111",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "QUILT-3.090: NANT Squamous Cell Carcinoma (SCC) Vaccine: Subjects With SCC Who Have Progressed",
+          "status": "TERMINATED",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "primary_date": "2019-04-17",
+          "primary_type": "ACTUAL",
+          "updated": "2024-08-05",
+          "url": "https://clinicaltrials.gov/study/NCT03387111"
+        },
+        {
+          "id": "NCT03197584",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "QUILT-3.051: NANT Ovarian Cancer Vaccine: Combination Immunotherapy in Subjects With Epithelial Ovarian Cancer Who Have Progressed on or After Standard-of-care (SoC) Therapy",
+          "status": "WITHDRAWN",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "primary_date": "2019-02",
+          "primary_type": "ESTIMATED",
+          "updated": "2025-02-21",
+          "url": "https://clinicaltrials.gov/study/NCT03197584"
+        },
+        {
+          "id": "NCT03197571",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "QUILT-3.048: NANT Urothelial Cancer Vaccine: Combination Immunotherapy in Subjects With Urothelial Cancer Who Have Progressed on or After Chemotherapy and PD-1/PD-L1 Therapy",
+          "status": "WITHDRAWN",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "primary_date": "2019-01",
+          "primary_type": "ESTIMATED",
+          "updated": "2025-02-21",
+          "url": "https://clinicaltrials.gov/study/NCT03197571"
+        },
+        {
+          "id": "NCT03175666",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "QUILT-3.049: NANT Triple Negative Breast Cancer (TNBC) Vaccine: Combination Immunotherapy in Subjects With TNBC Who Have Progressed on or After Anthracycline-based Chemotherapy",
+          "status": "WITHDRAWN",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "primary_date": "2019-01",
+          "primary_type": "ESTIMATED",
+          "updated": "2025-02-21",
+          "url": "https://clinicaltrials.gov/study/NCT03175666"
+        },
+        {
+          "id": "NCT03169790",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "QUILT-3.052: NANT Non-Hodgkin Lymphoma (NHL) Vaccine: Combination Immunotherapy in Subjects With Relapsed CD20-positive NHL",
+          "status": "WITHDRAWN",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "primary_date": "2019-01",
+          "primary_type": "ESTIMATED",
+          "updated": "2025-02-24",
+          "url": "https://clinicaltrials.gov/study/NCT03169790"
+        },
+        {
+          "id": "NCT03169777",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "QUILT-3.050: NANT Colorectal Cancer (CRC) Vaccine: Combination Immunotherapy in Subjects With Recurrent or Metastatic CRC",
+          "status": "WITHDRAWN",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "primary_date": "2019-01",
+          "primary_type": "ESTIMATED",
+          "updated": "2025-02-21",
+          "url": "https://clinicaltrials.gov/study/NCT03169777"
+        },
+        {
+          "id": "NCT03169764",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "QUILT-3.047: NANT Head and Neck Squamous Cell Carcinoma (HNSCC) Vaccine: Combination Immunotherapy in Subjects With HNSCC Who Have Progressed on or After Chemotherapy and PD-1/PD-L1 Therapy",
+          "status": "WITHDRAWN",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "primary_date": "2019-01",
+          "primary_type": "ESTIMATED",
+          "updated": "2025-02-24",
+          "url": "https://clinicaltrials.gov/study/NCT03169764"
+        },
+        {
+          "id": "NCT03169738",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "QUILT-3.044: NANT Non-small Cell Lung Cancer (NSCLC) Vaccine: Combination Immunotherapy in Subjects With NSCLC Who Have Progressed After Treatment With PD-1/PD-L1 Inhibitors",
+          "status": "WITHDRAWN",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "primary_date": "2019-01",
+          "primary_type": "ESTIMATED",
+          "updated": "2025-02-21",
+          "url": "https://clinicaltrials.gov/study/NCT03169738"
+        },
+        {
+          "id": "NCT03167177",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "QUILT-3.046: NANT Melanoma Vaccine: Combination Immunotherapy in Subjects With Melanoma Who Have Progressed On or After Chemotherapy and PD-1/PD-L1 Therapy",
+          "status": "WITHDRAWN",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "primary_date": "2019-01",
+          "primary_type": "ESTIMATED",
+          "updated": "2025-02-21",
+          "url": "https://clinicaltrials.gov/study/NCT03167177"
+        },
+        {
+          "id": "NCT03167164",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "QUILT-3.045: NANT Merkel Cell Carcinoma (MCC) Vaccine: Combination Immunotherapy in Subjects With MCC Who Have Progressed on or After PD-L1 Therapy",
+          "status": "WITHDRAWN",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "primary_date": "2019-01",
+          "primary_type": "ESTIMATED",
+          "updated": "2025-02-21",
+          "url": "https://clinicaltrials.gov/study/NCT03167164"
+        },
+        {
+          "id": "NCT03387098",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "QUILT-3.070:Pancreatic Cancer Vaccine: Subjects With Pancreatic Cancer Who Have Progressed on or After Standard-of-care Therapy",
+          "status": "TERMINATED",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "primary_date": "2018-09-12",
+          "primary_type": "ACTUAL",
+          "updated": "2024-05-22",
+          "url": "https://clinicaltrials.gov/study/NCT03387098"
+        },
+        {
+          "id": "NCT03329248",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "QUILT-3.060: NANT Pancreatic Cancer Vaccine: Molecularly Informed Integrated Immunotherapy in Subjects With Pancreatic Cancer Who Have Progressed on or After Standard-of-care Therapy",
+          "status": "TERMINATED",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "primary_date": "2018-08-13",
+          "primary_type": "ACTUAL",
+          "updated": "2024-12-12",
+          "url": "https://clinicaltrials.gov/study/NCT03329248"
+        },
+        {
+          "id": "NCT03574649",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "QUILT-2.024: Phase 2 Neoadjuvant, Consolidation, and Adjuvant Combination NANT Immunotherapy Versus Standard of Care in Subjects With Resectable Non-small Cell Lung Cancer",
+          "status": "WITHDRAWN",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2018-08",
+          "primary_type": "ESTIMATED",
+          "updated": "2025-02-21",
+          "url": "https://clinicaltrials.gov/study/NCT03574649"
+        },
+        {
+          "id": "NCT02235701",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "Study to Investigate the Safety and Activity of Aldoxorubicin Plus Ifosfamide/Mesna in Subjects With Metastatic Soft Tissue Sarcoma",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "primary_date": "2018-05-01",
+          "primary_type": "ACTUAL",
+          "updated": "2024-05-29",
+          "url": "https://clinicaltrials.gov/study/NCT02235701"
+        },
+        {
+          "id": "NCT02465957",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "QUILT-3.009: Patients With Stage III (IIIB) or Stage (IV) Merkel Cell Carcinoma (MCC)",
+          "status": "TERMINATED",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2018-03-19",
+          "primary_type": "ACTUAL",
+          "updated": "2024-05-02",
+          "url": "https://clinicaltrials.gov/study/NCT02465957"
+        },
+        {
+          "id": "NCT03136406",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "QUILT-3.039: NANT Pancreatic Cancer Vaccine: Combination Immunotherapy in Subjects With Pancreatic Cancer Who Have Progressed on or After Standard-of-care Therapy",
+          "status": "TERMINATED",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "primary_date": "2017-11-22",
+          "primary_type": "ACTUAL",
+          "updated": "2024-06-11",
+          "url": "https://clinicaltrials.gov/study/NCT03136406"
+        },
+        {
+          "id": "NCT02200757",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "Efficacy and Safety of Aldoxorubicin Compared to Topotecan in Subjects With Metastatic Small Cell Lung Cancer",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2017-05-15",
+          "primary_type": "ACTUAL",
+          "updated": "2024-06-25",
+          "url": "https://clinicaltrials.gov/study/NCT02200757"
+        },
+        {
+          "id": "NCT02049905",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "Phase 3 Study to Treat Patients With Soft Tissue Sarcomas",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE3"
+          ],
+          "primary_date": "2017-05",
+          "primary_type": "ACTUAL",
+          "updated": "2024-06-13",
+          "url": "https://clinicaltrials.gov/study/NCT02049905"
+        },
+        {
+          "id": "NCT02235688",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "Study to Investigate the Safety and Activity of Aldoxorubicin Plus Gemcitabine in Subjects With Metastatic Solid Tumors",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE1"
+          ],
+          "primary_date": "2017-01",
+          "primary_type": "ACTUAL",
+          "updated": "2022-02-10",
+          "url": "https://clinicaltrials.gov/study/NCT02235688"
+        },
+        {
+          "id": "NCT02014844",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "Phase 2 Study to Investigate the Efficacy and Safety of Aldoxorubicin in Subjects With Glioblastoma",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2016-12",
+          "primary_type": "ACTUAL",
+          "updated": "2024-05-29",
+          "url": "https://clinicaltrials.gov/study/NCT02014844"
+        },
+        {
+          "id": "NCT02029430",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "A Study to Investigate ALDOXORUBICIN in HIV-infected Subjects With Kaposi's Sarcoma",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2016-04-25",
+          "primary_type": "ACTUAL",
+          "updated": "2024-06-11",
+          "url": "https://clinicaltrials.gov/study/NCT02029430"
+        },
+        {
+          "id": "NCT00900809",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "QUILT-3.018: Neukoplast™ (NK-92) for the Treatment of Refractory or Relapsed Acute Myeloid Leukemia",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE1"
+          ],
+          "primary_date": "2015-06-02",
+          "primary_type": "ACTUAL",
+          "updated": "2022-04-05",
+          "url": "https://clinicaltrials.gov/study/NCT00900809"
+        },
+        {
+          "id": "NCT01706835",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "Study to Investigate the Pharmacolkinetics of Aldoxorubicin (INNO-206;DOXO-EMCH) Administered as a 30 Minute Infusion Every 3 Weeks in Subjects With Advanced Solid Tumors",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE1"
+          ],
+          "primary_date": "2014-12",
+          "primary_type": "ACTUAL",
+          "updated": "2022-02-10",
+          "url": "https://clinicaltrials.gov/study/NCT01706835"
+        },
+        {
+          "id": "NCT01514188",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "Preliminary Efficacy and Safety of INNO-206 Compared to Doxorubicin in Advanced Soft Tissue Sarcoma",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2014-04-09",
+          "primary_type": "ACTUAL",
+          "updated": "2024-05-29",
+          "url": "https://clinicaltrials.gov/study/NCT01514188"
+        },
+        {
+          "id": "NCT01673438",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "Phase 1b Study to Investigate the Safety and Maximum Tolerated Dose of Aldoxorubicin (INNO-206) Plus Doxorubicin HCL in Subjects With Advanced Solid Tumors",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE1"
+          ],
+          "primary_date": "2014-04",
+          "primary_type": "ACTUAL",
+          "updated": "2022-02-10",
+          "url": "https://clinicaltrials.gov/study/NCT01673438"
+        },
+        {
+          "id": "NCT01580397",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "Pilot Phase 2 Study to Investigate the Preliminary Efficacy and Safety of INNO-206 in Advanced Pancreatic Cancer",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2013-05-13",
+          "primary_type": "ACTUAL",
+          "updated": "2024-06-06",
+          "url": "https://clinicaltrials.gov/study/NCT01580397"
+        },
+        {
+          "id": "NCT01337505",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "Safety and Maximum Tolerated Dose (MTD) Study of INNO-206 in Subjects With Advanced Solid Tumors",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE1"
+          ],
+          "primary_date": "2012-09",
+          "primary_type": "ACTUAL",
+          "updated": "2022-02-10",
+          "url": "https://clinicaltrials.gov/study/NCT01337505"
+        },
+        {
+          "id": "NCT06956547",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "Expanded Access Use of Nogapendekin-alfa Inbakicept in the Reversal and Maintenance of Absolute Lymphocyte Count (ALC) for the Treatment of Lymphopenia Induced by Chemotherapy, Immunotherapy, and/or Radiation Therapy",
+          "status": "AVAILABLE",
+          "phases": [],
+          "primary_date": "",
+          "primary_type": "UNKNOWN",
+          "updated": "2025-10-14",
+          "url": "https://clinicaltrials.gov/study/NCT06956547"
+        },
+        {
+          "id": "NCT06810141",
+          "sponsor": "ImmunityBio, Inc.",
+          "title": "ResQ132EX-NMIBC: Expanded Access Use of Recombinant Bacillus Calmette-Guérin in Nonmuscle Invasive Bladder Cancer",
+          "status": "AVAILABLE",
+          "phases": [],
+          "primary_date": "",
+          "primary_type": "UNKNOWN",
+          "updated": "2026-11-27",
+          "url": "https://clinicaltrials.gov/study/NCT06810141"
+        }
+      ],
+      "actions": [
+        {
+          "application": "BLA761336",
+          "sponsor": "ALTOR BIOSCIENCE, LLC, AN INDIRECT WHOLLY-OWNED SU",
+          "date": "2026-10-14",
+          "type": "SUPPL",
+          "number": "2",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761336",
+          "relationship_source": "https://purplebooksearch.fda.gov/index.cfm?blaNo=761336&event=productdetails"
+        },
+        {
+          "application": "BLA761336",
+          "sponsor": "ALTOR BIOSCIENCE, LLC, AN INDIRECT WHOLLY-OWNED SU",
+          "date": "2024-04-22",
+          "type": "ORIG",
+          "number": "1",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761336",
+          "relationship_source": "https://purplebooksearch.fda.gov/index.cfm?blaNo=761336&event=productdetails"
+        }
+      ]
+    },
+    "INAB": {
+      "trials": [
+        {
+          "id": "NCT05664243",
+          "sponsor": "In8bio Inc.",
+          "title": "A Phase 1b / 2 Drug Resistant Immunotherapy With Activated, Gene Modified Allogeneic or Autologous γδ T Cells (DeltEx) in Combination With Maintenance Temozolomide in Subjects With Recurrent or Newly Diagnosed Glioblastoma",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "primary_date": "2026-12",
+          "primary_type": "ESTIMATED",
+          "updated": "2026-11-04",
+          "url": "https://clinicaltrials.gov/study/NCT05664243"
+        }
+      ],
+      "actions": []
+    },
+    "LPCN": {
+      "trials": [
+        {
+          "id": "NCT07822321",
+          "sponsor": "Lipocine Inc.",
+          "title": "Brexanolone Lifting Outcomes Of Moms",
+          "status": "RECRUITING",
+          "phases": [
+            "PHASE3"
+          ],
+          "primary_date": "2027-08",
+          "primary_type": "ESTIMATED",
+          "updated": "2026-09-16",
+          "url": "https://clinicaltrials.gov/study/NCT07822321"
+        },
+        {
+          "id": "NCT06979544",
+          "sponsor": "Lipocine Inc.",
+          "title": "A Study to Assess the Safety and Efficacy of Oral LPCN 1154A in Women With Severe PPD",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE3"
+          ],
+          "primary_date": "2026-01-16",
+          "primary_type": "ACTUAL",
+          "updated": "2026-02-24",
+          "url": "https://clinicaltrials.gov/study/NCT06979544"
+        },
+        {
+          "id": "NCT04874350",
+          "sponsor": "Lipocine Inc.",
+          "title": "A Study to Assess the Efficacy, Safety, and Tolerability of Oral LPCN 1148 in Male Subjects With Cirrhosis of the Liver and Sarcopenia",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2023-12-18",
+          "primary_type": "ACTUAL",
+          "updated": "2024-03-15",
+          "url": "https://clinicaltrials.gov/study/NCT04874350"
+        },
+        {
+          "id": "NCT04685993",
+          "sponsor": "Lipocine Inc.",
+          "title": "A Study of the Safety and Tolerability of LPCN 1144 in Subjects Who Completed the LPCN 1144-18-002 Trial",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2022-03-01",
+          "primary_type": "ACTUAL",
+          "updated": "2024-07-17",
+          "url": "https://clinicaltrials.gov/study/NCT04685993"
+        },
+        {
+          "id": "NCT04134091",
+          "sponsor": "Lipocine Inc.",
+          "title": "The Efficacy, Safety and Tolerability of Oral LPCN 1144 in Subjects With Nonalcoholic Steatohepatitis",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2021-06-24",
+          "primary_type": "ACTUAL",
+          "updated": "2023-12-14",
+          "url": "https://clinicaltrials.gov/study/NCT04134091"
+        },
+        {
+          "id": "NCT03868059",
+          "sponsor": "Lipocine Inc.",
+          "title": "Ambulatory Blood Pressure Monitoring in Oral Testosterone Undecanoate (TU, LPCN 1021) Treated Hypogonadal Men",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE3"
+          ],
+          "primary_date": "2019-02-19",
+          "primary_type": "ACTUAL",
+          "updated": "2021-06-10",
+          "url": "https://clinicaltrials.gov/study/NCT03868059"
+        },
+        {
+          "id": "NCT03242408",
+          "sponsor": "Lipocine Inc.",
+          "title": "Dosing Flexibility Study of Oral Testosterone Undecanoate (TU, LPCN 1021)",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE3"
+          ],
+          "primary_date": "2017-05",
+          "primary_type": "ACTUAL",
+          "updated": "2019-10-23",
+          "url": "https://clinicaltrials.gov/study/NCT03242408"
+        },
+        {
+          "id": "NCT03242590",
+          "sponsor": "Lipocine Inc.",
+          "title": "Dosing Validation Study of Oral Testosterone Undecanoate (TU, LPCN 1021).",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE3"
+          ],
+          "primary_date": "2017-03",
+          "primary_type": "ACTUAL",
+          "updated": "2019-10-23",
+          "url": "https://clinicaltrials.gov/study/NCT03242590"
+        },
+        {
+          "id": "NCT02081300",
+          "sponsor": "Lipocine Inc.",
+          "title": "Safety and Efficacy of Oral LPCN 1021 in Men With Low Testosterone or Hypogonadism",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE3"
+          ],
+          "primary_date": "2015-05",
+          "primary_type": "ACTUAL",
+          "updated": "2017-10-23",
+          "url": "https://clinicaltrials.gov/study/NCT02081300"
+        }
+      ],
+      "actions": []
+    },
+    "NRSN": {
+      "trials": [
+        {
+          "id": "NCT06185543",
+          "sponsor": "NeuroSense Therapeutics Ltd.",
+          "title": "A Phase 2, Randomized, Prospective Double-Blind, Single-Center, Placebo-controlled Study to Evaluate Safety, Tolerability, Target Engagement, and Efficacy of PrimeC in Patients With Mild to Moderate Alzheimer's Disease.",
+          "status": "TERMINATED",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2025-09-30",
+          "primary_type": "ACTUAL",
+          "updated": "2026-04-09",
+          "url": "https://clinicaltrials.gov/study/NCT06185543"
+        },
+        {
+          "id": "NCT05357950",
+          "sponsor": "NeuroSense Therapeutics Ltd.",
+          "title": "A Phase IIb, Multi-Center, Multinational, Double-Blind, Placebo-Controlled Study, With an Open Label Extension, to Evaluate Safety, Tolerability and Efficacy of PrimeC in Subjects With ALS",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2023-11-02",
+          "primary_type": "ACTUAL",
+          "updated": "2025-09-05",
+          "url": "https://clinicaltrials.gov/study/NCT05357950"
+        },
+        {
+          "id": "NCT05436678",
+          "sponsor": "NeuroSense Therapeutics Ltd.",
+          "title": "A Multiple-Dose PK Study to Evaluate the Comparative Bioavailability of PrimeC Tablets to Ciprofloxacin Tablets Co-administered With Celecoxib Capsules, in Healthy Adult Subject",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE1"
+          ],
+          "primary_date": "2022-08-19",
+          "primary_type": "ACTUAL",
+          "updated": "2023-02-08",
+          "url": "https://clinicaltrials.gov/study/NCT05436678"
+        },
+        {
+          "id": "NCT05232461",
+          "sponsor": "NeuroSense Therapeutics Ltd.",
+          "title": "A Pilot Study to Evaluate the PK Profile of PrimeC-ER Tablets in Healthy Adult Subjects",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE1"
+          ],
+          "primary_date": "2022-04-21",
+          "primary_type": "ACTUAL",
+          "updated": "2022-10-25",
+          "url": "https://clinicaltrials.gov/study/NCT05232461"
+        },
+        {
+          "id": "NCT04090684",
+          "sponsor": "NeuroSense Therapeutics Ltd.",
+          "title": "Ciprofloxacin/Celecoxib Combination in Patients With ALS",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE1"
+          ],
+          "primary_date": "2021-09-27",
+          "primary_type": "ACTUAL",
+          "updated": "2022-02-01",
+          "url": "https://clinicaltrials.gov/study/NCT04090684"
+        },
+        {
+          "id": "NCT04165850",
+          "sponsor": "NeuroSense Therapeutics Ltd.",
+          "title": "Open Label Study to Evaluate Ciprofloxacin/Celecoxib Combination in Patients With ALS",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2021-01-19",
+          "primary_type": "ACTUAL",
+          "updated": "2021-03-03",
+          "url": "https://clinicaltrials.gov/study/NCT04165850"
+        }
+      ],
+      "actions": []
+    },
+    "QNRX": {
+      "trials": [
+        {
+          "id": "NCT07538583",
+          "sponsor": "Quoin Pharmaceuticals",
+          "title": "Phase 2/3 Clinical Study of QRX003 Lotion in Subjects With Netherton Syndrome",
+          "status": "RECRUITING",
+          "phases": [
+            "PHASE2",
+            "PHASE3"
+          ],
+          "primary_date": "2027-01-31",
+          "primary_type": "ESTIMATED",
+          "updated": "2026-09-28",
+          "url": "https://clinicaltrials.gov/study/NCT07538583"
+        },
+        {
+          "id": "NCT06953466",
+          "sponsor": "Quoin Pharmaceuticals",
+          "title": "Clinical Study of QRX003 Lotion in Subjects With Netherton Syndrome",
+          "status": "RECRUITING",
+          "phases": [
+            "PHASE2",
+            "PHASE3"
+          ],
+          "primary_date": "2026-12-30",
+          "primary_type": "ESTIMATED",
+          "updated": "2026-08-31",
+          "url": "https://clinicaltrials.gov/study/NCT06953466"
+        },
+        {
+          "id": "NCT05789056",
+          "sponsor": "Quoin Pharmaceuticals",
+          "title": "Open Label, Safety and Efficacy Study of QRX003 Lotion in Subjects With Netherton Syndrome",
+          "status": "RECRUITING",
+          "phases": [
+            "PHASE2",
+            "PHASE3"
+          ],
+          "primary_date": "2026-12-30",
+          "primary_type": "ESTIMATED",
+          "updated": "2026-08-31",
+          "url": "https://clinicaltrials.gov/study/NCT05789056"
+        },
+        {
+          "id": "NCT05521438",
+          "sponsor": "Quoin Pharmaceuticals",
+          "title": "Safety, Tolerability and Efficacy of QRX003 Lotion in Subjects With Netherton Syndrome",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "phases": [
+            "PHASE2",
+            "PHASE3"
+          ],
+          "primary_date": "2025-12-30",
+          "primary_type": "ACTUAL",
+          "updated": "2026-03-16",
+          "url": "https://clinicaltrials.gov/study/NCT05521438"
+        }
+      ],
+      "actions": []
+    },
+    "SBFM": {
+      "trials": [],
+      "actions": []
+    },
+    "SLS": {
+      "trials": [
+        {
+          "id": "NCT04588922",
+          "sponsor": "Sellas Life Sciences Group",
+          "title": "Study of SLS009 (Formerly GFH009) a Potent Highly Selective CDK9 Inhibitor in Patients With Hematologic Malignancies and High-Risk Newly Diagnosed AML",
+          "status": "RECRUITING",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "primary_date": "2026-12-30",
+          "primary_type": "ESTIMATED",
+          "updated": "2026-09-03",
+          "url": "https://clinicaltrials.gov/study/NCT04588922"
+        },
+        {
+          "id": "NCT04229979",
+          "sponsor": "Sellas Life Sciences Group",
+          "title": "Galinpepimut-S Versus Investigator's Choice of Best Available Therapy for Maintenance in AML CR2/CRp2",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "phases": [
+            "PHASE3"
+          ],
+          "primary_date": "2025-12",
+          "primary_type": "ESTIMATED",
+          "updated": "2025-10-01",
+          "url": "https://clinicaltrials.gov/study/NCT04229979"
+        },
+        {
+          "id": "NCT03761914",
+          "sponsor": "Sellas Life Sciences Group",
+          "title": "Galinpepimut-S in Combination With Pembrolizumab in Patients With Selected Advanced Cancers",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "primary_date": "2022-07-05",
+          "primary_type": "ACTUAL",
+          "updated": "2024-11-19",
+          "url": "https://clinicaltrials.gov/study/NCT03761914"
+        },
+        {
+          "id": "NCT01827137",
+          "sponsor": "Sellas Life Sciences Group",
+          "title": "WT1 Vaccine Treatment of Patients With Multiple Myeloma After Autologous Stem Cell Transplantation",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "primary_date": "2016-12-07",
+          "primary_type": "ACTUAL",
+          "updated": "2024-09-19",
+          "url": "https://clinicaltrials.gov/study/NCT01827137"
+        },
+        {
+          "id": "NCT01265433",
+          "sponsor": "Sellas Life Sciences Group",
+          "title": "Galinpepimut-S (WT-1 Analog Peptide) Vaccine in Malignant Pleural Mesothelioma After Combined Modality Therapy",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2016-11-30",
+          "primary_type": "ACTUAL",
+          "updated": "2024-10-09",
+          "url": "https://clinicaltrials.gov/study/NCT01265433"
+        },
+        {
+          "id": "NCT01266083",
+          "sponsor": "Sellas Life Sciences Group",
+          "title": "WT1 Vaccine Treatment of Patients in Remission From Acute Myeloid Leukemia (AML) or Acute Lymphoblastic Leukemia (ALL)",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2016-09-30",
+          "primary_type": "ACTUAL",
+          "updated": "2024-11-19",
+          "url": "https://clinicaltrials.gov/study/NCT01266083"
+        },
+        {
+          "id": "NCT05593185",
+          "sponsor": "Sellas Life Sciences Group",
+          "title": "Expanded Access Program (EAP) for Galinpepimut-S (GPS) in Patients Diagnosed With AML or MDS",
+          "status": "AVAILABLE",
+          "phases": [],
+          "primary_date": "",
+          "primary_type": "UNKNOWN",
+          "updated": "2026-04-24",
+          "url": "https://clinicaltrials.gov/study/NCT05593185"
+        }
+      ],
+      "actions": []
+    },
+    "TOVX": {
+      "trials": [
+        {
+          "id": "NCT04692181",
+          "sponsor": "Theriva Biologics, Inc.",
+          "title": "SYN-004 Safety and Tolerability in Allo-HCT Subjects",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "primary_date": "2029-09-30",
+          "primary_type": "ESTIMATED",
+          "updated": "2026-03-17",
+          "url": "https://clinicaltrials.gov/study/NCT04692181"
+        },
+        {
+          "id": "NCT05045833",
+          "sponsor": "Theriva Biologics, Inc.",
+          "title": "Multiple Ascending Dose Study to Assess the Pharmacokinetics, Safety, and Tolerability of Orally Administered SYN 020",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE1"
+          ],
+          "primary_date": "2022-02-22",
+          "primary_type": "ACTUAL",
+          "updated": "2022-04-21",
+          "url": "https://clinicaltrials.gov/study/NCT05045833"
+        },
+        {
+          "id": "NCT04815993",
+          "sponsor": "Theriva Biologics, Inc.",
+          "title": "Pharmacokinetics, Safety, and Tolerability of SYN-020",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE1"
+          ],
+          "primary_date": "2021-05-18",
+          "primary_type": "ACTUAL",
+          "updated": "2024-11-21",
+          "url": "https://clinicaltrials.gov/study/NCT04815993"
+        },
+        {
+          "id": "NCT02563106",
+          "sponsor": "Theriva Biologics, Inc.",
+          "title": "A Study of SYN-004 for the Prevention of C.Diff in Patients With a LRTI",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2016-11",
+          "primary_type": "ACTUAL",
+          "updated": "2018-11-27",
+          "url": "https://clinicaltrials.gov/study/NCT02563106"
+        },
+        {
+          "id": "NCT02473640",
+          "sponsor": "Theriva Biologics, Inc.",
+          "title": "A Study Evaluating the Effect of Esomeprazole on SYN-004 Degradation of Ceftriaxone In Adults With an Ileostomy",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "primary_date": "2016-04",
+          "primary_type": "ACTUAL",
+          "updated": "2018-11-27",
+          "url": "https://clinicaltrials.gov/study/NCT02473640"
+        },
+        {
+          "id": "NCT02493036",
+          "sponsor": "Theriva Biologics, Inc.",
+          "title": "A Single-Dose, Open-Label, Study to Evaluate the Sustainability of the Effects of SYN-010 in Patients With IBS-C",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2015-12",
+          "primary_type": "ACTUAL",
+          "updated": "2018-11-27",
+          "url": "https://clinicaltrials.gov/study/NCT02493036"
+        },
+        {
+          "id": "NCT02495623",
+          "sponsor": "Theriva Biologics, Inc.",
+          "title": "A Study of the Effect of SYN-010 on Subjects With IBS-C",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2015-10",
+          "primary_type": "ACTUAL",
+          "updated": "2018-11-27",
+          "url": "https://clinicaltrials.gov/study/NCT02495623"
+        },
+        {
+          "id": "NCT02419001",
+          "sponsor": "Theriva Biologics, Inc.",
+          "title": "A Study to Evaluate the Effect of SYN-004 on the PK of IV Ceftriaxone in Adults With a Functioning Ileostomy",
+          "status": "COMPLETED",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "primary_date": "2015-09",
+          "primary_type": "ACTUAL",
+          "updated": "2018-11-27",
+          "url": "https://clinicaltrials.gov/study/NCT02419001"
+        }
+      ],
+      "actions": []
+    },
+    "XBIO": {
+      "trials": [
+        {
+          "id": "NCT03077698",
+          "sponsor": "Xenetic Biosciences, Inc.",
+          "title": "An Endometrial Cancer Study for Women With Recurrent or Persistent Endometrial Cancer",
+          "status": "TERMINATED",
+          "phases": [
+            "PHASE2"
+          ],
+          "primary_date": "2020-07-17",
+          "primary_type": "ACTUAL",
+          "updated": "2022-06-07",
+          "url": "https://clinicaltrials.gov/study/NCT03077698"
+        }
+      ],
+      "actions": []
+    }
+  }
+}
