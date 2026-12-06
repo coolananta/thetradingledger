@@ -3,13 +3,13 @@
   "ticker": "LASE",
   "cik": 1807887,
   "company": "LASE Corp.",
-  "snapshot_checked_at": "2026-12-04T20:53:48+00:00",
+  "snapshot_checked_at": "2026-12-06T16:16:20+00:00",
   "counts": {
-    "primary": 0,
-    "excerpt": 6,
+    "primary": 3,
+    "excerpt": 3,
     "metadata": 19
   },
-  "term_count": 0,
+  "term_count": 8,
   "topics": [
     "Convertible securities",
     "Offering",
@@ -18,7 +18,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-11-12",
-  "amount_count": 0,
+  "amount_count": 5,
   "records": [
     {
       "accession": "0001493152-26-054074",
@@ -28,7 +28,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226054074/0001493152-26-054074-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226054074/form8-k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []
@@ -41,8 +41,65 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226051194/0001493152-26-051194-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226051194/form10-q.htm",
       "stage": "Periodic report",
-      "coverage": "excerpt",
-      "terms": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.70",
+          "unit": "share",
+          "match": "exercise price of $ 0.70 per share",
+          "excerpt": "142,858 shares of common stock together with Series A-1 warrants to purchase 7,142,858 shares and Series A-2 warrants to purchase 7,142,858 shares of common stock, each at an exercise price of $ 0.70 per share. In connection with the offering, the Company also issued to the placement agent warrants to purchase an aggregate of 557,05"
+        },
+        {
+          "kind": "exercise price",
+          "price": "0.75",
+          "unit": "share",
+          "match": "exercise price of $ 0.75 per share",
+          "excerpt": "0,000 shares of common stock together with Series B-1 warrants to purchase 10,500,000 shares and Series B-2 warrants to purchase 10,500,000 shares of common stock, each at an exercise price of $ 0.75 per share, at a combined public offering price of $ 0.75 per share and accompanying warrants. The Series B-1 warrants have a 5 five-ye"
+        },
+        {
+          "kind": "public offering price",
+          "price": "0.75",
+          "unit": "share",
+          "match": "public offering price of $ 0.75 per share",
+          "excerpt": "B-1 warrants to purchase 10,500,000 shares and Series B-2 warrants to purchase 10,500,000 shares of common stock, each at an exercise price of $ 0.75 per share, at a combined public offering price of $ 0.75 per share and accompanying warrants. The Series B-1 warrants have a 5 five-year term and the Series B-2 warrants have a 24 twenty-four"
+        },
+        {
+          "kind": "exercise price",
+          "price": "0.9375",
+          "unit": "share",
+          "match": "exercise price of $ 0.9375 per share",
+          "excerpt": "connection with the offering, the Company also issued to the placement agent warrants to purchase an aggregate of 735,000 shares of common stock with a 5 five-year term at an exercise price of $ 0.9375 per share, with an aggregate fair value of $ 484,018 . Gross proceeds from the offering were $ 7,875,000 . The Company received net pr"
+        },
+        {
+          "kind": "exercise price",
+          "price": "3.40",
+          "unit": "share",
+          "match": "exercise price of $ 3.40 per share",
+          "excerpt": "ch Inducement Agreements On March 15, 2026, the Company entered into inducement agreements with certain holders of existing warrants originally issued in September 2025 at an exercise price of $ 3.40 per share (collectively, the “Existing Warrants”), pursuant to which such holders agreed to exercise an aggregate of 1,373,630 Existin"
+        },
+        {
+          "kind": "exercise price",
+          "price": "1.08",
+          "unit": "share",
+          "match": "exercise price of $ 1.08 per share",
+          "excerpt": "price of $ 3.40 per share (collectively, the “Existing Warrants”), pursuant to which such holders agreed to exercise an aggregate of 1,373,630 Existing Warrants at a reduced exercise price of $ 1.08 per share, resulting in gross proceeds of $ 1,483,520 . The Company received net proceeds of $ 1,273,724 after deducting placement age"
+        },
+        {
+          "kind": "exercise price",
+          "price": "1.35",
+          "unit": "share",
+          "match": "exercise price of $ 1.35 per share",
+          "excerpt": "of eighteen months (collectively, the “New Warrants”). The Company also issued to the placement agent warrants to purchase an aggregate of 96,154 shares of Common Stock at an exercise price of $ 1.35 per share, with a 5 five-year term. The fair value of the Series A-3 and Series A-4 warrants issued to the exercising holders was $ 2,"
+        },
+        {
+          "kind": "exercise price",
+          "price": "0.975",
+          "unit": "share",
+          "match": "exercise price of $ 0.975 per share",
+          "excerpt": "ew Warrants, under which the holders agreed to exercise for cash an aggregate of 2,528,572 April New Warrants ( 400,000 Series A-5 and 2,128,572 Series A-6) at their existing exercise price of $ 0.975 per share. The transaction closed on July 20, 2026, resulting in the issuance of 2,528,572 shares of common stock and gross proceeds o"
+        }
+      ],
       "topics": [
         {
           "topic": "Warrants",
@@ -54,7 +111,7 @@
         },
         {
           "topic": "Offering",
-          "excerpt": "Hudson Global Ventures, LLC (“Hudson Global”) under a convertible note in the principal amount of $ 455,000 issued under the term of a Securities Purchase Agreement dated August 27, 2025, (ii) due the earlier of three (3) months from the dates of the Notes which are all September 12, 2025, or in the"
+          "excerpt": "20,160,923 $ ( 25,210,359 ) $ ( 5,036,586 ) Net loss for the three months ended March 31, 2026 - - - - - - ( 2,858,194 ) ( 2,858,194 ) Public offering of common stock and issuance of equity-classified warrants, net – February 2026 7,142,858 7,143 - - - 4,114,129 - 4,121,272 Issuance of common stock upon exercise of warrants – March 2026 1"
         },
         {
           "topic": "Resale",
@@ -65,7 +122,33 @@
           "excerpt": "eligible for an additional 180-day period if it satisfies the conditions in Listing Rule 5810(c)(3)(A), which may include effecting a reverse stock split. There can be no assurance that we will regain compliance or that our common stock will remain listed on The Nasdaq Capital Market. Receipt of the notice was reported on a Current Report on"
         }
       ],
-      "amounts": []
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "net proceeds of approximately $ 19.6 million",
+          "excerpt": "capital of approximately $ 3.7 million, compared with negative working capital of approximately $ 7.3 million as of December 31, 2025. The improvement reflects net proceeds of approximately $ 19.6 million from common stock and warrant issuances and exercises, partially offset by operating cash requirements and other changes in current assets and liabil"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $ 7.9 million",
+          "excerpt": "significantly impacted by financing activities, including public offerings completed in February and September 2026, of which the September offering generated gross proceeds of approximately $ 7.9 million; warrant inducement transactions completed in March, April and July 2026; the exercise of previously issued warrants; and the repayment of outstandin"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $ 1,483,520",
+          "excerpt": "”), pursuant to which such holders agreed to exercise an aggregate of 1,373,630 Existing Warrants at a reduced exercise price of $ 1.08 per share, resulting in gross proceeds of $ 1,483,520 . The Company received net proceeds of $ 1,273,724 after deducting placement agent fees, legal expenses, and other transaction costs of $ 209,796 , w"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "net proceeds of $ 1,273,724",
+          "excerpt": "an aggregate of 1,373,630 Existing Warrants at a reduced exercise price of $ 1.08 per share, resulting in gross proceeds of $ 1,483,520 . The Company received net proceeds of $ 1,273,724 after deducting placement agent fees, legal expenses, and other transaction costs of $ 209,796 , which were recorded as reductions of additional paid"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $ 4,000,560",
+          "excerpt": "r cash an aggregate of 5,715,085 Existing Warrants at their original exercise price of $ 0.70 per share. The transaction closed on April 28, 2026 and generated gross proceeds of $ 4,000,560 and net proceeds of $ 3,569,571 , after offering costs of $ 430,989 recorded as a reduction of additional paid-in capital. Separately, and outside th"
+        }
+      ]
     },
     {
       "accession": "0001493152-26-050814",
@@ -75,7 +158,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226050814/0001493152-26-050814-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226050814/form8-k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

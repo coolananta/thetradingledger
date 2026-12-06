@@ -5,11 +5,35 @@
   "chain": [],
   "mapped": [],
   "other": [],
-  "leads": [],
+  "leads": [
+    {
+      "price": "0.0001",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226046432/form424b4.htm",
+          "filed": "2026-10-09",
+          "form": "424B4",
+          "coverage": "primary",
+          "excerpt": "e splits, combinations, reclassifications and certain other corporate transactions, as further described herein. Each Pre-Funded Warrant will be immediately exercisable at an exercise price of $0.0001 per share and will not expire. Holders of Pre-Funded Warrants will also receive Warrants as part of their Pre-Funded Units. If, at the",
+          "match": "exercise price of $0.0001 per share"
+        }
+      ]
+    }
+  ],
   "scale": {},
-  "split_leads": [],
+  "split_leads": [
+    {
+      "filed": "2026-10-09",
+      "form": "424B4",
+      "source": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226046432/form424b4.htm",
+      "excerpt": "of $800,000 to purchase certain short video dramas content through the issuance of 142,857 shares, after giving effect to the 16-for-1 reverse share split; (b) gross proceeds of $3,790,000 raised via a private investment in public equity (PIPE) financing, effected through the issuance of 587,500 Class A Ordinary Shares (post the 16-for-1 reve"
+    }
+  ],
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 0
+  "lead_count": 1
 }

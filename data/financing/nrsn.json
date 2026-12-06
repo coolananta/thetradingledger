@@ -5,11 +5,11 @@
   "company": "NeuroSense Therapeutics Ltd.",
   "snapshot_checked_at": "2026-12-04T20:53:59+00:00",
   "counts": {
-    "primary": 0,
-    "excerpt": 7,
+    "primary": 1,
+    "excerpt": 6,
     "metadata": 18
   },
-  "term_count": 0,
+  "term_count": 1,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -85,8 +85,16 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026125222/0001213900-26-125222-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026125222/ea0313864-6k_neurosense.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
-      "terms": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "120.00",
+          "unit": "share",
+          "match": "exercise price of $120.00 per ordinary share",
+          "excerpt": "ch 2027. The exercise price and all other terms of the Warrants remain unchanged. The Warrants are exercisable for an aggregate of 82,750 ordinary shares, no par value, at an exercise price of $120.00 per ordinary share. The foregoing description of the Amendment does not purport to be complete and is qualified in its entirety by reference to"
+        }
+      ],
       "topics": [
         {
           "topic": "Warrants",
@@ -94,7 +102,7 @@
         },
         {
           "topic": "Offering",
-          "excerpt": "mpany, LLC), as warrant agent, to extend the expiration date of the Company’s outstanding warrants issued in its December 2021 initial public offering (the “Warrants”), which are listed on The Nasdaq Capital Market under the symbol “NRSNW.” Pursuant to"
+          "excerpt": "mpany, LLC), as warrant agent, to extend the expiration date of the Company’s outstanding warrants issued in its December 2021 initial public offering (the “Warrants”), which are listed on The Nasdaq Capital Market under the symbol “NRSNW.” Pursuant to the Amendment, the expiration date of the Warrants has been extended from 5:00 p.m., Ne"
         }
       ],
       "amounts": []

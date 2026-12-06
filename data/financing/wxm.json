@@ -5,11 +5,11 @@
   "company": "WF International Ltd.",
   "snapshot_checked_at": "2026-12-05T15:24:59+00:00",
   "counts": {
-    "primary": 0,
-    "excerpt": 6,
+    "primary": 1,
+    "excerpt": 5,
     "metadata": 19
   },
-  "term_count": 2,
+  "term_count": 4,
   "topics": [
     "Convertible securities",
     "Offering",
@@ -18,7 +18,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-09-11",
-  "amount_count": 0,
+  "amount_count": 1,
   "records": [
     {
       "accession": "0001731122-26-001226",
@@ -54,8 +54,23 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001223/0001731122-26-001223-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001223/e7933_424b5.htm",
       "stage": "Prospectus filing",
-      "coverage": "excerpt",
-      "terms": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "2.00",
+          "unit": "share",
+          "match": "exercise price of $2.00 per share",
+          "excerpt": "ing the Units were immediately separated and were issued separately in this offering. The 2025 Investor Warrants are exercisable immediately upon issuance and have an initial exercise price of $2.00 per share, subject to certain adjustments, and will expire five years from the date of issuance. The 2025 Investor Warrants also conta"
+        },
+        {
+          "kind": "exercise price",
+          "price": "2.50",
+          "unit": "share",
+          "match": "exercise price of $2.50 per share",
+          "excerpt": "ares. 2 The 2025 Placement Agent Warrants have substantially similar terms and conditions as the 2025 Investor Warrants, except that the 2025 Placement Agent Warrants have an exercise price of $2.50 per share and customary terms and restrictions, including FINRA Rule 5110(e)(1)-(2), for securities issued to placement agents as comp"
+        }
+      ],
       "topics": [
         {
           "topic": "Warrants",
@@ -78,7 +93,13 @@
           "excerpt": "irement, and provide written notice to Nasdaq of our intent to cure the deficiency during this second compliance period by effecting a reverse stock split if necessary. However, if it appears to the Nasdaq Staff that we will not be able to cure the deficiency, or if we are otherwise not eligible, Nasdaq will provide notice to us that our ordi"
         }
       ],
-      "amounts": []
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $5,600,000",
+          "excerpt": "0, 2024 and 2023, respectively. Recent Developments Initial Public Offering On April 2, 2025, we closed our initial public offering (the “ IPO ”) for aggregate gross proceeds of $5,600,000, before deducting underwriting discounts and offering expenses. Chaokun Investment Since May 2025, in light of the stagnating real estate market in C"
+        }
+      ]
     },
     {
       "accession": "0001731122-26-001221",

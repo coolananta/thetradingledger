@@ -7,7 +7,7 @@
     "ticker": "INLF",
     "cik": 1991592,
     "company": "INLIF Ltd",
-    "checked_at": "2026-12-04T20:53:35+00:00",
+    "checked_at": "2026-12-06T16:16:06+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001991592.json",
     "shares_history": [
       {
@@ -273,7 +273,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1991592,
-    "checked_at": "2026-12-04T20:53:35+00:00",
+    "checked_at": "2026-12-06T16:16:06+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

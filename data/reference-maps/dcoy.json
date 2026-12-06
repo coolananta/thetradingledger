@@ -1,11 +1,52 @@
 {
   "ticker": "DCOY",
   "cik": 1615219,
-  "snapshot": "2026-12-04T20:53:40+00:00",
+  "snapshot": "2026-12-06T16:16:10+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
-  "leads": [],
+  "leads": [
+    {
+      "price": "3.25",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526458490/dcoy-20260930.htm",
+          "filed": "2026-11-12",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "of Common Stock, representing 200 % of the number of shares underlying the exercised Existing Warrants, replacing the June 2026 Milestone B warrants. The New Warrants have an exercise price of $ 3.25 per share, are exercisable immediately upon issuance and will expire on the fifth anniversary of the date of issuance. Private Placeme",
+          "match": "exercise price of $ 3.25 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526424075/dcoy_424b3_333-299353.htm",
+          "filed": "2026-10-16",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "cise of the New Warrants, which we intend to use, for working capital and general corporate purposes. See “Use of Proceeds.” Terms of the New Warrants Each New Warrant has an exercise price of $3.25 per share, is immediately exercisable upon issuance and will expire on the fifth anniversary of the date of issuance , subject to the",
+          "match": "exercise price of $3.25 per share"
+        }
+      ]
+    },
+    {
+      "price": "5.91",
+      "unit": "share",
+      "kind": "purchase price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526458490/dcoy-20260930.htm",
+          "filed": "2026-11-12",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "the Holder for a private placement (the \"Private Placement\") of the Company's securities. Pursuant to the Purchase Agreement, the Company issued and sold to the Holder, at a purchase price of $ 5.91 per share (the \"Per Share Purchase Price\"), (i) an aggregate of 592,217 shares of the Company's common stock, par value $ 0.0001 per s",
+          "match": "purchase price of $ 5.91 per share"
+        }
+      ]
+    }
+  ],
   "scale": {},
   "split_leads": [
     {
@@ -13,10 +54,16 @@
       "form": "S-3",
       "source": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526460860/dcoy-20261113.htm",
       "excerpt": "s to imply relationships with, or endorsements or sponsorship of us by, these other companies. On June 14, 2024, we effected a 1-for-8 reverse stock split of our issued and outstanding shares of common stock, par value $0.0001 per share. On August 15, 2025, we filed a Certificate of Amendment to our amended and restated certificate of incorpo"
+    },
+    {
+      "filed": "2026-11-12",
+      "form": "10-Q",
+      "source": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526458490/dcoy-20260930.htm",
+      "excerpt": "Company’s restated certificate of incorporation, as amended, with the Secretary of State of the State of Delaware to effect a 1-for-12 reverse stock split of the Company’s issued and outstanding shares of common stock, par value $ 0.0001 per share (the “2026 Reverse Stock Split”) which became effective as of March 6, 2026. On August 15, 2025,"
     }
   ],
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 0
+  "lead_count": 2
 }

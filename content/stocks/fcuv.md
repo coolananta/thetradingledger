@@ -7,7 +7,7 @@
     "ticker": "FCUV",
     "cik": 1590418,
     "company": "FOCUS UNIVERSAL INC.",
-    "checked_at": "2026-12-04T20:53:30+00:00",
+    "checked_at": "2026-12-06T16:16:01+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001590418.json",
     "shares_history": [
       {
@@ -392,7 +392,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1590418,
-    "checked_at": "2026-12-04T20:53:30+00:00",
+    "checked_at": "2026-12-06T16:16:01+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

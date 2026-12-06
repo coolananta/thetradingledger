@@ -3,13 +3,13 @@
   "ticker": "INAB",
   "cik": 1740279,
   "company": "IN8BIO, INC.",
-  "snapshot_checked_at": "2026-12-04T20:53:38+00:00",
+  "snapshot_checked_at": "2026-12-06T16:16:08+00:00",
   "counts": {
-    "primary": 0,
-    "excerpt": 6,
+    "primary": 4,
+    "excerpt": 2,
     "metadata": 19
   },
-  "term_count": 2,
+  "term_count": 14,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -19,7 +19,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-11-05",
-  "amount_count": 0,
+  "amount_count": 2,
   "records": [
     {
       "accession": "0001193125-26-449876",
@@ -29,8 +29,51 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526449876/0001193125-26-449876-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526449876/inab-20260930.htm",
       "stage": "Periodic report",
-      "coverage": "excerpt",
-      "terms": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.003",
+          "unit": "share",
+          "match": "exercise price of $ 0.003 per share",
+          "excerpt": ",141 shares of common stock (\"2023 Pre-Funded Warrants\"), 394,118 Series A warrants and 394,118 Series B warrants in a private placement. The 2023 Pre-Funded Warrants have an exercise price of $ 0.003 per share, are exercisable immediately and are exercisable until the 2023 Pre-Funded Warrant is exercised in full. In lieu of making t"
+        },
+        {
+          "kind": "exercise price",
+          "price": "37.50",
+          "unit": "share",
+          "match": "exercise price of $ 37.50 per share",
+          "excerpt": "iteria for permanent equity classification. As of September 30, 2026, there were no 2023 Pre-Funded warrants issued and outstanding. The Series A warrants were issued with an exercise price of $ 37.50 per share. The Series A warrants were exercisable immediately. The Series A warrants meet the criteria for permanent equity classifica"
+        },
+        {
+          "kind": "exercise price",
+          "price": "45.00",
+          "unit": "share",
+          "match": "exercise price of $ 45.00 per share",
+          "excerpt": "ries A warrants to October 4, 2025. As of September 30, 2026, all Series A warrants have expired and there are no Series A warrants outstanding. The Series B warrants have an exercise price of $ 45.00 per share. The Series B warrants are exercisable immediately and will expire on December 13, 2028 . The Series B warrants allow the Co"
+        },
+        {
+          "kind": "exercise price",
+          "price": "8.10",
+          "unit": "share",
+          "match": "exercise price of $ 8.10 per share",
+          "excerpt": "ed Warrants meet the criteria for permanent equity classification. As of September 30, 2026 , 164,593 2024 Pre-Funded Warrants were outstanding. The Series C warrants have an exercise price of $ 8.10 per share. The Series C warrants are exercisable immediately and will expire on October 4, 2027 . The Series C warrants meet the crite"
+        },
+        {
+          "kind": "exercise price",
+          "price": "0.0001",
+          "unit": "share",
+          "match": "exercise price of $ 0.0001 per share",
+          "excerpt": "ptember 30, 2026 , we had 9,620,002 pre-funded warrants, 166,964 Series B warrants, and 828,863 Series C warrants outstanding. Of these, 9,452,677 pre-funded warrants have an exercise price of $ 0.0001 per share and 167,325 pre-funded warrants have an exercise price of $ 0.003 per share. The Series B warrants have an exercise price of"
+        },
+        {
+          "kind": "exercise price",
+          "price": "13.50",
+          "unit": "share",
+          "match": "exercise price of $ 13.50 per share",
+          "excerpt": "77 pre-funded warrants have an exercise price of $ 0.0001 per share and 167,325 pre-funded warrants have an exercise price of $ 0.003 per share. The Series B warrants have an exercise price of $ 13.50 per share and will expire on December 13, 2028 . The Series C warrants have an exercise price of $ 8.10 per share and will expire on O"
+        }
+      ],
       "topics": [
         {
           "topic": "ATM",
@@ -46,14 +89,20 @@
         },
         {
           "topic": "Offering",
-          "excerpt": "ations, licensing or other arrangements to support development of the Company’s product candidates. 5 In connection with the Company’s private placement completed in December 2025"
+          "excerpt": "ations, licensing or other arrangements to support development of the Company’s product candidates. 5 In connection with the Company’s private placement completed in December 2025, the Company may also be eligible to receive up to approximately $ 20.1 million in additional gross proceeds in exchange for up to 14,579,706 shares of common sto"
         },
         {
           "topic": "Reverse split",
           "excerpt": "All share amounts and per share amounts disclosed in this Quarterly Report on Form 10-Q have been restated to reflect a one-for-thirty reverse stock split effected in June 2025. See Note 1, Organization and Nature of Operations, for details. The accompanying notes are an integral part of these unaudited condensed financial statements. 3 IN8BI"
         }
       ],
-      "amounts": []
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "net proceeds of $ 1.9 million",
+          "excerpt": "re directors or executive officers of the Company and (b) $ 5.35 per warrant share for all other Participating Holders (the \"Warrant Exchanges\"), for aggregate net proceeds of $ 1.9 million. The Exchanged Pre-Funded Warrants issued in connection with the Warrant Exchanges have an exercise price of $ 0.003 per share. Each Exchanged Pre-Fu"
+        }
+      ]
     },
     {
       "accession": "0001193125-26-449820",
@@ -63,7 +112,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526449820/0001193125-26-449820-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526449820/inab-20261105.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []
@@ -76,8 +125,51 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526338012/0001193125-26-338012-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526338012/inab-20260630.htm",
       "stage": "Periodic report",
-      "coverage": "excerpt",
-      "terms": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.003",
+          "unit": "share",
+          "match": "exercise price of $ 0.003 per share",
+          "excerpt": ",141 shares of common stock (\"2023 Pre-Funded Warrants\"), 394,118 Series A warrants and 394,118 Series B warrants in a private placement. The 2023 Pre-Funded Warrants have an exercise price of $ 0.003 per share, are exercisable immediately and are exercisable until the 2023 Pre-Funded Warrant is exercised in full. In lieu of making t"
+        },
+        {
+          "kind": "exercise price",
+          "price": "37.50",
+          "unit": "share",
+          "match": "exercise price of $ 37.50 per share",
+          "excerpt": "he criteria for permanent equity classification. As of June 30, 2026, there were no 2023 Pre-Funded warrants issued and outstanding. The Series A warrants were issued with an exercise price of $ 37.50 per share. The Series A warrants were exercisable immediately. The Series A warrants meet the criteria for permanent equity classifica"
+        },
+        {
+          "kind": "exercise price",
+          "price": "45.00",
+          "unit": "share",
+          "match": "exercise price of $ 45.00 per share",
+          "excerpt": "ch Series A warrants to October 4, 2025. As of June 30, 2026, all Series A warrants have expired and there are no Series A warrants outstanding. The Series B warrants have an exercise price of $ 45.00 per share. The Series B warrants are exercisable immediately and will expire on December 13, 2028 . The Series B warrants allow the Co"
+        },
+        {
+          "kind": "exercise price",
+          "price": "8.10",
+          "unit": "share",
+          "match": "exercise price of $ 8.10 per share",
+          "excerpt": "-Funded Warrants meet the criteria for permanent equity classification. As of June 30, 2026 , 164,593 2024 Pre-Funded Warrants were outstanding. The Series C warrants have an exercise price of $ 8.10 per share. The Series C warrants are exercisable immediately and will expire on October 4, 2027 . The Series C warrants meet the crite"
+        },
+        {
+          "kind": "exercise price",
+          "price": "0.0001",
+          "unit": "share",
+          "match": "exercise price of $ 0.0001 per share",
+          "excerpt": "of June 30, 2026 , we had 9,620,002 pre-funded warrants, 166,964 Series B warrants, and 828,863 Series C warrants outstanding. Of these, 9,452,677 pre-funded warrants have an exercise price of $ 0.0001 per share and 167,325 pre-funded warrants have an exercise price of $ 0.003 per share. The Series B warrants have an exercise price of"
+        },
+        {
+          "kind": "exercise price",
+          "price": "13.50",
+          "unit": "share",
+          "match": "exercise price of $ 13.50 per share",
+          "excerpt": "77 pre-funded warrants have an exercise price of $ 0.0001 per share and 167,325 pre-funded warrants have an exercise price of $ 0.003 per share. The Series B warrants have an exercise price of $ 13.50 per share and will expire on December 13, 2028 . The Series C warrants have an exercise price of $ 8.10 per share and will expire on O"
+        }
+      ],
       "topics": [
         {
           "topic": "ATM",
@@ -93,14 +185,20 @@
         },
         {
           "topic": "Offering",
-          "excerpt": "ations, licensing or other arrangements to support development of the Company’s product candidates. 5 In connection with the Company’s private placement completed in December 2025"
+          "excerpt": "ations, licensing or other arrangements to support development of the Company’s product candidates. 5 In connection with the Company’s private placement completed in December 2025, the Company may also be eligible to receive up to approximately $ 20.1 million in additional gross proceeds in exchange for up to 14,579,706 shares of common sto"
         },
         {
           "topic": "Reverse split",
           "excerpt": "All share amounts and per share amounts disclosed in this Quarterly Report on Form 10-Q have been restated to reflect a one-for-thirty reverse stock split effected in June 2025. See Note 1, Organization and Nature of Operations, for details. The accompanying notes are an integral part of these unaudited condensed financial statements. 3 IN8BI"
         }
       ],
-      "amounts": []
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "net proceeds of $ 1.9 million",
+          "excerpt": "re directors or executive officers of the Company and (b) $ 5.35 per warrant share for all other Participating Holders (the \"Warrant Exchanges\"), for aggregate net proceeds of $ 1.9 million. The Exchanged Pre-Funded Warrants issued in connection with the Warrant Exchanges have an exercise price of $ 0.003 per share. Each Exchanged Pre-Fu"
+        }
+      ]
     },
     {
       "accession": "0001193125-26-337944",
@@ -141,21 +239,21 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526249564/0001193125-26-249564-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526249564/d18796d424b5.htm",
       "stage": "Prospectus filing",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [
-        {
-          "kind": "exercise price",
-          "price": "26.56",
-          "unit": "share",
-          "match": "exercise price of $26.56 per share",
-          "excerpt": ", 2026, with a weighted-average exercise price of $26.56 per share; • 9,620,002 shares of our common stock issuable upon the exercise of outstanding pre-funded warrants as of March 31, 2026,"
-        },
         {
           "kind": "exercise price",
           "price": "0.0001",
           "unit": "share",
           "match": "exercise price of $0.0001 per share",
           "excerpt": "price of $26.56 per share; • 9,620,002 shares of our common stock issuable upon the exercise of outstanding pre-funded warrants as of March 31, 2026, with a weighted-average exercise price of $0.0001 per share; • 995,827 shares of our common stock issuable upon the exercise of outstanding Series B warrants and Series C warrants as o"
+        },
+        {
+          "kind": "exercise price",
+          "price": "9.01",
+          "unit": "share",
+          "match": "exercise price of $9.01 per share",
+          "excerpt": "er share; • 995,827 shares of our common stock issuable upon the exercise of outstanding Series B warrants and Series C warrants as of March 31, 2026, with a weighted-average exercise price of $9.01 per share; • 2,473,512 shares of our common stock reserved for future issuance under our Amended and Restated 2026 Equity Incentive Pl"
         }
       ],
       "topics": [

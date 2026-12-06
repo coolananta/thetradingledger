@@ -1766,17 +1766,32 @@
     },
     "FTFT": {
       "counts": {
-        "30": 1,
-        "90": 1,
-        "365": 1
+        "30": 2,
+        "90": 2,
+        "365": 2
       },
       "months": [
         {
           "month": "2026-11",
           "count": 1
+        },
+        {
+          "month": "2026-12",
+          "count": 1
         }
       ],
       "recent": [
+        {
+          "id": "1066923:9999999995-26-003693:effect",
+          "cik": 1066923,
+          "ticker": "FTFT",
+          "date": "2026-12-03",
+          "group": "effect",
+          "form": "EFFECT",
+          "detail": "Notice of effectiveness; not proof of issuance.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1066923/999999999526003693/9999999995-26-003693-index.html",
+          "accession": "9999999995-26-003693"
+        },
         {
           "id": "1066923:0001213900-26-121861:registration",
           "cik": 1066923,
@@ -1822,13 +1837,13 @@
           "accession": "0001213900-25-094039"
         }
       ],
-      "latest": "2026-11-18",
+      "latest": "2026-12-03",
       "groups": {
         "registration": 2,
-        "effect": 1,
+        "effect": 2,
         "prospectus": 1
       },
-      "records": 4
+      "records": 5
     },
     "GNS": {
       "counts": {

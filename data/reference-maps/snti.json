@@ -7,6 +7,38 @@
   "other": [],
   "leads": [
     {
+      "price": "0.6261",
+      "unit": "share",
+      "kind": "conversion price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1854270/000119312526401118/d87527d424b3.htm",
+          "filed": "2026-09-24",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "ommon Stock at an initial exchange price of $0.6261 per share and are also convertible for shares of common stock of Midco, our direct, wholly owned subsidiary, at an initial conversion price of $0.6261 per share, in each case subject to customary adjustments upon the occurrence of events specified in the Notes. In accordance with the",
+          "match": "conversion price of $0.6261 per share"
+        }
+      ]
+    },
+    {
+      "price": "2.3",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1854270/000119312526401118/d87527d424b3.htm",
+          "filed": "2026-09-24",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "ise price of $12.84 per share; • 31,735,500 shares of Common Stock issuable upon the exercise of warrants to purchase shares of Common Stock outstanding at a weighted-average exercise price of $2.30 per share; • 647,725 shares of Common Stock issuable upon the vesting and settlement of outstanding restricted stock units under our e",
+          "match": "exercise price of $2.30 per share"
+        }
+      ]
+    },
+    {
       "price": "75.9",
       "unit": "share",
       "kind": "exercise price",
@@ -47,5 +79,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 1
+  "lead_count": 3
 }

@@ -5,11 +5,11 @@
   "company": "Senti Biosciences Holdings, Inc.",
   "snapshot_checked_at": "2026-12-05T15:24:52+00:00",
   "counts": {
-    "primary": 0,
+    "primary": 1,
     "excerpt": 6,
-    "metadata": 19
+    "metadata": 18
   },
-  "term_count": 1,
+  "term_count": 3,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -242,9 +242,45 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1854270/000119312526401118/0001193125-26-401118-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1854270/000119312526401118/d87527d424b3.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "conversion price",
+          "price": "0.6261",
+          "unit": "share",
+          "match": "conversion price of $0.6261 per share",
+          "excerpt": "ommon Stock at an initial exchange price of $0.6261 per share and are also convertible for shares of common stock of Midco, our direct, wholly owned subsidiary, at an initial conversion price of $0.6261 per share, in each case subject to customary adjustments upon the occurrence of events specified in the Notes. In accordance with the"
+        },
+        {
+          "kind": "exercise price",
+          "price": "2.30",
+          "unit": "share",
+          "match": "exercise price of $2.30 per share",
+          "excerpt": "ise price of $12.84 per share; • 31,735,500 shares of Common Stock issuable upon the exercise of warrants to purchase shares of Common Stock outstanding at a weighted-average exercise price of $2.30 per share; • 647,725 shares of Common Stock issuable upon the vesting and settlement of outstanding restricted stock units under our e"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "al Notes”), minus the aggregate amount of net proceeds actually received by us from sales of our Common Stock pursuant to our existing at-the-market offering facility with Leerink Partners LLC (the “ATM Facility”). On August 14, 2026, the Lead Investor, an affiliate of Parent, purchased $4.0 million of Additional Notes. On September 3, 2026, NSG"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "rm while the remaining business will merge into the private company. Our stockholders, as well as certain holders of equity awards and warrants, will, upon closing of the transaction, have the right to receive certain contingent value rights that may provide future cash payments if specified development, regulatory and commercial m"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "per share (the, “Common Stock”), of Senti Biosciences Holdings, Inc. (the “Company”) issuable upon the exchange of the Senior Secured Convertible Notes of Senti Holdings, Inc. (“Midco”), our subsidiary (the “Notes”). Unless the context otherwise requires, for purposes of this prospectus, the terms “we,” “us,” “our,” etc. refer to the Compa"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "ares, and the Notes from which such Resale Shares are exchangeable, were collectively issued and sold to two accredited investors in a private placement transaction. The Notes were issued on May 20, 2026, August 14, 2026 and September 3, 2026. We are registering the offer and sale of the Resale Shares held by the Selling Securityholders to"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "ghts Agreement. Pursuant to the Registration Rights Agreement, we agreed to file a registration statement with the SEC registering the resale of the Common Stock underlying the Notes sold to the Selling Securityholders under the Amended Purchase Agreement. None of the securities issued pursuant to the Amended Purchase Agreement were"
+        }
+      ],
       "amounts": []
     },
     {

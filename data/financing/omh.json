@@ -5,8 +5,8 @@
   "company": "Ohmyswift Ltd",
   "snapshot_checked_at": "2026-12-04T20:53:54+00:00",
   "counts": {
-    "primary": 0,
-    "excerpt": 7,
+    "primary": 1,
+    "excerpt": 6,
     "metadata": 18
   },
   "term_count": 0,
@@ -59,9 +59,13 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026125231/0001213900-26-125231-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026125231/ea0314041-424b5_ohmyswift.htm",
       "stage": "Prospectus filing",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
+        {
+          "topic": "Equity line",
+          "excerpt": "upplement and the accompanying prospectus directly to Magnus Capital Ventures Limited (the “ Investor ”), in connection with a Standby Equity Purchase Agreement that we entered into with the Investor on October 7, 2026 (the “ Purchase Agreement ”). Under the Purchase Agreement, the Investor has agreed to purchase from us up to an aggregate of $40,0"
+        },
         {
           "topic": "Warrants",
           "excerpt": "mmary 1 Risk Factors 5 Use of Proceeds 23 Dilution 24 Description of Share Capital 24 Description of Debt Securities 33 Description of Warrants 36 Description of Rights 38 Description of Units 38 Plan of Distribution 39 Legal Matters 41 Experts 41 Financial Information 41 Information Incorporated by Reference 41 Where You Can Find"
@@ -69,10 +73,6 @@
         {
           "topic": "Convertible securities",
           "excerpt": "lass A Ordinary Shares or substantially similar securities. To the extent that we raise additional funds through the sale of equity or convertible debt securities, the issuance of such securities will result in dilution to our shareholders. We may be restricted from issuing certain types of securities without the Investor’s consent. During"
-        },
-        {
-          "topic": "Equity line",
-          "excerpt": "upplement and the accompanying prospectus directly to Magnus Capital Ventures Limited (the “ Investor ”), in connection with a Standby Equity Purchase Agreement that we entered into with the Investor on October 7, 2026 (the “ Purchase Agreement ”). Under the Purchase Agreement, the Investor has agreed to purchase from us up to an aggregate of $40,0"
         },
         {
           "topic": "Offering",

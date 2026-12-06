@@ -1,7 +1,7 @@
 {
   "ticker": "PAVS",
   "cik": 1751876,
-  "snapshot": "2026-12-03T15:06:33+00:00",
+  "snapshot": "2026-12-06T16:15:56+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
@@ -21,6 +21,22 @@
           "match": "public offering price of $0.20 per share"
         }
       ]
+    },
+    {
+      "price": "5.5",
+      "unit": "share",
+      "kind": "offering price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000454/pavs_20f.htm",
+          "filed": "2026-08-14",
+          "form": "20-F",
+          "coverage": "primary",
+          "excerpt": "s On October 25, 2019, the Company announced the closing of its initial public offering of 2,000,000 ordinary shares, US$ 0.0005 par value per share (“Ordinary Shares”) at an offering price of $ 5.50 per share for a total of $ 11,000,000 in gross proceeds. The Company raised total net proceeds of $ 9,342,339 after deducting underwri",
+          "match": "offering price of $ 5.50 per share"
+        }
+      ]
     }
   ],
   "scale": {},
@@ -35,5 +51,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 1
+  "lead_count": 2
 }

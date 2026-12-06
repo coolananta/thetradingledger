@@ -7,7 +7,7 @@
     "ticker": "AKAN",
     "cik": 1888014,
     "company": "AKANDA CORP.",
-    "checked_at": "2026-12-03T15:06:18+00:00",
+    "checked_at": "2026-12-06T16:15:42+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001888014.json",
     "shares_history": [
       {
@@ -47,6 +47,14 @@
       }
     ],
     "filings": [
+      {
+        "form": "6-K",
+        "filed": "2026-12-04",
+        "accession": "0001213900-26-126899",
+        "file_number": "001-41324",
+        "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026126899/0001213900-26-126899-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026126899/ea0314500-6k_akanda.htm"
+      },
       {
         "form": "EFFECT",
         "filed": "2026-12-01",
@@ -242,14 +250,6 @@
         "file_number": "333-292964",
         "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026032446/0001213900-26-032446-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026032446/ea0281971-f1a3_akanda.htm"
-      },
-      {
-        "form": "F-1/A",
-        "filed": "2026-03-04",
-        "accession": "0001213900-26-023275",
-        "file_number": "333-292964",
-        "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026023275/0001213900-26-023275-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026023275/ea0279475-f1a2_akanda.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -314,12 +314,6 @@
       "events": [
         {
           "form": "F-1/A",
-          "filed": "2026-03-04",
-          "accession": "0001213900-26-023275",
-          "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026023275/0001213900-26-023275-index.html"
-        },
-        {
-          "form": "F-1/A",
           "filed": "2026-03-20",
           "accession": "0001213900-26-032446",
           "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026032446/0001213900-26-032446-index.html"
@@ -341,7 +335,7 @@
   ],
   "profile": {
     "cik": 1888014,
-    "checked_at": "2026-12-03T15:06:18+00:00",
+    "checked_at": "2026-12-06T16:15:42+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -651,6 +645,13 @@
     },
     "events": [
       {
+        "filed": "2026-12-04",
+        "form": "6-K",
+        "accession": "0001213900-26-126899",
+        "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026126899/ea0314500-6k_akanda.htm",
+        "items": []
+      },
+      {
         "filed": "2026-09-30",
         "form": "6-K",
         "accession": "0001213900-26-105355",
@@ -764,6 +765,21 @@
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-12-04",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026126899/ea0314500-6k_akanda.htm",
+        "accession": "0001213900-26-126899",
+        "file_number": "001-41324",
+        "hits": [
+          {
+            "excerpt": "er cover of Form 20-F or Form 40-F. ☒ Form 20-F ☐ Form 40-F On December 4, 2026, Akanda Corp. issued a press release announcing the pricing of its underwritten public offering, a copy of which is furnished herewith as Exhibit 99.1 to this Report on Form 6-K. The press release furnished in this report as Exhibit 99.1 shall not be deemed to be “filed” for the purposes of Section 18 of the Securities Exch",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "Warrants",
@@ -1507,7 +1523,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "reviewed_context": [],
   "seo_noindex": false

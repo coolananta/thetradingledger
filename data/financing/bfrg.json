@@ -3,10 +3,10 @@
   "ticker": "BFRG",
   "cik": 1829247,
   "company": "BullFrog AI Holdings, Inc.",
-  "snapshot_checked_at": "2026-12-03T15:06:23+00:00",
+  "snapshot_checked_at": "2026-12-06T16:15:47+00:00",
   "counts": {
-    "primary": 0,
-    "excerpt": 7,
+    "primary": 4,
+    "excerpt": 4,
     "metadata": 18
   },
   "term_count": 0,
@@ -19,9 +19,27 @@
     "Reverse split",
     "Warrants"
   ],
-  "latest_evidence": "2026-12-03",
+  "latest_evidence": "2026-12-04",
   "amount_count": 0,
   "records": [
+    {
+      "accession": "0001628280-26-077474",
+      "filed": "2026-12-04",
+      "form": "8-K",
+      "file_number": "001-41600",
+      "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026077474/0001628280-26-077474-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026077474/bfrg-20261130.htm",
+      "stage": "Current report",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "on which registered Common Stock, par value $0.00001 per share BFRG The Nasdaq Stock Market LLC (The Nasdaq Capital Market) Tradeable Warrants BFRGW The Nasdaq Stock Market LLC (The Nasdaq Capital Market) Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 12b-2 of the Exchange Act. Emerg"
+        }
+      ],
+      "amounts": []
+    },
     {
       "accession": "0001628280-26-076909",
       "filed": "2026-12-03",
@@ -30,7 +48,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026076909/0001628280-26-076909-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026076909/bfrg-20261201.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
@@ -48,7 +66,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226054121/0001493152-26-054121-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226054121/form8-k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
@@ -168,7 +186,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226032150/0001493152-26-032150-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226032150/form424b3.htm",
       "stage": "Prospectus filing",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
@@ -177,7 +195,7 @@
         },
         {
           "topic": "Equity line",
-          "excerpt": "from our February 2024 and October 2024 offerings,our ongoing At-The-Market Sales Agreement with BTIG, LLC (the “ATM Agreement”), and equity line of credit created pursuant to our purchase agreement with Lincoln Park Capital Fund, LLC (the “ELOC Facility”), we have implemented several initiatives including: in"
+          "excerpt": "from our February 2024 and October 2024 offerings,our ongoing At-The-Market Sales Agreement with BTIG, LLC (the “ATM Agreement”), and equity line of credit created pursuant to our purchase agreement with Lincoln Park Capital Fund, LLC (the “ELOC Facility”), we have implemented several initiatives including: investor relations and marketing to"
         },
         {
           "topic": "Warrants",

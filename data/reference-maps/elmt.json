@@ -1,7 +1,7 @@
 {
   "ticker": "ELMT",
   "cik": 2101698,
-  "snapshot": "2026-12-03T15:06:14+00:00",
+  "snapshot": "2026-12-06T16:15:38+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
@@ -16,8 +16,8 @@
           "source": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026125551/ea0313848-424b3_elmet.htm",
           "filed": "2026-12-01",
           "form": "424B3",
-          "coverage": "excerpt",
-          "excerpt": "ant to an investment agreement, dated September 11, 2026 (the “Investment Agreement”), which closed on September 14, 2026. The Penny Warrants and Strike Price Warrant have an exercise price of $0.001 per share and $15.92 per",
+          "coverage": "primary",
+          "excerpt": "ant to an investment agreement, dated September 11, 2026 (the “Investment Agreement”), which closed on September 14, 2026. The Penny Warrants and Strike Price Warrant have an exercise price of $0.001 per share and $15.92 per share, respectively, will both expire on September 14, 2036, and are exercisable at any time after September",
           "match": "exercise price of $0.001 per share"
         },
         {
@@ -27,6 +27,62 @@
           "coverage": "excerpt",
           "excerpt": "ant to an investment agreement, dated September 11, 2026 (the “Investment Agreement”), which closed on September 14, 2026. The Penny Warrants and Strike Price Warrant have an exercise price of $0.001 per share and $15.92 per",
           "match": "exercise price of $0.001 per share"
+        }
+      ]
+    },
+    {
+      "price": "14",
+      "unit": "share",
+      "kind": "public offering price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026125551/ea0313848-424b3_elmet.htm",
+          "filed": "2026-12-01",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": ",857,142 shares of our common stock, which includes 1,285,714 sold by us pursuant to the exercise of the underwriters’ over-allotment option which was exercised in full, at a public offering price of $14.00 per share. The IPO resulted in net proceeds to us of $128.2 million after deducting the underwriting discounts and commissions and bef",
+          "match": "public offering price of $14.00 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026047144/ea0270360-06.htm",
+          "filed": "2026-04-23",
+          "form": "424B4",
+          "coverage": "primary",
+          "excerpt": "this offering, you will pay a price per share that substantially exceeds our pro forma as adjusted net tangible book value per share after this offering. Based on the initial public offering price of $14.00 per share, you will experience immediate dilution of $8.69 per share, representing the difference between our pro forma as adjusted ne",
+          "match": "public offering price of $14.00 per share"
+        }
+      ]
+    },
+    {
+      "price": "15.92",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026125551/ea0313848-424b3_elmet.htm",
+          "filed": "2026-12-01",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "shares of common stock issuable upon the exercise on a cash basis in the aggregate of (i) the Strike Price Warrant exercisable into 1,891,835 shares of our common stock at an exercise price of $15.92 per share and (ii) the Penny Warrant exercisable into 5,675,506 shares of our common stock at an exercise price of $0.001 per share, i",
+          "match": "exercise price of $15.92 per share"
+        }
+      ]
+    },
+    {
+      "price": "21.423",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026125551/ea0313848-424b3_elmet.htm",
+          "filed": "2026-12-01",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "th an exercise price of $17.50 (the “IPO Warrants”); ● 1,166,970 shares of common stock reserved for issuance upon exercise of the Elmet Warrants (as defined herein), with an exercise price of $21.423 per share; ● 256,908 shares of unvested restricted stock that will vest more than sixty days after the date of this prospectus; ● 653,",
+          "match": "exercise price of $21.423 per share"
         }
       ]
     }
@@ -44,10 +100,16 @@
       "form": "S-1",
       "source": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026123658/ea0313202-s1_elmet.htm",
       "excerpt": "he exercise price of the original award. Equitable Adjustments In the event of a merger, consolidation, recapitalization, stock split, reverse stock split, reorganization, split-up, spin-off, combination, repurchase or other change in corporate structure affecting the Shares, the Administrator will adjust (i) the number and class of shares wh"
+    },
+    {
+      "filed": "2026-04-23",
+      "form": "424B4",
+      "source": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026047144/ea0270360-06.htm",
+      "excerpt": "he exercise price of the original award. Equitable Adjustments In the event of a merger, consolidation, recapitalization, stock split, reverse stock split, reorganization, split -up , spin -off , combination, repurchase or other change in corporate structure affecting the Shares, the Administrator will adjust (i) the number and class of share"
     }
   ],
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 1
+  "lead_count": 4
 }

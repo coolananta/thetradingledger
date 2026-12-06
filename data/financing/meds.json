@@ -3,13 +3,13 @@
   "ticker": "MEDS",
   "cik": 2030763,
   "company": "DataMeds AI, Inc.",
-  "snapshot_checked_at": "2026-12-03T15:06:27+00:00",
+  "snapshot_checked_at": "2026-12-06T16:15:51+00:00",
   "counts": {
-    "primary": 0,
-    "excerpt": 7,
+    "primary": 3,
+    "excerpt": 4,
     "metadata": 18
   },
-  "term_count": 0,
+  "term_count": 1,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -19,7 +19,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-11-30",
-  "amount_count": 0,
+  "amount_count": 1,
   "records": [
     {
       "accession": "0001493152-26-055021",
@@ -29,7 +29,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226055021/0001493152-26-055021-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226055021/form8-k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []
@@ -55,7 +55,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226054680/0001493152-26-054680-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226054680/form8-k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
@@ -125,8 +125,16 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226052900/0001493152-26-052900-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226052900/form424b5.htm",
       "stage": "Prospectus filing",
-      "coverage": "excerpt",
-      "terms": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "conversion price",
+          "price": "0.4057",
+          "unit": "share",
+          "match": "conversion price of $0.4057 per share",
+          "excerpt": "), mature on the earlier of six months from issuance or the closing of a qualified financing, and are convertible at the option of the holder into shares of Common Stock at a conversion price of $0.4057 per share. The Notes are guaranteed by a subsidiary. We issued common stock purchase warrants (the “Original PA Warrants”) to the Plac"
+        }
+      ],
       "topics": [
         {
           "topic": "ATM",
@@ -153,7 +161,13 @@
           "excerpt": "f 1-to-1,677,000, resulting in 191,458,151 shares of issued and outstanding shares of Common Stock. On December 5, 2024, we effected a reverse stock split of all issued and outstanding shares of Common Stock at a ratio of 1-for-3.75, resulting in 51,055,508 shares of issued and outstanding shares of Common Stock. On February 24, 2025, we clos"
         }
       ],
-      "amounts": []
+      "amounts": [
+        {
+          "kind": "Reported sale wording",
+          "match": "issued an aggregate of 7,142,862 shares of its common stock",
+          "excerpt": "o Rule 424(b)(5) under the Securities Act of 1933, as amended, in connection with a registered public offering of its securities. Pursuant to that offering, we issued an aggregate of 7,142,862 shares of its common stock, together with warrants to purchase up to 7,142,862 shares of common stock. The Warrants are exercisable immediately upon issuance at an exercise pri"
+        }
+      ]
     },
     {
       "accession": "0001493152-26-052897",

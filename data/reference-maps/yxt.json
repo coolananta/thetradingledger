@@ -1,7 +1,7 @@
 {
   "ticker": "YXT",
   "cik": 1872090,
-  "snapshot": "2026-12-04T20:53:31+00:00",
+  "snapshot": "2026-12-06T16:16:02+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
@@ -16,7 +16,7 @@
           "source": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926097706/tm2623315d1_424b5.htm",
           "filed": "2026-08-17",
           "form": "424B5",
-          "coverage": "excerpt",
+          "coverage": "primary",
           "excerpt": "r PRC subsidiaries and the contractual arrangements with Radnova Intelligence. We completed our initial public offering in August 2024, in which we offered ADSs at an initial public offering price of $11.00 per ADS, with each ADS then representing three (3) Class A ordinary shares. Effective July 14, 2026, we changed the ADS ratio so tha",
           "match": "public offering price of $11.00 per ADS"
         },

@@ -7,6 +7,22 @@
   "other": [],
   "leads": [
     {
+      "price": "0.0001",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000457/bivi-424b5.htm",
+          "filed": "2026-11-05",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "the right to acquire shares of common stock at a fixed price. Specifically, a holder may exercise its right to acquire common stock under the Pre-Funded Warrants by paying an exercise price of $0.0001 per share, subject to certain adjustments. Following this offering, the market value of the Pre-Funded Warrants is uncertain, and ther",
+          "match": "exercise price of $0.0001 per share"
+        }
+      ]
+    },
+    {
       "price": "1.6",
       "unit": "share",
       "kind": "offering price",
@@ -37,6 +53,22 @@
           "match": "offering price of $1.60 per Share"
         }
       ]
+    },
+    {
+      "price": "1.7",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000457/bivi-424b5.htm",
+          "filed": "2026-11-05",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "of common stock (the “Common Warrant Shares”), representing 100% of the number of Shares and Pre-Funded Warrants purchased in this offering. Each Common Warrant will have an exercise price of $1.70 per share, will be exercisable beginning on the date that is six months following the date of issuance and will expire on the five-yea",
+          "match": "exercise price of $1.70 per share"
+        }
+      ]
     }
   ],
   "scale": {},
@@ -44,5 +76,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 2
+  "lead_count": 4
 }

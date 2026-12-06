@@ -1,7 +1,7 @@
 {
   "ticker": "SLS",
   "cik": 1390478,
-  "snapshot": "2026-12-03T15:06:12+00:00",
+  "snapshot": "2026-12-06T16:15:36+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
@@ -16,7 +16,7 @@
           "source": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926130132/tm2629996d2_424b5.htm",
           "filed": "2026-11-19",
           "form": "424B5",
-          "coverage": "excerpt",
+          "coverage": "primary",
           "excerpt": "utstanding as of September 30, 2026; · 8,121,874 shares of our common stock issuable upon the exercise of warrants outstanding as of September 30, 2026, at a weighted-average exercise price of $2.07 per share; · 18,957,472 shares of our common stock reserved for future issuance under our 2026 Amended and Restated Equity Incentive P",
           "match": "exercise price of $2.07 per share"
         },
@@ -24,9 +24,25 @@
           "source": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926129063/tm2629996d1_424b5.htm",
           "filed": "2026-11-17",
           "form": "424B5",
-          "coverage": "excerpt",
+          "coverage": "primary",
           "excerpt": "utstanding as of September 30, 2026; · 8,121,874 shares of our common stock issuable upon the exercise of warrants outstanding as of September 30, 2026, at a weighted-average exercise price of $2.07 per share; · 18,957,472 shares of our common stock reserved for future issuance under our 2026 Amended and Restated Equity Incentive P",
           "match": "exercise price of $2.07 per share"
+        }
+      ]
+    },
+    {
+      "price": "13",
+      "unit": "share",
+      "kind": "public offering price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926130132/tm2629996d2_424b5.htm",
+          "filed": "2026-11-19",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "shares of our common stock in this offering, you will pay a price per share that substantially exceeds our net tangible book value per share after this offering. Based on the public offering price of $13.00 per share, our as adjusted net tangible book value as of September 30, 2026 would have been $270.5 million, or $1.26 per share, result",
+          "match": "public offering price of $13.00 per share"
         }
       ]
     }
@@ -36,5 +52,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 1
+  "lead_count": 2
 }

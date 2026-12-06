@@ -7,7 +7,7 @@
     "ticker": "LUCY",
     "cik": 1808377,
     "company": "Innovative Eyewear Inc",
-    "checked_at": "2026-12-04T20:53:45+00:00",
+    "checked_at": "2026-12-06T16:16:16+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001808377.json",
     "shares_history": [
       {
@@ -365,7 +365,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1808377,
-    "checked_at": "2026-12-04T20:53:45+00:00",
+    "checked_at": "2026-12-06T16:16:16+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

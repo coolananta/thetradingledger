@@ -3,11 +3,11 @@
   "ticker": "FCUV",
   "cik": 1590418,
   "company": "FOCUS UNIVERSAL INC.",
-  "snapshot_checked_at": "2026-12-04T20:53:30+00:00",
+  "snapshot_checked_at": "2026-12-06T16:16:01+00:00",
   "counts": {
-    "primary": 3,
+    "primary": 4,
     "excerpt": 3,
-    "metadata": 19
+    "metadata": 18
   },
   "term_count": 2,
   "topics": [
@@ -187,9 +187,30 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1590418/000168316826004516/0001683168-26-004516-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1590418/000168316826004516/focus_424b4.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": ". Under the terms of the Purchase Agreement, we agreed to sell to Armistice approximately $4,000,000 of shares of our Common Stock and warrants, all as described in more detail in the Private Placement and Selling Stockholders sections beginning on page 62 of this prospectus. The Common Stock being offered by the Selling Stockholde"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "ck and 5,000,000 shares designated as preferred stock. On October 20, 2025, the Company filed a Certificate of Designation of Series B Convertible Preferred Stock (the “Series B Designation”) that had the effect of designating 15,000 shares of its 5,000,000 authorized shares of preferred stock as Series B Convertible Preferred Stock. On October"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "niversal”, “FCUV”, “our,” “us” or “we”), issued or to be issued to the Selling Stockholder pursuant to the terms and conditions of the Securities Purchase Agreement, executed between the Company and Armistice Capital Master Fund Ltd. (“Armistice”) on April 6, 2026 (the “Purchase Agreement”). Under the terms of the Purchase Agreement, we agreed to sell"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "tice approximately $4,000,000 of shares of our Common Stock and warrants, all as described in more detail in the Private Placement and Selling Stockholders sections beginning on page 62 of this prospectus. The Common Stock being offered by the Selling Stockholder and the Common Stock issuable upon exercise of the warrants are being registered"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "ten consecutive days then this matter should be closed with respect to the Bid Price Rule. On February 9, 2026, the Company effected a reverse stock split of its outstanding Common Stock on a 1-for-10 basis. No adjustment was made to the Company’s authorized shares of capital stock. Immediately following this reverse stock split, there were 1"
+        }
+      ],
       "amounts": []
     },
     {

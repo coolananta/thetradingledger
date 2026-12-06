@@ -5,7 +5,40 @@
   "chain": [],
   "mapped": [],
   "other": [],
-  "leads": [],
+  "leads": [
+    {
+      "price": "0.00001",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026078700/ea0298207-424b3_healthcare.htm",
+          "filed": "2026-07-16",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "OC Warrant, the “Exercise Shares”, and, together with the ELOC Shares, the “Securities”). The ELOC Warrant is exercisable for five years at any time after June 12, 2026 at an exercise price of $0.00001 per share. The Selling Stockholder may sell the shares of Common Stock described in this prospectus in a number of different ways and",
+          "match": "exercise price of $0.00001 per share"
+        }
+      ]
+    },
+    {
+      "price": "5.81",
+      "unit": "share",
+      "kind": "offering price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026078700/ea0298207-424b3_healthcare.htm",
+          "filed": "2026-07-16",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "ull force and effect. Registered Direct Offering . On February 27, 2026, we completed a registered direct offering of (A) an aggregate of 421,553 shares of Common Stock at an offering price of $5.81 per share, and (B) 260,000 pre-funded warrants at an offering price of $5.80999 for aggregate gross proceeds of approximately $3.95 mi",
+          "match": "offering price of $5.81 per share"
+        }
+      ]
+    }
+  ],
   "scale": {},
   "split_leads": [
     {
@@ -25,10 +58,16 @@
       "form": "8-K",
       "source": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026106533/ea0307459-8k_healthcare.htm",
       "excerpt": "ts over the prior two-year period with a cumulative ratio of 250 shares or more to one. Specifically, the Company effected a 1-for-249 reverse stock split on August 1, 2025, and a 1-for-60 reverse stock split on February 10, 2026,"
+    },
+    {
+      "filed": "2026-07-16",
+      "form": "424B3",
+      "source": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026078700/ea0298207-424b3_healthcare.htm",
+      "excerpt": "are, and (B) 260,000 pre-funded warrants at an offering price of $5.80999 for aggregate gross proceeds of approximately $3.95 million. Reverse Stock Split . On February 10, 2026, we effected a one-for-sixty (1:60) reverse stock split of all issued and outstanding shares of Common Stock. Teyame Acquisition . On January 22, 2026, we, entered in"
     }
   ],
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 0
+  "lead_count": 2
 }

@@ -5,17 +5,20 @@
   "company": "DarkIris Inc.",
   "snapshot_checked_at": "2026-12-05T15:24:50+00:00",
   "counts": {
-    "primary": 0,
+    "primary": 1,
     "excerpt": 6,
-    "metadata": 19
+    "metadata": 18
   },
-  "term_count": 0,
+  "term_count": 1,
   "topics": [
+    "Convertible securities",
     "Offering",
+    "Resale",
+    "Reverse split",
     "Warrants"
   ],
   "latest_evidence": "2026-11-25",
-  "amount_count": 1,
+  "amount_count": 2,
   "records": [
     {
       "accession": "0001493152-26-054513",
@@ -141,10 +144,45 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226046432/0001493152-26-046432-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226046432/form424b4.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
-      "amounts": []
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.0001",
+          "unit": "share",
+          "match": "exercise price of $0.0001 per share",
+          "excerpt": "e splits, combinations, reclassifications and certain other corporate transactions, as further described herein. Each Pre-Funded Warrant will be immediately exercisable at an exercise price of $0.0001 per share and will not expire. Holders of Pre-Funded Warrants will also receive Warrants as part of their Pre-Funded Units. If, at the"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "(4) Registration No. 333-299200 and 333-299359 DARKIRIS INC. 黑瞳科技 898,965 Units, each consisting of one Class A Ordinary Share and one Warrant to purchase one Class A Ordinary Share 3,267,701 Pre-Funded Units, each consisting of one Pre-Funded Warrant to purchase one Class A Ordinary Share and one Warrant to purchase one Class A O"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "ost recently completed second fiscal quarter; or (iv) the date on which we have issued more than $1 billion in principal amount of non-convertible debt during the preceding three-year period. See “Risk Factors—Risks Relating to Our Securities and This Offering.” Implications of Being a Foreign Private Issuer We are a foreign private issuer"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "e upon Exercise of the Warrants to Purchase Class A Ordinary Shares at a Zero Exercise Price This prospectus relates to a best-efforts public offering by DarkIris Inc. (the “Company,” “DarkIris,” “we,” “us” or “our”) of 898,965 units (the “Units”), with each Unit consisting of (i) one Class A Ordinary Share, par value $0.0016 per share (t"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "up to 52,380,944 additional Class A Ordinary Shares and will not receive any proceeds from those exercises. The issuance and potential resale of those shares will substantially dilute our existing shareholders and could materially adversely affect the market price of our Class A Ordinary Shares. We are selling a substantial number o"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "of $800,000 to purchase certain short video dramas content through the issuance of 142,857 shares, after giving effect to the 16-for-1 reverse share split; (b) gross proceeds of $3,790,000 raised via a private investment in public equity (PIPE) financing, effected through the issuance of 587,500 Class A Ordinary Shares (post the 16-for-1 reve"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "net proceeds of approximately $3.8 million",
+          "excerpt": "ril 24, 2026, we acquired a portfolio of 10 completed film and television intellectual property titles and completed a private placement from which we received net proceeds of approximately $3.8 million, which we intend to use to fund the development of our AIGC platform and for other general corporate purposes. On May 29, 2026, we commercially launc"
+        }
+      ]
     },
     {
       "accession": "0001493152-26-046431",

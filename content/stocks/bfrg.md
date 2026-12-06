@@ -7,7 +7,7 @@
     "ticker": "BFRG",
     "cik": 1829247,
     "company": "BullFrog AI Holdings, Inc.",
-    "checked_at": "2026-12-03T15:06:23+00:00",
+    "checked_at": "2026-12-06T16:15:47+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001829247.json",
     "shares_history": [
       {
@@ -96,6 +96,14 @@
       }
     ],
     "filings": [
+      {
+        "form": "8-K",
+        "filed": "2026-12-04",
+        "accession": "0001628280-26-077474",
+        "file_number": "001-41600",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026077474/0001628280-26-077474-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026077474/bfrg-20261130.htm"
+      },
       {
         "form": "8-K",
         "filed": "2026-12-03",
@@ -288,14 +296,6 @@
         "file_number": "333-281341",
         "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315225021283/0001493152-25-021283-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/1829247/000149315225021283/form424b5.htm"
-      },
-      {
-        "form": "8-K",
-        "filed": "2025-10-24",
-        "accession": "0001493152-25-019360",
-        "file_number": "001-41600",
-        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315225019360/0001493152-25-019360-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1829247/000149315225019360/form8-k.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -370,7 +370,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1829247,
-    "checked_at": "2026-12-03T15:06:23+00:00",
+    "checked_at": "2026-12-06T16:15:47+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -804,6 +804,18 @@
     },
     "events": [
       {
+        "filed": "2026-12-04",
+        "form": "8-K",
+        "accession": "0001628280-26-077474",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026077474/bfrg-20261130.htm",
+        "items": [
+          {
+            "code": "3.03",
+            "label": "Material modification of security-holder rights"
+          }
+        ]
+      },
+      {
         "filed": "2026-12-03",
         "form": "8-K",
         "accession": "0001628280-26-076909",
@@ -998,29 +1010,28 @@
             "label": "Financial statements and exhibits"
           }
         ]
-      },
-      {
-        "filed": "2025-10-24",
-        "form": "8-K",
-        "accession": "0001493152-25-019360",
-        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315225019360/form8-k.htm",
-        "items": [
-          {
-            "code": "5.02",
-            "label": "Departure or appointment of directors/officers"
-          },
-          {
-            "code": "5.07",
-            "label": "Submission of matters to vote"
-          },
-          {
-            "code": "9.01",
-            "label": "Financial statements and exhibits"
-          }
-        ]
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-12-04",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026077474/bfrg-20261130.htm",
+        "accession": "0001628280-26-077474",
+        "file_number": "001-41600",
+        "hits": [
+          {
+            "excerpt": "bol Name of each exchange on which registered Common Stock, par value $0.00001 per share BFRG The Nasdaq Stock Market LLC (The Nasdaq Capital Market) Tradeable Warrants BFRGW The Nasdaq Stock Market LLC (The Nasdaq Capital Market) Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 12b-2 of the Exchange Act. Emerging growth company x If an emerging grow",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "e treatment of fractional shares. The Company adjusted the exercise price, number of underlying shares and other applicable terms of outstanding stock options, warrants, and other convertible securities to reflect the effects of the Reverse Split. The number of shares of Common Stock available for issuance under the Company’s equity incentive plans was also proportionally adjusted. Following the",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "Warrants",
@@ -1741,7 +1752,7 @@
         ]
       }
     ],
-    "document_count": 7
+    "document_count": 8
   },
   "reviewed_context": [],
   "seo_noindex": true

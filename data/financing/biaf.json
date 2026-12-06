@@ -5,11 +5,11 @@
   "company": "bioAffinity Technologies, Inc.",
   "snapshot_checked_at": "2026-12-04T20:54:09+00:00",
   "counts": {
-    "primary": 0,
-    "excerpt": 7,
+    "primary": 1,
+    "excerpt": 6,
     "metadata": 18
   },
-  "term_count": 0,
+  "term_count": 2,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -42,12 +42,31 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226055272/0001493152-26-055272-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226055272/form424b3.htm",
       "stage": "Prospectus filing",
-      "coverage": "excerpt",
-      "terms": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "conversion price",
+          "price": "0.23",
+          "unit": "share",
+          "match": "conversion price of $0.23 per share",
+          "excerpt": "k when, as and if such dividends are paid on shares of the Common Stock. Conversion The Series B Preferred Stock will be convertible into shares of Common Stock at an initial conversion price of $0.23 per share (the “Conversion Price”). Each share of Series B Preferred Stock shall be convertible into such number of shares of Common S"
+        },
+        {
+          "kind": "exercise price",
+          "price": "6.122",
+          "unit": "share",
+          "match": "exercise price of $6.122 per share",
+          "excerpt": "the Conversion Price will be reduced to such new issuance price subject to a floor price of $0.10. Warrants Private Placement Warrants The Private Placement Warrants have an exercise price of $6.122 per share and are exercisable commencing on the date of stockholder approval (the “Initial Exercise Date”) and for a period of five ye"
+        }
+      ],
       "topics": [
         {
           "topic": "Warrants",
           "excerpt": "value $0.007 per share (“Common Stock”), which are comprised of (i) 980,072 shares of Common Stock issuable upon exercise of Series C warrants (the “Private Placement Warrants”) issued pursuant to a securities purchase agreement entered into by and between us and one of the selling stockholders dated October 8, 2026 (the “Purchase"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "1.235 billion, (3) the date on which we have, during the immediately preceding three-year period, issued more than $1.0 billion in non-convertible debt securities or (4) the date on which we are deemed to be a large accelerated filer under the rules of the SEC. We may choose to take advantage of some but not all of these reduced burdens. F"
         },
         {
           "topic": "Offering",
@@ -55,11 +74,7 @@
         },
         {
           "topic": "Resale",
-          "excerpt": "ts (the “Private Placement Warrants”) issued pursuant to a securities purchase agreement entered into by and between us and one of the selling stockholders dated October 8, 2026 (the “Purchase Agreement”), and (ii) 19,601 shares of"
-        },
-        {
-          "topic": "Convertible securities",
-          "excerpt": "1.235 billion, (3) the date on which we have, during the immediately preceding three-year period, issued more than $1.0 billion in non-convertible debt securities or (4) the date on which we are deemed to be a large accelerated filer under the rules of the SEC. We may choose to take advantage of some but not all of these reduced burdens. F"
+          "excerpt": "424B3 1 form424b3.htm 424B3 PROSPECTUS Filed Pursuant to Rule 424(b)(3) Registration No. 333-300194 999,673 Shares of Common Stock The selling stockholders named in this prospectus may use this prospectus to offer and resell from time to time an aggregate of 999,673 shares of our common stock, par value $0.007 per share (“Common Stock”), which"
         },
         {
           "topic": "Reverse split",

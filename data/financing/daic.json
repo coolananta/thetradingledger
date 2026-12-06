@@ -5,11 +5,11 @@
   "company": "CID Holdco, Inc.",
   "snapshot_checked_at": "2026-12-05T15:24:45+00:00",
   "counts": {
-    "primary": 0,
+    "primary": 1,
     "excerpt": 7,
-    "metadata": 18
+    "metadata": 17
   },
-  "term_count": 7,
+  "term_count": 11,
   "topics": [
     "Convertible securities",
     "Equity line",
@@ -19,7 +19,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-11-30",
-  "amount_count": 0,
+  "amount_count": 1,
   "records": [
     {
       "accession": "0001213900-26-125029",
@@ -471,10 +471,70 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026050382/0001213900-26-050382-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026050382/ea0288115-424b3_cidhold.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
-      "amounts": []
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "purchase price",
+          "price": "4.00",
+          "unit": "share",
+          "match": "purchase price of $4.00 per share",
+          "excerpt": "t to which, the Company agreed to issue and sell to the PIPE Investors, and the PIPE Investors agreed to subscribe for and purchase an aggregate of 3,323,536 PIPE Shares at a purchase price of $4.00 per share for an aggregate purchase price of $13,294,143, in a private placement (the private placement contemplated by the PIPE Subsc"
+        },
+        {
+          "kind": "exercise price",
+          "price": "11.50",
+          "unit": "share",
+          "match": "exercise price of $11.50 per share",
+          "excerpt": "rrant Assumption Agreement). As such, the holders of each whole warrant to purchase SUA Class A Common Stock received one warrant to purchase the Company’s Common Stock at an exercise price of $11.50 per share. In connection with the Business Combination, CID Holdco filed a registration statement on Form S-4 (File No. 333-282600) wi"
+        },
+        {
+          "kind": "conversion price",
+          "price": "4.00",
+          "unit": "share",
+          "match": "conversion price of $4.00 per share",
+          "excerpt": "of the Business Combination, one of the lenders elected to convert a portion of its outstanding principal and accrued interest into 614,125 shares of Common Stock, based on a conversion price of $4.00 per share. The other lender opted to receive full repayment in cash. The table below summarizes the transaction: Bridge Loans Effectiv"
+        },
+        {
+          "kind": "exercise price",
+          "price": "1.69",
+          "unit": "share",
+          "match": "exercise price of $1.69 per share",
+          "excerpt": "r. Certain extraordinary receipts must also be applied toward repayment. In connection with the initial funding, the Company issued a warrant to purchase 230,770 shares at an exercise price of $1.69 per share, subject to customary adjustments and a 4.99% beneficial ownership limitation (which may be increased to 9.99% upon agreemen"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Equity line",
+          "excerpt": "ible facility with upfront fees and immediate monthly amortization. Monthly installments must be funded primarily through draws on our equity line of credit and failure or inability to draw is an event of default. Issuances and sales under the equity line could increase selling pressure on our Common Stock and reduce our liquidity. Access to ad"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "hite Lion as consideration for it entering into the Common Stock Purchase Agreement, (c) up to 15,000,000 shares of Common Stock (the “Warrant Shares”) issuable upon exercise of the Commitment Warrant issued to White Lion, and (d) up to 20,000,000 shares of Common Stock (the “Conversion Shares”) issuable upon conversion of the Con"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "arrant issued to White Lion, and (d) up to 20,000,000 shares of Common Stock (the “Conversion Shares”) issuable upon conversion of the Convertible Notes issued pursuant to the Note Purchase Agreement dated April 17, 2026 between us and White Lion (the “Note Purchase Agreement”). We will not receive any proceeds from the sale of shares of ou"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "any. 1 Prior to and in connection with the Special Meeting, holders of 2,000 shares of SUAC’s Class A Common Stock sold in its initial public offering exercised their right to redeem those shares for cash at a price of approximately $11.00 per share, for an aggregate of approximately $22,019. The per share redemption price of approximatel"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "Agreement with White Lion, pursuant to which we agreed to file a registration statement (the “Registration Statement”) to register the resale of all shares of Common Stock issuable to White Lion under the Common Stock Purchase Agreement, the Commitment Warrant, and the Convertible Notes, including the Purchase Notice Shares, Commitm"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "ses, the purchase price per share will be equitably adjusted for any reorganization, recapitalization, non-cash dividend, stock split, reverse stock split or other similar transaction occurring during the business days used to compute the purchase price. The aggregate number of shares that the Company can sell to White Lion under the Common S"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Stated offering/program ceiling",
+          "match": "aggregate purchase price of up to $2,300,000",
+          "excerpt": "y notes in an aggregate principal amount of up to $2,875,000 (the “Convertible Notes” or the “Notes”), structured as up to ten tranches of $287,500 each, at an aggregate purchase price of up to $2,300,000 (reflecting a 20% original issue discount). Each tranche is subject to the mutual written authorization of the Company and White Lion, and neither th"
+        }
+      ]
     },
     {
       "accession": "0001213900-26-050104",

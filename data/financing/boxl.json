@@ -5,11 +5,11 @@
   "company": "Boxlight Corp",
   "snapshot_checked_at": "2026-12-05T15:25:13+00:00",
   "counts": {
-    "primary": 0,
-    "excerpt": 7,
+    "primary": 1,
+    "excerpt": 6,
     "metadata": 18
   },
-  "term_count": 0,
+  "term_count": 1,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -20,7 +20,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-12-02",
-  "amount_count": 1,
+  "amount_count": 5,
   "records": [
     {
       "accession": "0001437749-26-038618",
@@ -52,12 +52,20 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026122783/0001213900-26-122783-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026122783/ea0313154-424b3_boxlight.htm",
       "stage": "Prospectus filing",
-      "coverage": "excerpt",
-      "terms": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "purchase price",
+          "price": "8.00",
+          "unit": "share",
+          "match": "purchase price of $8.00 per share",
+          "excerpt": "n September 30, 2026, we entered into a Securities Purchase Agreement with J.J. Astor, pursuant to which we issued 106,250 shares of Series E Convertible Preferred Stock at a purchase price of $8.00 per share, for aggregate gross proceeds of $850,000. Each share has a $10.00 stated value, reflecting a 20% original issue discount. T"
+        }
+      ],
       "topics": [
         {
           "topic": "Equity line",
-          "excerpt": "or, at the Investor’s election, pre-funded warrants exercisable at $0.0001 per share, in two components. First, upon execution of the Equity Purchase Agreement, we became obligated to issue 48,702 Commitment Shares to the Investor (or, at the Investor’s election, pre-funded warran"
+          "excerpt": "e “Securities Purchase Agreement”); (ii) 15,243,507 shares of Common Stock issued or issuable to Secure Net Capital LLC pursuant to an equity purchase agreement dated August 5, 2026 (the “Equity Purchase Agreement”), providing for purchases of up to $15,000,000 of Common Stock over a 36-month commitment period, including commitment fee shares and a"
         },
         {
           "topic": "Warrants",
@@ -69,7 +77,7 @@
         },
         {
           "topic": "Offering",
-          "excerpt": "Floor Price (as defined in the Certificate of Designation of Series D Convertible Preferred Stock) as of August 31, 2026, issued in a private placement to certain accredited investors pursuant to a securities purchase agreement dated August 5, 2026 (the “Securities Purchase Agreement”); (ii) 15,243,507 shares of Common"
+          "excerpt": "Floor Price (as defined in the Certificate of Designation of Series D Convertible Preferred Stock) as of August 31, 2026, issued in a private placement to certain accredited investors pursuant to a securities purchase agreement dated August 5, 2026 (the “Securities Purchase Agreement”); (ii) 15,243,507 shares of Common Stock issued or issu"
         },
         {
           "topic": "Resale",
@@ -80,7 +88,28 @@
           "excerpt": "the Release Date (as defined therein) and (y) the date on which no shares of Series E Preferred Stock remain outstanding, except for a reverse stock split of up to 1-for-500 or as required to meet applicable listing standards. Accordingly, although our stockholders have authorized reverse stock splits at a ratio of up to 1-for-1,000, any reve"
         }
       ],
-      "amounts": []
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $7,500,000",
+          "excerpt": ",500 shares of our newly designated Series D Convertible Preferred Stock (the “Series D Preferred Stock”) at a purchase price of $8.00 per share, for aggregate gross proceeds of $7,500,000. Each share of Series D Preferred Stock has a stated value of $10.00 (the “Stated Value”), reflecting a 20% original issue discount to the purchase p"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $850,000",
+          "excerpt": "ement with J.J. Astor, pursuant to which we issued 106,250 shares of Series E Convertible Preferred Stock at a purchase price of $8.00 per share, for aggregate gross proceeds of $850,000. Each share has a $10.00 stated value, reflecting a 20% original issue discount. The Series E Preferred Stock ranks junior to the Series D Preferred"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "net proceeds of approximately $4.7 million",
+          "excerpt": "ned not to proceed with the name change. Nasdaq Compliance Financing On August 6, 2026, we completed the initial closing of the Private Placement, resulting in net proceeds of approximately $4.7 million. On April 20, 2026, we received a notice from Nasdaq indicating that, based on our Annual Report on Form 10-K for the year ended December 31, 2025, w"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $5,500,000",
+          "excerpt": "not receive any proceeds from the resale of shares of Common Stock by the Selling Stockholders pursuant to this prospectus. However, we have received aggregate gross proceeds of $5,500,000 from the issuance and sale of the Series D Preferred Stock in the first tranche of the Private Placement, with a second $2,000,000 tranche tied to, a"
+        }
+      ]
     },
     {
       "accession": "0001213900-26-122576",

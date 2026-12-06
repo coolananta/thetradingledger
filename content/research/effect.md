@@ -7,6 +7,14 @@
   "supply_slug": "effect",
   "preview": [
     {
+      "ticker": "FTFT",
+      "date": "2026-12-03",
+      "kind": "EFFECT",
+      "detail": "Notice of effectiveness; file 333-300142",
+      "source": "https://www.sec.gov/Archives/edgar/data/1066923/999999999526003693/9999999995-26-003693-index.html",
+      "evidence": "Filing metadata"
+    },
+    {
       "ticker": "BIAF",
       "date": "2026-12-03",
       "kind": "EFFECT",
@@ -116,14 +124,6 @@
       "kind": "EFFECT",
       "detail": "Notice of effectiveness; file 333-299084",
       "source": "https://www.sec.gov/Archives/edgar/data/1624512/999999999526003570/9999999995-26-003570-index.html",
-      "evidence": "Filing metadata"
-    },
-    {
-      "ticker": "INLF",
-      "date": "2026-11-16",
-      "kind": "EFFECT",
-      "detail": "Notice of effectiveness; file 333-292580",
-      "source": "https://www.sec.gov/Archives/edgar/data/1991592/999999999526003547/9999999995-26-003547-index.html",
       "evidence": "Filing metadata"
     }
   ]

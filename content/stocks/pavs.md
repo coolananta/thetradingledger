@@ -7,7 +7,7 @@
     "ticker": "PAVS",
     "cik": 1751876,
     "company": "Paranovus Entertainment Technology Ltd.",
-    "checked_at": "2026-12-03T15:06:33+00:00",
+    "checked_at": "2026-12-06T16:15:56+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001751876.json",
     "shares_history": [
       {
@@ -295,7 +295,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1751876,
-    "checked_at": "2026-12-03T15:06:33+00:00",
+    "checked_at": "2026-12-06T16:15:56+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

@@ -5,8 +5,8 @@
   "company": "Bionano Genomics, Inc.",
   "snapshot_checked_at": "2026-12-04T20:54:05+00:00",
   "counts": {
-    "primary": 0,
-    "excerpt": 7,
+    "primary": 1,
+    "excerpt": 6,
     "metadata": 18
   },
   "term_count": 0,
@@ -132,7 +132,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000053/0001411690-26-000053-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000053/bngo_424b3_prospectus_to.htm",
       "stage": "Prospectus filing",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {

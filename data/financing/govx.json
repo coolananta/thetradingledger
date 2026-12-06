@@ -3,13 +3,13 @@
   "ticker": "GOVX",
   "cik": 832489,
   "company": "GeoVax Labs, Inc.",
-  "snapshot_checked_at": "2026-12-04T20:53:28+00:00",
+  "snapshot_checked_at": "2026-12-06T16:15:58+00:00",
   "counts": {
-    "primary": 0,
-    "excerpt": 6,
+    "primary": 4,
+    "excerpt": 2,
     "metadata": 19
   },
-  "term_count": 0,
+  "term_count": 2,
   "topics": [
     "Convertible securities",
     "Offering",
@@ -28,8 +28,23 @@
       "url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005677/0001185185-26-005677-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005677/govxs1a1112226.htm",
       "stage": "Registration filing",
-      "coverage": "excerpt",
-      "terms": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.001",
+          "unit": "share",
+          "match": "exercise price of $0.001 per share",
+          "excerpt": "rtunity to purchase, if any such purchaser so chooses, Pre-Funded Warrants in lieu of Shares. Each Pre-Funded Warrant is exercisable for one share of our Common Stock, has an exercise price of $0.001 per share, is immediately exercisable and may be exercised at any time until exercised in full. For each Pre-Funded Warrant that we se"
+        },
+        {
+          "kind": "exercise price",
+          "price": "15.36",
+          "unit": "share",
+          "match": "exercise price of $15.36 per share",
+          "excerpt": "rcise of the Pre-Funded Warrants and the issuance of the Pre-Funded Warrant Shares. In addition, the exercise of outstanding warrants, including the August 2026 Warrant at an exercise price of $15.36 per share, which was approved by our stockholders at the Special Meeting, and options would result in further dilution. See “Dilution”"
+        }
+      ],
       "topics": [
         {
           "topic": "Warrants",
@@ -62,7 +77,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005675/0001185185-26-005675-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005675/govx8k112726.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
@@ -84,7 +99,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/832489/000143774926037764/0001437749-26-037764-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/832489/000143774926037764/govx20261119_8k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []
@@ -123,7 +138,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/832489/000143774926036297/0001437749-26-036297-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/832489/000143774926036297/govx20261110_8k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {

@@ -5,11 +5,11 @@
   "company": "Nexalin Technology, Inc.",
   "snapshot_checked_at": "2026-12-05T15:25:15+00:00",
   "counts": {
-    "primary": 2,
+    "primary": 3,
     "excerpt": 5,
-    "metadata": 19
+    "metadata": 18
   },
-  "term_count": 5,
+  "term_count": 6,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -20,7 +20,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-11-12",
-  "amount_count": 7,
+  "amount_count": 9,
   "records": [
     {
       "accession": "0001829126-26-013154",
@@ -343,10 +343,54 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626009171/0001829126-26-009171-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626009171/nexalintech_424b5.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
-      "amounts": []
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.50",
+          "unit": "share",
+          "match": "exercise price of $0.50 per share",
+          "excerpt": "p to 1,209,677 shares of our common stock, representing 50% of the number of shares of common stock purchased by the Investor in this offering. Each PIPE Warrant will have an exercise price of $0.50 per share, will be exercisable immediately upon issuance, subject to a 9.99% beneficial ownership limitation, and will expire one year"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "ck and on our ability to raise capital. A delisting of our common stock would impair our ability to raise capital, including under our at-the-market offering program and the shelf registration statement of which this prospectus supplement forms a part. We have historically funded our operations primarily through equity financings, including sale"
+        },
+        {
+          "topic": "Equity line",
+          "excerpt": "uity Facility . On August 19, 2026, concurrently with the Securities Purchase Agreement relating to this offering, we entered into the Any Market Purchase Agreement (“AMPA”) with the Investor, pursuant to which we have the right, but not the obligation, to direct the Investor to purchase up to $15,000,000 of shares of our common stock from time to time"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "ment”), for aggregate gross proceeds of approximately $750,000. In a concurrent private placement, we are also issuing to the Investor warrants (the “PIPE Warrants” and, together with the Shares, the “Securities”) to purchase up to 1,209,677 shares of our common stock, representing 50% of the number of shares of common stock purcha"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "ck, par value $0.001 per share, at a price of $0.31 per share, directly to a single accredited investor (the “Investor”) pursuant to a securities purchase agreement, dated as of August 19, 2026, between us and the Investor (the “Securities Purchase Agreement”), for aggregate gross proceeds of approximately $750,000. In a concurrent private placement, w"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "Regulation D promulgated thereunder. We have agreed to file a registration statement on Form S-1 or Form S-3 with the SEC covering the resale of the Warrant Shares within 20 Business Days (as defined in the Securities Purchase Agreement) following the date of the Securities Purchase Agreement, and to use our best efforts to cause su"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "uirements, the determination of the Nasdaq Hearings Panel with respect to our continued listing, whether and at what ratio we effect a reverse stock split, our ability to continue as a going concern, and other statements that are not historical facts. You can identify forward-looking statements by words such as “anticipate,” “believe,” “could"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $750,000",
+          "excerpt": "or”) pursuant to a securities purchase agreement, dated as of August 19, 2026, between us and the Investor (the “Securities Purchase Agreement”), for aggregate gross proceeds of approximately $750,000. In a concurrent private placement, we are also issuing to the Investor warrants (the “PIPE Warrants” and, together with the Shares, the “Securities”"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $5,250,000",
+          "excerpt": "orm 8-K filed by the Company on July 3, 2024, the Company consummated the public offering of 3 million shares of the Company’s common stock for total aggregate gross proceeds of approximately $5,250,000. On July 23, 2024, the Company received written notification from the Listing Qualifications Department of Nasdaq, confirming that, based on the info"
+        }
+      ]
     },
     {
       "accession": "0001829126-26-008934",

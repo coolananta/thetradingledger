@@ -1,11 +1,28 @@
 {
   "ticker": "FTFT",
   "cik": 1066923,
-  "snapshot": "2026-12-03T15:06:22+00:00",
+  "snapshot": "2026-12-06T16:15:45+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
-  "leads": [],
+  "leads": [
+    {
+      "price": "1.2",
+      "unit": "share",
+      "kind": "purchase price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1066923/000121390025115905/ea0266996-424b3_future.htm",
+          "filed": "2025-11-28",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "ecurities Purchase Agreement with certain purchasers, pursuant to which we agreed to sell to such in a private placement 2,150,536 shares (the “Shares”) of common stock, at a purchase price of $1.20 per share for an aggregate price of $2,580,644. The private placement transaction was completed pursuant to the exemption from registr",
+          "match": "purchase price of $1.20 per share"
+        }
+      ]
+    }
+  ],
   "scale": {},
   "split_leads": [
     {
@@ -19,10 +36,16 @@
       "form": "8-K",
       "source": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026094034/ea0303552-8k_future.htm",
       "excerpt": "f Incorporation (the “ Articles of Amendment ”) with the Secretary of State of the State of Florida to effect a one-for-four (1-for-4) reverse stock split (the “ Reverse Stock Split ”) of the Company’s common stock, par value $0.001 per share (the “ Common Stock ”). The Articles of Amendment shall become effective at 4:00 p.m., Eastern Time,"
+    },
+    {
+      "filed": "2025-11-28",
+      "form": "424B3",
+      "source": "https://www.sec.gov/Archives/edgar/data/1066923/000121390025115905/ea0266996-424b3_future.htm",
+      "excerpt": "e extent that the Company will be required to true-up the shares due to FT Global) under the Settlement Agreement. Recent Developments Reverse Stock Split On March 27, 2025, we filed with the Florida Secretary of State Articles of Amendment to amend our Articles of Incorporation. As a result of the amendment, there occurred a 1-for-10 reverse"
     }
   ],
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 0
+  "lead_count": 1
 }

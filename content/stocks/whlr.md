@@ -7,7 +7,7 @@
     "ticker": "WHLR",
     "cik": 1527541,
     "company": "Wheeler Real Estate Investment Trust, Inc.",
-    "checked_at": "2026-12-03T15:06:25+00:00",
+    "checked_at": "2026-12-06T16:15:48+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001527541.json",
     "shares_history": [
       {
@@ -466,7 +466,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1527541,
-    "checked_at": "2026-12-03T15:06:25+00:00",
+    "checked_at": "2026-12-06T16:15:48+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

@@ -5,8 +5,8 @@
   "company": "Greenland Mines Ltd",
   "snapshot_checked_at": "2026-12-05T15:24:31+00:00",
   "counts": {
-    "primary": 1,
-    "excerpt": 6,
+    "primary": 2,
+    "excerpt": 5,
     "metadata": 18
   },
   "term_count": 0,
@@ -178,7 +178,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026104114/0001213900-26-104114-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026104114/ea0306753-424b5_green.htm",
       "stage": "Prospectus filing",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {

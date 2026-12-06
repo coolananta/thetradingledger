@@ -3,13 +3,13 @@
   "ticker": "IBRX",
   "cik": 1326110,
   "company": "ImmunityBio, Inc.",
-  "snapshot_checked_at": "2026-12-03T15:06:19+00:00",
+  "snapshot_checked_at": "2026-12-06T16:15:43+00:00",
   "counts": {
-    "primary": 0,
-    "excerpt": 7,
-    "metadata": 18
+    "primary": 4,
+    "excerpt": 4,
+    "metadata": 17
   },
-  "term_count": 1,
+  "term_count": 5,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -28,7 +28,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526483057/0001193125-26-483057-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526483057/d194503d8k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
@@ -46,14 +46,14 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526471020/0001193125-26-471020-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526471020/d206985d424b5.htm",
       "stage": "Prospectus filing",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [
         {
           "kind": "exercise price",
           "price": "3.24",
           "unit": "share",
           "match": "exercise price of $3.24 per share",
-          "excerpt": "eptember 30, 2026; • 1,638,000 shares of our common stock subject to an outstanding warrant that will become exercisable if certain performance conditions are satisfied at an exercise price of $3.24 per share; • approximately 48.1 million shares of our common stock that were available for future grants under the Immunit"
+          "excerpt": "eptember 30, 2026; • 1,638,000 shares of our common stock subject to an outstanding warrant that will become exercisable if certain performance conditions are satisfied at an exercise price of $3.24 per share; • approximately 48.1 million shares of our common stock that were available for future grants under the ImmunityBio, Inc. 2"
         }
       ],
       "topics": [
@@ -80,7 +80,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526470955/0001193125-26-470955-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526470955/d286740d8k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []
@@ -383,9 +383,51 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312525331242/0001193125-25-331242-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1326110/000119312525331242/d19212d424b5.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "3.24",
+          "unit": "share",
+          "match": "exercise price of $3.24 per share",
+          "excerpt": "eptember 30, 2025; • 1,638,000 shares of our common stock subject to an outstanding warrant that will become exercisable if certain performance conditions are satisfied at an exercise price of $3.24 per share; S-4 Table of Contents • 46,920,885 shares of our common stock that were reserved for future issuance under the ImmunityBio,"
+        },
+        {
+          "kind": "exercise price",
+          "price": "3.2946",
+          "unit": "share",
+          "match": "exercise price of $3.2946 per share",
+          "excerpt": "per share of $5.4270; • 2,814,523 shares of our common stock issuable upon the exercise of the warrants included in our February 2023 registered direct offering (“RDO”) at an exercise price of $3.2946 per share; • 3,584,648 shares of our common stock issuable upon the exercise of the warrants included in our July 2023 RDO at an exerc"
+        },
+        {
+          "kind": "exercise price",
+          "price": "3.1010",
+          "unit": "share",
+          "match": "exercise price of $3.1010 per share",
+          "excerpt": "ly 2023 RDO at an exercise price of $3.2946 per share; • 29,024,768 shares of our common stock issuable upon the exercise of the warrants included in our April 2025 RDO at an exercise price of $3.1010 per share; • 29,629,632 shares of our common stock issuable upon the exercise of the warrants included in our July 2025 RDO at an exer"
+        },
+        {
+          "kind": "exercise price",
+          "price": "3.240",
+          "unit": "share",
+          "match": "exercise price of $3.240 per share",
+          "excerpt": "ril 2025 RDO at an exercise price of $3.1010 per share; • 29,629,632 shares of our common stock issuable upon the exercise of the warrants included in our July 2025 RDO at an exercise price of $3.240 per share; and • any shares of our common stock that may be issued upon the exercise of the $5.0 million option held by Oberland Capit"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "that will be sold or the gross proceeds to be raised in connection with those sales. The common stock offered hereby will be sold in “at the market offerings,” and investors who buy shares at different times will likely pay different prices. Investors who purchase shares in this offering at different times will likely pay different prices and m"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "se of Proceeds 10 Description of Capital Stock 11 Description of Debt Securities 12 Description of Depositary Shares 20 Description of Warrants 23 Description of Subscription Rights 24 Description of Purchase Contracts 25 Description of Units 26 Plan of Distribution 27 Legal Matters 29 Experts 29 Where You Can Find More Information"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "per share of $5.4270; • 2,814,523 shares of our common stock issuable upon the exercise of the warrants included in our February 2023 registered direct offering (“RDO”) at an exercise price of $3.2946 per share; • 3,584,648 shares of our common stock issuable upon the exercise of the warrants included in our July 2023 RDO at an exercise price of $3"
+        }
+      ],
       "amounts": []
     }
   ]

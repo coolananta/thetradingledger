@@ -5,9 +5,9 @@
   "company": "VEEA INC.",
   "snapshot_checked_at": "2026-12-04T20:54:13+00:00",
   "counts": {
-    "primary": 1,
+    "primary": 2,
     "excerpt": 5,
-    "metadata": 19
+    "metadata": 18
   },
   "term_count": 11,
   "topics": [
@@ -20,7 +20,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-11-12",
-  "amount_count": 2,
+  "amount_count": 3,
   "records": [
     {
       "accession": "0001213900-26-118215",
@@ -286,10 +286,41 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026088706/0001213900-26-088706-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026088706/ea0301578-424b5_veea.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
-      "amounts": []
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "our common stock, if any, under this prospectus supplement and the accompanying base prospectus may be made in sales deemed to be an “at the market offering” as defined in Rule 415(a)(4) promulgated under the Securities Act of 1933, as amended, or the Securities Act. The Agent is not required to sell any specific amount of securities but will a"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "of up to $4,353,000 from time to time through or to the Agent, acting as our agent or principal. Our shares of common stock and public warrants are traded on the Nasdaq Capital Market, under the symbols “VEEA” and “VEEAW”, respectively. The last reported sale price of our shares of common stock and public warrants, as reported on t"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "reported in our Current Report on Form 8-K filed with the SEC on June 26, 2026, including the Certificate of Designation of Series A-1 Convertible Preferred Stock, Form of NLabs Warrant, and the NLabs Note Conversion Agreement filed as exhibits thereto. S- 2 Note Conversion Agreements On June 8, 2026, we entered into note conversion agreements"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "ailed information on the appointment of Mr. Tubinis, see our Current Report on Form 8-K filed with the SEC on June 4, 2026. White Lion Private Placement On January 14, 2026, we and White Lion Capital, LLC (“ White Lion ”) entered into a note purchase agreement dated January 14, 2026 (the “ White Lion Note Purchase Agreement ”). Pursuant to"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "and agents participating in the distribution of the securities may be deemed to be underwriters, and compensation received by them on resale of the securities may be deemed to be underwriting discounts. If any such dealers or agents were deemed to be underwriters, they may be subject to statutory liabilities under the Securities Ac"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "ule requiring our common stock to trade with a minimum bid price of $1.00 or greater, our Board of Directors authorized and approved a reverse stock split of our common stock in a ratio of 1-for-20 (the “ Reverse Split ”). This is within the range of 1-for-2 and 1-for-20, which was approved by the stockholders at the Annual Meeting of Stockho"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Stated offering/program ceiling",
+          "match": "aggregate offering price of up to $4,353,000",
+          "excerpt": "tus supplement. In accordance with the terms of such Sales Agreement and this prospectus supplement, we may offer and sell shares of our common stock having an aggregate offering price of up to $4,353,000 from time to time through or to the Agent, acting as our agent or principal. Our shares of common stock and public warrants are traded on the Nasdaq"
+        }
+      ]
     },
     {
       "accession": "0001213900-26-087946",

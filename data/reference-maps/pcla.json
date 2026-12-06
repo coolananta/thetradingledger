@@ -5,11 +5,44 @@
   "chain": [],
   "mapped": [],
   "other": [],
-  "leads": [],
+  "leads": [
+    {
+      "price": "0.3",
+      "unit": "ADS",
+      "kind": "public offering price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/2018462/000164117225012416/form424b4.htm",
+          "filed": "2025-05-27",
+          "form": "424B4",
+          "coverage": "primary",
+          "excerpt": "ing) Public offering price (1) $ 0.30 $ 1,830,000 Placement agents’ commissions (2) $ 0.02 1 $ 128,100 Proceeds to our company before expenses (3) $ 0.279 $ 1,701,900 (1) The public offering price is $0.30 per ADS. (2) We have agreed to pay the placement agents’ commissions of 7% of the aggregate gross proceeds raised in this offering.",
+          "match": "public offering price is $0.30 per ADS"
+        }
+      ]
+    },
+    {
+      "price": "0.3",
+      "unit": "share",
+      "kind": "public offering price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/2018462/000164117225012416/form424b4.htm",
+          "filed": "2025-05-27",
+          "form": "424B4",
+          "coverage": "primary",
+          "excerpt": "st-efforts basis 6,100,000 American depositary shares (the “ADSs”), representing 6,100,000 of our common shares (“Common Shares”), no par value. We are offering the ADSs at a public offering price of $0.30 per share. The ADSs are listed on the Nasdaq Capital Market under the symbol “PCLA”. On May 22 , 2025, the closing trading price of th",
+          "match": "public offering price of $0.30 per share"
+        }
+      ]
+    }
+  ],
   "scale": {},
   "split_leads": [],
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 0
+  "lead_count": 2
 }

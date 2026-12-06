@@ -5,7 +5,24 @@
   "chain": [],
   "mapped": [],
   "other": [],
-  "leads": [],
+  "leads": [
+    {
+      "price": "8",
+      "unit": "share",
+      "kind": "purchase price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026122783/ea0313154-424b3_boxlight.htm",
+          "filed": "2026-11-20",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "n September 30, 2026, we entered into a Securities Purchase Agreement with J.J. Astor, pursuant to which we issued 106,250 shares of Series E Convertible Preferred Stock at a purchase price of $8.00 per share, for aggregate gross proceeds of $850,000. Each share has a $10.00 stated value, reflecting a 20% original issue discount. T",
+          "match": "purchase price of $8.00 per share"
+        }
+      ]
+    }
+  ],
   "scale": {},
   "split_leads": [
     {
@@ -30,5 +47,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 0
+  "lead_count": 1
 }

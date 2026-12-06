@@ -5,13 +5,20 @@
   "company": "Genius Group Ltd",
   "snapshot_checked_at": "2026-12-05T15:25:12+00:00",
   "counts": {
-    "primary": 0,
+    "primary": 1,
     "excerpt": 6,
-    "metadata": 19
+    "metadata": 18
   },
-  "term_count": 0,
-  "topics": [],
-  "latest_evidence": "",
+  "term_count": 2,
+  "topics": [
+    "ATM",
+    "Convertible securities",
+    "Offering",
+    "Resale",
+    "Reverse split",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-04-16",
   "amount_count": 0,
   "records": [
     {
@@ -321,9 +328,49 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1847806/000149315226017010/0001493152-26-017010-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1847806/000149315226017010/form424b5.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "public offering price",
+          "price": "0.37",
+          "unit": "share",
+          "match": "public offering price of $0.37 per share",
+          "excerpt": "Common Stock Issuable Upon Exercise of the Pre-Funded Warrants We are offering 2,297,297 of our ordinary shares, no par value (“ordinary shares”, or the “common stock”), at a public offering price of $0.37 per share. We are also offering to each purchaser whose purchase of shares of our common stock in this offering would otherwise result"
+        },
+        {
+          "kind": "exercise price",
+          "price": "3.50",
+          "unit": "share",
+          "match": "exercise price equal to $3.50 per share",
+          "excerpt": "erms of the Series 2024-A warrants. Duration and Exercise Price Each full Series 2024-A warrant entitles the holder thereof to purchase one share of our ordinary shares at an exercise price equal to $3.50 per share (effecting for 1-for-10 reverse split). The Series 2024-A warrants will be exercisable during the period commencing on the d"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "omic consequences of ownership of such securities, subject to certain exceptions, including certain exempt issuances under our current at the market offering. Determination of Price The public offering price per share we are offering was negotiated between us and the investors, in consultation with the Placement Agent based on the trading of our"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "s Supplement (To Prospectus dated July 7, 2025) GENIUS GROUP, LIMITED Genius Group Limited 2,297,297 Shares of Common Stock Pre-Funded Warrants to Purchase up to 19,324,324 Shares of Common Stock 19,324,324 Shares of Common Stock Issuable Upon Exercise of the Pre-Funded Warrants We are offering 2,297,297 of our ordinary shares, no"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "that we have sufficient funds for our current or future operating plans. If we raise additional capital through the sale of equity or convertible debt securities, the issuance of these securities could result in further dilution to our stockholders. S- 8 DESCRIPTION OF SECURITIES OFFERED We are offering 2,297,297 of our ordinary shares an"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "he Pre-Funded Warrants We are offering 2,297,297 of our ordinary shares, no par value (“ordinary shares”, or the “common stock”), at a public offering price of $0.37 per share. We are also offering to each purchaser whose purchase of shares of our common stock in this offering would otherwise result in the purchaser, together with its aff"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "writer within the meaning of Section 2(a)(11) of the Securities Act, and any commissions received by it and any profit realized on the resale of the shares sold by it while acting as principal might be deemed to be underwriting discounts or commissions under the Securities Act. As an underwriter, the Placement Agent would be require"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "securities. This base prospectus provides you with a general description of the securities. On August 16, 2024, we effected a 1-for-10 reverse share split with respect to our ordinary shares. Unless we indicate otherwise or the context otherwise requires, all information in this prospectus gives effect to this share split. Each time we offer"
+        }
+      ],
       "amounts": []
     },
     {

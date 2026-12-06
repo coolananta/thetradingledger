@@ -5,8 +5,8 @@
   "company": "Quoin Pharmaceuticals Ltd.",
   "snapshot_checked_at": "2026-12-05T15:24:58+00:00",
   "counts": {
-    "primary": 0,
-    "excerpt": 6,
+    "primary": 1,
+    "excerpt": 5,
     "metadata": 19
   },
   "term_count": 2,
@@ -120,7 +120,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926122776/0001104659-26-122776-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926122776/tm2628246d2_424b5.htm",
       "stage": "Prospectus filing",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [
         {
           "kind": "exercise price",
@@ -134,7 +134,7 @@
           "price": "10.49",
           "unit": "ADS",
           "match": "exercise price of $10.49 per ADS",
-          "excerpt": "rcise price of $0.0001 per ADS; · 421,294,125 Ordinary Shares represented by 12,036,975 ADSs issuable upon the exercise of outstanding warrants, which have a weighted-average exercise price of $10.49 per ADS; ·"
+          "excerpt": "rcise price of $0.0001 per ADS; · 421,294,125 Ordinary Shares represented by 12,036,975 ADSs issuable upon the exercise of outstanding warrants, which have a weighted-average exercise price of $10.49 per ADS; · 36,716,785 Ordinary Shares represented by 1,049,051 ADSs reserved for future issuance under our 2025 Equity Incentive Pla"
         }
       ],
       "topics": [
@@ -152,7 +152,7 @@
         },
         {
           "topic": "Offering",
-          "excerpt": "the part of our shareholders, and may adversely affect the holders of our ADSs. Pursuant to the Securities Purchase Agreement entered into in connection with a private placement of securities in August 2026 (the “August 2026 Private Placement”), we have agreed to hold a meeting of shareholders within 90 days after"
+          "excerpt": "over” device without further action on the part of our shareholders, and may adversely affect the holders of our ADSs. Pursuant to the Securities Purchase Agreement entered into in connection with a private placement of securities in August 2026 (the “August 2026 Private Placement”), we have agreed to hold a meeting of shareholders within 90 days after"
         },
         {
           "topic": "Resale",

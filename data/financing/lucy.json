@@ -3,10 +3,10 @@
   "ticker": "LUCY",
   "cik": 1808377,
   "company": "Innovative Eyewear Inc",
-  "snapshot_checked_at": "2026-12-04T20:53:45+00:00",
+  "snapshot_checked_at": "2026-12-06T16:16:16+00:00",
   "counts": {
-    "primary": 0,
-    "excerpt": 8,
+    "primary": 3,
+    "excerpt": 5,
     "metadata": 17
   },
   "term_count": 1,
@@ -29,7 +29,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626013006/0001829126-26-013006-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626013006/innovativeeye_8k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
@@ -51,7 +51,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626013005/0001829126-26-013005-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626013005/innovativeeye_424b5.htm",
       "stage": "Prospectus filing",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
@@ -69,7 +69,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626012567/0001829126-26-012567-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626012567/innovativeeye_8k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {

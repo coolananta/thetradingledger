@@ -9,6 +9,22 @@
     {
       "price": "0.5",
       "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226051974/form424b4.htm",
+          "filed": "2026-11-16",
+          "form": "424B4",
+          "coverage": "primary",
+          "excerpt": "stock at a combined purchase price of $0.50 per share and accompanying common warrant. Each common warrant will entitle the holder to purchase one share of common stock at an exercise price of $0.50 per share, equal to 100% of the combined offering price per share of common stock and accompanying common warrant, is exercisable at a",
+          "match": "exercise price of $0.50 per share"
+        }
+      ]
+    },
+    {
+      "price": "0.5",
+      "unit": "share",
       "kind": "public offering price",
       "qualifier": "",
       "sources": [
@@ -16,9 +32,25 @@
           "source": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226051974/form424b4.htm",
           "filed": "2026-11-16",
           "form": "424B4",
-          "coverage": "excerpt",
-          "excerpt": "ok value per share of our outstanding common stock, and accordingly investors in this offering will experience immediate and substantial dilution. Based on the public offering price of $0.50 per share of our common stock and accompanying common warrants, if you purchase securities in this offering you will experience immedi",
+          "coverage": "primary",
+          "excerpt": "net tangible book value per share of our outstanding common stock, and accordingly investors in this offering will experience immediate and substantial dilution. Based on the public offering price of $0.50 per share of our common stock and accompanying common warrants, if you purchase securities in this offering you will experience immedi",
           "match": "public offering price of $0.50 per share"
+        }
+      ]
+    },
+    {
+      "price": "0.5",
+      "unit": "share",
+      "kind": "purchase price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226051974/form424b4.htm",
+          "filed": "2026-11-16",
+          "form": "424B4",
+          "coverage": "primary",
+          "excerpt": "mmon warrants pursuant to this prospectus. Each share of our common stock is being sold together with a common warrant to purchase one share of our common stock at a combined purchase price of $0.50 per share and accompanying common warrant. Each common warrant will entitle the holder to purchase one share of common stock at an exe",
+          "match": "purchase price of $0.50 per share"
         }
       ]
     }
@@ -47,5 +79,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 1
+  "lead_count": 3
 }

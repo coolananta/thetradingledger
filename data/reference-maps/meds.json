@@ -1,11 +1,28 @@
 {
   "ticker": "MEDS",
   "cik": 2030763,
-  "snapshot": "2026-12-03T15:06:27+00:00",
+  "snapshot": "2026-12-06T16:15:51+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
-  "leads": [],
+  "leads": [
+    {
+      "price": "0.4057",
+      "unit": "share",
+      "kind": "conversion price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226052900/form424b5.htm",
+          "filed": "2026-11-17",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "), mature on the earlier of six months from issuance or the closing of a qualified financing, and are convertible at the option of the holder into shares of Common Stock at a conversion price of $0.4057 per share. The Notes are guaranteed by a subsidiary. We issued common stock purchase warrants (the “Original PA Warrants”) to the Plac",
+          "match": "conversion price of $0.4057 per share"
+        }
+      ]
+    }
+  ],
   "scale": {},
   "split_leads": [
     {
@@ -18,5 +35,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 0
+  "lead_count": 1
 }

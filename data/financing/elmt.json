@@ -3,13 +3,13 @@
   "ticker": "ELMT",
   "cik": 2101698,
   "company": "Elmet Group Co.",
-  "snapshot_checked_at": "2026-12-03T15:06:14+00:00",
+  "snapshot_checked_at": "2026-12-06T16:15:38+00:00",
   "counts": {
-    "primary": 0,
-    "excerpt": 7,
-    "metadata": 18
+    "primary": 3,
+    "excerpt": 5,
+    "metadata": 17
   },
-  "term_count": 2,
+  "term_count": 6,
   "topics": [
     "Convertible securities",
     "Offering",
@@ -41,14 +41,35 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026125551/0001213900-26-125551-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026125551/ea0313848-424b3_elmet.htm",
       "stage": "Prospectus filing",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [
         {
           "kind": "exercise price",
           "price": "0.001",
           "unit": "share",
           "match": "exercise price of $0.001 per share",
-          "excerpt": "ant to an investment agreement, dated September 11, 2026 (the “Investment Agreement”), which closed on September 14, 2026. The Penny Warrants and Strike Price Warrant have an exercise price of $0.001 per share and $15.92 per"
+          "excerpt": "ant to an investment agreement, dated September 11, 2026 (the “Investment Agreement”), which closed on September 14, 2026. The Penny Warrants and Strike Price Warrant have an exercise price of $0.001 per share and $15.92 per share, respectively, will both expire on September 14, 2036, and are exercisable at any time after September"
+        },
+        {
+          "kind": "exercise price",
+          "price": "21.423",
+          "unit": "share",
+          "match": "exercise price of $21.423 per share",
+          "excerpt": "th an exercise price of $17.50 (the “IPO Warrants”); ● 1,166,970 shares of common stock reserved for issuance upon exercise of the Elmet Warrants (as defined herein), with an exercise price of $21.423 per share; ● 256,908 shares of unvested restricted stock that will vest more than sixty days after the date of this prospectus; ● 653,"
+        },
+        {
+          "kind": "exercise price",
+          "price": "15.92",
+          "unit": "share",
+          "match": "exercise price of $15.92 per share",
+          "excerpt": "shares of common stock issuable upon the exercise on a cash basis in the aggregate of (i) the Strike Price Warrant exercisable into 1,891,835 shares of our common stock at an exercise price of $15.92 per share and (ii) the Penny Warrant exercisable into 5,675,506 shares of our common stock at an exercise price of $0.001 per share, i"
+        },
+        {
+          "kind": "public offering price",
+          "price": "14.00",
+          "unit": "share",
+          "match": "public offering price of $14.00 per share",
+          "excerpt": ",857,142 shares of our common stock, which includes 1,285,714 sold by us pursuant to the exercise of the underwriters’ over-allotment option which was exercised in full, at a public offering price of $14.00 per share. The IPO resulted in net proceeds to us of $128.2 million after deducting the underwriting discounts and commissions and bef"
         }
       ],
       "topics": [
@@ -62,7 +83,7 @@
         },
         {
           "topic": "Offering",
-          "excerpt": "ng the fifth anniversary of our initial public offering; ● the date on which we have, during the previous three-year period, issued more than $1 billion in non-convertible debt; or ● the date on which we are deemed to be a “large accelerated fil"
+          "excerpt": "he “Strike Price Warrant,” and together with the Penny Warrant, the “Warrants”). We issued the Warrant to the Selling Stockholder in a private placement pursuant to an investment agreement, dated September 11, 2026 (the “Investment Agreement”), which closed on September 14, 2026. The Penny Warrants and Strike Price Warrant have an exercise"
         },
         {
           "topic": "Resale",
@@ -83,7 +104,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026123746/0001213900-26-123746-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026123746/ea0313207-8k_elmet.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []
@@ -377,9 +398,38 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026047144/0001213900-26-047144-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026047144/ea0270360-06.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "public offering price",
+          "price": "14.00",
+          "unit": "share",
+          "match": "public offering price of $14.00 per share",
+          "excerpt": "this offering, you will pay a price per share that substantially exceeds our pro forma as adjusted net tangible book value per share after this offering. Based on the initial public offering price of $14.00 per share, you will experience immediate dilution of $8.69 per share, representing the difference between our pro forma as adjusted ne"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "$ 13.02 $ 111,599,993 $ 128,339,989 ____________ (1) We have also agreed to issue to Cantor Fitzgerald & Co. (“Cantor”) certain broker warrants to purchase up to a number of shares of our common stock equal to 1.5% of the total number of shares of common stock sold in this offering (“Broker’s Warrants”). Please see “ Underwriting ”"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "n annual gross revenues; (ii) the end of fiscal year 2029; (iii) our issuance, in a three year period, of more than $1 billion in non -convertible debt; and (iv) the end of the fiscal year in which the market value of our common stock held by non -affiliates exceeds $700 million on the last business day of our second fiscal quarter. We hav"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "SPECTUS Filed pursuant to Rule 424(b)(4) Registration No. 333-294725 and 333- 295251 8,571,428 Shares Common Stock This is the initial public offering of our common stock, par value $0.001 per share. We are offering 8,571,428 shares of our common stock. Prior to this offering, there has been no public market for our common stock. The init"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "only and is exempt from the requirement that the issuer prepares and files a prospectus under applicable Canadian securities laws. Any resale of the securities acquired by a Canadian investor in this offering must be made in accordance with applicable Canadian securities laws, which may vary depending on the relevant jurisdiction, a"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "he exercise price of the original award. Equitable Adjustments In the event of a merger, consolidation, recapitalization, stock split, reverse stock split, reorganization, split -up , spin -off , combination, repurchase or other change in corporate structure affecting the Shares, the Administrator will adjust (i) the number and class of share"
+        }
+      ],
       "amounts": []
     },
     {

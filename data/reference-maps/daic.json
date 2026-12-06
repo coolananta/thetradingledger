@@ -7,6 +7,70 @@
   "other": [],
   "leads": [
     {
+      "price": "1.69",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026050382/ea0288115-424b3_cidhold.htm",
+          "filed": "2026-04-30",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "r. Certain extraordinary receipts must also be applied toward repayment. In connection with the initial funding, the Company issued a warrant to purchase 230,770 shares at an exercise price of $1.69 per share, subject to customary adjustments and a 4.99% beneficial ownership limitation (which may be increased to 9.99% upon agreemen",
+          "match": "exercise price of $1.69 per share"
+        }
+      ]
+    },
+    {
+      "price": "4",
+      "unit": "share",
+      "kind": "conversion price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026050382/ea0288115-424b3_cidhold.htm",
+          "filed": "2026-04-30",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "of the Business Combination, one of the lenders elected to convert a portion of its outstanding principal and accrued interest into 614,125 shares of Common Stock, based on a conversion price of $4.00 per share. The other lender opted to receive full repayment in cash. The table below summarizes the transaction: Bridge Loans Effectiv",
+          "match": "conversion price of $4.00 per share"
+        }
+      ]
+    },
+    {
+      "price": "4",
+      "unit": "share",
+      "kind": "purchase price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026050382/ea0288115-424b3_cidhold.htm",
+          "filed": "2026-04-30",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "t to which, the Company agreed to issue and sell to the PIPE Investors, and the PIPE Investors agreed to subscribe for and purchase an aggregate of 3,323,536 PIPE Shares at a purchase price of $4.00 per share for an aggregate purchase price of $13,294,143, in a private placement (the private placement contemplated by the PIPE Subsc",
+          "match": "purchase price of $4.00 per share"
+        }
+      ]
+    },
+    {
+      "price": "11.5",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026050382/ea0288115-424b3_cidhold.htm",
+          "filed": "2026-04-30",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "rrant Assumption Agreement). As such, the holders of each whole warrant to purchase SUA Class A Common Stock received one warrant to purchase the Company’s Common Stock at an exercise price of $11.50 per share. In connection with the Business Combination, CID Holdco filed a registration statement on Form S-4 (File No. 333-282600) wi",
+          "match": "exercise price of $11.50 per share"
+        }
+      ]
+    },
+    {
       "price": "287.5",
       "unit": "share",
       "kind": "exercise price",
@@ -84,10 +148,16 @@
       "form": "8-K",
       "source": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026109108/ea0308419-8k_cidhold.htm",
       "excerpt": "ules, (iv) the change of control and other stockholder approvals required under Nasdaq Listing Rules 5635(a), (b) and (d), and (v) any reverse stock split necessary to achieve a $4.00 initial listing bid price, and against any action that would reasonably be expected to impede, interfere with, frustrate, delay or postpone the Stockholder Appr"
+    },
+    {
+      "filed": "2026-04-30",
+      "form": "424B3",
+      "source": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026050382/ea0288115-424b3_cidhold.htm",
+      "excerpt": "ses, the purchase price per share will be equitably adjusted for any reorganization, recapitalization, non-cash dividend, stock split, reverse stock split or other similar transaction occurring during the business days used to compute the purchase price. The aggregate number of shares that the Company can sell to White Lion under the Common S"
     }
   ],
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 1
+  "lead_count": 5
 }

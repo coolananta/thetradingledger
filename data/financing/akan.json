@@ -3,10 +3,10 @@
   "ticker": "AKAN",
   "cik": 1888014,
   "company": "AKANDA CORP.",
-  "snapshot_checked_at": "2026-12-03T15:06:18+00:00",
+  "snapshot_checked_at": "2026-12-06T16:15:42+00:00",
   "counts": {
-    "primary": 2,
-    "excerpt": 4,
+    "primary": 4,
+    "excerpt": 3,
     "metadata": 19
   },
   "term_count": 12,
@@ -17,9 +17,27 @@
     "Reverse split",
     "Warrants"
   ],
-  "latest_evidence": "2026-11-20",
+  "latest_evidence": "2026-12-04",
   "amount_count": 10,
   "records": [
+    {
+      "accession": "0001213900-26-126899",
+      "filed": "2026-12-04",
+      "form": "6-K",
+      "file_number": "001-41324",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026126899/0001213900-26-126899-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026126899/ea0314500-6k_akanda.htm",
+      "stage": "Current report",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Offering",
+          "excerpt": "Form 40-F. ☒ Form 20-F ☐ Form 40-F On December 4, 2026, Akanda Corp. issued a press release announcing the pricing of its underwritten public offering, a copy of which is furnished herewith as Exhibit 99.1 to this Report on Form 6-K. The press release furnished in this report as Exhibit 99.1 shall not be deemed to be “filed” for the purpo"
+        }
+      ],
+      "amounts": []
+    },
     {
       "accession": "9999999995-26-003669",
       "filed": "2026-12-01",
@@ -328,12 +346,16 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026105355/0001213900-26-105355-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026105355/ea0306489-6k_akanda.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
           "topic": "Convertible securities",
           "excerpt": "the six months ended June 30, 2026 was mainly due to a large amount of interest paid or accrued from secured promissory notes, secured convertible debentures and loans assumed by Akanda Group as a result of the acquisition of First Towers as compared to the same period in the prior year when we did not own First Towers. 7 Interest income Interes"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "ng the six months ended June 30, 2026, Akanda Group completed the following financing: (i) On January 21, 2026, the Company closed the Securities Purchase Agreement entered on January 20, 2026 with certain institutional investors to issue and sell to each of the September Investors a convertible promissory note for gross proceeds of $7,000,000. No note"
         },
         {
           "topic": "Reverse split",

@@ -2,7 +2,7 @@
   "ticker": "FTFT",
   "company": "Future FinTech Group Inc.",
   "cik": 1066923,
-  "checked_at": "2026-12-03T15:06:22+00:00",
+  "checked_at": "2026-12-06T16:15:45+00:00",
   "shares_history": [
     {
       "asof": "2024-04-12",
@@ -91,6 +91,22 @@
   ],
   "filings": [
     {
+      "form": "EFFECT",
+      "filed": "2026-12-03",
+      "accession": "9999999995-26-003693",
+      "file_number": "333-300142",
+      "url": "https://www.sec.gov/Archives/edgar/data/1066923/999999999526003693/9999999995-26-003693-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1066923/999999999526003693/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-12-03",
+      "accession": "0001213900-26-126486",
+      "file_number": "001-34502",
+      "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026126486/0001213900-26-126486-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026126486/ea0314283-8k_future.htm"
+    },
+    {
       "form": "8-K",
       "filed": "2026-11-23",
       "accession": "0001213900-26-123220",
@@ -104,7 +120,8 @@
       "accession": "0001213900-26-121861",
       "file_number": "333-300142",
       "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026121861/0001213900-26-121861-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026121861/ea0310966-s3_future.htm"
+      "document": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026121861/ea0310966-s3_future.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/1066923/999999999526003693/9999999995-26-003693-index.html"
     },
     {
       "form": "10-Q",
@@ -274,22 +291,6 @@
       "file_number": "001-34502",
       "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390025080776/0001213900-25-080776-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1066923/000121390025080776/ea0254636-8k_future.htm"
-    },
-    {
-      "form": "10-Q",
-      "filed": "2025-08-19",
-      "accession": "0001213900-25-078518",
-      "file_number": "001-34502",
-      "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390025078518/0001213900-25-078518-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1066923/000121390025078518/ea0252806-10q_future.htm"
-    },
-    {
-      "form": "8-K",
-      "filed": "2025-07-31",
-      "accession": "0001213900-25-070006",
-      "file_number": "001-34502",
-      "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390025070006/0001213900-25-070006-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1066923/000121390025070006/ea0251092-8k_future.htm"
     }
   ],
   "financials": {
@@ -314,14 +315,20 @@
   "registrations": [
     {
       "file_number": "333-300142",
-      "status": "Registration filing observed; effectiveness not established",
-      "latest_date": "2026-11-18",
+      "status": "Effectiveness notice observed; current applicability unverified",
+      "latest_date": "2026-12-03",
       "events": [
         {
           "form": "S-3",
           "filed": "2026-11-18",
           "accession": "0001213900-26-121861",
           "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026121861/0001213900-26-121861-index.html"
+        },
+        {
+          "form": "EFFECT",
+          "filed": "2026-12-03",
+          "accession": "9999999995-26-003693",
+          "url": "https://www.sec.gov/Archives/edgar/data/1066923/999999999526003693/9999999995-26-003693-index.html"
         }
       ]
     },
@@ -352,6 +359,21 @@
     }
   ],
   "filing_items": {
+    "9999999995-26-003693": [],
+    "0001213900-26-126486": [
+      {
+        "code": "2.01",
+        "label": "Completion of acquisition or disposition"
+      },
+      {
+        "code": "3.02",
+        "label": "Unregistered sales of equity securities"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
     "0001213900-26-123220": [
       {
         "code": "5.03",
@@ -544,25 +566,20 @@
         "code": "9.01",
         "label": "Financial statements and exhibits"
       }
-    ],
-    "0001213900-25-078518": [],
-    "0001213900-25-070006": [
-      {
-        "code": "1.01",
-        "label": "Entry into a material definitive agreement"
-      },
-      {
-        "code": "3.02",
-        "label": "Unregistered sales of equity securities"
-      },
-      {
-        "code": "9.01",
-        "label": "Financial statements and exhibits"
-      }
     ]
   },
   "reviewed": [],
   "documents": [
+    {
+      "form": "8-K",
+      "filed": "2026-12-03",
+      "accession": "0001213900-26-126486",
+      "file_number": "001-34502",
+      "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026126486/0001213900-26-126486-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026126486/ea0314283-8k_future.htm",
+      "financing": [],
+      "catalysts": []
+    },
     {
       "form": "8-K",
       "filed": "2026-11-23",
@@ -833,6 +850,6 @@
     }
   ],
   "document_failures": [],
-  "eligible_documents": 24,
+  "eligible_documents": 23,
   "coverage": "Primary documents only; no exhibit or live news coverage."
 }

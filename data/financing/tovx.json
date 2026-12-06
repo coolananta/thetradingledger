@@ -3,10 +3,10 @@
   "ticker": "TOVX",
   "cik": 894158,
   "company": "Theriva Biologics, Inc.",
-  "snapshot_checked_at": "2026-12-04T20:53:41+00:00",
+  "snapshot_checked_at": "2026-12-06T16:16:12+00:00",
   "counts": {
-    "primary": 0,
-    "excerpt": 7,
+    "primary": 3,
+    "excerpt": 4,
     "metadata": 18
   },
   "term_count": 0,
@@ -28,7 +28,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465926133811/0001104659-26-133811-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/894158/000110465926133811/tm2630928d1_8k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
@@ -50,7 +50,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465926131095/0001104659-26-131095-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/894158/000110465926131095/tm2630506d1_8k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
@@ -68,7 +68,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465926130644/0001104659-26-130644-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/894158/000110465926130644/tm2630359d1_8k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {

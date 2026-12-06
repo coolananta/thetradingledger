@@ -1,7 +1,7 @@
 {
   "ticker": "FCUV",
   "cik": 1590418,
-  "snapshot": "2026-12-04T20:53:30+00:00",
+  "snapshot": "2026-12-06T16:16:01+00:00",
   "chain": [
     {
       "effective": "2026-06-23",
@@ -120,6 +120,12 @@
       "form": "10-Q",
       "source": "https://www.sec.gov/Archives/edgar/data/1590418/000168316826006446/focus_i10q-63026.htm",
       "excerpt": "he conversion price and floor price calculations of the Series B Preferred Stock in the event that the Company approves a subdivision, reverse stock split, or similar transaction. The amendment to Series B Designation also provided for voluntary redemption rights at the option of the holder of Series B Preferred Stock and upon the occurrence"
+    },
+    {
+      "filed": "2026-06-04",
+      "form": "424B4",
+      "source": "https://www.sec.gov/Archives/edgar/data/1590418/000168316826004516/focus_424b4.htm",
+      "excerpt": "ten consecutive days then this matter should be closed with respect to the Bid Price Rule. On February 9, 2026, the Company effected a reverse stock split of its outstanding Common Stock on a 1-for-10 basis. No adjustment was made to the Company’s authorized shares of capital stock. Immediately following this reverse stock split, there were 1"
     }
   ],
   "variable": [],

@@ -1,5 +1,13 @@
 [
   {
+    "ticker": "BFRG",
+    "date": "2026-12-04",
+    "kind": "Warrants",
+    "detail": "bol Name of each exchange on which registered Common Stock, par value $0.00001 per share BFRG The Nasdaq Stock Market LLC (The Nasdaq Capital Market) Tradeable Warrants BFRGW The Nasdaq Stock Market LLC (The Nasdaq Capital Market) Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 12b-2 of the Exchange Act. Emerging growth company x If an emerging grow",
+    "source": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026077474/bfrg-20261130.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
     "ticker": "BNGO",
     "date": "2026-12-03",
     "kind": "Warrants",

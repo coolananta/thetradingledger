@@ -3,13 +3,13 @@
   "ticker": "PAVS",
   "cik": 1751876,
   "company": "Paranovus Entertainment Technology Ltd.",
-  "snapshot_checked_at": "2026-12-03T15:06:33+00:00",
+  "snapshot_checked_at": "2026-12-06T16:15:56+00:00",
   "counts": {
-    "primary": 0,
-    "excerpt": 7,
+    "primary": 3,
+    "excerpt": 4,
     "metadata": 18
   },
-  "term_count": 1,
+  "term_count": 2,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -19,7 +19,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-12-03",
-  "amount_count": 1,
+  "amount_count": 5,
   "records": [
     {
       "accession": "0001929980-26-000616",
@@ -29,7 +29,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000616/0001929980-26-000616-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000616/pavs_6k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
@@ -47,8 +47,16 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000454/0001929980-26-000454-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000454/pavs_20f.htm",
       "stage": "Periodic report",
-      "coverage": "excerpt",
-      "terms": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "offering price",
+          "price": "5.50",
+          "unit": "share",
+          "match": "offering price of $ 5.50 per share",
+          "excerpt": "s On October 25, 2019, the Company announced the closing of its initial public offering of 2,000,000 ordinary shares, US$ 0.0005 par value per share (“Ordinary Shares”) at an offering price of $ 5.50 per share for a total of $ 11,000,000 in gross proceeds. The Company raised total net proceeds of $ 9,342,339 after deducting underwri"
+        }
+      ],
       "topics": [
         {
           "topic": "ATM",
@@ -75,7 +83,27 @@
         {
           "kind": "Stated offering/program ceiling",
           "match": "aggregate offering price of up to $100,000,000 million",
-          "excerpt": "to which the Company could offer and sell from time to time Class A Ordinary Shares having an aggregate offering price of up to $100,000,000 million through an at-the-market offering. Under the sales agreement, A.G.P. was entitled to a commission equal to 3.5% of the gross proceeds from each sale"
+          "excerpt": ".P./Alliance Global Partners (“A.G.P.”), as sales agent, pursuant to which the Company could offer and sell from time to time Class A Ordinary Shares having an aggregate offering price of up to $100,000,000 million through an at-the-market offering. Under the sales agreement, A.G.P. was entitled to a commission equal to 3.5% of the gross proceeds from each sale"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $10.0 million",
+          "excerpt": "-funded warrants were immediately exercisable and remained exercisable until exercised in full.* The offering closed on June 16, 2026, and the Company received gross proceeds of approximately $10.0 million, before deducting financial advisor fees and other offering expenses. The securities were offered pursuant to the Company’s registration statement on"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "net proceeds of $ 9,342,339",
+          "excerpt": "0.0005 par value per share (“Ordinary Shares”) at an offering price of $ 5.50 per share for a total of $ 11,000,000 in gross proceeds. The Company raised total net proceeds of $ 9,342,339 after deducting underwriting discounts and commissions and offering expenses. The Company entered several Securities Purchase Agreement from Septembe"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "net proceeds of approximately $ 29.5 million",
+          "excerpt": "TE 19 – SUBSEQUENT EVENTS Equity offerings in June 2026 In June 2026, the Company sold 39,248,940 Class A ordinary shares through an at-the-market offering for net proceeds of approximately $ 29.5 million and terminated the related sales agreement. On June 16, 2026, the Company completed a registered direct offering of 9,300,000 Class A ordinary shares"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $ 10.0 million",
+          "excerpt": "of 9,300,000 Class A ordinary shares and pre-funded warrants to purchase 40,700,000 Class A ordinary shares at a combined public offering price of $ 0.20 , for gross proceeds of approximately $ 10.0 million, before fees and expenses. These share amounts are presented before the June 29, 2026 share consolidation. Share consolidation in June 2026 On June 2"
         }
       ]
     },
@@ -87,7 +115,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000415/0001929980-26-000415-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000415/pavs_6k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

@@ -5,13 +5,15 @@
   "company": "IM Cannabis Corp.",
   "snapshot_checked_at": "2026-12-05T15:24:43+00:00",
   "counts": {
-    "primary": 0,
+    "primary": 1,
     "excerpt": 7,
-    "metadata": 19
+    "metadata": 18
   },
   "term_count": 0,
   "topics": [
+    "ATM",
     "Convertible securities",
+    "Equity line",
     "Offering",
     "Resale",
     "Reverse split",
@@ -240,9 +242,34 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004583/0001178913-26-004583-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004583/zk2636150.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "ich the broker solicits purchasers; ● to one or more underwriters for resale to the public or to investors; ● through agents; ● in an “at the market offering,” within the meaning of Rule 415(a)(4) of the Securities Act, to or through a market maker or into an existing trading market, on an exchange or otherwise; ● directly to a purchaser pursuan"
+        },
+        {
+          "topic": "Equity line",
+          "excerpt": "rket maker or into an existing trading market, on an exchange or otherwise; ● directly to a purchaser pursuant to what is known as an “equity line of credit” as described below; ● transactions not involving market makers or established trading markets, including direct sales or privately negotiated transactions; or ● through a combination of th"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": ", in distributing tactical unmanned aerial systems in Europe. The proposed consideration comprises our common shares and/or pre-funded warrants, together with a seller loan having a 24-month term, 9% annual interest and warrant coverage equal to 100% of its principal. The contemplated terms also include a five-year option to purcha"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "y Share, based on 543,422 Common Shares outstanding as of June 30, 2026, after giving effect to: (i) the issuance on July 1, 2026 of a convertible note in the principal amount of US$225,000, convertible into up to 277,228 Common Shares, and accompanying warrants to purchase up to 46,446 Common Shares, for cash proceeds of US$202,500; (ii)"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "le 424(b)(5) Registration No. 333-288346 IM CANNABIS CORP . 655,000 Common Shares We are offering to certain accredited investors in a registered direct offering 655,000 common shares, no par value per share, or Common Shares. The Common Shares will be sold at a negotiated price of US$2.00 pursuant to this prospectus supplement, the accompanying pro"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "Shares would increase significantly. Accordingly, shareholders will experience significant dilution of their ownership interests. The resale of these additional Common Shares could also further cause the trading price of our Common Shares to decline. The conversion, exercise or resale of these securities, or the perception that suc"
+        }
+      ],
       "amounts": []
     },
     {

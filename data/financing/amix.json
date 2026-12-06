@@ -5,8 +5,8 @@
   "company": "Autonomix Medical, Inc.",
   "snapshot_checked_at": "2026-12-04T20:54:11+00:00",
   "counts": {
-    "primary": 1,
-    "excerpt": 5,
+    "primary": 2,
+    "excerpt": 4,
     "metadata": 19
   },
   "term_count": 0,
@@ -20,7 +20,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-11-10",
-  "amount_count": 1,
+  "amount_count": 2,
   "records": [
     {
       "accession": "0001437749-26-037802",
@@ -99,7 +99,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926030570/0001437749-26-030570-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926030570/amix20260911_424b3.htm",
       "stage": "Prospectus filing",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
@@ -123,7 +123,13 @@
           "excerpt": "These potential applications remain under evaluation and will require further development and clinical validation. Recent Developments Reverse Stock Split On June 24, 2026, we effected a one-for-twenty-one (1:21) reverse stock split of our outstanding common stock (the “Reverse Stock Split”). The Reverse Stock Split was approved by our stockh"
         }
       ],
-      "amounts": []
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $4.9 million",
+          "excerpt": "s,” and the shares of our common stock underlying the Warrants, the “Warrant Shares”), with an exercise term of five years from issuance. We received aggregate gross proceeds of approximately $4.9 million from the exercise of the Existing Warrants, before deducting financial advisory fees and estimated offering expenses. The Warrants are immediately ex"
+        }
+      ]
     },
     {
       "accession": "0001437749-26-030505",

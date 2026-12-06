@@ -37,6 +37,38 @@
           "match": "offering price of $1.50 per share"
         }
       ]
+    },
+    {
+      "price": "2",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001223/e7933_424b5.htm",
+          "filed": "2026-09-11",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "ing the Units were immediately separated and were issued separately in this offering. The 2025 Investor Warrants are exercisable immediately upon issuance and have an initial exercise price of $2.00 per share, subject to certain adjustments, and will expire five years from the date of issuance. The 2025 Investor Warrants also conta",
+          "match": "exercise price of $2.00 per share"
+        }
+      ]
+    },
+    {
+      "price": "2.5",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001223/e7933_424b5.htm",
+          "filed": "2026-09-11",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "ares. 2 The 2025 Placement Agent Warrants have substantially similar terms and conditions as the 2025 Investor Warrants, except that the 2025 Placement Agent Warrants have an exercise price of $2.50 per share and customary terms and restrictions, including FINRA Rule 5110(e)(1)-(2), for securities issued to placement agents as comp",
+          "match": "exercise price of $2.50 per share"
+        }
+      ]
     }
   ],
   "scale": {},
@@ -57,5 +89,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 2
+  "lead_count": 4
 }

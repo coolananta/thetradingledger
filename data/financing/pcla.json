@@ -5,16 +5,18 @@
   "company": "PicoCELA Inc.",
   "snapshot_checked_at": "2026-12-05T15:24:41+00:00",
   "counts": {
-    "primary": 0,
+    "primary": 1,
     "excerpt": 6,
-    "metadata": 19
+    "metadata": 18
   },
-  "term_count": 0,
+  "term_count": 2,
   "topics": [
-    "Offering"
+    "Convertible securities",
+    "Offering",
+    "Warrants"
   ],
   "latest_evidence": "2026-07-27",
-  "amount_count": 0,
+  "amount_count": 1,
   "records": [
     {
       "accession": "0001493152-26-050245",
@@ -289,10 +291,44 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2018462/000164117225012416/0001641172-25-012416-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/2018462/000164117225012416/form424b4.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
-      "amounts": []
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "public offering price",
+          "price": "0.30",
+          "unit": "share",
+          "match": "public offering price of $0.30 per share",
+          "excerpt": "st-efforts basis 6,100,000 American depositary shares (the “ADSs”), representing 6,100,000 of our common shares (“Common Shares”), no par value. We are offering the ADSs at a public offering price of $0.30 per share. The ADSs are listed on the Nasdaq Capital Market under the symbol “PCLA”. On May 22 , 2025, the closing trading price of th"
+        },
+        {
+          "kind": "public offering price",
+          "price": "0.30",
+          "unit": "ADS",
+          "match": "public offering price is $0.30 per ADS",
+          "excerpt": "ing) Public offering price (1) $ 0.30 $ 1,830,000 Placement agents’ commissions (2) $ 0.02 1 $ 128,100 Proceeds to our company before expenses (3) $ 0.279 $ 1,701,900 (1) The public offering price is $0.30 per ADS. (2) We have agreed to pay the placement agents’ commissions of 7% of the aggregate gross proceeds raised in this offering."
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "applicable), to be paid in installments by milestones and conditions achieved; and (b) issuance by the Company to Spirit Advisors of a warrant, exercisable upon completion of our IPO for a period of 10 years to purchase 3% of outstanding common shares of the Company on a fully-diluted basis immediately before the IPO, automaticall"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "have $700 million or more in market value of the ADSs held by non-affiliates, or issue more than $1 billion in principal amount of non-convertible debt over a three-year period. Foreign Private Issuer Status We are a foreign private issuer within the meaning of the rules under the Securities Exchange Act of 1934, as amended (the “Exchange"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "sitary shares (the “ADSs”), representing 6,100,000 of our common shares (“Common Shares”), no par value. We are offering the ADSs at a public offering price of $0.30 per share. The ADSs are listed on the Nasdaq Capital Market under the symbol “PCLA”. On May 22 , 2025, the closing trading price of the ADSs, as reported on the Nasdaq Capita"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $ 1,183",
+          "excerpt": "American Depositary Shares” in this prospectus. 24 PLAN OF DISTRIBUTION We are offering 6,100,000 ADSs, based on a public offering price of $0.30 per ADS, for gross proceeds of $ 1,183 ,000 before deduction of placement agent commissions and offering expenses, in a reasonable best-efforts offering. Pursuant to a placement agency agr"
+        }
+      ]
     },
     {
       "accession": "9999999995-25-001703",

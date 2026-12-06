@@ -5,7 +5,24 @@
   "chain": [],
   "mapped": [],
   "other": [],
-  "leads": [],
+  "leads": [
+    {
+      "price": "120",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026125222/ea0313864-6k_neurosense.htm",
+          "filed": "2026-12-01",
+          "form": "6-K",
+          "coverage": "primary",
+          "excerpt": "ch 2027. The exercise price and all other terms of the Warrants remain unchanged. The Warrants are exercisable for an aggregate of 82,750 ordinary shares, no par value, at an exercise price of $120.00 per ordinary share. The foregoing description of the Amendment does not purport to be complete and is qualified in its entirety by reference to",
+          "match": "exercise price of $120.00 per ordinary share"
+        }
+      ]
+    }
+  ],
   "scale": {},
   "split_leads": [
     {
@@ -18,5 +35,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 0
+  "lead_count": 1
 }

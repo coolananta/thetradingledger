@@ -5,14 +5,15 @@
   "company": "Dare Bioscience, Inc.",
   "snapshot_checked_at": "2026-12-04T20:54:07+00:00",
   "counts": {
-    "primary": 0,
+    "primary": 1,
     "excerpt": 6,
-    "metadata": 19
+    "metadata": 18
   },
-  "term_count": 0,
+  "term_count": 1,
   "topics": [
     "Convertible securities",
     "Offering",
+    "Resale",
     "Reverse split",
     "Warrants"
   ],
@@ -169,9 +170,30 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226041575/0001493152-26-041575-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226041575/form424b3.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "2.1235",
+          "unit": "share",
+          "match": "exercise price of $2.1235 per share",
+          "excerpt": "on warrants for cash in the amount of the Black-Scholes value of the unexercised portion of the common warrants. Placement Agent Warrants The placement agent warrants have an exercise price of $2.1235 per share (155% of the public offering price per share of common stock in the related registered direct offering), are exercisable fro"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "our common stock, consisting of (i) an aggregate of up to 8,759,162 shares of our common stock issuable upon the exercise of Series A warrants and Series B warrants (collectively, the “common warrants”), including any shares of common stock issuable upon exercise of any pre-funded warrants issuable upon exercise of the Series B wa"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "and its designees in connection with the issuance of the common warrants (the “placement agent warrants”). See the section titled “The Private Placement Transaction” for more information regarding the private placement transaction in which the common warrants and placement agent warrants were issued, and the section titled “Selling Stockhol"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "tion No. 333-298585 PROSPECTUS Up to 8,934,345 Shares of Common Stock This prospectus relates to the resale, from time to time, by the selling stockholders identified in this prospectus of up to 8,934,345 shares of our common stock, consisting of (i) an aggregate of up to 8,759,162 shares of our common stock issuable upon the exercise of Serie"
+        }
+      ],
       "amounts": []
     },
     {

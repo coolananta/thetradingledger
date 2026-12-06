@@ -3,13 +3,13 @@
   "ticker": "FTFT",
   "cik": 1066923,
   "company": "Future FinTech Group Inc.",
-  "snapshot_checked_at": "2026-12-03T15:06:22+00:00",
+  "snapshot_checked_at": "2026-12-06T16:15:45+00:00",
   "counts": {
-    "primary": 0,
-    "excerpt": 6,
+    "primary": 3,
+    "excerpt": 5,
     "metadata": 19
   },
-  "term_count": 0,
+  "term_count": 1,
   "topics": [
     "Convertible securities",
     "Offering",
@@ -21,6 +21,32 @@
   "amount_count": 1,
   "records": [
     {
+      "accession": "9999999995-26-003693",
+      "filed": "2026-12-03",
+      "form": "EFFECT",
+      "file_number": "333-300142",
+      "url": "https://www.sec.gov/Archives/edgar/data/1066923/999999999526003693/9999999995-26-003693-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1066923/999999999526003693/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-126486",
+      "filed": "2026-12-03",
+      "form": "8-K",
+      "file_number": "001-34502",
+      "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026126486/0001213900-26-126486-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026126486/ea0314283-8k_future.htm",
+      "stage": "Current report",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
       "accession": "0001213900-26-123220",
       "filed": "2026-11-23",
       "form": "8-K",
@@ -28,7 +54,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026123220/0001213900-26-123220-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026123220/ea0313171-8k_future.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []
@@ -286,9 +312,38 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390025115905/0001213900-25-115905-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1066923/000121390025115905/ea0266996-424b3_future.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "purchase price",
+          "price": "1.20",
+          "unit": "share",
+          "match": "purchase price of $1.20 per share",
+          "excerpt": "ecurities Purchase Agreement with certain purchasers, pursuant to which we agreed to sell to such in a private placement 2,150,536 shares (the “Shares”) of common stock, at a purchase price of $1.20 per share for an aggregate price of $2,580,644. The private placement transaction was completed pursuant to the exemption from registr"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "000,000 shares of common stock pursuant to the Pre-Paid SPA; and - excludes 4,211 shares of common stock issuable upon the exercise of warrants outstanding as of September 30, 2025, with a weighted average exercise price of $118.75 per share. 10 CAUTIONARY NOTE REGARDING FORWARD-LOOKING STATEMENTS This prospectus and the documents"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "on provided by Regulation S promulgated under the Securities Act of 1933, as amended. 16 On January 7, 2025, the holder of outstanding convertible note of the Company (“Note”) elected to redeem a portion of the Note in 428,816 shares of common stock for an amount of $100,000 with a price of $0.2332 per share. On January 24, 2025, the same"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "apital, LLC (“Avondale”) in satisfaction of pre-paid purchase balances outstanding from time to time (the “Purchase Shares”) under the Securities Purchase Agreement dated as of July 28, 2025, by and between us and Avondale (the “Pre-Paid SPA”) subject to such limitation as may be required pursuant to a beneficial ownership limitation equal to 9.99% of"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "a0266996-424b3_future.htm PROSPECTUS Filed Pursuant to Rule 424(b)(3) Registration No. 333-290630 PROSPECTUS Future Fintech Group Inc. Resale of up to 20,105,000 Shares of Common Stock This prospectus relates to the resale by the selling stockholders named in this prospectus of: (i) up to 10,000,000 shares of common stock potentiall"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "e extent that the Company will be required to true-up the shares due to FT Global) under the Settlement Agreement. Recent Developments Reverse Stock Split On March 27, 2025, we filed with the Florida Secretary of State Articles of Amendment to amend our Articles of Incorporation. As a result of the amendment, there occurred a 1-for-10 reverse"
+        }
+      ],
       "amounts": []
     },
     {

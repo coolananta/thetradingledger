@@ -5,21 +5,22 @@
   "company": "Healthcare Triangle, Inc.",
   "snapshot_checked_at": "2026-12-05T15:25:02+00:00",
   "counts": {
-    "primary": 0,
+    "primary": 1,
     "excerpt": 6,
-    "metadata": 19
+    "metadata": 18
   },
-  "term_count": 0,
+  "term_count": 2,
   "topics": [
     "ATM",
     "Convertible securities",
     "Equity line",
     "Offering",
+    "Resale",
     "Reverse split",
     "Warrants"
   ],
   "latest_evidence": "2026-11-13",
-  "amount_count": 0,
+  "amount_count": 2,
   "records": [
     {
       "accession": "0001213900-26-123975",
@@ -229,10 +230,61 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026078700/0001213900-26-078700-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026078700/ea0298207-424b3_healthcare.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
-      "amounts": []
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.00001",
+          "unit": "share",
+          "match": "exercise price of $0.00001 per share",
+          "excerpt": "OC Warrant, the “Exercise Shares”, and, together with the ELOC Shares, the “Securities”). The ELOC Warrant is exercisable for five years at any time after June 12, 2026 at an exercise price of $0.00001 per share. The Selling Stockholder may sell the shares of Common Stock described in this prospectus in a number of different ways and"
+        },
+        {
+          "kind": "offering price",
+          "price": "5.81",
+          "unit": "share",
+          "match": "offering price of $5.81 per share",
+          "excerpt": "ull force and effect. Registered Direct Offering . On February 27, 2026, we completed a registered direct offering of (A) an aggregate of 421,553 shares of Common Stock at an offering price of $5.81 per share, and (B) 260,000 pre-funded warrants at an offering price of $5.80999 for aggregate gross proceeds of approximately $3.95 mi"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Equity line",
+          "excerpt": "ling Stockholder as a result of the Company directing the Selling Stockholder to purchase such shares from time to time pursuant to an Equity Purchase Agreement dated June 12, 2026 (the “ELOC Purchase Agreement”) and (ii) up to 50,000 shares issuable pursuant to a warrant issued to the Selling Stockholder as a commitment fee upon the execution of t"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "o an Equity Purchase Agreement dated June 12, 2026 (the “ELOC Purchase Agreement”) and (ii) up to 50,000 shares issuable pursuant to a warrant issued to the Selling Stockholder as a commitment fee upon the execution of the ELOC Purchase Agreement (the “ELOC Warrant” and such shares underlying the ELOC Warrant, the “Exercise Shares"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "ected to take advantage of certain of the scaled disclosure available for smaller reporting companies. Recent Developments Issuance of Convertible Notes . On June 12, 2026, we completed a private placement offering (the “Note Offering”) of 15% original issue discount senior convertible promissory notes (the “Notes”) in the aggregate princip"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "losure available for smaller reporting companies. Recent Developments Issuance of Convertible Notes . On June 12, 2026, we completed a private placement offering (the “Note Offering”) of 15% original issue discount senior convertible promissory notes (the “Notes”) in the aggregate principal amount of $4.235 million for aggregate gross proce"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "derwriter” within the meaning of Section 2(a)(11) of the Securities Act of 1933, as amended (the “Securities Act”) with respect to the resale of their shares of common stock hereunder. We will pay the expenses incurred in registering the Common Stock described in this prospectus, including legal and accounting fees. To the extent th"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "are, and (B) 260,000 pre-funded warrants at an offering price of $5.80999 for aggregate gross proceeds of approximately $3.95 million. Reverse Stock Split . On February 10, 2026, we effected a one-for-sixty (1:60) reverse stock split of all issued and outstanding shares of Common Stock. Teyame Acquisition . On January 22, 2026, we, entered in"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $3.6 million",
+          "excerpt": "e Offering”) of 15% original issue discount senior convertible promissory notes (the “Notes”) in the aggregate principal amount of $4.235 million for aggregate gross proceeds of approximately $3.6 million, before deducting placement agent fees and other related offering expenses. The Notes were issued pursuant to a Securities Purchase Agreement, dated"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $3.95 million",
+          "excerpt": "e of 421,553 shares of Common Stock at an offering price of $5.81 per share, and (B) 260,000 pre-funded warrants at an offering price of $5.80999 for aggregate gross proceeds of approximately $3.95 million. Reverse Stock Split . On February 10, 2026, we effected a one-for-sixty (1:60) reverse stock split of all issued and outstanding shares of Common St"
+        }
+      ]
     },
     {
       "accession": "9999999995-26-002318",

@@ -3,10 +3,10 @@
   "ticker": "XBIO",
   "cik": 1534525,
   "company": "Xenetic Biosciences, Inc.",
-  "snapshot_checked_at": "2026-12-04T20:53:34+00:00",
+  "snapshot_checked_at": "2026-12-06T16:16:04+00:00",
   "counts": {
-    "primary": 0,
-    "excerpt": 6,
+    "primary": 3,
+    "excerpt": 3,
     "metadata": 19
   },
   "term_count": 2,
@@ -27,7 +27,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826008650/0001683168-26-008650-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826008650/xenetic_8k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
@@ -49,14 +49,14 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826008628/0001683168-26-008628-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826008628/xenetic_i10q-093026.htm",
       "stage": "Periodic report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [
         {
           "kind": "exercise price",
           "price": "29.09",
           "unit": "share",
           "match": "exercise price of $ 29.09 per share",
-          "excerpt": "September 30, 2025. Warrants The Company had warrants to purchase approximately 800 shares of Company Common Stock outstanding as of December 31, 2025. These warrants had an exercise price of $ 29.09 per share of common stock and expired on July 3, 2026. As"
+          "excerpt": "September 30, 2025. Warrants The Company had warrants to purchase approximately 800 shares of Company Common Stock outstanding as of December 31, 2025. These warrants had an exercise price of $ 29.09 per share of common stock and expired on July 3, 2026. As a result, all outstanding warrants were forfeited during the three and nine"
         }
       ],
       "topics": [
@@ -77,7 +77,7 @@
         {
           "kind": "Reported proceeds wording",
           "match": "net proceeds of approximately $4.0 million",
-          "excerpt": "nths from the date of the issuance of these financial statements. In addition, the Company raised net proceeds of approximately $4.0 million in an underwritten public offering of common stock in October 2025. However, we anticipate we will need additional capital in the long-term to pursue"
+          "excerpt": "uate to fund our operations for a period of at least twelve months from the date of the issuance of these financial statements. In addition, the Company raised net proceeds of approximately $4.0 million in an underwritten public offering of common stock in October 2025. However, we anticipate we will need additional capital in the long-term to pursue"
         }
       ]
     },
@@ -89,7 +89,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826007340/0001683168-26-007340-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826007340/xenetic_8k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {

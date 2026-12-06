@@ -1,11 +1,140 @@
 {
   "ticker": "LASE",
   "cik": 1807887,
-  "snapshot": "2026-12-04T20:53:48+00:00",
+  "snapshot": "2026-12-06T16:16:20+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
-  "leads": [],
+  "leads": [
+    {
+      "price": "0.7",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226051194/form10-q.htm",
+          "filed": "2026-11-12",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "142,858 shares of common stock together with Series A-1 warrants to purchase 7,142,858 shares and Series A-2 warrants to purchase 7,142,858 shares of common stock, each at an exercise price of $ 0.70 per share. In connection with the offering, the Company also issued to the placement agent warrants to purchase an aggregate of 557,05",
+          "match": "exercise price of $ 0.70 per share"
+        }
+      ]
+    },
+    {
+      "price": "0.75",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226051194/form10-q.htm",
+          "filed": "2026-11-12",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "0,000 shares of common stock together with Series B-1 warrants to purchase 10,500,000 shares and Series B-2 warrants to purchase 10,500,000 shares of common stock, each at an exercise price of $ 0.75 per share, at a combined public offering price of $ 0.75 per share and accompanying warrants. The Series B-1 warrants have a 5 five-ye",
+          "match": "exercise price of $ 0.75 per share"
+        }
+      ]
+    },
+    {
+      "price": "0.75",
+      "unit": "share",
+      "kind": "public offering price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226051194/form10-q.htm",
+          "filed": "2026-11-12",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "B-1 warrants to purchase 10,500,000 shares and Series B-2 warrants to purchase 10,500,000 shares of common stock, each at an exercise price of $ 0.75 per share, at a combined public offering price of $ 0.75 per share and accompanying warrants. The Series B-1 warrants have a 5 five-year term and the Series B-2 warrants have a 24 twenty-four",
+          "match": "public offering price of $ 0.75 per share"
+        }
+      ]
+    },
+    {
+      "price": "0.9375",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226051194/form10-q.htm",
+          "filed": "2026-11-12",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "connection with the offering, the Company also issued to the placement agent warrants to purchase an aggregate of 735,000 shares of common stock with a 5 five-year term at an exercise price of $ 0.9375 per share, with an aggregate fair value of $ 484,018 . Gross proceeds from the offering were $ 7,875,000 . The Company received net pr",
+          "match": "exercise price of $ 0.9375 per share"
+        }
+      ]
+    },
+    {
+      "price": "0.975",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226051194/form10-q.htm",
+          "filed": "2026-11-12",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "ew Warrants, under which the holders agreed to exercise for cash an aggregate of 2,528,572 April New Warrants ( 400,000 Series A-5 and 2,128,572 Series A-6) at their existing exercise price of $ 0.975 per share. The transaction closed on July 20, 2026, resulting in the issuance of 2,528,572 shares of common stock and gross proceeds o",
+          "match": "exercise price of $ 0.975 per share"
+        }
+      ]
+    },
+    {
+      "price": "1.08",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226051194/form10-q.htm",
+          "filed": "2026-11-12",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "price of $ 3.40 per share (collectively, the “Existing Warrants”), pursuant to which such holders agreed to exercise an aggregate of 1,373,630 Existing Warrants at a reduced exercise price of $ 1.08 per share, resulting in gross proceeds of $ 1,483,520 . The Company received net proceeds of $ 1,273,724 after deducting placement age",
+          "match": "exercise price of $ 1.08 per share"
+        }
+      ]
+    },
+    {
+      "price": "1.35",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226051194/form10-q.htm",
+          "filed": "2026-11-12",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "of eighteen months (collectively, the “New Warrants”). The Company also issued to the placement agent warrants to purchase an aggregate of 96,154 shares of Common Stock at an exercise price of $ 1.35 per share, with a 5 five-year term. The fair value of the Series A-3 and Series A-4 warrants issued to the exercising holders was $ 2,",
+          "match": "exercise price of $ 1.35 per share"
+        }
+      ]
+    },
+    {
+      "price": "3.4",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226051194/form10-q.htm",
+          "filed": "2026-11-12",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "ch Inducement Agreements On March 15, 2026, the Company entered into inducement agreements with certain holders of existing warrants originally issued in September 2025 at an exercise price of $ 3.40 per share (collectively, the “Existing Warrants”), pursuant to which such holders agreed to exercise an aggregate of 1,373,630 Existin",
+          "match": "exercise price of $ 3.40 per share"
+        }
+      ]
+    }
+  ],
   "scale": {},
   "split_leads": [
     {
@@ -18,5 +147,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 0
+  "lead_count": 8
 }

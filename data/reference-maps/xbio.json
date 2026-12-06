@@ -1,7 +1,7 @@
 {
   "ticker": "XBIO",
   "cik": 1534525,
-  "snapshot": "2026-12-04T20:53:34+00:00",
+  "snapshot": "2026-12-06T16:16:04+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
@@ -16,8 +16,8 @@
           "source": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826008628/xenetic_i10q-093026.htm",
           "filed": "2026-11-12",
           "form": "10-Q",
-          "coverage": "excerpt",
-          "excerpt": "September 30, 2025. Warrants The Company had warrants to purchase approximately 800 shares of Company Common Stock outstanding as of December 31, 2025. These warrants had an exercise price of $ 29.09 per share of common stock and expired on July 3, 2026. As",
+          "coverage": "primary",
+          "excerpt": "September 30, 2025. Warrants The Company had warrants to purchase approximately 800 shares of Company Common Stock outstanding as of December 31, 2025. These warrants had an exercise price of $ 29.09 per share of common stock and expired on July 3, 2026. As a result, all outstanding warrants were forfeited during the three and nine",
           "match": "exercise price of $ 29.09 per share"
         },
         {

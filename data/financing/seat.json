@@ -5,8 +5,8 @@
   "company": "Vivid Seats Inc.",
   "snapshot_checked_at": "2026-12-04T20:54:03+00:00",
   "counts": {
-    "primary": 0,
-    "excerpt": 6,
+    "primary": 1,
+    "excerpt": 5,
     "metadata": 19
   },
   "term_count": 0,
@@ -27,7 +27,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1856031/000114036126044808/0001140361-26-044808-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1856031/000114036126044808/ef20085996_8-k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {

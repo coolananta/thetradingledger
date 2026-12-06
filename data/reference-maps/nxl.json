@@ -50,6 +50,22 @@
   "other": [],
   "leads": [
     {
+      "price": "0.5",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626009171/nexalintech_424b5.htm",
+          "filed": "2026-08-20",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "p to 1,209,677 shares of our common stock, representing 50% of the number of shares of common stock purchased by the Investor in this offering. Each PIPE Warrant will have an exercise price of $0.50 per share, will be exercisable immediately upon issuance, subject to a 9.99% beneficial ownership limitation, and will expire one year",
+          "match": "exercise price of $0.50 per share"
+        }
+      ]
+    },
+    {
       "price": "9.3",
       "unit": "share",
       "kind": "offering price",
@@ -150,6 +166,12 @@
       "form": "S-1",
       "source": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626009723/nexalintech_s1.htm",
       "excerpt": "nd Restated Certificate of Incorporation (the “Certificate of Amendment”) with the Secretary of State of Delaware to effect a 1-for-30 reverse stock split (the “Reverse Stock Split”) of the outstanding shares of the Company’s Common Stock. Effective August 28, 2026 at 5:00 p.m. Eastern Time, every 30 shares of our Common Stock, either issued"
+    },
+    {
+      "filed": "2026-08-20",
+      "form": "424B5",
+      "source": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626009171/nexalintech_424b5.htm",
+      "excerpt": "uirements, the determination of the Nasdaq Hearings Panel with respect to our continued listing, whether and at what ratio we effect a reverse stock split, our ability to continue as a going concern, and other statements that are not historical facts. You can identify forward-looking statements by words such as “anticipate,” “believe,” “could"
     }
   ],
   "variable": [
@@ -176,5 +198,5 @@
   ],
   "latest_known_split": "2026-08-28",
   "reviewed_count": 2,
-  "lead_count": 3
+  "lead_count": 4
 }

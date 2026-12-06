@@ -5,7 +5,72 @@
   "chain": [],
   "mapped": [],
   "other": [],
-  "leads": [],
+  "leads": [
+    {
+      "price": "0.001",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/882291/000168316826005322/aethlon_424b3.htm",
+          "filed": "2026-07-07",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "al warrant agreements to the investors. Duration . The pre-funded warrants offered hereby will entitle the holders thereof to purchase shares of our common stock at a nominal exercise price of $0.001 per share, commencing immediately on the date of issuance. The pre-funded warrants do not expire. Exercise Limitation. A holder will n",
+          "match": "exercise price of $0.001 per share"
+        }
+      ]
+    },
+    {
+      "price": "0.71",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/882291/000168316826005322/aethlon_424b3.htm",
+          "filed": "2026-07-07",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "3,009 shares of our common stock at a combined public offering price of $0.71 per share of common stock and accompanying warrant (the “Offering”). The common warrants have an exercise price equal to $0.71 per share and will be exercisable beginning on the effective date of stockholder approval of the issuance of the shares upon exercise",
+          "match": "exercise price equal to $0.71 per share"
+        }
+      ]
+    },
+    {
+      "price": "0.71",
+      "unit": "share",
+      "kind": "public offering price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/882291/000168316826005322/aethlon_424b3.htm",
+          "filed": "2026-07-07",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "common stock”), pre-funded warrants to purchase 5,370,009 shares of our common stock, and accompanying warrants to purchase 5,633,009 shares of our common stock at a combined public offering price of $0.71 per share of common stock and accompanying warrant (the “Offering”). The common warrants have an exercise price equal to $0.71 per sha",
+          "match": "public offering price of $0.71 per share"
+        }
+      ]
+    },
+    {
+      "price": "6.48",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/882291/000168316826005322/aethlon_424b3.htm",
+          "filed": "2026-07-07",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "future issuance under our equity incentive plan; and · 1,957,490 shares of common stock reserved for issuance upon the exercise of outstanding warrants at a weighted-average exercise price of $6.48 per share. 18 RISK FACTORS Investing in our securities involves a high degree of risk. You should consider carefully the risks describ",
+          "match": "exercise price of $6.48 per share"
+        }
+      ]
+    }
+  ],
   "scale": {},
   "split_leads": [
     {
@@ -13,10 +78,16 @@
       "form": "10-Q",
       "source": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008623/aethlon_i10q-093026.htm",
       "excerpt": "hanges to our significant accounting policies as described in our Annual Report on Form 10-K for the fiscal year ended March 31, 2026. Reverse Stock Split On July 31, 2026, the Company effected a 1-for-5 reverse stock split of its issued and outstanding shares of common stock. The Company’s common stock began trading on a split-adjusted basis"
+    },
+    {
+      "filed": "2026-07-07",
+      "form": "424B3",
+      "source": "https://www.sec.gov/Archives/edgar/data/882291/000168316826005322/aethlon_424b3.htm",
+      "excerpt": "6; there can be no assurance that our stockholders will approve the required proposal at that meeting or at any subsequent meeting. 15 Reverse Stock Split On June 6, 2025, the Company completed a reverse split of its outstanding shares of common stock at a ratio of 1-for-8. In connection with the reverse stock split, every 8 shares of the Com"
     }
   ],
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 0
+  "lead_count": 4
 }

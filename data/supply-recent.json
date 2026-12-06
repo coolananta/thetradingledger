@@ -1,5 +1,14 @@
 [
   {
+    "ticker": "FTFT",
+    "date": "2026-12-03",
+    "kind": "EFFECT",
+    "detail": "Notice of effectiveness; file 333-300142",
+    "source": "https://www.sec.gov/Archives/edgar/data/1066923/999999999526003693/9999999995-26-003693-index.html",
+    "evidence": "Filing metadata",
+    "hub": "effect"
+  },
+  {
     "ticker": "BIAF",
     "date": "2026-12-03",
     "kind": "EFFECT",
@@ -79,14 +88,5 @@
     "source": "https://www.sec.gov/Archives/edgar/data/2101698/999999999526003671/9999999995-26-003671-index.html",
     "evidence": "Filing metadata",
     "hub": "effect"
-  },
-  {
-    "ticker": "ELMT",
-    "date": "2026-12-01",
-    "kind": "424B3",
-    "detail": "Prospectus or registration filing; inspect underlying terms.",
-    "source": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026125551/0001213900-26-125551-index.html",
-    "evidence": "Filing metadata",
-    "hub": "offerings"
   }
 ]

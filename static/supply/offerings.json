@@ -1,5 +1,13 @@
 [
   {
+    "ticker": "AKAN",
+    "date": "2026-12-04",
+    "kind": "Offering",
+    "detail": "er cover of Form 20-F or Form 40-F. ☒ Form 20-F ☐ Form 40-F On December 4, 2026, Akanda Corp. issued a press release announcing the pricing of its underwritten public offering, a copy of which is furnished herewith as Exhibit 99.1 to this Report on Form 6-K. The press release furnished in this report as Exhibit 99.1 shall not be deemed to be “filed” for the purposes of Section 18 of the Securities Exch",
+    "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026126899/ea0314500-6k_akanda.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
     "ticker": "BNGO",
     "date": "2026-12-03",
     "kind": "Offering",
@@ -3005,14 +3013,6 @@
     "kind": "S-3/A",
     "detail": "Prospectus or registration filing; inspect underlying terms.",
     "source": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000340/0001731122-26-000340-index.html",
-    "evidence": "Filing metadata"
-  },
-  {
-    "ticker": "AKAN",
-    "date": "2026-03-04",
-    "kind": "F-1/A",
-    "detail": "Prospectus or registration filing; inspect underlying terms.",
-    "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026023275/0001213900-26-023275-index.html",
     "evidence": "Filing metadata"
   },
   {

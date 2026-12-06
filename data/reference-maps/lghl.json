@@ -5,11 +5,28 @@
   "chain": [],
   "mapped": [],
   "other": [],
-  "leads": [],
+  "leads": [
+    {
+      "price": "2.4348",
+      "unit": "ADS",
+      "kind": "conversion price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1806524/000121390025120660/ea0268747-424b3_lion.htm",
+          "filed": "2025-12-11",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "II LP, consisting of (i) 2,771,925,000 Class A ordinary shares underlying the Debenture, dated January 23, 2025, held by ATW Opportunities Master Fund II LP, convertible at a conversion price of $2.4348 per ADS or $0.0009739 per share, none of which shares are being registered for resale under this prospectus; (ii) 32,895,000 Class A",
+          "match": "conversion price of $2.4348 per ADS"
+        }
+      ]
+    }
+  ],
   "scale": {},
   "split_leads": [],
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 0
+  "lead_count": 1
 }

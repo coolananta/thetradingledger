@@ -5,11 +5,11 @@
   "company": "Ocean Power Technologies, Inc.",
   "snapshot_checked_at": "2026-12-04T20:54:01+00:00",
   "counts": {
-    "primary": 0,
-    "excerpt": 6,
+    "primary": 1,
+    "excerpt": 5,
     "metadata": 19
   },
-  "term_count": 1,
+  "term_count": 3,
   "topics": [
     "Convertible securities",
     "Offering",
@@ -85,14 +85,28 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226051974/0001493152-26-051974-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226051974/form424b4.htm",
       "stage": "Prospectus filing",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [
+        {
+          "kind": "purchase price",
+          "price": "0.50",
+          "unit": "share",
+          "match": "purchase price of $0.50 per share",
+          "excerpt": "mmon warrants pursuant to this prospectus. Each share of our common stock is being sold together with a common warrant to purchase one share of our common stock at a combined purchase price of $0.50 per share and accompanying common warrant. Each common warrant will entitle the holder to purchase one share of common stock at an exe"
+        },
+        {
+          "kind": "exercise price",
+          "price": "0.50",
+          "unit": "share",
+          "match": "exercise price of $0.50 per share",
+          "excerpt": "stock at a combined purchase price of $0.50 per share and accompanying common warrant. Each common warrant will entitle the holder to purchase one share of common stock at an exercise price of $0.50 per share, equal to 100% of the combined offering price per share of common stock and accompanying common warrant, is exercisable at a"
+        },
         {
           "kind": "public offering price",
           "price": "0.50",
           "unit": "share",
           "match": "public offering price of $0.50 per share",
-          "excerpt": "ok value per share of our outstanding common stock, and accordingly investors in this offering will experience immediate and substantial dilution. Based on the public offering price of $0.50 per share of our common stock and accompanying common warrants, if you purchase securities in this offering you will experience immedi"
+          "excerpt": "net tangible book value per share of our outstanding common stock, and accordingly investors in this offering will experience immediate and substantial dilution. Based on the public offering price of $0.50 per share of our common stock and accompanying common warrants, if you purchase securities in this offering you will experience immedi"
         }
       ],
       "topics": [
@@ -106,7 +120,7 @@
         },
         {
           "topic": "Offering",
-          "excerpt": "of common stock. You will experience immediate dilution in the net tangible book value per share of the common stock you purchase. The public offering price per share of our common stock being offered is substantially higher than the net tangible book value per share of our outstanding common stock, and accordingly investors in this offer"
+          "excerpt": "ling any of the securities offered pursuant to this prospectus. The securities will be sold directly to the purchasers pursuant to the securities purchase agreement. There is no minimum number of securities or amount of proceeds required as a condition to closing in this offering. We will deliver all securities to be issued in connection with this offe"
         },
         {
           "topic": "Resale",

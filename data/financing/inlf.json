@@ -3,13 +3,13 @@
   "ticker": "INLF",
   "cik": 1991592,
   "company": "INLIF Ltd",
-  "snapshot_checked_at": "2026-12-04T20:53:35+00:00",
+  "snapshot_checked_at": "2026-12-06T16:16:06+00:00",
   "counts": {
-    "primary": 0,
-    "excerpt": 6,
-    "metadata": 19
+    "primary": 4,
+    "excerpt": 3,
+    "metadata": 18
   },
-  "term_count": 0,
+  "term_count": 8,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -20,7 +20,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-11-19",
-  "amount_count": 0,
+  "amount_count": 5,
   "records": [
     {
       "accession": "0001213900-26-122372",
@@ -30,7 +30,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026122372/0001213900-26-122372-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026122372/ea0313070-6k_inlif.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []
@@ -43,12 +43,52 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026121997/0001213900-26-121997-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026121997/ea0312889-424b5_inlif.htm",
       "stage": "Prospectus filing",
-      "coverage": "excerpt",
-      "terms": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "purchase price",
+          "price": "0.16012",
+          "unit": "share",
+          "match": "purchase price of $0.16012 per share",
+          "excerpt": "curities purchase agreement with 12 non-U.S. investors relating to the issuance and sale of an aggregate of 202,000,000 Class A ordinary shares (the “Purchased Shares”), at a purchase price of $0.16012 per share, for total gross proceeds of $32,344,240.00 (or RMB 225,617,246.12, converted at an exchange rate of RMB 6.9755 per US$1.0)."
+        },
+        {
+          "kind": "exercise price",
+          "price": "0.0001",
+          "unit": "share",
+          "match": "exercise price of $0.0001 per share",
+          "excerpt": "ely, with a proportionate increase in the number of securities issuable upon exercise. In addition, on the Series C Reset Date, the Series C Warrants became exercisable at an exercise price of $0.0001 per share for a number of Class A Ordinary Shares that effectively repriced each investor’s purchase in the registered direct offering"
+        },
+        {
+          "kind": "exercise price",
+          "price": "0.30",
+          "unit": "share",
+          "match": "exercise price of $0.30 per share",
+          "excerpt": "e one Unit (each consisting of one Class A Ordinary Share (or one pre-funded warrant in lieu thereof) and one Series A Warrant to purchase one Class A Ordinary Share), at the exercise price of $0.30 per share as amended by the Warrant Amendment on November 18, 2026, assuming full exercise for Series B Warrants and no exercise of th"
+        },
+        {
+          "kind": "exercise price",
+          "price": "1.60",
+          "unit": "share",
+          "match": "exercise price of $1.60 per share",
+          "excerpt": "re governed by New York law. Series A Warrants Duration and Exercise Price. Each Series A Warrant will be immediately exercisable for one Class A Ordinary Share at an initial exercise price of $1.60 per share (100% of the offering price of each Class A Ordinary Share and accompanying Ordinary Warrants in this offering, the “Basis P"
+        },
+        {
+          "kind": "purchase price",
+          "price": "2.58",
+          "unit": "share",
+          "match": "purchase price of $2.58 per share",
+          "excerpt": "rchase agreement with Kerui Enterprise Limited (“Kerui”) relating to the issuance and sale of an aggregate of 40,000 Class B Ordinary Shares (the “Class B PIPE Shares”), at a purchase price of $2.58 per share, for an aggregate purchase price of $103,200 (the “Class B PIPE Transaction”). The Class B PIPE Transaction was a private pl"
+        }
+      ],
       "topics": [
         {
           "topic": "ATM",
           "excerpt": "ised us that we are required to file with the CSRC within three (3) working days after the completion of the first installment of this at-the-market offering, and to submit a summary report of the offering status to the CSRC upon completion of each subsequent installment. S- 4 As of the date of this prospectus supplement, neither we nor our subs"
+        },
+        {
+          "topic": "Equity line",
+          "excerpt": "t be increased as a result of such adjustment. If we enter into a variable rate transaction, including an at-the-market offering or an equity line of credit, we will be deemed to have issued Class A Ordinary Shares or securities convertible or exercisable into Class A Ordinary Shares at the lowest possible price at which such securities may be"
         },
         {
           "topic": "Warrants",
@@ -57,10 +97,6 @@
         {
           "topic": "Convertible securities",
           "excerpt": "f we become a “large accelerated filer,” our annual gross revenues exceed US$1.235 billion or we issue more than US$1.0 billion of non-convertible debt in any three-year period, we will cease to be an emerging growth company before the end of such five-year period. In addition, Section 107 of the JOBS Act provides that an “emerging growth"
-        },
-        {
-          "topic": "Equity line",
-          "excerpt": "t be increased as a result of such adjustment. If we enter into a variable rate transaction, including an at-the-market offering or an equity line of credit, we will be deemed to have issued Class A Ordinary Shares or securities convertible or exercisable into Class A Ordinary Shares at the lowest possible price at which such securities may be"
         },
         {
           "topic": "Offering",
@@ -75,7 +111,23 @@
           "excerpt": "a Share Combination Event adjustment provision. If, while the Series A Warrants and Series B Warrants remain outstanding, we effect a reverse share split, share combination, recapitalization or similar transaction involving our Class A Ordinary Shares (a “Share Combination Event”), then, the exercise price of the Series A Warrants and Series"
         }
       ],
-      "amounts": []
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $32,344,240.00",
+          "excerpt": "to the issuance and sale of an aggregate of 202,000,000 Class A ordinary shares (the “Purchased Shares”), at a purchase price of $0.16012 per share, for total gross proceeds of $32,344,240.00 (or RMB 225,617,246.12, converted at an exchange rate of RMB 6.9755 per US$1.0). The Purchased Shares were issued in a private placement exempt from"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $3.75 million",
+          "excerpt": "ts to purchase up to 1,908,750 Class A Ordinary Shares, Series A Warrants, Series B Warrants and Series C Warrants, which closed on October 20, 2026, for total gross proceeds of $3.75 million. As of the date of this prospectus supplement, all of the pre-funded warrants and Series C Warrants have been exercised. Maxim Group LLC acted as the"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "net proceeds of $103,200",
+          "excerpt": "s prospectus supplement; and ● on a pro forma basis to reflect (i) the issuance of 40,000 Class B Ordinary Shares issued from the Class B PIPE Transaction, for net proceeds of $103,200, after deducting the offering expenses payable by us; (ii) the issuance of and sale of 435,000 Class A Ordinary Shares, Pre-Funded Warrants to purcha"
+        }
+      ]
     },
     {
       "accession": "0001213900-26-121787",
@@ -85,12 +137,16 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026121787/0001213900-26-121787-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026121787/ea0312805-6k_inlif.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
           "topic": "Warrants",
           "excerpt": "ors (the “Holders”), pursuant to which the Company issued, among other securities, on October 20, 2026 (the “Issuance Date”), Series A warrants (the “Series A Warrants”) and Series B warrants (the “Series B Warrants”). Each Series B Warrant is exercisable for units (“Units”), each consisting of one Class A ordinary share of the Com"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "pany”) to the U.S. Securities and Exchange Commission (the “SEC”) on October 21, 2026, on October 19, 2026, the Company entered into a Securities Purchase Agreement (the “Purchase Agreement”) with certain investors (the “Holders”), pursuant to which the Company issued, among other securities, on October 20, 2026 (the “Issuance Date”), Series A warrants"
         }
       ],
       "amounts": []
@@ -177,10 +233,72 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026110849/0001213900-26-110849-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026110849/ea0307139-424b5_inlif.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
-      "amounts": []
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "purchase price",
+          "price": "0.16012",
+          "unit": "share",
+          "match": "purchase price of $0.16012 per share",
+          "excerpt": "curities purchase agreement with 12 non-U.S. investors relating to the issuance and sale of an aggregate of 202,000,000 Class A ordinary shares (the “Purchased Shares”), at a purchase price of $0.16012 per share, for total gross proceeds of $32,344,240.00 (or RMB 225,617,246.12, converted at an exchange rate of RMB 6.9755 per US$1.0)."
+        },
+        {
+          "kind": "exercise price",
+          "price": "0.0001",
+          "unit": "share",
+          "match": "exercise price of $0.0001 per share",
+          "excerpt": "ate, and is subject to the same reset. The exercise price of Series B Warrants in connection with the reset is subject to a floor price of $0.51. Each Series C Warrant has an exercise price of $0.0001 per share and is initially exercisable for zero shares; on the Series C Reset Date the number of shares issuable will increase based o"
+        },
+        {
+          "kind": "exercise price",
+          "price": "1.60",
+          "unit": "share",
+          "match": "exercise price of $1.60 per share",
+          "excerpt": "re governed by New York law. Series A Warrants Duration and Exercise Price. Each Series A Warrant will be immediately exercisable for one Class A Ordinary Share at an initial exercise price of $1.60 per share (100% of the offering price of each Class A Ordinary Share and accompanying Ordinary Warrants in this offering, the “Basis P"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "ised us that we are required to file with the CSRC within three (3) working days after the completion of the first installment of this at-the-market offering, and to submit a summary report of the offering status to the CSRC upon completion of each subsequent installment. S- 4 As of the date of this prospectus supplement, neither we nor our subs"
+        },
+        {
+          "topic": "Equity line",
+          "excerpt": "t be increased as a result of such adjustment. If we enter into a variable rate transaction, including an at-the-market offering or an equity line of credit, we will be deemed to have issued Class A Ordinary Shares or securities convertible or exercisable into Class A Ordinary Shares at the lowest possible price at which such securities may be"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "SUPPLEMENT Filed pursuant to rule 424(b)(5) Registration No. 333-292580 INLIF LIMITED Up to 435,000 Class A Ordinary Shares Pre-Funded Warrants to purchase 1,908,750 Class A Ordinary Shares Series A Warrants to purchase 7,352,943 Class A Ordinary Shares Series B Warrants to purchase up to 7,352,943 Units, each Unit consisting of on"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "f we become a “large accelerated filer,” our annual gross revenues exceed US$1.235 billion or we issue more than US$1.0 billion of non-convertible debt in any three-year period, we will cease to be an emerging growth company before the end of such five-year period. In addition, Section 107 of the JOBS Act provides that an “emerging growth"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "how funds are transferred. As of the date of this prospectus supplement, other than the transfer of proceeds of the Company’s initial public offering (the “IPO”) of $5,691,644 from the Company to the Operating Entity, as well as the administrative fee and share transfer and cash payment in connection with the Company’s reorganization dur"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "ise there is no effective registration statement registering, or the prospectus contained therein is not available for the issuance or resale of the warrant shares. S- 12 The Series A Warrants and Series B Warrants also contain certain downward adjustment mechanisms and anti-dilution provisions in the event of share combinations and"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "a Share Combination Event adjustment provision. If, while the Series A Warrants and Series B Warrants remain outstanding, we effect a reverse share split, share combination, recapitalization or similar transaction involving our Class A Ordinary Shares (a “Share Combination Event”), then, the exercise price of the Series A Warrants and Series"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $32,344,240.00",
+          "excerpt": "to the issuance and sale of an aggregate of 202,000,000 Class A ordinary shares (the “Purchased Shares”), at a purchase price of $0.16012 per share, for total gross proceeds of $32,344,240.00 (or RMB 225,617,246.12, converted at an exchange rate of RMB 6.9755 per US$1.0). The Purchased Shares were issued in a private placement exempt from"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "net proceeds of $103,200",
+          "excerpt": "le book value after June 30, 2026 other than to give effect to (i) the issuance of 40,000 Class B Ordinary Shares issued from the Class B PIPE Transaction, for net proceeds of $103,200, after deducting the offering expenses payable by us, and (ii) the sale of the Class A Ordinary Shares and accompanying Ordinary Warrants offered in"
+        }
+      ]
     },
     {
       "accession": "0001213900-26-103744",

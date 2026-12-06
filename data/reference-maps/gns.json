@@ -5,11 +5,51 @@
   "chain": [],
   "mapped": [],
   "other": [],
-  "leads": [],
+  "leads": [
+    {
+      "price": "0.37",
+      "unit": "share",
+      "kind": "public offering price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1847806/000149315226017010/form424b5.htm",
+          "filed": "2026-04-16",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "Common Stock Issuable Upon Exercise of the Pre-Funded Warrants We are offering 2,297,297 of our ordinary shares, no par value (“ordinary shares”, or the “common stock”), at a public offering price of $0.37 per share. We are also offering to each purchaser whose purchase of shares of our common stock in this offering would otherwise result",
+          "match": "public offering price of $0.37 per share"
+        }
+      ]
+    },
+    {
+      "price": "3.5",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1847806/000149315226017010/form424b5.htm",
+          "filed": "2026-04-16",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "erms of the Series 2024-A warrants. Duration and Exercise Price Each full Series 2024-A warrant entitles the holder thereof to purchase one share of our ordinary shares at an exercise price equal to $3.50 per share (effecting for 1-for-10 reverse split). The Series 2024-A warrants will be exercisable during the period commencing on the d",
+          "match": "exercise price equal to $3.50 per share"
+        }
+      ]
+    }
+  ],
   "scale": {},
-  "split_leads": [],
+  "split_leads": [
+    {
+      "filed": "2026-04-16",
+      "form": "424B5",
+      "source": "https://www.sec.gov/Archives/edgar/data/1847806/000149315226017010/form424b5.htm",
+      "excerpt": "securities. This base prospectus provides you with a general description of the securities. On August 16, 2024, we effected a 1-for-10 reverse share split with respect to our ordinary shares. Unless we indicate otherwise or the context otherwise requires, all information in this prospectus gives effect to this share split. Each time we offer"
+    }
+  ],
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 0
+  "lead_count": 2
 }

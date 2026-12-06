@@ -5,7 +5,24 @@
   "chain": [],
   "mapped": [],
   "other": [],
-  "leads": [],
+  "leads": [
+    {
+      "price": "2.1235",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226041575/form424b3.htm",
+          "filed": "2026-09-04",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "on warrants for cash in the amount of the Black-Scholes value of the unexercised portion of the common warrants. Placement Agent Warrants The placement agent warrants have an exercise price of $2.1235 per share (155% of the public offering price per share of common stock in the related registered direct offering), are exercisable fro",
+          "match": "exercise price of $2.1235 per share"
+        }
+      ]
+    }
+  ],
   "scale": {},
   "split_leads": [
     {
@@ -30,5 +47,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 0
+  "lead_count": 1
 }

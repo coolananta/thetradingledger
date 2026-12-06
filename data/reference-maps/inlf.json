@@ -1,11 +1,116 @@
 {
   "ticker": "INLF",
   "cik": 1991592,
-  "snapshot": "2026-12-04T20:53:35+00:00",
+  "snapshot": "2026-12-06T16:16:06+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
-  "leads": [],
+  "leads": [
+    {
+      "price": "0.0001",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026121997/ea0312889-424b5_inlif.htm",
+          "filed": "2026-11-19",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "ely, with a proportionate increase in the number of securities issuable upon exercise. In addition, on the Series C Reset Date, the Series C Warrants became exercisable at an exercise price of $0.0001 per share for a number of Class A Ordinary Shares that effectively repriced each investor’s purchase in the registered direct offering",
+          "match": "exercise price of $0.0001 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026110849/ea0307139-424b5_inlif.htm",
+          "filed": "2026-10-20",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "ate, and is subject to the same reset. The exercise price of Series B Warrants in connection with the reset is subject to a floor price of $0.51. Each Series C Warrant has an exercise price of $0.0001 per share and is initially exercisable for zero shares; on the Series C Reset Date the number of shares issuable will increase based o",
+          "match": "exercise price of $0.0001 per share"
+        }
+      ]
+    },
+    {
+      "price": "0.16012",
+      "unit": "share",
+      "kind": "purchase price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026121997/ea0312889-424b5_inlif.htm",
+          "filed": "2026-11-19",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "curities purchase agreement with 12 non-U.S. investors relating to the issuance and sale of an aggregate of 202,000,000 Class A ordinary shares (the “Purchased Shares”), at a purchase price of $0.16012 per share, for total gross proceeds of $32,344,240.00 (or RMB 225,617,246.12, converted at an exchange rate of RMB 6.9755 per US$1.0).",
+          "match": "purchase price of $0.16012 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026110849/ea0307139-424b5_inlif.htm",
+          "filed": "2026-10-20",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "curities purchase agreement with 12 non-U.S. investors relating to the issuance and sale of an aggregate of 202,000,000 Class A ordinary shares (the “Purchased Shares”), at a purchase price of $0.16012 per share, for total gross proceeds of $32,344,240.00 (or RMB 225,617,246.12, converted at an exchange rate of RMB 6.9755 per US$1.0).",
+          "match": "purchase price of $0.16012 per share"
+        }
+      ]
+    },
+    {
+      "price": "0.3",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026121997/ea0312889-424b5_inlif.htm",
+          "filed": "2026-11-19",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "e one Unit (each consisting of one Class A Ordinary Share (or one pre-funded warrant in lieu thereof) and one Series A Warrant to purchase one Class A Ordinary Share), at the exercise price of $0.30 per share as amended by the Warrant Amendment on November 18, 2026, assuming full exercise for Series B Warrants and no exercise of th",
+          "match": "exercise price of $0.30 per share"
+        }
+      ]
+    },
+    {
+      "price": "1.6",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026121997/ea0312889-424b5_inlif.htm",
+          "filed": "2026-11-19",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "re governed by New York law. Series A Warrants Duration and Exercise Price. Each Series A Warrant will be immediately exercisable for one Class A Ordinary Share at an initial exercise price of $1.60 per share (100% of the offering price of each Class A Ordinary Share and accompanying Ordinary Warrants in this offering, the “Basis P",
+          "match": "exercise price of $1.60 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026110849/ea0307139-424b5_inlif.htm",
+          "filed": "2026-10-20",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "re governed by New York law. Series A Warrants Duration and Exercise Price. Each Series A Warrant will be immediately exercisable for one Class A Ordinary Share at an initial exercise price of $1.60 per share (100% of the offering price of each Class A Ordinary Share and accompanying Ordinary Warrants in this offering, the “Basis P",
+          "match": "exercise price of $1.60 per share"
+        }
+      ]
+    },
+    {
+      "price": "2.58",
+      "unit": "share",
+      "kind": "purchase price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026121997/ea0312889-424b5_inlif.htm",
+          "filed": "2026-11-19",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "rchase agreement with Kerui Enterprise Limited (“Kerui”) relating to the issuance and sale of an aggregate of 40,000 Class B Ordinary Shares (the “Class B PIPE Shares”), at a purchase price of $2.58 per share, for an aggregate purchase price of $103,200 (the “Class B PIPE Transaction”). The Class B PIPE Transaction was a private pl",
+          "match": "purchase price of $2.58 per share"
+        }
+      ]
+    }
+  ],
   "scale": {},
   "split_leads": [
     {
@@ -19,10 +124,16 @@
       "form": "6-K",
       "source": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026111362/ea0309124-6k_inlif.htm",
       "excerpt": "going, if at any time while the Series A Warrants and Series B Warrants are outstanding, there occurs any share split, share dividend, reverse share split, or share combination, recapitalization or other similar transaction involving the Class A Ordinary Shares (each, a “Share Combination Event”, and the date of such Share Combination Event ("
+    },
+    {
+      "filed": "2026-10-20",
+      "form": "424B5",
+      "source": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026110849/ea0307139-424b5_inlif.htm",
+      "excerpt": "a Share Combination Event adjustment provision. If, while the Series A Warrants and Series B Warrants remain outstanding, we effect a reverse share split, share combination, recapitalization or similar transaction involving our Class A Ordinary Shares (a “Share Combination Event”), then, the exercise price of the Series A Warrants and Series"
     }
   ],
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 0
+  "lead_count": 5
 }

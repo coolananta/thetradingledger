@@ -1,6 +1,6 @@
 {
   "counts": {
-    "effect": 86,
+    "effect": 87,
     "prospectus": 131,
     "registration": 130,
     "offering": 4,
@@ -9,7 +9,7 @@
     "convertible": 1,
     "atm": 1
   },
-  "total": 359,
+  "total": 360,
   "groups": {
     "effect": "Effectiveness notices",
     "prospectus": "Prospectus filings",
@@ -54,6 +54,17 @@
       "detail": "Prospectus filing; not proof of a completed offering.",
       "source": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526486942/0001193125-26-486942-index.html",
       "accession": "0001193125-26-486942"
+    },
+    {
+      "id": "1066923:9999999995-26-003693:effect",
+      "cik": 1066923,
+      "ticker": "FTFT",
+      "date": "2026-12-03",
+      "group": "effect",
+      "form": "EFFECT",
+      "detail": "Notice of effectiveness; not proof of issuance.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1066923/999999999526003693/9999999995-26-003693-index.html",
+      "accession": "9999999995-26-003693"
     },
     {
       "id": "1875091:0001213900-26-126046:registration",
@@ -175,17 +186,6 @@
       "detail": "Notice of effectiveness; not proof of issuance.",
       "source": "https://www.sec.gov/Archives/edgar/data/1944902/999999999526003649/9999999995-26-003649-index.html",
       "accession": "9999999995-26-003649"
-    },
-    {
-      "id": "2030763:0001493152-26-054462:registration",
-      "cik": 2030763,
-      "ticker": "MEDS",
-      "date": "2026-11-27",
-      "group": "registration",
-      "form": "S-1/A",
-      "detail": "Registration filing or amendment.",
-      "source": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226054462/0001493152-26-054462-index.html",
-      "accession": "0001493152-26-054462"
     }
   ],
   "earliest": "2024-11-14",

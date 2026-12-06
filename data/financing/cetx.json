@@ -5,19 +5,21 @@
   "company": "CEMTREX INC",
   "snapshot_checked_at": "2026-12-05T15:25:08+00:00",
   "counts": {
-    "primary": 0,
+    "primary": 1,
     "excerpt": 7,
-    "metadata": 18
+    "metadata": 17
   },
-  "term_count": 0,
+  "term_count": 5,
   "topics": [
+    "ATM",
     "Convertible securities",
     "Offering",
+    "Resale",
     "Reverse split",
     "Warrants"
   ],
   "latest_evidence": "2026-12-01",
-  "amount_count": 0,
+  "amount_count": 2,
   "records": [
     {
       "accession": "0001437749-26-038564",
@@ -254,10 +256,82 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226001104/0001493152-26-001104-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226001104/form424b5.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
-      "amounts": []
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.85",
+          "unit": "share",
+          "match": "exercise price of $0.85 per share",
+          "excerpt": "of (i) 554,705 units (the “Common Units”), each consisting of one share of common stock of the Company (“Common Stock”), a warrant to purchase one share of common stock at an exercise price of $0.85 per share, which warrant will expire on the two-and-a-half year anniversary of the original issuance date (the “Series A Warrants”), a"
+        },
+        {
+          "kind": "purchase price",
+          "price": "2.25",
+          "unit": "share",
+          "match": "purchase price of $2.25 per share",
+          "excerpt": "ursuant to which the Company issued and sold, in a registered direct offering, shares of common stock and pre-funded warrants to purchase shares of common stock at a combined purchase price of $2.25 per share (or $2.249 per pre-funded warrant, representing a $0.001 exercise price per underlying share), for aggregate gross proceeds"
+        },
+        {
+          "kind": "purchase price",
+          "price": "2.722",
+          "unit": "share",
+          "match": "purchase price of $2.722 per share",
+          "excerpt": "hares of our common stock, par value $0.001 per share (or, at the election of the purchaser, pre-funded warrants to purchase shares of our common stock in lieu thereof), at a purchase price of $2.722 per share of common stock or $2.721 per pre-funded warrant. Common stock to be outstanding after the offering Approximately 10,070,059"
+        },
+        {
+          "kind": "public offering price",
+          "price": "2.722",
+          "unit": "share",
+          "match": "public offering price of $2.722 per share",
+          "excerpt": "re” is net tangible book value divided by the total number of shares outstanding as of that date. After giving effect to our sale of 1,469,507 shares of our common stock at a public offering price of $2.722 per share, and after deducting offering expenses payable by us of approximately $50,000, our pro forma net tangible book value as of S"
+        },
+        {
+          "kind": "exercise price",
+          "price": "0.001",
+          "unit": "share",
+          "match": "exercise price of $0.001 per share",
+          "excerpt": "orated by reference herein. The following summary is qualified in its entirety by reference to the full text of the form of Pre-Funded Warrant. Each Pre-Funded Warrant has an exercise price of $0.001 per share of common stock, is immediately exercisable upon issuance, and will remain exercisable until exercised in full. There is no"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "fer and sale of securities in the prospectus supplement. We may also sell equity securities covered by this registration statement in “at the market offerings.” Underwriters may offer and sell the securities at a fixed price or prices, which may be changed. Underwriters may also offer and sell securities at market prices, at prices related to ma"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "nt No. 333-283995 Prospectus Supplement (To Prospectus dated February 3, 2025) CEMTREX, INC. $4,000,000 of Common Stock (or Pre-Funded Warrants in Lieu Thereof) Cemtrex, Inc. (the “Company,” “we,” “us,” or ‘our”) is offering and selling up to $4,000,000 in aggregate offering price of shares of our common stock, par value $0.001 per"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "stock split effective September 29, 2025, which reduced outstanding shares but increased dilution potential from existing warrants and convertible debt. ■ Our securities may experience extreme price and volume fluctuations, which could lead to costly litigation for us and make an investment in us less appealing. ■ We face ongoing Nasdaq li"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "ares of Common Stock (the “Pre-Funded Warrants”) in lieu of shares of Common Stock, to a single accredited institutional investor in a registered direct offering (this “Offering”). The shares of Common Stock and Pre-Funded Warrants are being offered pursuant to our effective shelf registration statement on Form S-3 (Registration No. 333-283995) (the"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "tion of the securities may be deemed to be underwriters, and any discounts and commissions they receive and any profit they realize on resale of the securities may be deemed to be underwriting discounts and commissions. We may enter into agreements with underwriters, dealers and agents providing them indemnification against and cont"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "fering, and $6 million through three subsequent registered direct offerings in December 2025, and (vi) effected a 60:1, 35:1, and 15:1 reverse stock split on our common stock to remain trading on the Nasdaq Capital Markets, and improve our ability to potentially raise capital through equity offerings that we may use to satisfy debt. In the ev"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Reported sale wording",
+          "match": "issued 2,500,609 shares of its common stock",
+          "excerpt": "as such as missile defense modernization and resilient space infrastructure. December 2025 Debt Exchange and Warrant Exercises On December 8, 2025, the Company issued 2,500,609 shares of its common stock pursuant to exchange agreements with certain lenders to satisfy $6,084,000 of outstanding debt. Additionally, during December 2025, the Company issue"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $2,000,000",
+          "excerpt": "are and pre-funded warrants to purchase 356,667 shares of common stock at $2.999 per warrant (with a $0.001 exercise price per underlying share), for aggregate gross proceeds of $2,000,000 (net proceeds approximately $1,950,000 after estimated expenses). The pre-funded warrants are immediately exercisable, have no expiration date, and i"
+        }
+      ]
     },
     {
       "accession": "0001493152-26-001101",

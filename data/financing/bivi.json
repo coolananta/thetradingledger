@@ -5,11 +5,11 @@
   "company": "BIOVIE INC.",
   "snapshot_checked_at": "2026-12-05T15:25:10+00:00",
   "counts": {
-    "primary": 0,
-    "excerpt": 6,
+    "primary": 1,
+    "excerpt": 5,
     "metadata": 19
   },
-  "term_count": 2,
+  "term_count": 4,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -18,7 +18,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-11-24",
-  "amount_count": 1,
+  "amount_count": 2,
   "records": [
     {
       "accession": "9999999995-26-003682",
@@ -157,24 +157,39 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000457/0001520138-26-000457-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000457/bivi-424b5.htm",
       "stage": "Prospectus filing",
-      "coverage": "excerpt",
-      "terms": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "1.70",
+          "unit": "share",
+          "match": "exercise price of $1.70 per share",
+          "excerpt": "of common stock (the “Common Warrant Shares”), representing 100% of the number of Shares and Pre-Funded Warrants purchased in this offering. Each Common Warrant will have an exercise price of $1.70 per share, will be exercisable beginning on the date that is six months following the date of issuance and will expire on the five-yea"
+        },
+        {
+          "kind": "exercise price",
+          "price": "0.0001",
+          "unit": "share",
+          "match": "exercise price of $0.0001 per share",
+          "excerpt": "the right to acquire shares of common stock at a fixed price. Specifically, a holder may exercise its right to acquire common stock under the Pre-Funded Warrants by paying an exercise price of $0.0001 per share, subject to certain adjustments. Following this offering, the market value of the Pre-Funded Warrants is uncertain, and ther"
+        }
+      ],
       "topics": [
         {
           "topic": "ATM",
           "excerpt": "onsiderations even if we believe we have sufficient funds for our current or future operating plans, including through sales under our at-the-market sales agreement with A.G.P. To the extent that additional capital is raised through the sale of equity or convertible debt securities, the issuance of these securities could result in further dil"
         },
         {
-          "topic": "Convertible securities",
-          "excerpt": "ales under our at-the-market sales agreement with A.G.P. To the extent that additional capital is raised through the sale of equity or convertible debt securities, the issuance of these securities could result in further dilution to our stockholders or result in d"
+          "topic": "Warrants",
+          "excerpt": ". 333-296924 PROSPECTUS SUPPLEMENT (To the Prospectus Dated June 29, 2026) 960,000 Shares of Class A Common Stock 2,002,500 Pre-Funded Warrants to Purchase up to 2,002,500 Shares of Class A Common Stock 2,002,500 Shares of Class A Common Stock Underlying the Pre-Funded Warrants We are offering 960,000 shares (the “Shares”) of our C"
         },
         {
-          "topic": "Warrants",
-          "excerpt": "less exercise of 380,000 outstanding pre-funded warrants from August 12, 2026 through August 13, 2026, and the sale of 159,940 shares of common stock under our at-the-market sales agreement with A.G.P. during the three months ended September 30,"
+          "topic": "Convertible securities",
+          "excerpt": "ales under our at-the-market sales agreement with A.G.P. To the extent that additional capital is raised through the sale of equity or convertible debt securities, the issuance of these securities could result in further dilution to our stockholders or result in downward pressure on the price of our common stock. Sales of a substantial num"
         },
         {
           "topic": "Offering",
-          "excerpt": "arrants (the “Pre-Funded Warrant Shares” and, together with the Shares and the Pre-Funded Warrants, the “Securities”). In a concurrent private placement (the “Concurrent Private Placement”), we are also selling to the purchasers of Shares and Pre-Funded Warrants in this offering 2,962,500 warrants (the “Common Warrants”) to purchase up to a"
+          "excerpt": "ock, in lieu of Shares, directly to one or more investors pursuant to this prospectus supplement and the accompanying prospectus and a securities purchase agreement, dated November 3, 2026 (the “Purchase Agreement”), between us and the purchaser or purchasers named therein. The offering price for each Share is $1.60, and the offering price for each Pre"
         },
         {
           "topic": "Resale",
@@ -184,8 +199,13 @@
       "amounts": [
         {
           "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $5.04 million",
+          "excerpt": "exercise of the Common Warrants issued in the Concurrent Private Placement. If all of the Common Warrants were exercised for cash, we would receive additional gross proceeds of approximately $5.04 million. We cannot predict when or if the Common Warrants will be exercised, and it is possible that the Common Warrants may expire and never be exercised. W"
+        },
+        {
+          "kind": "Reported proceeds wording",
           "match": "net proceeds of approximately $140,000",
-          "excerpt": ", 2026, and the sale of 159,940 shares of common stock under our at-the-market sales agreement with A.G.P. during the three months ended September 30, 2026 for net proceeds of approximately $140,000, our as adjusted net tangible book value as of June 30, 2026 would be $11.6 million or $1.33 per share of common st"
+          "excerpt": ", 2026, and the sale of 159,940 shares of common stock under our at-the-market sales agreement with A.G.P. during the three months ended September 30, 2026 for net proceeds of approximately $140,000, our as adjusted net tangible book value as of June 30, 2026 would be $11.6 million or $1.33 per share of common stock. After giving further effect t"
         }
       ]
     },

@@ -3916,6 +3916,17 @@
     "accession": "0001213900-26-126046"
   },
   {
+    "id": "1066923:9999999995-26-003693:effect",
+    "cik": 1066923,
+    "ticker": "FTFT",
+    "date": "2026-12-03",
+    "group": "effect",
+    "form": "EFFECT",
+    "detail": "Notice of effectiveness; not proof of issuance.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1066923/999999999526003693/9999999995-26-003693-index.html",
+    "accession": "9999999995-26-003693"
+  },
+  {
     "id": "1671584:0001193125-26-486942:prospectus",
     "cik": 1671584,
     "ticker": "APVO",

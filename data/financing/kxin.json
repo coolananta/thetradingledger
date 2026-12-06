@@ -5,9 +5,9 @@
   "company": "Kaixin Holdings",
   "snapshot_checked_at": "2026-12-05T15:24:48+00:00",
   "counts": {
-    "primary": 0,
+    "primary": 1,
     "excerpt": 6,
-    "metadata": 19
+    "metadata": 18
   },
   "term_count": 0,
   "topics": [
@@ -322,9 +322,26 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465924118650/0001104659-24-118650-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1713539/000110465924118650/tm2428466d1_424b5.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "Share Capital 29 Description of Ordinary Shares 38 Description of Preferred Shares 39 Description of Debt Securities 40 Description of Warrants 42 Description of Rights 47 Description of Units 48 Plan of Distribution 49 Selling Securityholders 51 Taxation 54 Expenses 54 Material Contracts 54 Material Changes 54 Legal Matters 54 Exp"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "equivalents 628 4,128 Total Assets 64,600 68,100 Total Liabilities 15,358 15,357 Shareholders’ Equity: Ordinary Shares 44 96 Series D convertible preferred shares and Series F convertible preferred shares 2 2 Additional paid-in capital 404,749 408,197 Statutory reserve 8 8 Accumulated deficit (341,941 ) (341,941 ) Accumulated other comprehensi"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "ugust 11, 2023) Kaixin Holdings 1,166,667 Ordinary Shares Pursuant to this prospectus supplement and the accompanying prospectus and a securities purchase agreement dated November 13, 2024 (the “Securities Purchase Agreement”), we are offering 1,166,667 ordinary shares of the Company, par value of US$0.045 per share (the “Ordinary Shares”), at a purcha"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "and agents participating in the distribution of the securities may be deemed to be underwriters, and compensation received by them on resale of the securities may be deemed to be underwriting discounts and commissions under the Securities Act. If such dealers or agents were deemed to be underwriters, they may be subject to statutor"
+        }
+      ],
       "amounts": []
     },
     {

@@ -7,7 +7,7 @@
     "ticker": "GOVX",
     "cik": 832489,
     "company": "GeoVax Labs, Inc.",
-    "checked_at": "2026-12-04T20:53:28+00:00",
+    "checked_at": "2026-12-06T16:15:58+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000832489.json",
     "shares_history": [
       {
@@ -365,7 +365,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 832489,
-    "checked_at": "2026-12-04T20:53:28+00:00",
+    "checked_at": "2026-12-06T16:15:58+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

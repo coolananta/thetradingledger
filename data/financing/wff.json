@@ -3,10 +3,10 @@
   "ticker": "WFF",
   "cik": 1980210,
   "company": "WF Holding Ltd",
-  "snapshot_checked_at": "2026-12-04T20:53:43+00:00",
+  "snapshot_checked_at": "2026-12-06T16:16:14+00:00",
   "counts": {
-    "primary": 0,
-    "excerpt": 6,
+    "primary": 3,
+    "excerpt": 3,
     "metadata": 19
   },
   "term_count": 4,
@@ -30,7 +30,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026113160/0001213900-26-113160-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026113160/ea0309924-6k_wfholding.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
@@ -39,7 +39,7 @@
         },
         {
           "topic": "Offering",
-          "excerpt": "to the Ordinary Share Purchase Warrant As previously disclosed, on October 14, 2026, WF Holding Limited (the “Company”) entered into a securities purchase agreement (the “Purchase Agreement”) with certain investors in connection with a registered direct offering of up"
+          "excerpt": "to the Ordinary Share Purchase Warrant As previously disclosed, on October 14, 2026, WF Holding Limited (the “Company”) entered into a securities purchase agreement (the “Purchase Agreement”) with certain investors in connection with a registered direct offering of up to 12,000,000 units and up to an additional 12,000,000 units pursuant to an additiona"
         }
       ],
       "amounts": []
@@ -52,12 +52,16 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026113145/0001213900-26-113145-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026113145/ea0309923-424b5_wfholding.htm",
       "stage": "Prospectus filing",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
           "topic": "Warrants",
           "excerpt": "October 14, 2026 and Prospectus dated June 10, 2026) Up to 12,000,000 Units, each consisting of one Ordinary Share, or one Pre-Funded Warrant to purchase one Ordinary Share in lieu thereof, and one Warrant to purchase one Ordinary Share 12,000,000 Ordinary Shares, or Pre-Funded Warrants to purchase Ordinary Shares in lieu thereof"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "arrant”) to purchase one Ordinary Share, and (ii) one ordinary warrant (the “Ordinary Warrant”), pursuant to the terms of that certain securities purchase agreement dated October 14, 2026 (the “Securities Purchase Agreement”) by and between us and the investors named therein. The Prior Prospectuses also registered up to 108,000,000 Ordinary Shares issu"
         }
       ],
       "amounts": []
@@ -70,7 +74,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026112759/0001213900-26-112759-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026112759/ea0309803-6k_wfholding.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [
         {
           "kind": "exercise price",
@@ -87,7 +91,7 @@
         },
         {
           "topic": "Offering",
-          "excerpt": "4, 2026, WF Holding Limited (the “Company”) entered into a securities purchase agreement (the “Purchase Agreement”) with certain investors in connection with a registered direct offering for the offer and sale of 12,000,000 units (each, a “Unit”), with each Unit consisting of ("
+          "excerpt": "ned in this Current Report on Form 6-K As previously disclosed, on October 14, 2026, WF Holding Limited (the “Company”) entered into a securities purchase agreement (the “Purchase Agreement”) with certain investors in connection with a registered direct offering for the offer and sale of 12,000,000 units (each, a “Unit”), with each Unit consisting of ("
         }
       ],
       "amounts": []

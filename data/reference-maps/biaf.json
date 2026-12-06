@@ -5,7 +5,40 @@
   "chain": [],
   "mapped": [],
   "other": [],
-  "leads": [],
+  "leads": [
+    {
+      "price": "0.23",
+      "unit": "share",
+      "kind": "conversion price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226055272/form424b3.htm",
+          "filed": "2026-12-03",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "k when, as and if such dividends are paid on shares of the Common Stock. Conversion The Series B Preferred Stock will be convertible into shares of Common Stock at an initial conversion price of $0.23 per share (the “Conversion Price”). Each share of Series B Preferred Stock shall be convertible into such number of shares of Common S",
+          "match": "conversion price of $0.23 per share"
+        }
+      ]
+    },
+    {
+      "price": "6.122",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226055272/form424b3.htm",
+          "filed": "2026-12-03",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "the Conversion Price will be reduced to such new issuance price subject to a floor price of $0.10. Warrants Private Placement Warrants The Private Placement Warrants have an exercise price of $6.122 per share and are exercisable commencing on the date of stockholder approval (the “Initial Exercise Date”) and for a period of five ye",
+          "match": "exercise price of $6.122 per share"
+        }
+      ]
+    }
+  ],
   "scale": {},
   "split_leads": [
     {
@@ -30,5 +63,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 0
+  "lead_count": 2
 }
