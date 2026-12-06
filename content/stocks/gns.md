@@ -7,7 +7,7 @@
     "ticker": "GNS",
     "cik": 1847806,
     "company": "Genius Group Ltd",
-    "checked_at": "2026-12-03T15:06:05+00:00",
+    "checked_at": "2026-12-05T15:25:12+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001847806.json",
     "shares_history": [
       {
@@ -311,7 +311,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1847806,
-    "checked_at": "2026-12-03T15:06:05+00:00",
+    "checked_at": "2026-12-05T15:25:12+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

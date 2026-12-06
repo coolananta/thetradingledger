@@ -3,10 +3,10 @@
   "ticker": "IMCC",
   "cik": 1792030,
   "company": "IM Cannabis Corp.",
-  "snapshot_checked_at": "2026-12-02T10:57:32+00:00",
+  "snapshot_checked_at": "2026-12-05T15:24:43+00:00",
   "counts": {
     "primary": 0,
-    "excerpt": 6,
+    "excerpt": 7,
     "metadata": 19
   },
   "term_count": 0,
@@ -17,9 +17,31 @@
     "Reverse split",
     "Warrants"
   ],
-  "latest_evidence": "2026-11-10",
+  "latest_evidence": "2026-12-02",
   "amount_count": 0,
   "records": [
+    {
+      "accession": "0001178913-26-005464",
+      "filed": "2026-12-02",
+      "form": "6-K",
+      "file_number": "001-40065",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005464/0001178913-26-005464-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005464/zk2636528.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "rchase Price will be satisfied at closing through the issuance of Company common shares (the “ Consideration Shares ”), and pre-funded warrants issued in lieu of the Consideration Shares (the “ Pre-Funded Warrants ”, together with the Consideration Shares and the common shares issuable on exercise of the Pre-Funded Warrants, the “"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "y will acquire 51% of the issued and outstanding share capital of SDI on a fully diluted basis (the “ Purchased Shares ”) from certain selling shareholders of SDI (the \"Selling Shareholders \"). The purchase price for the Purchased Shares will equal 51% of SDI's valuation of approximately US$6.4 million, as determined by an independent valuatio"
+        }
+      ],
+      "amounts": []
+    },
     {
       "accession": "0001178913-26-005308",
       "filed": "2026-11-20",

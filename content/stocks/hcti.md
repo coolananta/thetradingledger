@@ -7,7 +7,7 @@
     "ticker": "HCTI",
     "cik": 1839285,
     "company": "Healthcare Triangle, Inc.",
-    "checked_at": "2026-12-03T15:05:56+00:00",
+    "checked_at": "2026-12-05T15:25:02+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001839285.json",
     "shares_history": [
       {
@@ -376,7 +376,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1839285,
-    "checked_at": "2026-12-03T15:05:56+00:00",
+    "checked_at": "2026-12-05T15:25:02+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

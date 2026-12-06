@@ -3,10 +3,10 @@
   "ticker": "NXL",
   "cik": 1527352,
   "company": "Nexalin Technology, Inc.",
-  "snapshot_checked_at": "2026-12-03T15:06:09+00:00",
+  "snapshot_checked_at": "2026-12-05T15:25:15+00:00",
   "counts": {
     "primary": 2,
-    "excerpt": 4,
+    "excerpt": 5,
     "metadata": 19
   },
   "term_count": 5,
@@ -22,6 +22,19 @@
   "latest_evidence": "2026-11-12",
   "amount_count": 7,
   "records": [
+    {
+      "accession": "0001829126-26-013154",
+      "filed": "2026-12-04",
+      "form": "8-K",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013154/0001829126-26-013154-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013154/nexalintec_8k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
     {
       "accession": "0001829126-26-012319",
       "filed": "2026-11-12",

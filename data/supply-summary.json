@@ -20,7 +20,7 @@
   "warrants": {
     "title": "Warrant reference prices",
     "description": "Source-reviewed warrant terms and stated exercise prices; amounts are not necessarily outstanding today.",
-    "count": 191,
+    "count": 192,
     "issuers": 53,
     "verified": 4,
     "recent": 0,
@@ -29,9 +29,9 @@
   "effect": {
     "title": "SEC EFFECT tracker",
     "description": "SEC notices of effectiveness by exact filing number, not evidence that shares were sold.",
-    "count": 81,
+    "count": 80,
     "issuers": 48,
-    "verified": 81,
+    "verified": 80,
     "recent": 16,
     "indexable": true
   },

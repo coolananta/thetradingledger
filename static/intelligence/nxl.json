@@ -2,7 +2,7 @@
   "ticker": "NXL",
   "company": "Nexalin Technology, Inc.",
   "cik": 1527352,
-  "checked_at": "2026-12-03T15:06:09+00:00",
+  "checked_at": "2026-12-05T15:25:15+00:00",
   "shares_history": [
     {
       "asof": "2024-05-09",
@@ -90,6 +90,14 @@
     }
   ],
   "filings": [
+    {
+      "form": "8-K",
+      "filed": "2026-12-04",
+      "accession": "0001829126-26-013154",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013154/0001829126-26-013154-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013154/nexalintec_8k.htm"
+    },
     {
       "form": "10-Q",
       "filed": "2026-11-12",
@@ -283,14 +291,6 @@
       "file_number": "001-41507",
       "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626000513/0001829126-26-000513-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626000513/nexalintech_8k.htm"
-    },
-    {
-      "form": "8-K",
-      "filed": "2025-12-05",
-      "accession": "0001829126-25-009755",
-      "file_number": "001-41507",
-      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912625009755/0001829126-25-009755-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912625009755/nexalintech_8k.htm"
     }
   ],
   "financials": {
@@ -353,6 +353,16 @@
     }
   ],
   "filing_items": {
+    "0001829126-26-013154": [
+      {
+        "code": "8.01",
+        "label": "Other events"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
     "0001829126-26-012319": [],
     "9999999995-26-003253": [],
     "0001829126-26-010913": [],
@@ -528,16 +538,6 @@
         "code": "9.01",
         "label": "Financial statements and exhibits"
       }
-    ],
-    "0001829126-25-009755": [
-      {
-        "code": "8.01",
-        "label": "Other events"
-      },
-      {
-        "code": "9.01",
-        "label": "Financial statements and exhibits"
-      }
     ]
   },
   "reviewed": [
@@ -588,6 +588,22 @@
     }
   ],
   "documents": [
+    {
+      "form": "8-K",
+      "filed": "2026-12-04",
+      "accession": "0001829126-26-013154",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013154/0001829126-26-013154-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013154/nexalintec_8k.htm",
+      "financing": [],
+      "catalysts": [
+        {
+          "category": "Commercial agreement",
+          "excerpt": "and Section 21E of the Exchange Act, including statements regarding the anticipated benefits and performance of the Agreement, the placement and fulfillment of purchase orders, the timing of the clinical pilot program, the establishment of local manufacturing in Brazil, the Distributor’s ability to satisfy the performance requirements, and the transfer, maintenance or receipt of regulatory approvals i",
+          "qualifiers": []
+        }
+      ]
+    },
     {
       "form": "10-Q",
       "filed": "2026-11-12",

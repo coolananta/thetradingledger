@@ -7,7 +7,7 @@
     "ticker": "IMCC",
     "cik": 1792030,
     "company": "IM Cannabis Corp.",
-    "checked_at": "2026-12-02T10:57:32+00:00",
+    "checked_at": "2026-12-05T15:24:43+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001792030.json",
     "shares_history": [
       {
@@ -54,6 +54,14 @@
       }
     ],
     "filings": [
+      {
+        "form": "6-K",
+        "filed": "2026-12-02",
+        "accession": "0001178913-26-005464",
+        "file_number": "001-40065",
+        "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005464/0001178913-26-005464-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005464/zk2636528.htm"
+      },
       {
         "form": "6-K",
         "filed": "2026-11-20",
@@ -247,14 +255,6 @@
         "file_number": "001-40065",
         "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326003246/0001178913-26-003246-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326003246/zk2635570.htm"
-      },
-      {
-        "form": "EFFECT",
-        "filed": "2026-06-16",
-        "accession": "9999999995-26-002025",
-        "file_number": "333-296637",
-        "url": "https://www.sec.gov/Archives/edgar/data/1792030/999999999526002025/9999999995-26-002025-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1792030/999999999526002025/xslEFFECTX01/primary_doc.xml"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -312,28 +312,22 @@
           "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004583/0001178913-26-004583-index.html"
         }
       ]
-    },
-    {
-      "file_number": "333-296637",
-      "status": "Effectiveness notice observed; current applicability unverified",
-      "latest_date": "2026-06-16",
-      "events": [
-        {
-          "form": "EFFECT",
-          "filed": "2026-06-16",
-          "accession": "9999999995-26-002025",
-          "url": "https://www.sec.gov/Archives/edgar/data/1792030/999999999526002025/9999999995-26-002025-index.html"
-        }
-      ]
     }
   ],
   "reference_prices": [],
   "profile": {
     "cik": 1792030,
-    "checked_at": "2026-12-02T10:57:32+00:00",
+    "checked_at": "2026-12-05T15:24:43+00:00",
     "financial": {},
     "metrics": {},
     "events": [
+      {
+        "filed": "2026-12-02",
+        "form": "6-K",
+        "accession": "0001178913-26-005464",
+        "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005464/zk2636528.htm",
+        "items": []
+      },
       {
         "filed": "2026-11-20",
         "form": "6-K",
@@ -469,6 +463,44 @@
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-12-02",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005464/zk2636528.htm",
+        "accession": "0001178913-26-005464",
+        "file_number": "001-40065",
+        "hits": [
+          {
+            "excerpt": "Purchase Price ”). The Purchase Price will be satisfied at closing through the issuance of Company common shares (the “ Consideration Shares ”), and pre-funded warrants issued in lieu of the Consideration Shares (the “ Pre-Funded Warrants ”, together with the Consideration Shares and the common shares issuable on exercise of the Pre-Funded Warrants, the “ Consideration Securities ”). The Conside",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ough the issuance of Company common shares (the “ Consideration Shares ”), and pre-funded warrants issued in lieu of the Consideration Shares (the “ Pre-Funded Warrants ”, together with the Consideration Shares and the common shares issuable on exercise of the Pre-Funded Warrants, the “ Consideration Securities ”). The Consideration Shares, together with the common shares underlying the Pre-Fund",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-12-02",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005464/zk2636528.htm",
+        "accession": "0001178913-26-005464",
+        "file_number": "001-40065",
+        "hits": [
+          {
+            "excerpt": "the Agreement, the Company will acquire 51% of the issued and outstanding share capital of SDI on a fully diluted basis (the “ Purchased Shares ”) from certain selling shareholders of SDI (the \"Selling Shareholders \"). The purchase price for the Purchased Shares will equal 51% of SDI's valuation of approximately US$6.4 million, as determined by an independent valuation firm appointed by the Company, or appr",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "quire 51% of the issued and outstanding share capital of SDI on a fully diluted basis (the “ Purchased Shares ”) from certain selling shareholders of SDI (the \"Selling Shareholders \"). The purchase price for the Purchased Shares will equal 51% of SDI's valuation of approximately US$6.4 million, as determined by an independent valuation firm appointed by the Company, or approximately US$3.27 million (the “ P",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "Warrants",
@@ -817,7 +849,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "reviewed_context": [],
   "journal_posts": [
