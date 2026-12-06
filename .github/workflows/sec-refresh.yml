@@ -31,6 +31,7 @@ jobs:
           python scripts/review_queue.py
           python -m engine.intelligence --online --documents 6 --selection .sec-cache/refreshed.json
           python -m engine.profile --online --selection .sec-cache/refreshed.json
+          python -m engine.financing --online --budget 48 --seconds 180
       - name: Validate
         run: |
           python -m unittest discover -s tests -v
@@ -48,11 +49,13 @@ jobs:
           node scripts/test_historical.cjs public
           node scripts/test_desk.cjs public
           node scripts/test_calculators.cjs public
+          node scripts/test_financing.cjs public
+          node scripts/test_reference_map.cjs public
       - name: Save reviewed-source metadata and generated pages
         run: |
           git config user.name "Trading Ledger SEC refresh"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/journal-universe.json data/discovery-state.json data/sec data/profile-research.json content/stocks content/research data/supply-summary.json data/supply-recent.json data/historical-events.json data/historical-summary.json data/desk-activity.json static/supply static/intelligence
+          git add data/journal-universe.json data/discovery-state.json data/sec data/profile-research.json content/stocks content/research data/supply-summary.json data/supply-recent.json data/historical-events.json data/historical-summary.json data/desk-activity.json data/financing data/reference-maps static/supply static/intelligence
           git diff --cached --quiet || git commit -m "Refresh SEC disclosure snapshots"
           git push
       - name: Preserve private review queue

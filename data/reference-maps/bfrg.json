@@ -1,0 +1,46 @@
+{
+  "ticker": "BFRG",
+  "cik": 1829247,
+  "snapshot": "2026-12-03T15:06:23+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [],
+  "scale": {},
+  "split_leads": [
+    {
+      "filed": "2026-11-25",
+      "form": "8-K",
+      "source": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226054121/form8-k.htm",
+      "excerpt": "er Events. On November 25, 2026, BullFrog AI Holdings, Inc. (the “Company”) issued a press release announcing a one-for-ten (1-for-10) reverse stock split of the Company’s issued and outstanding common stock, par value $0.00001 per share. A copy of the press release is filed herewith as Exhibit 99.1 to this Current Report on Form 8-K and is i"
+    },
+    {
+      "filed": "2026-11-13",
+      "form": "10-Q",
+      "source": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026073811/bfrg-20260930.htm",
+      "excerpt": "iod, the Company provided notice to Nasdaq that, if not cured organically, it intended to cure the bid price deficiency by effecting a reverse stock split prior to the end of the Second Compliance Period. Notably, at a Special Meeting of Stockholders in October 2025, the Company received stockholder approval to effect a reverse stock split at"
+    },
+    {
+      "filed": "2026-08-20",
+      "form": "8-K",
+      "source": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026058143/bfrg-20260818.htm",
+      "excerpt": "iod, the Company provided notice to Nasdaq that, if not cured organically, it intended to cure the bid price deficiency by effecting a reverse stock split prior to the end of the Second Compliance Period. Notably, at a Special Meeting of Stockholders in October 2025, the Company received stockholder approval to effect a reverse stock split at"
+    },
+    {
+      "filed": "2026-08-14",
+      "form": "10-Q",
+      "source": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026057121/bfrg-20260630.htm",
+      "excerpt": "il the completion of the appeal process. While the Company plans to review all available options, including, if necessary, effecting a reverse stock split, there can be no assurance that the Company will regain compliance with the Minimum Bid Price Requirement during the compliance period, secure a second 180 -day period to regain compliance"
+    },
+    {
+      "filed": "2026-07-06",
+      "form": "424B3",
+      "source": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226032150/form424b3.htm",
+      "excerpt": "ing requirements. Notably, at a Special Meeting of Stockholders in October 2025, the Company received stockholder approval to effect a reverse stock split at a ratio of not less than 1-to-2 and not more than 1-to-15, such ratio and timing to be determined in the discretion of the Company’s Board of Directors. The Company intends to monitor th"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 0
+}

@@ -1,0 +1,28 @@
+{
+  "ticker": "INLF",
+  "cik": 1991592,
+  "snapshot": "2026-12-04T20:53:35+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [],
+  "scale": {},
+  "split_leads": [
+    {
+      "filed": "2026-11-19",
+      "form": "424B5",
+      "source": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026121997/ea0312889-424b5_inlif.htm",
+      "excerpt": "a Share Combination Event adjustment provision. If, while the Series A Warrants and Series B Warrants remain outstanding, we effect a reverse share split, share combination, recapitalization or similar transaction involving our Class A Ordinary Shares (a “Share Combination Event”), then, the exercise price of the Series A Warrants and Series"
+    },
+    {
+      "filed": "2026-10-21",
+      "form": "6-K",
+      "source": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026111362/ea0309124-6k_inlif.htm",
+      "excerpt": "going, if at any time while the Series A Warrants and Series B Warrants are outstanding, there occurs any share split, share dividend, reverse share split, or share combination, recapitalization or other similar transaction involving the Class A Ordinary Shares (each, a “Share Combination Event”, and the date of such Share Combination Event ("
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 0
+}

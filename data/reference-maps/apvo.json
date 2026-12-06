@@ -1,0 +1,40 @@
+{
+  "ticker": "APVO",
+  "cik": 1671584,
+  "snapshot": "2026-12-04T20:53:52+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [],
+  "scale": {},
+  "split_leads": [
+    {
+      "filed": "2026-12-03",
+      "form": "424B4",
+      "source": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526486942/apvo-2026-_november_424b.htm",
+      "excerpt": "r ended September 30, 2026 and we believe we are in compliance with the Stockholders’ Equity Rule. On December 29, 2025, we effected a reverse stock split of our Common Stock at the reverse split ratio of 1-for-18. Nasdaq requires that we maintain a minimum closing bid price of $1.00 per share, among other requirements. If the closing bid pri"
+    },
+    {
+      "filed": "2026-11-20",
+      "form": "S-1",
+      "source": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526470268/apvo-20261120.htm",
+      "excerpt": "r ended September 30, 2026 and we believe we are in compliance with the Stockholders’ Equity Rule. On December 29, 2025, we effected a reverse stock split of our Common Stock at the reverse split ratio of 1-for-18. Nasdaq requires that we maintain a minimum closing bid price of $1.00 per share, among other requirements. If the closing bid pri"
+    },
+    {
+      "filed": "2026-11-16",
+      "form": "10-Q",
+      "source": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526462265/apvo-20260930.htm",
+      "excerpt": "— — — — Issuances of common stock (3) 175,070 15 14,349 — 14,364 Payment in lieu of fractional shares in connection with the 1-for-20 reverse stock split effected on May 23, 2025 ( 1 ) — — — — Stock-based compensation — — ( 163 ) — ( 163 ) Net loss for the period — — — ( 6,204 ) ( 6,204 ) Balance at June 30, 2025 179,120 99 266,614 ( 260,189"
+    },
+    {
+      "filed": "2026-11-12",
+      "form": "8-K",
+      "source": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526458751/apvo-20261111.htm",
+      "excerpt": "n addition, the Company has agreed that, for a period of one year following the closing date of the Transaction, the ratio of its next reverse stock split will not exceed 1-for-10. The foregoing descriptions of the Inducement Letters and the Inducement Warrants do not purport to be complete and are qualified in their entirety by reference to"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 0
+}

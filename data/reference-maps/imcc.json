@@ -1,0 +1,22 @@
+{
+  "ticker": "IMCC",
+  "cik": 1792030,
+  "snapshot": "2026-12-02T10:57:32+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [],
+  "scale": {},
+  "split_leads": [
+    {
+      "filed": "2026-11-10",
+      "form": "F-3",
+      "source": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005120/zk2636369.htm",
+      "excerpt": "The Warrant does not provide for any adjustment to the exercise price or the number of shares issuable upon exercise in the event of a reverse share split (or similar consolidation), and the Warrant includes a “ratchet” provision that may reduce the exercise price in certain circumstances, each of which could adversely affect our shareholders"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 0
+}

@@ -1,0 +1,34 @@
+{
+  "ticker": "DARE",
+  "cik": 1401914,
+  "snapshot": "2026-12-04T20:54:07+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [],
+  "scale": {},
+  "split_leads": [
+    {
+      "filed": "2026-11-25",
+      "form": "8-K",
+      "source": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000059/dare-20261120.htm",
+      "excerpt": "e would need to provide written notice of our intention to cure the deficiency during the additional compliance period, by effecting a reverse stock split, if necessary. If we are not eligible for the additional compliance period or if it appears to the Staff that we will not be able to cure the deficiency, the Staff will provide written noti"
+    },
+    {
+      "filed": "2026-11-16",
+      "form": "10-Q",
+      "source": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000055/dare-20260930.htm",
+      "excerpt": "e would need to provide written notice of our intention to cure the deficiency during the additional compliance period, by effecting a reverse stock split, if necessary. If we are not eligible for the additional compliance period or if it appears to the Staff that we will not be able to cure the deficiency, the Staff will provide written noti"
+    },
+    {
+      "filed": "2026-10-02",
+      "form": "8-K",
+      "source": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000052/dare-20260928.htm",
+      "excerpt": "é would need to provide written notice of its intention to cure the deficiency during the additional compliance period, by effecting a reverse stock split, if necessary. If Daré is not eligible for the additional compliance period or if it appears to the Staff that Daré will not be able to cure the deficiency, the Staff will provide written n"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 0
+}

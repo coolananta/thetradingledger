@@ -1,0 +1,471 @@
+{
+  "version": 2,
+  "ticker": "BOXL",
+  "cik": 1624512,
+  "company": "Boxlight Corp",
+  "snapshot_checked_at": "2026-12-03T15:06:07+00:00",
+  "counts": {
+    "primary": 0,
+    "excerpt": 7,
+    "metadata": 18
+  },
+  "term_count": 0,
+  "topics": [
+    "ATM",
+    "Convertible securities",
+    "Equity line",
+    "Offering",
+    "Resale",
+    "Reverse split",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-12-02",
+  "amount_count": 1,
+  "records": [
+    {
+      "accession": "0001437749-26-038618",
+      "filed": "2026-12-02",
+      "form": "8-K",
+      "file_number": "001-37564",
+      "url": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926038618/0001437749-26-038618-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926038618/boxl20261202c_8k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Convertible securities",
+          "excerpt": "ion (the “Company”), issued a press release announcing that the Company closed the second tranche of its previously announced Series D Convertible Preferred Stock financing and received $2.0 million in gross proceeds. Following the closing of the second tranche, the Company has received aggregate gross proceeds of $7.5 million under the Series"
+        },
+        {
+          "topic": "Equity line",
+          "excerpt": "ies that could cause actual results to differ materially, including the Company's ability to satisfy the conditions to sales under the equity line of credit; the market price and trading volume of the Class A common stock, which may limit the proceeds available under the equity line of credit; dilution resulting from conversions of the Series D"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-122783",
+      "filed": "2026-11-20",
+      "form": "424B3",
+      "file_number": "333-299084",
+      "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026122783/0001213900-26-122783-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026122783/ea0313154-424b3_boxlight.htm",
+      "stage": "Prospectus filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Equity line",
+          "excerpt": "or, at the Investor’s election, pre-funded warrants exercisable at $0.0001 per share, in two components. First, upon execution of the Equity Purchase Agreement, we became obligated to issue 48,702 Commitment Shares to the Investor (or, at the Investor’s election, pre-funded warran"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "to pay a commitment fee consisting of shares of our Common Stock (the “Commitment Shares”) or, at the Investor’s election, pre-funded warrants exercisable at $0.0001 per share, in two components. First, upon execution of the Equity Purchase Agreement, we became obligated to issue 48,702 Commitment Shares to the Investor (or, at th"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "Common Stock issuable, representing 200% of the shares currently issuable, upon conversion of 937,500 shares of the Company’s Series D Convertible Preferred Stock, par value $0.0001 per share (the “Preferred Stock”), assuming conversion at the Adjusted Floor Price (as defined in the Certificate of Designation of Series D Convertible Preferred S"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "Floor Price (as defined in the Certificate of Designation of Series D Convertible Preferred Stock) as of August 31, 2026, issued in a private placement to certain accredited investors pursuant to a securities purchase agreement dated August 5, 2026 (the “Securities Purchase Agreement”); (ii) 15,243,507 shares of Common"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "ursuant to Rule 424(b)(3) Registration No. 333-299084 PROSPECTUS BOXLIGHT CORPORATION 47,466,613 Shares of Common Stock offered by the Selling Stockholders This prospectus relates to the offering and resale by the selling stockholders identified herein (the “Selling Stockholders”) of up to 47,466,613 shares of Class A common stock, $0.0001 par"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "the Release Date (as defined therein) and (y) the date on which no shares of Series E Preferred Stock remain outstanding, except for a reverse stock split of up to 1-for-500 or as required to meet applicable listing standards. Accordingly, although our stockholders have authorized reverse stock splits at a ratio of up to 1-for-1,000, any reve"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-122576",
+      "filed": "2026-11-20",
+      "form": "8-K",
+      "file_number": "001-37564",
+      "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026122576/0001213900-26-122576-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026122576/ea0313090-8k_boxlight.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Equity line",
+          "excerpt": "ders’ Equity Requirement, including the anticipated proceeds from the second tranche of its Series D Preferred Stock financing and its equity line of credit described under Item 8.01 below. There can be no assurance that the Panel will grant the Company’s request for continued listing, that any extension granted by the Panel will be sufficient"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "the Company’s registration statement on Form S-1 (File No. 333-299084) (the “Registration Statement”), which covers the resale by the selling stockholders named in the prospectus included in the Registration Statement of up to 47,466,613 shares of the Company’s Class A common stock, including shares issuable under the Company’s Series D Prefe"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-003570",
+      "filed": "2026-11-18",
+      "form": "EFFECT",
+      "file_number": "333-299084",
+      "url": "https://www.sec.gov/Archives/edgar/data/1624512/999999999526003570/9999999995-26-003570-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1624512/999999999526003570/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001437749-26-037324",
+      "filed": "2026-11-17",
+      "form": "8-K",
+      "file_number": "001-37564",
+      "url": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926037324/0001437749-26-037324-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926037324/boxl20260901_8k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-121027",
+      "filed": "2026-11-17",
+      "form": "S-1/A",
+      "file_number": "333-299084",
+      "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026121027/0001213900-26-121027-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026121027/ea0312355-s1a3_boxlight.htm",
+      "stage": "Registration filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Equity line",
+          "excerpt": "or, at the Investor’s election, pre-funded warrants exercisable at $0.0001 per share, in two components. First, upon execution of the Equity Purchase Agreement, we became obligated to issue 48,702 Commitment Shares to the Investor (or, at the Investor’s election, pre-funded warran"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "to pay a commitment fee consisting of shares of our Common Stock (the “Commitment Shares”) or, at the Investor’s election, pre-funded warrants exercisable at $0.0001 per share, in two components. First, upon execution of the Equity Purchase Agreement, we became obligated to issue 48,702 Commitment Shares to the Investor (or, at th"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "Common Stock issuable, representing 200% of the shares currently issuable, upon conversion of 937,500 shares of the Company’s Series D Convertible Preferred Stock, par value $0.0001 per share (the “Preferred Stock”), assuming conversion at the Adjusted Floor Price (as defined in the Certificate of Designation of Series D Convertible Preferred S"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "Floor Price (as defined in the Certificate of Designation of Series D Convertible Preferred Stock) as of August 31, 2026, issued in a private placement to certain accredited investors pursuant to a securities purchase agreement dated August 5, 2026 (the “Securities Purchase Agreement”); (ii) 15,243,507 shares of Common"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "CT TO COMPLETION, DATED NOVEMBER 17, 2026 PRELIMINARY PROSPECTUS BOXLIGHT CORPORATION 47,466,613 Shares of Common Stock offered by the Selling Stockholders This prospectus relates to the offering and resale by the selling stockholders identified herein (the “Selling Stockholders”) of up to 47,466,613 shares of Class A common stock, $0.0001 par"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "the Release Date (as defined therein) and (y) the date on which no shares of Series E Preferred Stock remain outstanding, except for a reverse stock split of up to 1-for-500 or as required to meet applicable listing standards. Accordingly, although our stockholders have authorized reverse stock splits at a ratio of up to 1-for-1,000, any reve"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001437749-26-037195",
+      "filed": "2026-11-16",
+      "form": "10-Q",
+      "file_number": "001-37564",
+      "url": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926037195/0001437749-26-037195-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926037195/boxl20260930_10q.htm",
+      "stage": "Periodic report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "pany were approximately $ 4.0 million, before deducting the Placement Agent’s fees and other offering expenses payable by the Company. At-the-Market Offering ( “ ATM Program ” ) On October 16, 2025, the Company entered into a sales agreement with A.G.P./Alliance Global Partners, pursuant to which the Company could offer and sell shares of its Cl"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "terest expense associated with our debt financing arrangements, the effects of changes in the fair value of derivative liabilities and warrants. The historical trading volatility was based on historical fluctuations in stock price for Boxlight. The risk-free interest rate was determined using the applicable (six month) Treasury Bil"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": ".0001 par value, 1,586,620 shares authorized; 1,586,620 shares issued and outstanding, at September 30, 2026 and December 31, 2025 — — Convertible Preferred Series D Stock, $0.0001 par value, 937,500 shares authorized; 661,748 and no shares issued and outstanding at September 30, 2026 and December 31, 2025, respectively 3,430 — Convertible Pref"
+        },
+        {
+          "topic": "Equity line",
+          "excerpt": "​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ Stock financing Convertible Preferred Series E — — — — — — 106,250 850 — — — — — 850 ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ Equity line of credit commitment fee — — — — — — — — — — 150 — — 150 ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ Conversion of related-party debt to common stock — — — — — — — — 67,290 — 167 — — 167 ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "ercised — — 24,500 — 1,879 — — 1,879 ​ ​ ​ ​ ​ ​ ​ ​ Vesting of restricted share units — — 48 — — — — — ​ ​ ​ ​ ​ ​ ​ ​ September 2025 private placement — — 37,037 — 3,587 — — 3,587 ​ ​ ​ ​ ​ ​ ​ ​ Stock compensation — — — — 65 — — 65 ​ ​ ​ ​ ​ ​ ​ ​ Warrant reclassification from liabilities — — — — 2,002 — — 2,002 ​ ​ ​ ​ ​ ​ ​ ​ Foreign c"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "ing of restricted share units — — 154 — ( 3 ) — — ( 3 ) ​ ​ ​ ​ ​ ​ ​ ​ Reverse stock split fractional adjustment — — 1 — — — — — ​ ​ ​ ​ ​ ​ ​ ​ February 2025 private placement — — 7,222 — — — — — ​ ​ ​ ​ ​ ​ ​ ​ September 2025 private placement — — 37,037 — 3,587 — — 3,587 ​ ​ ​"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "registration statement on Form S- 1, which was amended on October 23 and November 10, 2026 ( File No. 333 - 299084 ), registering the resale of shares issuable upon conversion of the Series D Convertible Preferred Stock. The registration statement has not yet been declared effective. The Company has not obtained a written waiver of"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "net proceeds of approximately $ 0.66 million",
+          "excerpt": "expenses, the Company received net proceeds of approximately $ 0.66 million. As of January 21, 2026, the Company sold the remaining shares available under the “at the market offering” program (“ATM Program”). In total, the Co"
+        }
+      ]
+    },
+    {
+      "accession": "0001213900-26-118494",
+      "filed": "2026-11-12",
+      "form": "8-K",
+      "file_number": "001-37564",
+      "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026118494/0001213900-26-118494-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026118494/ea0311802-8k_boxlight.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "sales or issuances of Class A Common Stock at prices below the exercise price then in effect under the existing WhiteHawk Finance LLC warrant agreement, dated as of December 31, 2021 (the “WhiteHawk Proposal”). The number of shares that voted for, against, abstained, and broker non-votes on this WhiteHawk Proposal is summarized i"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "Company and the purchasers named therein (the “Securities Purchase Agreement”), (b) issuable upon conversion of the Company’s Series E Convertible Preferred Stock (the “Series E Preferred Stock”), which was issued and sold pursuant to that certain Securities Purchase Agreement, dated September 30, 2026, by and between the Company and J.J. Astor"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": ", 2026, by and among the Company and the purchasers named therein (the “Securities Purchase Agreement”), (b) issuable upon conversion of the Company’s Series E Convertible Preferred Stock (the “Series E Preferred Stock”), which was issued and sold pursuant to that certain Securities Purchas"
+        },
+        {
+          "topic": "Equity line",
+          "excerpt": "ich Series E Preferred Stock votes with the Class A Common Stock on an “as converted” basis, and (c) issuable pursuant to that certain Equity Purchase Agreement, dated August 5, 2026, by and between the Company and Secure Net Capital LLC (the “ELOC”), at prices that may be less than the “minimum price” (as defined in Nasdaq Listing Rule 5635(d)), a"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-117784",
+      "filed": "2026-11-10",
+      "form": "S-1/A",
+      "file_number": "333-299084",
+      "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026117784/0001213900-26-117784-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026117784/ea0311610-s1a2_boxlight.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-111803",
+      "filed": "2026-10-23",
+      "form": "S-1/A",
+      "file_number": "333-299084",
+      "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026111803/0001213900-26-111803-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026111803/ea0307649-s1a1_boxlight.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-108859",
+      "filed": "2026-10-13",
+      "form": "8-K/A",
+      "file_number": "001-37564",
+      "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026108859/0001213900-26-108859-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026108859/ea0308365-8ka1_boxlight.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-107308",
+      "filed": "2026-10-06",
+      "form": "8-K",
+      "file_number": "001-37564",
+      "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026107308/0001213900-26-107308-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026107308/ea0307650-8k_boxlight.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-102276",
+      "filed": "2026-09-22",
+      "form": "S-1",
+      "file_number": "333-299084",
+      "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026102276/0001213900-26-102276-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026102276/ea0306150-s1_boxlight.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001437749-26-030344",
+      "filed": "2026-09-14",
+      "form": "8-K",
+      "file_number": "001-37564",
+      "url": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926030344/0001437749-26-030344-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926030344/boxl20260914_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-093241",
+      "filed": "2026-08-25",
+      "form": "8-K",
+      "file_number": "001-37564",
+      "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026093241/0001213900-26-093241-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026093241/ea0303280-8k_boxlight.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-057056",
+      "filed": "2026-08-14",
+      "form": "10-Q",
+      "file_number": "001-37564",
+      "url": "https://www.sec.gov/Archives/edgar/data/1624512/000162828026057056/0001628280-26-057056-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1624512/000162828026057056/boxl-20260630.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-056308",
+      "filed": "2026-08-12",
+      "form": "8-K",
+      "file_number": "001-37564",
+      "url": "https://www.sec.gov/Archives/edgar/data/1624512/000162828026056308/0001628280-26-056308-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1624512/000162828026056308/boxl-20260812.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-087806",
+      "filed": "2026-08-11",
+      "form": "8-K",
+      "file_number": "001-37564",
+      "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026087806/0001213900-26-087806-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026087806/ea0301003-8k_boxlight.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-052735",
+      "filed": "2026-08-04",
+      "form": "8-K",
+      "file_number": "001-37564",
+      "url": "https://www.sec.gov/Archives/edgar/data/1624512/000162828026052735/0001628280-26-052735-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1624512/000162828026052735/boxl-20260730.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-050400",
+      "filed": "2026-07-29",
+      "form": "8-K",
+      "file_number": "001-37564",
+      "url": "https://www.sec.gov/Archives/edgar/data/1624512/000162828026050400/0001628280-26-050400-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1624512/000162828026050400/boxl-20260723.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-046951",
+      "filed": "2026-07-02",
+      "form": "8-K",
+      "file_number": "001-37564",
+      "url": "https://www.sec.gov/Archives/edgar/data/1624512/000162828026046951/0001628280-26-046951-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1624512/000162828026046951/boxl-20260701.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-070452",
+      "filed": "2026-06-22",
+      "form": "8-K",
+      "file_number": "001-37564",
+      "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026070452/0001213900-26-070452-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026070452/ea0295025-8k_boxlight.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-041049",
+      "filed": "2026-06-05",
+      "form": "8-K",
+      "file_number": "001-37564",
+      "url": "https://www.sec.gov/Archives/edgar/data/1624512/000162828026041049/0001628280-26-041049-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1624512/000162828026041049/boxl-20260602.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-035695",
+      "filed": "2026-05-15",
+      "form": "10-Q",
+      "file_number": "001-37564",
+      "url": "https://www.sec.gov/Archives/edgar/data/1624512/000162828026035695/0001628280-26-035695-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1624512/000162828026035695/boxl-20260331.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-035636",
+      "filed": "2026-05-15",
+      "form": "8-K",
+      "file_number": "001-37564",
+      "url": "https://www.sec.gov/Archives/edgar/data/1624512/000162828026035636/0001628280-26-035636-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1624512/000162828026035636/boxl-20260515.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

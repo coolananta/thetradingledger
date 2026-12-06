@@ -1,0 +1,405 @@
+{
+  "version": 2,
+  "ticker": "JWEL",
+  "cik": 1805594,
+  "company": "Jowell Global Ltd.",
+  "snapshot_checked_at": "2026-12-03T15:05:47+00:00",
+  "counts": {
+    "primary": 0,
+    "excerpt": 6,
+    "metadata": 19
+  },
+  "term_count": 2,
+  "topics": [
+    "Convertible securities",
+    "Offering",
+    "Resale",
+    "Reverse split",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-04-30",
+  "amount_count": 0,
+  "records": [
+    {
+      "accession": "0001213900-26-119787",
+      "filed": "2026-11-13",
+      "form": "6-K",
+      "file_number": "001-40145",
+      "url": "https://www.sec.gov/Archives/edgar/data/1805594/000121390026119787/0001213900-26-119787-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1805594/000121390026119787/ea0311657-6k_jowell.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-050429",
+      "filed": "2026-04-30",
+      "form": "20-F",
+      "file_number": "001-40145",
+      "url": "https://www.sec.gov/Archives/edgar/data/1805594/000121390026050429/0001213900-26-050429-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1805594/000121390026050429/ea0287826-20f_jowell.htm",
+      "stage": "Periodic report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "er the ticker symbol “JWEL” since March 17, 2021. In connection with the IPO, the Company issued to the underwriter and its affiliates warrants to purchase ordinary shares of the Company that equals to 10% of the aggregate number of ordinary shares sold by the underwriter in the IPO (the “Warrants”). In November 2021, the warrants"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "ies at prices which may result in substantial dilution to our shareholders. If we raise additional funds through the sale of equity or convertible debt, our current shareholders’ percentage ownership will be reduced. In addition, these transactions may dilute the value of Ordinary Shares outstanding. We may have to issue securities that ma"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "nge rate was RMB 1 to $0.1423 which is the intermediate exchange rate announced by the People’s Bank of China. We completed an initial public offering of our ordinary shares at an initial offering price of US$7.00 per share on March 19, 2021, which is prior to the 1 for 16 share consolidation/reverse stock split of the ordinary shares and"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "rdinary shares at an initial offering price of US$7.00 per share on March 19, 2021, which is prior to the 1 for 16 share consolidation/reverse stock split of the ordinary shares and preferred shares of the Company in Octo"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "ble. 9.C. Markets Our ordinary shares have been listed on the Nasdaq Capital Market since March 17, 2021 under the symbol “JWEL”. 9.D. Selling Shareholders Not Applicable. 9.E. Dilution Not Applicable. 9.F. Expenses of the Issuer Not Applicable. ITEM 10. ADDITIONAL INFORMATION 10.A. Share Capital Not Applicable. 10.B. Memorandum and Articles o"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-25-126657",
+      "filed": "2025-12-30",
+      "form": "6-K",
+      "file_number": "001-40145",
+      "url": "https://www.sec.gov/Archives/edgar/data/1805594/000121390025126657/0001213900-25-126657-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1805594/000121390025126657/ea0271162-6k_jowell.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-25-111545",
+      "filed": "2025-11-17",
+      "form": "6-K",
+      "file_number": "001-40145",
+      "url": "https://www.sec.gov/Archives/edgar/data/1805594/000121390025111545/0001213900-25-111545-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1805594/000121390025111545/ea0265899-6k_jowell.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "purchase price",
+          "price": "1.40",
+          "unit": "share",
+          "match": "purchase price of $1.40 per share",
+          "excerpt": "curities Purchase Agreement, the Company agreed to sell to the Purchaser in a private placement of 2,000,000 ordinary shares of the Company, par value $0.0016 per share, at a purchase price of $1.40 per share for an aggregate offering price of $2,800,000 (the “ Private Placement ”), as disclosed in the Form 6-K filed by the"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Offering",
+          "excerpt": "and between the Company and the Purchaser on October 14, 2025. Pursuant to the Securities Purchase Agreement, the Company agreed to sell to the Purchaser in a private placement of 2,000,000 ordinary shares of the Company, par value $0.0016 per share, at a purchase price of $1.40 per share for an a"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-25-100385",
+      "filed": "2025-10-20",
+      "form": "6-K",
+      "file_number": "001-40145",
+      "url": "https://www.sec.gov/Archives/edgar/data/1805594/000121390025100385/0001213900-25-100385-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1805594/000121390025100385/ea0261416-6k_jowell.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "purchase price",
+          "price": "1.40",
+          "unit": "share",
+          "match": "purchase price of $1.40 per share",
+          "excerpt": "Agreement, the Company agreed to sell to the Purchaser in a private placement of 2,000,000 ordinary shares (the “ Shares ”) of the Company, par value $0.0016 per share, at a purchase price of $1.40 per share for an aggregate offering price of $2,800,000 (the “ Private Placement ”). The Private Placement wi"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Offering",
+          "excerpt": "ish Virgin Islands and a major shareholder of the Company. Pursuant to the Agreement, the Company agreed to sell to the Purchaser in a private placement of 2,000,000 ordinary shares (the “ Shares ”) of the Company, par value $0.0016 per share, at a purchase price of $1.40 per share for an aggregate offering price of $2,800,000 (the “ Privat"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-25-002874",
+      "filed": "2025-09-08",
+      "form": "EFFECT",
+      "file_number": "333-289861",
+      "url": "https://www.sec.gov/Archives/edgar/data/1805594/999999999525002874/9999999995-25-002874-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1805594/999999999525002874/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-25-080759",
+      "filed": "2025-08-26",
+      "form": "F-3",
+      "file_number": "333-289861",
+      "url": "https://www.sec.gov/Archives/edgar/data/1805594/000121390025080759/0001213900-25-080759-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1805594/000121390025080759/ea0253664-f3_jowell.htm",
+      "stage": "Registration filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": ". SUBJECT TO COMPLETION, DATED August 26, 2025 PRELIMINARY PROSPECTUS Jowell Global Ltd. $118,900,000 Ordinary Shares Preferred Shares Warrants Rights and Units We may, from time to time in one or more offerings, offer and sell up to $118,900,000 in the aggregate of Ordinary Shares, Preferred Shares, warrants to purchase Ordinary S"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "tive guidelines, which took effect on March 31, 2023. Pursuant to the New Overseas Listing Rules, domestic companies that seek initial public offering or listing securities overseas, both directly and indirectly, shall file with the CSRC within three working days after the submission of overseas offering/listing application. Furthermore,"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-25-041556",
+      "filed": "2025-05-09",
+      "form": "20-F",
+      "file_number": "001-40145",
+      "url": "https://www.sec.gov/Archives/edgar/data/1805594/000121390025041556/0001213900-25-041556-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1805594/000121390025041556/ea0239173-20f_jowell.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-24-110581",
+      "filed": "2024-12-19",
+      "form": "6-K",
+      "file_number": "001-40145",
+      "url": "https://www.sec.gov/Archives/edgar/data/1805594/000121390024110581/0001213900-24-110581-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1805594/000121390024110581/ea0225092-6k_jowell.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-24-042346",
+      "filed": "2024-05-13",
+      "form": "20-F",
+      "file_number": "001-40145",
+      "url": "https://www.sec.gov/Archives/edgar/data/1805594/000121390024042346/0001213900-24-042346-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1805594/000121390024042346/ea0204981-20f_jowell.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-24-021842",
+      "filed": "2024-03-12",
+      "form": "6-K",
+      "file_number": "001-40145",
+      "url": "https://www.sec.gov/Archives/edgar/data/1805594/000121390024021842/0001213900-24-021842-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1805594/000121390024021842/ea0201534-6k_jowell.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-23-098616",
+      "filed": "2023-12-26",
+      "form": "6-K",
+      "file_number": "001-40145",
+      "url": "https://www.sec.gov/Archives/edgar/data/1805594/000121390023098616/0001213900-23-098616-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1805594/000121390023098616/ea190648-6k_jowell.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-23-089899",
+      "filed": "2023-11-24",
+      "form": "6-K",
+      "file_number": "001-40145",
+      "url": "https://www.sec.gov/Archives/edgar/data/1805594/000121390023089899/0001213900-23-089899-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1805594/000121390023089899/ea188577-6k_jowell.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-23-086164",
+      "filed": "2023-11-13",
+      "form": "6-K",
+      "file_number": "001-40145",
+      "url": "https://www.sec.gov/Archives/edgar/data/1805594/000121390023086164/0001213900-23-086164-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1805594/000121390023086164/ea188134-6k_jowell.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-23-081574",
+      "filed": "2023-10-30",
+      "form": "6-K",
+      "file_number": "001-40145",
+      "url": "https://www.sec.gov/Archives/edgar/data/1805594/000121390023081574/0001213900-23-081574-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1805594/000121390023081574/ea187466-6k_jowellglobal.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001013762-23-006681",
+      "filed": "2023-10-25",
+      "form": "6-K",
+      "file_number": "001-40145",
+      "url": "https://www.sec.gov/Archives/edgar/data/1805594/000101376223006681/0001013762-23-006681-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1805594/000101376223006681/ea0187273-6k_jowell.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-23-077045",
+      "filed": "2023-09-15",
+      "form": "6-K",
+      "file_number": "001-40145",
+      "url": "https://www.sec.gov/Archives/edgar/data/1805594/000121390023077045/0001213900-23-077045-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1805594/000121390023077045/ea185163-6k_jowell.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-23-052636",
+      "filed": "2023-06-29",
+      "form": "6-K",
+      "file_number": "001-40145",
+      "url": "https://www.sec.gov/Archives/edgar/data/1805594/000121390023052636/0001213900-23-052636-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1805594/000121390023052636/ea180998-6k_jowell.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-23-039801",
+      "filed": "2023-05-15",
+      "form": "20-F",
+      "file_number": "001-40145",
+      "url": "https://www.sec.gov/Archives/edgar/data/1805594/000121390023039801/0001213900-23-039801-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1805594/000121390023039801/f20f2022_jowellglobal.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-23-017252",
+      "filed": "2023-03-03",
+      "form": "6-K",
+      "file_number": "001-40145",
+      "url": "https://www.sec.gov/Archives/edgar/data/1805594/000121390023017252/0001213900-23-017252-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1805594/000121390023017252/ea174546-6k_jowellglobal.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-23-005122",
+      "filed": "2023-01-25",
+      "form": "6-K",
+      "file_number": "001-40145",
+      "url": "https://www.sec.gov/Archives/edgar/data/1805594/000121390023005122/0001213900-23-005122-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1805594/000121390023005122/ea172119-6k_jowellglobal.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-22-084047",
+      "filed": "2022-12-30",
+      "form": "6-K",
+      "file_number": "001-40145",
+      "url": "https://www.sec.gov/Archives/edgar/data/1805594/000121390022084047/0001213900-22-084047-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1805594/000121390022084047/ea171067-6k_jowellglobal.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-22-080514",
+      "filed": "2022-12-16",
+      "form": "6-K",
+      "file_number": "001-40145",
+      "url": "https://www.sec.gov/Archives/edgar/data/1805594/000121390022080514/0001213900-22-080514-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1805594/000121390022080514/ea170294-6k_jowellglobal.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-22-075249",
+      "filed": "2022-11-25",
+      "form": "6-K",
+      "file_number": "001-40145",
+      "url": "https://www.sec.gov/Archives/edgar/data/1805594/000121390022075249/0001213900-22-075249-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1805594/000121390022075249/ea169279-6k_jowell.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-22-069537",
+      "filed": "2022-11-07",
+      "form": "6-K",
+      "file_number": "001-40145",
+      "url": "https://www.sec.gov/Archives/edgar/data/1805594/000121390022069537/0001213900-22-069537-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1805594/000121390022069537/ea167882-6k_jowell.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

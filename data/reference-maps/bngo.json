@@ -1,0 +1,28 @@
+{
+  "ticker": "BNGO",
+  "cik": 1411690,
+  "snapshot": "2026-12-04T20:54:05+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [],
+  "scale": {},
+  "split_leads": [
+    {
+      "filed": "2026-11-10",
+      "form": "10-Q",
+      "source": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000059/bngo-20260930.htm",
+      "excerpt": "d subsidiary, Lineagen Inc. (doing business as Bionano Laboratories), the Company also provides OGM-based diagnostic testing services. Reverse Stock Split On January 24, 2025, the Company filed a Certificate of Amendment to its Amended and Restated Certificate of Incorporation with the Secretary of State of the State of Delaware to effect a r"
+    },
+    {
+      "filed": "2026-10-27",
+      "form": "S-1",
+      "source": "https://www.sec.gov/Archives/edgar/data/1411690/000119312526434439/bngo-20261027.htm",
+      "excerpt": "y 2024 Investors in a private placement (the “May 2024 Private Placement”): (i) 37,500 shares of our common stock (as adjusted for the reverse stock split) (the “May 2024 Shares”), and (ii) Senior Secured Convertible Debentures in the aggregate principal amount of $20,"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 0
+}

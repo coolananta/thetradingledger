@@ -1,0 +1,429 @@
+{
+  "version": 2,
+  "ticker": "QNRX",
+  "cik": 1671502,
+  "company": "Quoin Pharmaceuticals Ltd.",
+  "snapshot_checked_at": "2026-12-03T15:05:51+00:00",
+  "counts": {
+    "primary": 0,
+    "excerpt": 6,
+    "metadata": 19
+  },
+  "term_count": 2,
+  "topics": [
+    "ATM",
+    "Convertible securities",
+    "Offering",
+    "Resale",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-11-12",
+  "amount_count": 0,
+  "records": [
+    {
+      "accession": "0001104659-26-126328",
+      "filed": "2026-11-12",
+      "form": "8-K",
+      "file_number": "001-37846",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926126328/0001104659-26-126328-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926126328/tm2629687d1_8k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Offering",
+          "excerpt": "e beneficial ownership limitations imposed on each investor in the transaction documents entered into in connection with the Company’s private placement transactions consummated on October 14, 2025 and August 31, 2026, as applicable, to permit each such investor, upon written notice to the Company, to increase its applicable beneficial owne"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-123960",
+      "filed": "2026-11-06",
+      "form": "8-K",
+      "file_number": "001-37846",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926123960/0001104659-26-123960-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926123960/tm2629259d1_8k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-123342",
+      "filed": "2026-11-05",
+      "form": "10-Q",
+      "file_number": "001-37846",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926123342/0001104659-26-123342-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926123342/qnrx-20260930x10q.htm",
+      "stage": "Periodic report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "s, LLC, as sales agent (the “Sales Agent” or “Leerink Partners”), to sell Ordinary Shares represented by ADSs from time to time in an “at the market offering” program through Leerink Partners. The sales, if any, of ADSs made under the Sales Agreement will be made by any method deemed to be an “at the market offering” as defined in Rule 415(a)(4)"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "4,370,465 ​ $ ( 55,165,792 ) ​ $ — ​ $ 9,204,673 Net loss — ​ — ​ ​ — ​ ​ ( 3,812,179 ) ​ ​ — ​ ​ ( 3,812,179 ) Exercise of pre-funded warrants and warrants, net ​ 11,637,666 332,505 ​ 172,958 ​ — ​ — ​ ​ 172,958 Stock based compensation ​ — — ​ 360,357 ​ — ​ — ​ ​ 360,357 Balance at March 31, 2025 ​ 20,585,830 ​ 588,166 ​ $ 64,903"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "uct candidate, or potentially discontinue operations. To the extent that we raise additional capital through the sale of our equity or convertible debt securities, and pursuant to the exercise of the warrants issued to the investors in our prior public and private offerings, the ownership interest of our equity holders will be diluted, and"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "s: Short-term portion ​ ( 600,000 ) ​ ( 600,000 ) Long-term portion ​ $ 1,273,733 ​ $ 1,723,733 ​ Insider Participation in August 2026 Private Placement See Note 13. Interest Payable: See Note 4 for interest payable on and conversion of the 2020 Notes. ​ NOTE 12 – RESEARCH AGREEMENTS AND COMMITMENTS In November 2020, the Company, through it"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-003443",
+      "filed": "2026-11-04",
+      "form": "EFFECT",
+      "file_number": "333-299668",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671502/999999999526003443/9999999995-26-003443-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671502/999999999526003443/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-122790",
+      "filed": "2026-11-04",
+      "form": "8-K",
+      "file_number": "001-37846",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926122790/0001104659-26-122790-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926122790/tm2628971d1_8k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "ink Partners, acting as agent. The sales, if any, of ADSs made under the Sales Agreement will be made by any method that is deemed an “at the market offering” as defined in Rule 415(a)(4) promulgated under the Securities Act of 1933, as amended (the “Securities Act”), including sales made directly on Nasdaq or any other trading market for the Co"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-122776",
+      "filed": "2026-11-04",
+      "form": "424B5",
+      "file_number": "333-299668",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926122776/0001104659-26-122776-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926122776/tm2628246d2_424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.0001",
+          "unit": "ADS",
+          "match": "exercise price of $0.0001 per ADS",
+          "excerpt": "verage exercise price $14.78 per ADS; · 159,481,980 Ordinary Shares represented by 4,556,628 ADSs issuable upon the exercise of outstanding pre-funded warrants, which have an exercise price of $0.0001 per ADS; · 421,294,125 Ordinary Shares represented by 12,036,975 ADSs issuable upon the exercise of outstanding warrants, which have"
+        },
+        {
+          "kind": "exercise price",
+          "price": "10.49",
+          "unit": "ADS",
+          "match": "exercise price of $10.49 per ADS",
+          "excerpt": "rcise price of $0.0001 per ADS; · 421,294,125 Ordinary Shares represented by 12,036,975 ADSs issuable upon the exercise of outstanding warrants, which have a weighted-average exercise price of $10.49 per ADS; ·"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "ny, under this prospectus supplement and the accompanying base prospectus may be made by any method permitted that is deemed to be an “at the market offering” as defined in Rule 415(a)(4) promulgated under the Securities Act of 1933, as amended (the “Securities Act”). Leerink Partners is not required to sell any specific number or dollar amount"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "ENTS 4 USE OF PROCEEDS 4 THE SECURITIES WE MAY OFFER 5 DESCRIPTION OF CAPITAL Stock 5 DESCRIPTION OF DEBT SECURITIES 17 DESCRIPTION OF WARRANTS 23 DESCRIPTION OF Rights 25 DESCRIPTION OF UNITS 26 Legal Ownership of Securities 27 PLAN OF DISTRIBUTION 30 LEGAL MATTERS 32 EXPERTS 32 ENFORCEABILITY OF CIVIL LIABILITIES 32 WHERE YOU CAN"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "may issue debt securities from time to time, in one or more series, as either senior or subordinated debt or as senior or subordinated convertible debt. While the terms we have summarized below will apply generally to any debt securities that we may offer under this prospectus, we will describe the particular terms of any debt securities t"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "the part of our shareholders, and may adversely affect the holders of our ADSs. Pursuant to the Securities Purchase Agreement entered into in connection with a private placement of securities in August 2026 (the “August 2026 Private Placement”), we have agreed to hold a meeting of shareholders within 90 days after"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "and agents participating in the distribution of the securities may be deemed to be underwriters, and compensation received by them on resale of the securities may be deemed to be underwriting discounts. If such dealers or agents were deemed to be underwriters, they may be subject to statutory liabilities under the Securities Act. I"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-122766",
+      "filed": "2026-11-04",
+      "form": "424B5",
+      "file_number": "333-299668",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926122766/0001104659-26-122766-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926122766/tm2628246d4_424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "rsuant to Rule 424(b)(5) Registration No. 333-299668 PROSPECTUS $150,000,000 Ordinary Shares Represented by American Depositary Shares Warrants Subscription Rights Debt Securities Units We may, from time to time, offer and sell up to $150,000,000 in the aggregate, of our ordinary shares represented by American Depositary Shares, or"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "may issue debt securities from time to time, in one or more series, as either senior or subordinated debt or as senior or subordinated convertible debt. While the terms we have summarized below will apply generally to any debt securities that we may offer under this prospectus, we will describe the particular terms of any debt securities t"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "more than 45% of the voting rights in the company. This requirement does not apply if the acquisition: (a) occurs in the context of a private placement by the company that received shareholder approval as a private placement giving the offeree 25% or 45% of the company’s voting rights (as the case may be); (b) is from a holder of 25% or mo"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "and agents participating in the distribution of the securities may be deemed to be underwriters, and compensation received by them on resale of the securities may be deemed to be underwriting discounts. If such dealers or agents were deemed to be underwriters, they may be subject to statutory liabilities under the Securities Act. I"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-119282",
+      "filed": "2026-10-28",
+      "form": "S-3",
+      "file_number": "333-299668",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926119282/0001104659-26-119282-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926119282/tm2628246d1_s3.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-117080",
+      "filed": "2026-10-20",
+      "form": "8-K",
+      "file_number": "001-37846",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926117080/0001104659-26-117080-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926117080/tm2627720d1_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-115709",
+      "filed": "2026-10-14",
+      "form": "8-K",
+      "file_number": "001-37846",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926115709/0001104659-26-115709-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926115709/tm2627548d1_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-003071",
+      "filed": "2026-09-25",
+      "form": "EFFECT",
+      "file_number": "333-299021",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671502/999999999526003071/9999999995-26-003071-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671502/999999999526003071/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-111012",
+      "filed": "2026-09-25",
+      "form": "424B3",
+      "file_number": "333-299021",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926111012/0001104659-26-111012-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926111012/tm2625587d3_424b3.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-109639",
+      "filed": "2026-09-22",
+      "form": "8-K",
+      "file_number": "001-37846",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926109639/0001104659-26-109639-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926109639/tm2625948d1_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-108970",
+      "filed": "2026-09-18",
+      "form": "S-3",
+      "file_number": "333-299021",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926108970/0001104659-26-108970-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926108970/tm2625587d1_s3.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-106705",
+      "filed": "2026-09-10",
+      "form": "8-K",
+      "file_number": "001-37846",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926106705/0001104659-26-106705-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926106705/tm2625203d1_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-102917",
+      "filed": "2026-08-28",
+      "form": "8-K",
+      "file_number": "001-37846",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926102917/0001104659-26-102917-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926102917/tm2624258d1_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-099239",
+      "filed": "2026-08-20",
+      "form": "8-K",
+      "file_number": "001-37846",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926099239/0001104659-26-099239-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926099239/tm2623719d1_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-097094",
+      "filed": "2026-08-14",
+      "form": "8-K",
+      "file_number": "001-37846",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926097094/0001104659-26-097094-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926097094/tm2623115d1_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-097064",
+      "filed": "2026-08-14",
+      "form": "10-Q",
+      "file_number": "001-37846",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926097064/0001104659-26-097064-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926097064/qnrx-20260630x10q.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-076822",
+      "filed": "2026-06-23",
+      "form": "8-K",
+      "file_number": "001-37846",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926076822/0001104659-26-076822-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926076822/tm2618505d1_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-070501",
+      "filed": "2026-06-04",
+      "form": "8-K",
+      "file_number": "001-37846",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926070501/0001104659-26-070501-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926070501/tm2616916d1_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-069166",
+      "filed": "2026-06-02",
+      "form": "424B3",
+      "file_number": "333-291385",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926069166/0001104659-26-069166-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926069166/tm2616061d1_424b3.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-057140",
+      "filed": "2026-05-07",
+      "form": "8-K",
+      "file_number": "001-37846",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926057140/0001104659-26-057140-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926057140/tm2613938d1_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-056941",
+      "filed": "2026-05-07",
+      "form": "10-Q",
+      "file_number": "001-37846",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926056941/0001104659-26-056941-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926056941/qnrx-20260331x10q.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-035251",
+      "filed": "2026-03-26",
+      "form": "10-K",
+      "file_number": "001-37846",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926035251/0001104659-26-035251-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926035251/qnrx-20251231x10k.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

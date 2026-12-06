@@ -1,0 +1,386 @@
+{
+  "version": 2,
+  "ticker": "DARE",
+  "cik": 1401914,
+  "company": "Dare Bioscience, Inc.",
+  "snapshot_checked_at": "2026-12-04T20:54:07+00:00",
+  "counts": {
+    "primary": 0,
+    "excerpt": 6,
+    "metadata": 19
+  },
+  "term_count": 0,
+  "topics": [
+    "Convertible securities",
+    "Offering",
+    "Reverse split",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-11-25",
+  "amount_count": 1,
+  "records": [
+    {
+      "accession": "0001401914-26-000059",
+      "filed": "2026-11-25",
+      "form": "8-K",
+      "file_number": "001-36395",
+      "url": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000059/0001401914-26-000059-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000059/dare-20261120.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Reverse split",
+          "excerpt": "e would need to provide written notice of our intention to cure the deficiency during the additional compliance period, by effecting a reverse stock split, if necessary. If we are not eligible for the additional compliance period or if it appears to the Staff that we will not be able to cure the deficiency, the Staff will provide written noti"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-052334",
+      "filed": "2026-11-16",
+      "form": "8-K",
+      "file_number": "001-36395",
+      "url": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226052334/0001493152-26-052334-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226052334/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001401914-26-000055",
+      "filed": "2026-11-16",
+      "form": "10-Q",
+      "file_number": "001-36395",
+      "url": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000055/0001401914-26-000055-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000055/dare-20260930.htm",
+      "stage": "Periodic report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "( 188,688,904 ) $ 2,842,634 Stock-based compensation — — — — 455,064 — — 455,064 Issuance of Series A Convertible Preferred Stock and warrants in connection with Regulation A financing, net of issuance costs 65,640 656 — — 296,557 — — 297,213 Issuance of common stock, net of issuance costs — — 60,000 6 94,881 — — 94,887 Net loss —"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "1,951,711 $ ( 421,623 ) $ ( 188,688,904 ) $ 2,842,634 Stock-based compensation — — — — 455,064 — — 455,064 Issuance of Series A Convertible Preferred Stock and warrants in connection with Regulation A financing, net of issuance costs 65,640 656 — — 296,557 — — 297,213 Issuance of common stock, net of issuance costs — — 60,000 6 94,881 —"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "21 — — 8,959 — — 8,980 Issuance of common stock, net of issuance costs — — 120,000 12 219,635 — — 219,647 Issuance of common stock via public offering, net — — 4,379,581 438 5,374,202 — — 5,374,640 Net loss — — — — — — ( 3,157,936 ) ( 3,157,936 ) Foreign currency translation adjustments — — — — — 6,586 — 6,586 Balance at September 30, 202"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "e would need to provide written notice of our intention to cure the deficiency during the additional compliance period, by effecting a reverse stock split, if necessary. If we are not eligible for the additional compliance period or if it appears to the Staff that we will not be able to cure the deficiency, the Staff will provide written noti"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "net proceeds of approximately $ 5.4 million",
+          "excerpt": "illion, and net proceeds of approximately $ 5.4 million. The exercise price of the Common Warrants is $ 1.37 per share, subject to adjustment for stock splits, reverse stock splits, stock dividends and sim"
+        }
+      ]
+    },
+    {
+      "accession": "0001493152-26-051235",
+      "filed": "2026-11-12",
+      "form": "8-K",
+      "file_number": "001-36395",
+      "url": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226051235/0001493152-26-051235-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226051235/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "in accordance with Nasdaq listing rules, the potential future issuance of shares of our common stock upon the exercise of outstanding warrants by the votes set forth below. Votes For Votes Against Abstentions Broker Non-Votes 5,320,515 2,369,554 38,382 — Proposal 2 : Our stockholders approved an adjournment of the Meeting, if nece"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001401914-26-000052",
+      "filed": "2026-10-02",
+      "form": "8-K",
+      "file_number": "001-36395",
+      "url": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000052/0001401914-26-000052-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000052/dare-20260928.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Reverse split",
+          "excerpt": "é would need to provide written notice of its intention to cure the deficiency during the additional compliance period, by effecting a reverse stock split, if necessary. If Daré is not eligible for the additional compliance period or if it appears to the Staff that Daré will not be able to cure the deficiency, the Staff will provide written n"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-045275",
+      "filed": "2026-10-01",
+      "form": "8-K",
+      "file_number": "001-36395",
+      "url": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226045275/0001493152-26-045275-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226045275/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001401914-26-000050",
+      "filed": "2026-09-11",
+      "form": "8-K",
+      "file_number": "001-36395",
+      "url": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000050/0001401914-26-000050-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000050/dare-20260910.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-041904",
+      "filed": "2026-09-09",
+      "form": "8-K",
+      "file_number": "001-36395",
+      "url": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226041904/0001493152-26-041904-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226041904/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-041575",
+      "filed": "2026-09-04",
+      "form": "424B3",
+      "file_number": "333-298585",
+      "url": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226041575/0001493152-26-041575-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226041575/form424b3.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-002882",
+      "filed": "2026-09-03",
+      "form": "EFFECT",
+      "file_number": "333-298585",
+      "url": "https://www.sec.gov/Archives/edgar/data/1401914/999999999526002882/9999999995-26-002882-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1401914/999999999526002882/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-040265",
+      "filed": "2026-08-26",
+      "form": "S-1",
+      "file_number": "333-298585",
+      "url": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226040265/0001493152-26-040265-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226040265/forms-1.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-038649",
+      "filed": "2026-08-17",
+      "form": "8-K",
+      "file_number": "001-36395",
+      "url": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226038649/0001493152-26-038649-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226038649/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-038646",
+      "filed": "2026-08-17",
+      "form": "424B5",
+      "file_number": "333-278380",
+      "url": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226038646/0001493152-26-038646-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226038646/form424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-037737",
+      "filed": "2026-08-13",
+      "form": "8-K",
+      "file_number": "001-36395",
+      "url": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226037737/0001493152-26-037737-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226037737/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001401914-26-000043",
+      "filed": "2026-08-13",
+      "form": "10-Q",
+      "file_number": "001-36395",
+      "url": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000043/0001401914-26-000043-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000043/dare-20260630.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-034483",
+      "filed": "2026-07-24",
+      "form": "8-K",
+      "file_number": "001-36395",
+      "url": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226034483/0001493152-26-034483-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226034483/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001401914-26-000040",
+      "filed": "2026-07-17",
+      "form": "8-K",
+      "file_number": "001-36395",
+      "url": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000040/0001401914-26-000040-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000040/dare-20260713.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-032963",
+      "filed": "2026-07-13",
+      "form": "8-K",
+      "file_number": "001-36395",
+      "url": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226032963/0001493152-26-032963-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226032963/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-029515",
+      "filed": "2026-06-22",
+      "form": "8-K",
+      "file_number": "001-36395",
+      "url": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226029515/0001493152-26-029515-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226029515/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001401914-26-000032",
+      "filed": "2026-06-12",
+      "form": "8-K",
+      "file_number": "001-36395",
+      "url": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000032/0001401914-26-000032-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000032/dare-20260611.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001401914-26-000030",
+      "filed": "2026-05-18",
+      "form": "8-K",
+      "file_number": "001-36395",
+      "url": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000030/0001401914-26-000030-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000030/dare-20260514.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001401914-26-000026",
+      "filed": "2026-05-14",
+      "form": "10-Q",
+      "file_number": "001-36395",
+      "url": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000026/0001401914-26-000026-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000026/dare-20260331.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001401914-26-000025",
+      "filed": "2026-05-14",
+      "form": "8-K",
+      "file_number": "001-36395",
+      "url": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000025/0001401914-26-000025-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000025/dare-20260514.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001401914-26-000021",
+      "filed": "2026-05-07",
+      "form": "8-K",
+      "file_number": "001-36395",
+      "url": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000021/0001401914-26-000021-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000021/dare-20260501.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-018460",
+      "filed": "2026-04-22",
+      "form": "8-K",
+      "file_number": "001-36395",
+      "url": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226018460/0001493152-26-018460-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226018460/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

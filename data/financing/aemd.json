@@ -1,0 +1,375 @@
+{
+  "version": 2,
+  "ticker": "AEMD",
+  "cik": 882291,
+  "company": "AETHLON MEDICAL INC",
+  "snapshot_checked_at": "2026-12-02T10:57:36+00:00",
+  "counts": {
+    "primary": 0,
+    "excerpt": 6,
+    "metadata": 19
+  },
+  "term_count": 0,
+  "topics": [
+    "ATM",
+    "Offering",
+    "Reverse split",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-11-16",
+  "amount_count": 0,
+  "records": [
+    {
+      "accession": "0001683168-26-008860",
+      "filed": "2026-11-16",
+      "form": "8-K",
+      "file_number": "001-37487",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008860/0001683168-26-008860-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008860/aethlon_8k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Offering",
+          "excerpt": "ter closing of the proposed Merger; expectations regarding the ownership structure of the combined company; expectations regarding the private placement and the closing thereof; the expected executive officers and directors of the combined company; the expected declaration and distribution of the CVRs and any payments that may become payabl"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-008623",
+      "filed": "2026-11-12",
+      "form": "10-Q",
+      "file_number": "001-37487",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008623/0001683168-26-008623-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008623/aethlon_i10q-093026.htm",
+      "stage": "Periodic report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "e may have on its consolidated financial statements and disclosures. 5. EQUITY TRANSACTIONS IN THE SIX MONTHS ENDED SEPTEMBER 30, 2026 At-the-Market Sales During the six-months ended September 30, 2026, the Company sold shares of its common stock pursuant to its at-the-market (“ATM”) offering program, generating gross proceeds of approximatel"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "n aggregate of 1,572,027 and 147,430 potential common shares, respectively, consisting of shares underlying outstanding stock options, warrants, and restricted stock units were excluded, as their inclusion would be antidilutive. 3. RESEARCH AND DEVELOPMENT EXPENSES Our research and development costs are expensed as incurred and con"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "stered Public Offering On July 7, 2026, the Company completed a registered best-efforts public offering consisting of 52,600 shares of common stock, pre-funded warrants to purchase 1,074,002 shares of common stoc"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "hanges to our significant accounting policies as described in our Annual Report on Form 10-K for the fiscal year ended March 31, 2026. Reverse Stock Split On July 31, 2026, the Company effected a 1-for-5 reverse stock split of its issued and outstanding shares of common stock. The Company’s common stock began trading on a split-adjusted basis"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-008622",
+      "filed": "2026-11-12",
+      "form": "8-K",
+      "file_number": "001-37487",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008622/0001683168-26-008622-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008622/aethlon_8k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-007749",
+      "filed": "2026-10-09",
+      "form": "8-K",
+      "file_number": "001-37487",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826007749/0001683168-26-007749-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826007749/aethlon_8k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-007613",
+      "filed": "2026-10-05",
+      "form": "8-K/A",
+      "file_number": "001-37487",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826007613/0001683168-26-007613-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826007613/aethlon_8ka1.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-007542",
+      "filed": "2026-10-01",
+      "form": "8-K",
+      "file_number": "001-37487",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826007542/0001683168-26-007542-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826007542/aethlon_8k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "p to an aggregate 1,126,602 shares of the Company’s common stock, par value $0.001 per share, issuable upon the exercise of the Common Warrants and Placement Agent Warrants issued pursuant to the Company’s offering in July 2026, as follows: Votes For Votes Against Abstentions Broker Non-Votes 208,774 4,449 1,982 184,547 Proposal No"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-007206",
+      "filed": "2026-09-17",
+      "form": "8-K",
+      "file_number": "001-37487",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826007206/0001683168-26-007206-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826007206/aethlon_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-007126",
+      "filed": "2026-09-15",
+      "form": "8-K",
+      "file_number": "001-37487",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826007126/0001683168-26-007126-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826007126/aethlon_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-006815",
+      "filed": "2026-08-31",
+      "form": "8-K",
+      "file_number": "001-37487",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826006815/0001683168-26-006815-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826006815/aethlon_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-006347",
+      "filed": "2026-08-13",
+      "form": "10-Q",
+      "file_number": "001-37487",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826006347/0001683168-26-006347-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826006347/aethlon_i10q-063026.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-006344",
+      "filed": "2026-08-13",
+      "form": "8-K",
+      "file_number": "001-37487",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826006344/0001683168-26-006344-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826006344/aethlon_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-005850",
+      "filed": "2026-07-31",
+      "form": "8-K",
+      "file_number": "001-37487",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826005850/0001683168-26-005850-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826005850/aethlon_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-005338",
+      "filed": "2026-07-08",
+      "form": "8-K",
+      "file_number": "001-37487",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826005338/0001683168-26-005338-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826005338/aethlon_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-005322",
+      "filed": "2026-07-07",
+      "form": "424B3",
+      "file_number": "333-296933",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826005322/0001683168-26-005322-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826005322/aethlon_424b3.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-002203",
+      "filed": "2026-07-06",
+      "form": "EFFECT",
+      "file_number": "333-296933",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/999999999526002203/9999999995-26-002203-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/999999999526002203/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-005219",
+      "filed": "2026-07-01",
+      "form": "S-1/A",
+      "file_number": "333-296933",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826005219/0001683168-26-005219-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826005219/aethlon_s1a2.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-005203",
+      "filed": "2026-07-01",
+      "form": "S-1/A",
+      "file_number": "333-296933",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826005203/0001683168-26-005203-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826005203/aethlon_s1a1.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-005003",
+      "filed": "2026-06-22",
+      "form": "S-1",
+      "file_number": "333-296933",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826005003/0001683168-26-005003-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826005003/aethlon_s1.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-004710",
+      "filed": "2026-06-10",
+      "form": "10-K",
+      "file_number": "001-37487",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826004710/0001683168-26-004710-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826004710/aethlon_i10k-033126.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-004707",
+      "filed": "2026-06-10",
+      "form": "8-K",
+      "file_number": "001-37487",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826004707/0001683168-26-004707-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826004707/aethlon_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-004540",
+      "filed": "2026-06-04",
+      "form": "8-K",
+      "file_number": "001-37487",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826004540/0001683168-26-004540-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826004540/aethlon_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-004539",
+      "filed": "2026-06-04",
+      "form": "424B5",
+      "file_number": "333-292405",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826004539/0001683168-26-004539-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826004539/aethlon_424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-001887",
+      "filed": "2026-03-17",
+      "form": "8-K",
+      "file_number": "001-37487",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826001887/0001683168-26-001887-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826001887/aethlon_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-001259",
+      "filed": "2026-02-23",
+      "form": "8-K",
+      "file_number": "001-37487",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826001259/0001683168-26-001259-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826001259/aethlon_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-000964",
+      "filed": "2026-02-12",
+      "form": "10-Q",
+      "file_number": "001-37487",
+      "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826000964/0001683168-26-000964-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826000964/aethlon_i10q-123125.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

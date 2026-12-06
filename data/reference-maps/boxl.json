@@ -1,0 +1,34 @@
+{
+  "ticker": "BOXL",
+  "cik": 1624512,
+  "snapshot": "2026-12-03T15:06:07+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [],
+  "scale": {},
+  "split_leads": [
+    {
+      "filed": "2026-11-20",
+      "form": "424B3",
+      "source": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026122783/ea0313154-424b3_boxlight.htm",
+      "excerpt": "the Release Date (as defined therein) and (y) the date on which no shares of Series E Preferred Stock remain outstanding, except for a reverse stock split of up to 1-for-500 or as required to meet applicable listing standards. Accordingly, although our stockholders have authorized reverse stock splits at a ratio of up to 1-for-1,000, any reve"
+    },
+    {
+      "filed": "2026-11-17",
+      "form": "S-1/A",
+      "source": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026121027/ea0312355-s1a3_boxlight.htm",
+      "excerpt": "the Release Date (as defined therein) and (y) the date on which no shares of Series E Preferred Stock remain outstanding, except for a reverse stock split of up to 1-for-500 or as required to meet applicable listing standards. Accordingly, although our stockholders have authorized reverse stock splits at a ratio of up to 1-for-1,000, any reve"
+    },
+    {
+      "filed": "2026-11-16",
+      "form": "10-Q",
+      "source": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926037195/boxl20260930_10q.htm",
+      "excerpt": "ing of restricted share units — — 154 — ( 3 ) — — ( 3 ) ​ ​ ​ ​ ​ ​ ​ ​ Reverse stock split fractional adjustment — — 1 — — — — — ​ ​ ​ ​ ​ ​ ​ ​ February 2025 private placement — — 7,222 — — — — — ​ ​ ​ ​ ​ ​ ​ ​ September 2025 private placement — — 37,037 — 3,587 — — 3,587 ​ ​ ​"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 0
+}

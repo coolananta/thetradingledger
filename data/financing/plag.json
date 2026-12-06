@@ -1,0 +1,362 @@
+{
+  "version": 2,
+  "ticker": "PLAG",
+  "cik": 1117057,
+  "company": "Planet Green Holdings Corp.",
+  "snapshot_checked_at": "2026-12-03T15:05:57+00:00",
+  "counts": {
+    "primary": 0,
+    "excerpt": 8,
+    "metadata": 17
+  },
+  "term_count": 0,
+  "topics": [
+    "ATM",
+    "Offering",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-11-25",
+  "amount_count": 0,
+  "records": [
+    {
+      "accession": "0001213900-26-126226",
+      "filed": "2026-12-03",
+      "form": "8-K",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026126226/0001213900-26-126226-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026126226/ea0314402-8k_planet.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-125142",
+      "filed": "2026-12-01",
+      "form": "8-K",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026125142/0001213900-26-125142-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026125142/ea0313887-8k_planet.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-123863",
+      "filed": "2026-11-25",
+      "form": "8-K",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026123863/0001213900-26-123863-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026123863/ea0313365-8k_planet.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Offering",
+          "excerpt": "s Act of 1933, as amended (the “Securities Act”), pursuant to Section 4(a)(2) thereof, as a transaction by an issuer not involving any public offering. The Lender has represented that he is acquiring the Conversion Shares for his own account and not with a view to or for resale in connection with any distribution in violation of the Secur"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-121944",
+      "filed": "2026-11-19",
+      "form": "8-K",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026121944/0001213900-26-121944-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026121944/ea0312604-8k_planet.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-119663",
+      "filed": "2026-11-13",
+      "form": "10-Q",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026119663/0001213900-26-119663-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026119663/ea0310469-10q_planet.htm",
+      "stage": "Periodic report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "nts the dilutive effect on a per-share basis from the potential conversion of convertible securities or the exercise of options and or warrants; the dilutive impacts of potentially convertible securities are calculated using the as-if method; the potentially dilutive effect of options or warrants are computed using the treasury sto"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-116582",
+      "filed": "2026-11-06",
+      "form": "8-K",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026116582/0001213900-26-116582-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026116582/ea0311030-8k_planet.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-111017",
+      "filed": "2026-10-20",
+      "form": "8-K",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026111017/0001213900-26-111017-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026111017/ea0309165-8k_planet.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-106521",
+      "filed": "2026-10-02",
+      "form": "8-K",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026106521/0001213900-26-106521-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026106521/ea0307441-8k_planet.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "te within 60 days prior to the date of sale. Sales of the Shares, if any, will be made by any method permitted by law deemed to be an “at the market offering” as defined in Rule 415 of the Securities Act of 1933, as amended, including sales made directly on the NYSE American LLC or such other sales as agreed upon by the Company and the Agent. Th"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-106502",
+      "filed": "2026-10-02",
+      "form": "424B5",
+      "file_number": "333-294386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026106502/0001213900-26-106502-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026106502/ea0307339-424b5_planet.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-092606",
+      "filed": "2026-08-21",
+      "form": "8-K",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026092606/0001213900-26-092606-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026092606/ea0302999-8k_planet.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-090079",
+      "filed": "2026-08-14",
+      "form": "10-Q",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026090079/0001213900-26-090079-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026090079/ea0301291-10q_planet.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-089212",
+      "filed": "2026-08-13",
+      "form": "8-K",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026089212/0001213900-26-089212-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026089212/ea0301637-8k_planet.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-079811",
+      "filed": "2026-07-21",
+      "form": "8-K",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026079811/0001213900-26-079811-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026079811/ea0298612-8k_planet.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-077736",
+      "filed": "2026-07-14",
+      "form": "8-K",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026077736/0001213900-26-077736-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026077736/ea0297814-8k_planet.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-077727",
+      "filed": "2026-07-14",
+      "form": "424B5",
+      "file_number": "333-294386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026077727/0001213900-26-077727-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026077727/ea0294608-424b5_planet.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-069626",
+      "filed": "2026-06-17",
+      "form": "8-K",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026069626/0001213900-26-069626-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026069626/ea0293990-8k_planet.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-062108",
+      "filed": "2026-05-28",
+      "form": "8-K",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026062108/0001213900-26-062108-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026062108/ea0292477-8k_planet.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-057744",
+      "filed": "2026-05-15",
+      "form": "10-Q",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026057744/0001213900-26-057744-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026057744/ea0290523-10q_planet.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-054587",
+      "filed": "2026-05-11",
+      "form": "8-K",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026054587/0001213900-26-054587-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026054587/ea0290206-8k_planet.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-001171",
+      "filed": "2026-04-13",
+      "form": "EFFECT",
+      "file_number": "333-294386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/999999999526001171/9999999995-26-001171-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/999999999526001171/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-039497",
+      "filed": "2026-04-02",
+      "form": "S-3/A",
+      "file_number": "333-294386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026039497/0001213900-26-039497-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026039497/ea0284782-s3a1_planet.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-037637",
+      "filed": "2026-03-31",
+      "form": "10-K",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026037637/0001213900-26-037637-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026037637/ea0283176-10k_planet.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-029188",
+      "filed": "2026-03-17",
+      "form": "S-3",
+      "file_number": "333-294386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026029188/0001213900-26-029188-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026029188/ea0279233-s3_planet.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-018410",
+      "filed": "2026-02-19",
+      "form": "8-K",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026018410/0001213900-26-018410-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026018410/ea0277714-8k_planet.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-010509",
+      "filed": "2026-02-02",
+      "form": "8-K",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026010509/0001213900-26-010509-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026010509/ea0274968-8k_planet.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

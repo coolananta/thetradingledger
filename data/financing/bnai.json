@@ -1,0 +1,477 @@
+{
+  "version": 2,
+  "ticker": "BNAI",
+  "cik": 1838163,
+  "company": "Brand Engagement Network Inc.",
+  "snapshot_checked_at": "2026-12-03T15:05:48+00:00",
+  "counts": {
+    "primary": 0,
+    "excerpt": 7,
+    "metadata": 18
+  },
+  "term_count": 7,
+  "topics": [
+    "Convertible securities",
+    "Equity line",
+    "Offering",
+    "Resale",
+    "Reverse split",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-12-01",
+  "amount_count": 0,
+  "records": [
+    {
+      "accession": "0001493152-26-054790",
+      "filed": "2026-12-01",
+      "form": "8-K",
+      "file_number": "001-40130",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226054790/0001493152-26-054790-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226054790/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "115.00",
+          "unit": "share",
+          "match": "exercise price of $115.00 per share",
+          "excerpt": "registered: Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "l(s): Name of each exchange on which registered: Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-053892",
+      "filed": "2026-11-24",
+      "form": "8-K",
+      "file_number": "001-40130",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226053892/0001493152-26-053892-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226053892/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "115.00",
+          "unit": "share",
+          "match": "exercise price of $115.00 per share",
+          "excerpt": "registered Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "bol(s) Name of each exchange on which registered Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "forth under Item 1.01 of this Current Report on Form 8-K is incorporated by reference into this Item 3.02. The Warrant was issued in a private placement transaction in reliance on the exemption from registration provided by Section 4(a)(2) of the Securities Act of 1933, as amended, and/or Rule 506 of Regulation D promulgated thereunder. Ite"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-053627",
+      "filed": "2026-11-23",
+      "form": "10-Q",
+      "file_number": "001-40130",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226053627/0001493152-26-053627-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226053627/form10-q.htm",
+      "stage": "Periodic report",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "115.00",
+          "unit": "share",
+          "match": "exercise price of $115.00 per share",
+          "excerpt": "registered Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant (1) has filed all reports required to be fil"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "bol(s) Name of each exchange on which registered Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant (1) h"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "ses 2,260,458 3,666,784 Contract liabilities, current 1,960,427 - Lease liability, current 319,430 - Short-term debt 227,837 1,342,352 Convertible debt 760,000 760,000 Stock subscription liability 202,025 - Income tax payables 96,308 - Other current liabilities 287,225 - Total current liabilities 9,698,351 10,811,146 Contract liabilities,"
+        },
+        {
+          "topic": "Equity line",
+          "excerpt": "12 1,325,530 - - 1,325,542 Stock issued upon conversion of convertible notes - - 31,667 3 379,997 - - 380,000 Stock issued for Standby Equity Purchase Agreement liability - - 64,357 6 432,476 - - 432,482 Warrant exercises - - 78,713 8 1,499,542 - - 1,499,550 Stock-based compensation, including vested rest"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "for the public warrants, each representing the right to acquire one share of Common Stock for $ 115.00 (the “Public Warrants”) and the private placement warrants, each representing the right to acquire one share of Common Stock for $ 115.00 (the “Private Placement Warrants”), in accordance with the guidance contained in ASC 815 under which"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "registration statements on Form S-1 (File Nos. 333-278673, 333-280366 and 333-282130), which cover resales of our common stock by the selling stockholders named therein, have not been updated by post-effective amendment, except for one post-effective amendment filed on January 29, 2025 for the Form S-1 (File No. 282130) initially filed on Sep"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "lders’ equity 20,113,246 3,460,844 Total liabilities and stockholders’ equity $ 32,192,924 $ 15,303,500 (*) Adjusted retroactively for reverse stock split, see Note G (**) Derived from the audited information The accompanying notes are an integral part of these unaudited condensed consolidated financial statements. 4 Table of Contents BRAND E"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-053306",
+      "filed": "2026-11-19",
+      "form": "10-K/A",
+      "file_number": "001-40130",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226053306/0001493152-26-053306-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226053306/form10-ka.htm",
+      "stage": "Periodic report",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "115.00",
+          "unit": "share",
+          "match": "exercise price of $115.00 per share",
+          "excerpt": "registered Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Securities registered pursuant to Section 12(g) of the Exchange Act: None Indicate by chec"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "bol(s) Name of each exchange on which registered Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Securities registered pursuant to Section 12(g) of"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "in connection with the Securities Purchase Agreement, dated August 26, 2024, between the Company and certain investors described in Item 13 under “August 2024 Private Placement”. Dr. Isaacs has more than 34 years of experience in the medical"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "th the August SPA, the Company agreed to use commercially reasonable efforts to file a registration statement on Form S-1 covering the resale of the shares of Common Stock issued, or issuable upon exercise of warrants issued, thereunder and to use commercially reasonable efforts to cause the registration statement to be declared eff"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "st-Split $4.40 closing price as of such date was approximately $ 19,272,654 . On December 12, 2025, the registrant effected a 1-for-10 reverse stock split. All share and per-share amounts in this report have been retroactively adjusted to reflect the reverse stock split, except for the public float calculation above, which is presented on a p"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-052679",
+      "filed": "2026-11-17",
+      "form": "8-K",
+      "file_number": "001-40130",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226052679/0001493152-26-052679-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226052679/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "115.00",
+          "unit": "share",
+          "match": "exercise price of $115.00 per share",
+          "excerpt": "registered Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "bol(s) Name of each exchange on which registered Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-047680",
+      "filed": "2026-10-20",
+      "form": "8-K",
+      "file_number": "001-40130",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226047680/0001493152-26-047680-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226047680/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "115.00",
+          "unit": "share",
+          "match": "exercise price of $115.00 per share",
+          "excerpt": "registered Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "bol(s) Name of each exchange on which registered Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-047314",
+      "filed": "2026-10-16",
+      "form": "8-K",
+      "file_number": "001-40130",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226047314/0001493152-26-047314-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226047314/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "115.00",
+          "unit": "share",
+          "match": "exercise price of $115.00 per share",
+          "excerpt": "registered Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "bol(s) Name of each exchange on which registered Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-043663",
+      "filed": "2026-09-22",
+      "form": "8-K",
+      "file_number": "001-40130",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226043663/0001493152-26-043663-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226043663/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-042965",
+      "filed": "2026-09-17",
+      "form": "8-K/A",
+      "file_number": "001-40130",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226042965/0001493152-26-042965-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226042965/form8-ka.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-040660",
+      "filed": "2026-08-28",
+      "form": "8-K",
+      "file_number": "001-40130",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226040660/0001493152-26-040660-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226040660/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-038527",
+      "filed": "2026-08-14",
+      "form": "10-Q",
+      "file_number": "001-40130",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226038527/0001493152-26-038527-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226038527/form10-q.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-038510",
+      "filed": "2026-08-14",
+      "form": "8-K",
+      "file_number": "001-40130",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226038510/0001493152-26-038510-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226038510/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-034718",
+      "filed": "2026-07-27",
+      "form": "8-K",
+      "file_number": "001-40130",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226034718/0001493152-26-034718-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226034718/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-034481",
+      "filed": "2026-07-24",
+      "form": "8-K",
+      "file_number": "001-40130",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226034481/0001493152-26-034481-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226034481/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-033689",
+      "filed": "2026-07-17",
+      "form": "8-K",
+      "file_number": "001-40130",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226033689/0001493152-26-033689-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226033689/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-032913",
+      "filed": "2026-07-13",
+      "form": "8-K",
+      "file_number": "001-40130",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226032913/0001493152-26-032913-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226032913/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-031371",
+      "filed": "2026-07-01",
+      "form": "8-K/A",
+      "file_number": "001-40130",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226031371/0001493152-26-031371-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226031371/form8-ka.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-031238",
+      "filed": "2026-06-30",
+      "form": "8-K",
+      "file_number": "001-40130",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226031238/0001493152-26-031238-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226031238/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-030385",
+      "filed": "2026-06-29",
+      "form": "8-K",
+      "file_number": "001-40130",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226030385/0001493152-26-030385-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226030385/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-028999",
+      "filed": "2026-06-17",
+      "form": "8-K",
+      "file_number": "001-40130",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226028999/0001493152-26-028999-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226028999/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-027818",
+      "filed": "2026-06-09",
+      "form": "8-K",
+      "file_number": "001-40130",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226027818/0001493152-26-027818-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226027818/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-027373",
+      "filed": "2026-06-05",
+      "form": "8-K",
+      "file_number": "001-40130",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226027373/0001493152-26-027373-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226027373/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-027124",
+      "filed": "2026-06-03",
+      "form": "8-K",
+      "file_number": "001-40130",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226027124/0001493152-26-027124-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226027124/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-024496",
+      "filed": "2026-05-20",
+      "form": "8-K",
+      "file_number": "001-40130",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226024496/0001493152-26-024496-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226024496/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-024040",
+      "filed": "2026-05-18",
+      "form": "8-K",
+      "file_number": "001-40130",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226024040/0001493152-26-024040-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226024040/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

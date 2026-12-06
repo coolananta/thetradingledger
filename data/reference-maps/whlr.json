@@ -1,0 +1,40 @@
+{
+  "ticker": "WHLR",
+  "cik": 1527541,
+  "snapshot": "2026-12-03T15:06:25+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [],
+  "scale": {},
+  "split_leads": [
+    {
+      "filed": "2026-11-24",
+      "form": "424B3",
+      "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000475/areversestocksplitnovember.htm",
+      "excerpt": "y reference. Item 5.03. Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year. Charter Amendments for One-for -Four Reverse Stock Split O n November 24, 2026 , in connection with a one- for-four reve rse stock split (the “ Reverse Stock Split ”) of the common stock, $0.01 par value per share (the \"Common Stock\"), of Wheeler"
+    },
+    {
+      "filed": "2026-11-24",
+      "form": "424B3",
+      "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000473/areversestocksplitnovember.htm",
+      "excerpt": "y reference. Item 5.03. Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year. Charter Amendments for One-for -Four Reverse Stock Split O n November 24, 2026 , in connection with a one- for-four reve rse stock split (the “ Reverse Stock Split ”) of the common stock, $0.01 par value per share (the \"Common Stock\"), of Wheeler"
+    },
+    {
+      "filed": "2026-11-24",
+      "form": "424B3",
+      "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000471/areversestocksplitnovember.htm",
+      "excerpt": "y reference. Item 5.03. Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year. Charter Amendments for One-for -Four Reverse Stock Split O n November 24, 2026 , in connection with a one- for-four reve rse stock split (the “ Reverse Stock Split ”) of the common stock, $0.01 par value per share (the \"Common Stock\"), of Wheeler"
+    },
+    {
+      "filed": "2026-11-24",
+      "form": "8-K",
+      "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000469/whlr-20261124.htm",
+      "excerpt": "y reference. Item 5.03. Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year. Charter Amendments for One-for -Four Reverse Stock Split O n November 24, 2026 , in connection with a one- for-four reve rse stock split (the “ Reverse Stock Split ”) of the common stock, $0.01 par value per share (the \"Common Stock\"), of Wheeler"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 0
+}

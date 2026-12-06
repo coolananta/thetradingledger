@@ -1,0 +1,32 @@
+const assert = require("assert"), fs = require("fs"), vm = require("vm");
+const root = process.argv[2] || "public";
+const html=fs.readFileSync(root+"/research/financing-intelligence/index.html","utf8");
+assert(html.includes("Financing intelligence"));
+assert(html.includes("Latest archived prospectus"));
+assert(html.includes("noindex, follow") || html.includes("noindex,follow"));
+assert(html.includes("Metadata only"));
+assert(!fs.readFileSync(root+"/sitemap.xml","utf8").includes("/research/financing-intelligence/"));
+assert(html.includes("data-fin-row"));
+const nxl=fs.readFileSync(root+"/stocks/nxl/index.html","utf8");
+assert(nxl.includes("Financing evidence board"));
+assert(nxl.includes("Reviewed financing terms"));
+assert(nxl.includes("Automated evidence"));
+function node(dataset={}){return {dataset,hidden:false,textContent:"",value:"",handlers:{},addEventListener(k,f){this.handlers[k]=f}}}
+const rows=[node({ticker:"NXL",company:"Nexalin",date:"2026-11-12",reviewed:"2",map:"2",price:"3",amount:"1",primary:"1",excerpt:"0",topics:"ATM|Warrants"}),
+node({ticker:"ABC",company:"Another",date:"",reviewed:"0",map:"0",price:"0",amount:"0",primary:"0",excerpt:"0",topics:""})];
+const query=node(),filter=node(),sort=node(),count=node(),empty=node();filter.value="all";sort.value="recent";
+const body={querySelectorAll:()=>rows,appendChild(){}};
+const elems={"[data-fin-query]":query,"[data-fin-filter]":filter,"[data-fin-sort]":sort,"[data-fin-body]":body,"[data-fin-count]":count,"[data-fin-empty]":empty};
+const directory={querySelector:k=>elems[k]};
+const records=[node({price:"2",topic:"1",amount:"1",coverage:"primary",stage:"Current report"}),node({price:"0",topic:"0",amount:"0",coverage:"metadata",stage:"Effectiveness notice"})];
+const pc=node(),pe=node(),pf=node();pf.value="all";
+const profile={querySelectorAll:()=>records,querySelector:k=>({"[data-fin-record-filter]":pf,"[data-fin-record-count]":pc,"[data-fin-record-empty]":pe}[k])};
+vm.runInNewContext(fs.readFileSync("assets/js/financing.js","utf8"),{document:{querySelector:k=>k==="[data-fin-directory]"?directory:profile}});
+assert(rows.every(r=>!r.hidden));filter.value="ATM";filter.handlers.change();assert(!rows[0].hidden&&rows[1].hidden);
+filter.value="map";filter.handlers.change();assert(!rows[0].hidden&&rows[1].hidden);
+filter.value="metadata";filter.handlers.change();assert(rows[0].hidden&&!rows[1].hidden);
+filter.value="all";query.value="NXL, ABC";query.handlers.input();assert(rows.every(r=>!r.hidden));
+query.value="nobody";query.handlers.input();assert(!empty.hidden);
+pf.value="registration";pf.handlers.change();assert(records[0].hidden&&!records[1].hidden);
+pf.value="amount";pf.handlers.change();assert(!records[0].hidden&&records[1].hidden);
+console.log("PASS: financing SEO gate, source-linked board, real directory/profile filters, metadata coverage and empty states");

@@ -1,0 +1,527 @@
+{
+  "version": 2,
+  "ticker": "CLRO",
+  "cik": 840715,
+  "company": "CLEARONE INC",
+  "snapshot_checked_at": "2026-12-03T15:06:29+00:00",
+  "counts": {
+    "primary": 3,
+    "excerpt": 3,
+    "metadata": 19
+  },
+  "term_count": 8,
+  "topics": [
+    "ATM",
+    "Convertible securities",
+    "Offering",
+    "Resale",
+    "Reverse split",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-11-24",
+  "amount_count": 11,
+  "records": [
+    {
+      "accession": "0001753926-26-002234",
+      "filed": "2026-11-24",
+      "form": "S-1/A",
+      "file_number": "333-298195",
+      "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002234/0001753926-26-002234-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002234/MainDocument.htm",
+      "stage": "Registration filing",
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "9.00",
+          "unit": "share",
+          "match": "exercise price of $9.00 per share",
+          "excerpt": "such securities. The Company obtained the requisite stockholder approval for purposes of Nasdaq Listing Rule 5635(d) on August 25 , 2026 . The Warrants will initially have an exercise price of $9.00 per share of Common Stock, will be exercisable immediately, and will expire six months from the date of issuance. Our Common Stock is"
+        },
+        {
+          "kind": "purchase price",
+          "price": "4.00",
+          "unit": "share",
+          "match": "purchase price of $4.00 per share",
+          "excerpt": "the Company to First Finance Ltd., and an aggregate of 688,885 shares of Common Stock issued to First Finance Ltd. and other accredited investors in a private placement at a purchase price of $4.00 per share for gross proceeds of $2,755,540 (together, the “November 2026 Equity Transactions”); and • on a pro forma as adjusted basis"
+        },
+        {
+          "kind": "purchase price",
+          "price": "3.00",
+          "unit": "share",
+          "match": "purchase price of $3.00 per share",
+          "excerpt": "res of Common Stock to First Finance Ltd. pursuant to a Securities Purchase Agreement dated as of October 30, 2025 by and between First Finance Ltd. and Edward D. Bagley at a purchase price of $3.00 per share of Common Stock . Effective November 24, 2025, First Finance Ltd. converted 3,026 shares of our Class B Preferred Stock into"
+        },
+        {
+          "kind": "exercise price",
+          "price": "5.00",
+          "unit": "share",
+          "match": "exercise price of $5.00 per share",
+          "excerpt": "se price of $4.00 per share, for aggregate gross proceeds of $1,750,000 (the “2026 SPA”). The 2026 SPA also included warrants to purchase 437,500 shares of Common Stock at an exercise price of $5.00 per share, all of which were cancelled on August 4, 2026 and are no longer outstanding. It is a condition to Vivani’s obligations to c"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": ", 20 26 Minimum Offering: 2,409,639 Units Maximum Offering: 3 ,614,457 Units Each Unit consisting of one share of Common Stock and one Warrant to purchase one share of Common Stock ClearOne , Inc. We are offering , on a best-efforts basis, a minimum of 2,409,639 units (“Units”) and a maximum of 3 ,614,457 Units at a price of $4.15"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "al due to market conditions or strategic considerations. To the extent that additional capital is raised through the sale of equity or convertible debt securities, the issuance of these securities could result in further dilution to our stockholders. Business Overview and Corporate History ClearOne was incorporated in Utah in 1983 and rein"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "may determine. EXPLANATORY NOTE This registration statement contains two forms of prospectuses: one to be used in connection with the public offering of up to 3 ,614,457 units through the placement agent named on the cover page of this prospectus (the “ Primary Offering Prospectus ”) and one to be used in connection with the potential re"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "the cover page of this prospectus (the “ Primary Offering Prospectus ”) and one to be used in connection with the potential resale by selling stockholders of up to 3,496,161 shares of Common Stock (the “Resale Prospectus”). The Resale Prospectus is substantively identical to the Primary Offering Prospectus, except for the following principal"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $2,755,540",
+          "excerpt": "of 688,885 shares of Common Stock issued to First Finance Ltd. and other accredited investors in a private placement at a purchase price of $4.00 per share for gross proceeds of $2,755,540 (together, the “November 2026 Equity Transactions”); and • on a pro forma as adjusted basis to give effect to (i) the November 2026 Equity Transactio"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $1,750,000",
+          "excerpt": "with First Finance Ltd., pursuant to which we agreed to issue and sell 437,500 shares of our Common Stock at a purchase price of $4.00 per share, for aggregate gross proceeds of $1,750,000 (the “2026 SPA”). The 2026 SPA also included warrants to purchase 437,500 shares of Common Stock at an exercise price of $5.00 per share, all of whic"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $2,000,000",
+          "excerpt": "55,540 in cash. On November 17, 2026, we also issued 500,000 shares of Common Stock at $4.00 per share to other accredited investors in a private placement for gross proceeds of $2,000,000. In total, we issued 999,999 shares of Common Stock for aggregate consideration of $3,999,998, including $2,755,540 in cash, and 3,675,411 shares of"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $10,000,000",
+          "excerpt": "offering of units, each consisting of one share of ClearOne common stock and one warrant to purchase one share of ClearOne common stock, for minimum aggregate gross proceeds of $10,000,000 and maximum aggregate gross proceeds of $15,000,000 (the “Financing”). The warrants will be exercisable immediately and will expire six months from t"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $15,000,000",
+          "excerpt": "ClearOne common stock and one warrant to purchase one share of ClearOne common stock, for minimum aggregate gross proceeds of $10,000,000 and maximum aggregate gross proceeds of $15,000,000 (the “Financing”). The warrants will be exercisable immediately and will expire six months from the date of issuance. ClearOne has also agreed to gra"
+        }
+      ]
+    },
+    {
+      "accession": "0001753926-26-002169",
+      "filed": "2026-11-17",
+      "form": "8-K",
+      "file_number": "001-33660",
+      "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002169/0001753926-26-002169-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002169/clro-20261113.htm",
+      "stage": "Current report",
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "purchase price",
+          "price": "4.00",
+          "unit": "share",
+          "match": "purchase price of $4.00 per share",
+          "excerpt": "n investors, pursuant to which the investors subscribed for an aggregate of 688,885 shares of the Company’s common stock, par value $0.001 per share (the “Common Stock”) at a purchase price of $4.00 per share, for aggregate gross proceeds of $2,755,540. The Subscription Agreements contain customary representations, warranties and a"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Offering",
+          "excerpt": "Capital Market Item 1.01 Entry into a Material Definitive Agreement. On November 13, 2026, ClearOne, Inc. (the “Company”) entered into private placement subscription agreements (each, a “Subscription Agreement”) with certain investors, pursuant to which the investors subscribed for an aggregate of 688,885 shares of the Company’s common stoc"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $2,000,000",
+          "excerpt": "pleted a private placement of an aggregate of 500,000 shares of Common Stock to other accredited investors at a purchase price of $4.00 per share for aggregate gross proceeds of $2,000,000 (together with the Cash Purchase, the “Private Placement”). In total, the Company issued 999,999 shares of Common Stock in the Debt Conversion and th"
+        }
+      ]
+    },
+    {
+      "accession": "0001753926-26-002096",
+      "filed": "2026-11-10",
+      "form": "10-Q",
+      "file_number": "001-33660",
+      "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002096/0001753926-26-002096-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002096/clro-20260930.htm",
+      "stage": "Periodic report",
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "purchase price",
+          "price": "7.50",
+          "unit": "share",
+          "match": "purchase price of $ 7.50 per share",
+          "excerpt": "o which the Company agreed to issue and sell, in a private placement at-the-market offering of 133,334 shares of the Company’s common stock, par value $ 0.001 per share, at a purchase price of $ 7.50 per share of common stock. The Company received $ 1,000 in cash in connection with the sale. Mr. Bagley is an affiliate of the Company"
+        },
+        {
+          "kind": "conversion price",
+          "price": "6.008",
+          "unit": "share",
+          "match": "conversion price of $ 6.008 per share",
+          "excerpt": "y with no gain or loss. On November 24, 2025, First Finance converted all 3,026 shares of Class B Convertible Preferred Stock into 503,662 shares of common stock at the fixed conversion price of $ 6.008 per share. No shares of Class B Convertible Preferred Stock were issued or outstanding as of September 30 , 2026 or December 31, 2025."
+        },
+        {
+          "kind": "exercise price",
+          "price": "9.00",
+          "unit": "share",
+          "match": "exercise price of $ 9.00 per share",
+          "excerpt": "the \"Financing\"). Each Unit is comprised of one share of the Company’s common stock and one warrant to purchase one share of common stock. The warrants will initially have an exercise price of $ 9.00 per share, will be exercisable immediately, and will expire six months from the date of issuance. The Company has also agreed to grant"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "a securities purchase agreement with Edward D. Bagley, pursuant to which the Company agreed to issue and sell, in a private placement at-the-market offering of 133,334 shares of the Company’s common stock, par value $ 0.001 per share, at a purchase price of $ 7.50 per share of common stock. The Company received $ 1,000 in cash in connection wit"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": ",750 1,000 Proceeds from issuance of convertible note — 3,000 Proceeds from issuance of short-term note 1,000 Purchases of outstanding warrants ( 22 ) ( 34 ) Net cash provided by financing activities, continuing operations 2,728 3,966 Cash provided by financing activities, discontinued operations — — Effect of exchange rate changes"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "s, discontinued operations — — Cash flows from financing activities: Proceeds from sale of stock 1,750 1,000 Proceeds from issuance of convertible note — 3,000 Proceeds from issuance of short-term note 1,000 Purchases of outstanding warrants ( 22 ) ( 34 ) Net cash provided by financing activities, continuing operations 2,728 3,966 Cash pro"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "ons with no effect on the condensed consolidated statement of operations. March 2026 Issuance On March 2, 2026, in connection with the Securities Purchase Agreement with First Finance described in Note 10 — Shareholders' Equity, the Company issued warrants to purchase up to 437,500 shares of common stock. The warrants had an exercise price of $ 5.00 pe"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "onversion had no effect on the Company's financial position, results of operations, or cash flows. See Note 10 — Shareholders' Equity. Reverse Stock Split The Company completed a 1-for-15 reverse stock split of the Company's issued and outstanding common stock, par value $ 0.001 per share, effective at 5 : 00 p.m. Eastern Time on June 9, 2025"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $ 1,750",
+          "excerpt": "2, 2028 and became exercisable on September 2, 2026 . The warrant is classified in stockholders’ equity in accordance with ASC 815 - 40 . The Company received gross proceeds of $ 1,750 . The fair value of the warrants was determined using the Black-Scholes option pricing model. The Company allocated the proceeds between the common s"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $ 10,000",
+          "excerpt": "amended, for a best-efforts offering of a minimum of 2,409,639 units and a maximum of 3,614,457 units (“Units”) at $ 4.15 per Unit, to raise minimum aggregate gross proceeds of $ 10,000 and maximum aggregate gross proceeds of $ 15,000 (the \"Financing\"). Each Unit is comprised of one share of the Company’s common stock and one warrant"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $ 15,000",
+          "excerpt": "m of 2,409,639 units and a maximum of 3,614,457 units (“Units”) at $ 4.15 per Unit, to raise minimum aggregate gross proceeds of $ 10,000 and maximum aggregate gross proceeds of $ 15,000 (the \"Financing\"). Each Unit is comprised of one share of the Company’s common stock and one warrant to purchase one share of common stock. The warra"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $10.0 million",
+          "excerpt": ", 2026 for a best-efforts offering of a minimum of 2,409,639 units and a maximum of 3,614,457 units (the “Units”) at $4.15 per Unit, to raise minimum aggregate gross proceeds of $10.0 million and maximum aggregate gross proceeds of $15.0 million (the \"Financing\"). Each Unit is comprised of one share of common stock and one warrant. The War"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $15.0 million",
+          "excerpt": "09,639 units and a maximum of 3,614,457 units (the “Units”) at $4.15 per Unit, to raise minimum aggregate gross proceeds of $10.0 million and maximum aggregate gross proceeds of $15.0 million (the \"Financing\"). Each Unit is comprised of one share of common stock and one warrant. The Warrants will initially have an exercise price of $9.00 p"
+        }
+      ]
+    },
+    {
+      "accession": "0001753926-26-001940",
+      "filed": "2026-10-15",
+      "form": "8-K",
+      "file_number": "001-33660",
+      "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626001940/0001753926-26-001940-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/840715/000175392626001940/clro-20261014.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001753926-26-001927",
+      "filed": "2026-10-13",
+      "form": "8-K",
+      "file_number": "001-33660",
+      "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626001927/0001753926-26-001927-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/840715/000175392626001927/clro-20261008.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001753926-26-001724",
+      "filed": "2026-09-04",
+      "form": "S-1/A",
+      "file_number": "333-298195",
+      "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626001724/0001753926-26-001724-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/840715/000175392626001724/MainDocument.htm",
+      "stage": "Registration filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": ", 20 26 Minimum Offering: 2,857,143 Units Maximum Offering: 4,285,714 Units Each Unit consisting of one share of Common Stock and one Warrant to purchase one share of Common Stock ClearOne , Inc. We are offering , on a best-efforts basis, a minimum of 2,857,143 units (“Units”) and a maximum of 4,285,714 Units at a price of $3.50"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "al due to market conditions or strategic considerations. To the extent that additional capital is raised through the sale of equity or convertible debt securities, the issuance of these securities could result in further dilution to our stockholders. Business Overview and Corporate History ClearOne was incorporated in Utah in 1983 and rein"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "may determine. EXPLANATORY NOTE This registration statement contains two forms of prospectuses: one to be used in connection with the public offering of up to 4,285,714 units through the placement agent named on the cover page of this prospectus (the “ Primary Offering Prospectus ”) and one to be used in connection with the potential res"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "the cover page of this prospectus (the “ Primary Offering Prospectus ”) and one to be used in connection with the potential resale by selling stockholders of up to 2,4"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001753926-26-001641",
+      "filed": "2026-08-26",
+      "form": "8-K",
+      "file_number": "001-33660",
+      "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626001641/0001753926-26-001641-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/840715/000175392626001641/clro-20260825.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001753926-26-001521",
+      "filed": "2026-08-14",
+      "form": "10-Q",
+      "file_number": "001-33660",
+      "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626001521/0001753926-26-001521-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/840715/000175392626001521/clro-20260630.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001753926-26-001428",
+      "filed": "2026-08-11",
+      "form": "8-K",
+      "file_number": "001-33660",
+      "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626001428/0001753926-26-001428-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/840715/000175392626001428/clro-20260807.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001753926-26-001386",
+      "filed": "2026-08-10",
+      "form": "S-1",
+      "file_number": "333-298195",
+      "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626001386/0001753926-26-001386-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/840715/000175392626001386/MainDocument.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001753926-26-001341",
+      "filed": "2026-08-05",
+      "form": "8-K",
+      "file_number": "001-33660",
+      "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626001341/0001753926-26-001341-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/840715/000175392626001341/clro-20260731.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001753926-26-001137",
+      "filed": "2026-07-06",
+      "form": "8-K",
+      "file_number": "001-33660",
+      "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626001137/0001753926-26-001137-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/840715/000175392626001137/clro-20260706.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001753926-26-001118",
+      "filed": "2026-07-01",
+      "form": "8-K",
+      "file_number": "001-33660",
+      "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626001118/0001753926-26-001118-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/840715/000175392626001118/clro-20260701.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001753926-26-001050",
+      "filed": "2026-06-25",
+      "form": "S-3",
+      "file_number": "333-297006",
+      "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626001050/0001753926-26-001050-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/840715/000175392626001050/MainDocument.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001753926-26-000897",
+      "filed": "2026-05-15",
+      "form": "10-Q",
+      "file_number": "001-33660",
+      "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626000897/0001753926-26-000897-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/840715/000175392626000897/clro-20260331.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001753926-26-000720",
+      "filed": "2026-04-23",
+      "form": "8-K",
+      "file_number": "001-33660",
+      "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626000720/0001753926-26-000720-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/840715/000175392626000720/clro-20260423.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001753926-26-000649",
+      "filed": "2026-04-13",
+      "form": "8-K",
+      "file_number": "001-33660",
+      "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626000649/0001753926-26-000649-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/840715/000175392626000649/clro-20260413.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001753926-26-000620",
+      "filed": "2026-04-03",
+      "form": "8-K",
+      "file_number": "001-33660",
+      "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626000620/0001753926-26-000620-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/840715/000175392626000620/clro-20260403.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001753926-26-000600",
+      "filed": "2026-03-31",
+      "form": "10-K",
+      "file_number": "001-33660",
+      "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626000600/0001753926-26-000600-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/840715/000175392626000600/clro-20251231.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001753926-26-000497",
+      "filed": "2026-03-17",
+      "form": "8-K",
+      "file_number": "001-33660",
+      "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626000497/0001753926-26-000497-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/840715/000175392626000497/clro-20260317.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001753926-26-000473",
+      "filed": "2026-03-13",
+      "form": "8-K",
+      "file_number": "001-33660",
+      "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626000473/0001753926-26-000473-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/840715/000175392626000473/clro-20260313.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001753926-26-000443",
+      "filed": "2026-03-05",
+      "form": "8-K",
+      "file_number": "001-33660",
+      "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626000443/0001753926-26-000443-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/840715/000175392626000443/clro-20260305.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001753926-26-000244",
+      "filed": "2026-01-14",
+      "form": "8-K",
+      "file_number": "001-33660",
+      "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626000244/0001753926-26-000244-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/840715/000175392626000244/clro-20260113.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001753926-25-001997",
+      "filed": "2025-12-30",
+      "form": "8-K",
+      "file_number": "001-33660",
+      "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392625001997/0001753926-25-001997-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/840715/000175392625001997/clro-20251230.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001753926-25-001796",
+      "filed": "2025-11-14",
+      "form": "10-Q",
+      "file_number": "001-33660",
+      "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392625001796/0001753926-25-001796-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/840715/000175392625001796/clro-20250930.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

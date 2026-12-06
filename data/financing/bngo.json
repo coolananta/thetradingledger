@@ -1,0 +1,460 @@
+{
+  "version": 2,
+  "ticker": "BNGO",
+  "cik": 1411690,
+  "company": "Bionano Genomics, Inc.",
+  "snapshot_checked_at": "2026-12-04T20:54:05+00:00",
+  "counts": {
+    "primary": 0,
+    "excerpt": 7,
+    "metadata": 18
+  },
+  "term_count": 0,
+  "topics": [
+    "ATM",
+    "Convertible securities",
+    "Offering",
+    "Resale",
+    "Reverse split",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-12-03",
+  "amount_count": 0,
+  "records": [
+    {
+      "accession": "0001411690-26-000062",
+      "filed": "2026-12-03",
+      "form": "8-K",
+      "file_number": "001-38613",
+      "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000062/0001411690-26-000062-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000062/bngo-20261201.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "r other securities of the Company. Item 8.01 Other Events. The Company and H.C. Wainwright & Co., LLC mutually agreed to terminate the At the Market Offering Agreement, dated as of February 21, 2025, effective at the closing of the Private Placements. On December 2, 2026, the Company issued a press release announcing the Private Placements, a co"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "e $0.0001 per share (“Common Stock”), at a purchase price of $0.871 per Investor Share, and (ii) an aggregate of 25,450,980 pre-funded warrants (the “Pre-Funded Warrants”) to purchase up to 25,450,980 shares of Common Stock (the “Pre-Funded Warrant Shares”), at a purchase price of $0.8709 per Pre-Funded Warrant, which equals the pu"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "in institutional accredited investors (the “Investors”), pursuant to which the Company agreed to issue and sell to the Investors, in a private placement (the “Investor Private Placement”), (i) an aggregate of 3,085,185 shares (the “Investor Shares”) of the Company’s common stock, par value $0.0001 per share (“Common Stock”), at a purchase p"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "ay be exercised for cash or, if no effective registration statement under the Securities Act of 1933, as amended, is available for the resale of the underlying shares of Common Stock, on a cashless basis. A holder of Pre-Funded Warrants may not exercise any portion of its Pre-Funded Warrants to the extent that the holder, together w"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001411690-26-000059",
+      "filed": "2026-11-10",
+      "form": "10-Q",
+      "file_number": "001-38613",
+      "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000059/0001411690-26-000059-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000059/bngo-20260930.htm",
+      "stage": "Periodic report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "on, effective February 14, 2025, of the Cowen ATM. Wainwright At-the-Market Facility On February 21, 2025, the Company entered into an At The Market Offering Agreement (the “ATM Agreement”) with H.C. Wainwright & Co., LLC (“Wainwright”), pursuant to which the Company may offer and sell, from time to time at its sole discretion, shares of its com"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": ", 2025 1,865,400 $ — $ 728,573 $ ( 693,225 ) $ 27 $ 35,375 Stock-based compensation expense — — 1,587 — — 1,587 Issue common stock and warrants, net of issuance costs 934,000 — 13,982 — — 13,982 Issue stock for warrant exercises 280,000 — 9 — — 9 Issuance of common stock for convertible debentures payable 22,000 350 — — 350 Net los"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "ts, net of issuance costs 934,000 — 13,982 — — 13,982 Issue stock for warrant exercises 280,000 — 9 — — 9 Issuance of common stock for convertible debentures payable 22,000 350 — — 350 Net loss — — — ( 3,102 ) — ( 3,102 ) Other comp"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "ain accredited investors (the “Holders”) and JGB Collateral LLC, as collateral agent for the Holders, for the sale by the Company in a private placement (the “JGB Debentures Offering”) of: • 38,000 shares (the “Shares”) of the Company’s common stock, and • Senior Secured Convertible Debentures in the aggregate principal amount of $ 20.0 mil"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "d subsidiary, Lineagen Inc. (doing business as Bionano Laboratories), the Company also provides OGM-based diagnostic testing services. Reverse Stock Split On January 24, 2025, the Company filed a Certificate of Amendment to its Amended and Restated Certificate of Incorporation with the Secretary of State of the State of Delaware to effect a r"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001411690-26-000058",
+      "filed": "2026-11-10",
+      "form": "8-K",
+      "file_number": "001-38613",
+      "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000058/0001411690-26-000058-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000058/bngo-20261110.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-003457",
+      "filed": "2026-11-05",
+      "form": "EFFECT",
+      "file_number": "333-299660",
+      "url": "https://www.sec.gov/Archives/edgar/data/1411690/999999999526003457/9999999995-26-003457-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1411690/999999999526003457/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-003447",
+      "filed": "2026-11-05",
+      "form": "EFFECT",
+      "file_number": "333-295699",
+      "url": "https://www.sec.gov/Archives/edgar/data/1411690/999999999526003447/9999999995-26-003447-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1411690/999999999526003447/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001411690-26-000053",
+      "filed": "2026-11-05",
+      "form": "424B3",
+      "file_number": "333-295699",
+      "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000053/0001411690-26-000053-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000053/bngo_424b3_prospectus_to.htm",
+      "stage": "Prospectus filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "prevailing market prices; or • at negotiated prices. We may also sell equity securities covered by this registration statement in an “at the market offering” as defined in Rule 415 under the Securities Act. Such offering may be made into an existing trading market for such securities in transactions at other than a fixed price, either: • on or"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "24B3 Filed pursuant to Rule 424(b)(3) Registration No. 333-295699 PROSPECTUS $400,000,000 Common Stock Preferred Stock Debt Securities Warrants Units From time to time, we may offer and sell up to an aggregate amount of $400,000,000 of any combination of the securities described in this prospectus in one or more offerings. We may a"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "the common stock. To date, none of the 10,000,000 authorized shares of preferred stock have been designated by our board of directors. Convertible preferred stock will be convertible into our common stock or exchangeable for our other securities. Conversion may be mandatory or at the option of the holders of our preferred stock and would be at"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "urities from us; • any agency fees or underwriting discounts and other items constituting agents’ or underwriters’ compensation; • any public offering price; • any discounts or concessions allowed or reallowed or paid to dealers; and • any securities exchange or market on which the securities may be listed. 27 Only underwriters named in t"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001411690-26-000052",
+      "filed": "2026-11-05",
+      "form": "424B3",
+      "file_number": "333-299660",
+      "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000052/0001411690-26-000052-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000052/bngo_424b3_prospectus_to.htm",
+      "stage": "Prospectus filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "Filed pursuant to Rule 424(b)(3) Registration No. 333-299660 PROSPECTUS Up to 1,332,632 Shares of Common Stock Underlying Outstanding Warrants This prospectus relates to the issuance of up to an aggregate of 1,332,632 shares of our common stock, par value $0.0001 per share (the “common stock”), that are issuable upon the exercise"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "e “ Use of Proceeds ” for further information on the anticipated use of proceeds from this offering. We may issue additional equity or convertible debt securities in the future, which may result in dilution to you. We have a significant number of outstanding stock options, restricted stock units, and warrants outstanding. To the extent tha"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "a cashless exercise. If, at the time a holder exercises a 2023 Purchase Warrant, a registration statement registering the issuance or resale of the underlying shares under the Securities Act is not then effective or available, and an exemption from registration under the Securities Act is not available for that issuance or resale,"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-442017",
+      "filed": "2026-11-02",
+      "form": "S-3/A",
+      "file_number": "333-295699",
+      "url": "https://www.sec.gov/Archives/edgar/data/1411690/000119312526442017/0001193125-26-442017-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1411690/000119312526442017/bngo-20261030.htm",
+      "stage": "Registration filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "prevailing market prices; or • at negotiated prices. We may also sell equity securities covered by this registration statement in an “at the market offering” as defined in Rule 415 under the Securities Act. Such offering may be made into an existing trading market for such securities in transactions at other than a fixed price, either: • on or"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "e is not permitted. SUBJECT TO COMPLETION, DATED OCTOBER 30, 2026 PROSPECTUS $400,000,000 Common Stock Preferred Stock Debt Securities Warrants Units From time to time, we may offer and sell up to an aggregate amount of $400,000,000 of any combination of the securities described in this prospectus in one or more offerings. We may a"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "the common stock. To date, none of the 10,000,000 authorized shares of preferred stock have been designated by our board of directors. Convertible preferred stock will be convertible into our common stock or exchangeable for our other securities. Conversion may be mandatory or at the option of the holders of our preferred stock and would be at"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "urities from us; • any agency fees or underwriting discounts and other items constituting agents’ or underwriters’ compensation; • any public offering price; • any discounts or concessions allowed or reallowed or paid to dealers; and • any securities exchange or market on which the securities may be listed. 27 Only underwriters named in t"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-434439",
+      "filed": "2026-10-27",
+      "form": "S-1",
+      "file_number": "333-299660",
+      "url": "https://www.sec.gov/Archives/edgar/data/1411690/000119312526434439/0001193125-26-434439-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1411690/000119312526434439/bngo-20261027.htm",
+      "stage": "Registration filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "incorporated by reference to Exhibit 10.38 of the Registrant’s Annual Report on Form 10-K, filed with the SEC on March 1, 2022). 10.15 At the Market Offering Agreement, dated February 21, 2025, by and between the Company and H.C. Wainwright & Co, LLC (incorporated by reference to Exhibit 10.1 of the Registrant’s Current Report on Form 8-K filed"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "of which are being registered hereunder consists of shares of common stock issuable upon the exercise of certain currently outstanding warrants (collectively, the “Warrants”) to purchase shares of common stock, initially offered and sold under our previous “shelf” registration statement on Form S-3 (No. 333-270459) (the “Prior Regi"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "e “ Use of Proceeds ” for further information on the anticipated use of proceeds from this offering. We may issue additional equity or convertible debt securities in the future, which may result in dilution to you. We have a significant number of outstanding stock options, restricted stock units, and warrants outstanding. To the extent tha"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "o all unregistered securities sold by the Company in the three years preceding the date of this registration statement: II- 2 May 2024 Private Placement On May 24, 2024, we entered into a securities purchase agreement (the “May 2024 Purchase Agreement”) with certain accredited investors (the “May 2024 Investors”) and JGB Collateral LLC, as"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "y 2024 Investors in a private placement (the “May 2024 Private Placement”): (i) 37,500 shares of our common stock (as adjusted for the reverse stock split) (the “May 2024 Shares”), and (ii) Senior Secured Convertible Debentures in the aggregate principal amount of $20,"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "a cashless exercise. If, at the time a holder exercises a 2023 Purchase Warrant, a registration statement registering the issuance or resale of the underlying shares under the Securities Act is not then effective or available, and an exemption from registration under the Securities Act is not available for that issuance or resale,"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001411690-26-000046",
+      "filed": "2026-09-14",
+      "form": "8-K",
+      "file_number": "001-38613",
+      "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000046/0001411690-26-000046-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000046/bngo-20260914.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001411690-26-000044",
+      "filed": "2026-08-10",
+      "form": "10-Q",
+      "file_number": "001-38613",
+      "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000044/0001411690-26-000044-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000044/bngo-20260630.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001411690-26-000043",
+      "filed": "2026-08-10",
+      "form": "8-K",
+      "file_number": "001-38613",
+      "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000043/0001411690-26-000043-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000043/bngo-20260810.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001411690-26-000040",
+      "filed": "2026-06-24",
+      "form": "8-K",
+      "file_number": "001-38613",
+      "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000040/0001411690-26-000040-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000040/bngo-20260624.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001411690-26-000036",
+      "filed": "2026-06-05",
+      "form": "8-K",
+      "file_number": "001-38613",
+      "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000036/0001411690-26-000036-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000036/bngo-20260602.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001411690-26-000033",
+      "filed": "2026-05-28",
+      "form": "8-K",
+      "file_number": "001-38613",
+      "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000033/0001411690-26-000033-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000033/bngo-20260528.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001411690-26-000030",
+      "filed": "2026-05-14",
+      "form": "8-K",
+      "file_number": "001-38613",
+      "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000030/0001411690-26-000030-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000030/bngo-20260514.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001411690-26-000028",
+      "filed": "2026-05-13",
+      "form": "10-Q",
+      "file_number": "001-38613",
+      "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000028/0001411690-26-000028-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000028/bngo-20260331.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001411690-26-000027",
+      "filed": "2026-05-13",
+      "form": "8-K",
+      "file_number": "001-38613",
+      "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000027/0001411690-26-000027-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000027/bngo-20260513.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001411690-26-000021",
+      "filed": "2026-05-08",
+      "form": "S-3",
+      "file_number": "333-295699",
+      "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000021/0001411690-26-000021-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000021/bngo-20260508.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001411690-26-000019",
+      "filed": "2026-05-06",
+      "form": "8-K",
+      "file_number": "001-38613",
+      "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000019/0001411690-26-000019-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000019/bngo-20260505.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001411690-26-000007",
+      "filed": "2026-03-23",
+      "form": "10-K",
+      "file_number": "001-38613",
+      "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000007/0001411690-26-000007-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000007/bngo-20251231.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001411690-26-000006",
+      "filed": "2026-03-23",
+      "form": "8-K",
+      "file_number": "001-38613",
+      "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000006/0001411690-26-000006-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000006/bngo-20260323.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001140361-26-000904",
+      "filed": "2026-01-12",
+      "form": "8-K",
+      "file_number": "001-38613",
+      "url": "https://www.sec.gov/Archives/edgar/data/1411690/000114036126000904/0001140361-26-000904-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1411690/000114036126000904/ef20062688_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001411690-25-000093",
+      "filed": "2025-11-13",
+      "form": "10-Q",
+      "file_number": "001-38613",
+      "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169025000093/0001411690-25-000093-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1411690/000141169025000093/bngo-20250930.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001411690-25-000092",
+      "filed": "2025-11-13",
+      "form": "8-K",
+      "file_number": "001-38613",
+      "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169025000092/0001411690-25-000092-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1411690/000141169025000092/bngo-20251113.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

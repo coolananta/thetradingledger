@@ -1,0 +1,425 @@
+{
+  "version": 2,
+  "ticker": "VEEE",
+  "cik": 1855509,
+  "company": "Twin Vee PowerCats, Co.",
+  "snapshot_checked_at": "2026-12-02T10:57:21+00:00",
+  "counts": {
+    "primary": 1,
+    "excerpt": 5,
+    "metadata": 19
+  },
+  "term_count": 5,
+  "topics": [
+    "Offering",
+    "Reverse split",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-11-05",
+  "amount_count": 0,
+  "records": [
+    {
+      "accession": "0001731122-26-001404",
+      "filed": "2026-11-05",
+      "form": "10-Q",
+      "file_number": "001-40623",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001404/0001731122-26-001404-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001404/e8039_10q.htm",
+      "stage": "Periodic report",
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "public offering price",
+          "price": "17.39",
+          "unit": "share",
+          "match": "public offering price of $ 17.39 per share",
+          "excerpt": "greed to issue and sell directly to various investors in a best-efforts public offering (the “February 2026 Offering”) an aggregate of 172,513 shares of our common stock at a public offering price of $ 17.39 per share. The shares were sold pursuant to a registration statement on Form S-1 (File No. 333-292661) filed with the Securities and E"
+        },
+        {
+          "kind": "public offering price",
+          "price": "14.06",
+          "unit": "share",
+          "match": "public offering price of $ 14.06 per share",
+          "excerpt": "e agreed to issue and sell directly to various investors in a best-efforts public offering (the “March 2026 Offering”) an aggregate of 120,892 shares of our common stock at a public offering price of $ 14.06 per share. The shares were sold pursuant to a registration statement on Form S-3 (File No. 333-293911) filed with the SEC which became"
+        },
+        {
+          "kind": "public offering price",
+          "price": "14.21",
+          "unit": "share",
+          "match": "public offering price of $ 14.21 per share",
+          "excerpt": "arch 2026 Offering B” and, together with the February 2026 Offering and the March 2026 Offering, the “2026 Offerings”) an aggregate of 175,457 shares of our common stock at a public offering price of $ 14.21 per share. The shares were sold pursuant to a registration statement on Form S-3 (File No. 333-293911) filed with the SEC which became"
+        },
+        {
+          "kind": "exercise price",
+          "price": "2775.00",
+          "unit": "share",
+          "match": "exercise price of $ 2,775.00 per share",
+          "excerpt": "one-for-37 reverse stock split effective May 4, 2026 and the one-for ten reverse stock split effective April 7, 2025): ● warrants to purchase 405 shares of common stock at an exercise price of $ 2,775.00 per share that were issued to the representative of the underwriters on July 23, 2021, in connection with the Company’s IPO. The repre"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "lance, June 30, 2026 571,161 $ 571 $ 53,397,503 $ ( 38,992,518 ) $ 14,405,556 Stock-based compensation — — 36,024 — 36,024 Exercise of warrants 8,843 9 ( 9 ) — — Vesting of RSU’s 3,970 4 ( 4 ) — — Net loss — — — ( 3,013,052 ) ( 3,013,052 ) Balance, September 30, 2026 583,974 $ 584 $ 53,433,514 $ ( 42,005,570 ) $ 11,428,528 All shar"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "ber 15, 2021, the electric boat business was operated as the Company’s Electra Power Sports™ Division. Following the Company’s initial public offering that closed on July 23, 2021 (the “IPO”), it determined in October 2021 that for several reasons, it would market the Company’s new independent line of electric boats under a new brand name"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "Liabilities and Stockholders’ Equity $ 18,305,427 $ 16,234,369 All share numbers have been retrospectively adjusted for the one-for-37 reverse stock split effective May 4, 2026 and the one-for-ten reverse stock split effective April 7, 2025. The accompanying notes are an integral part of these unaudited condensed consolidated financial statem"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-001330",
+      "filed": "2026-10-08",
+      "form": "8-K",
+      "file_number": "001-40623",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001330/0001731122-26-001330-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001330/e7999_8-k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "sted, and converted into the right to receive a pro rata portion of the Company Consideration Shares and (b) each Company Common Stock Warrant (as defined in the A&R Merger Agreement) shall be assumed by the Surviving Company and shall become a corresponding warrant of Pubco. The Company is subject to customary restrictions on its"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-001209",
+      "filed": "2026-09-09",
+      "form": "8-K",
+      "file_number": "001-40623",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001209/0001731122-26-001209-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001209/e7927_8k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Reverse split",
+          "excerpt": "filed with the DE Secretary of State a Certificate of Validation of Certificate of Amendment (the “Certificate”) to give effect to the Reverse Stock Split (as defined below). The Certificate was deemed to have become effective as of May 4, 2026 at 12:01 a.m., Eastern Time. A copy of the Certificate is attached hereto as Exhibit 3.1 and is inc"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-001129",
+      "filed": "2026-08-24",
+      "form": "8-K",
+      "file_number": "001-40623",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001129/0001731122-26-001129-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001129/e7892_8k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-001024",
+      "filed": "2026-08-06",
+      "form": "10-Q",
+      "file_number": "001-40623",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001024/0001731122-26-001024-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001024/e7829_10q.htm",
+      "stage": "Periodic report",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "public offering price",
+          "price": "17.39",
+          "unit": "share",
+          "match": "public offering price of $ 17.39 per share",
+          "excerpt": "greed to issue and sell directly to various investors in a best efforts public offering (the “February 2026 Offering”) an aggregate of 172,513 shares of our common stock at a public offering price of $ 17.39 per share. The shares were sold pursuant to a registration statement on Form S-1 (File No. 333-292661) filed"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "purchase 0.611666275 shares of Twin Vee Common Stock for each share of Forza Common Stock covered by such option, (c) each outstanding warrant to purchase shares of Forza Common Stock was assumed by Twin Vee and converted into a warrant to purchase 0.611666275 shares of Twin Vee Common Stock for each share of Forza Common Stock fo"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "ber 15, 2021, the electric boat business was operated as the Company’s Electra Power Sports™ Division. Following the Company’s initial public offering that closed on July 23, 2021 (the “IPO”), it determined in October 2021 that for several reasons, it would market the Company’s new independent line of electric boats under a new brand name"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "Liabilities and Stockholders’ Equity $ 20,651,788 $ 16,234,369 All share numbers have been retrospectively adjusted for the one-for-37 reverse stock split effective May 4, 2026 and the one-for-ten reverse stock split effective April 7, 2025. The accompanying notes are an integral part of these unaudited condensed consolidated financial statem"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-001019",
+      "filed": "2026-08-05",
+      "form": "8-K",
+      "file_number": "001-40623",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001019/0001731122-26-001019-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001019/e7832_8-k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Reverse split",
+          "excerpt": "other things, the Company announced that it is seeking stockholder approval for the ratification of the previously announced 1-for-37 reverse stock split, under Section 204 of the Delaware General Corporation Law, in light of the Company’s recent discovery that its purported reincorporation to Nevada announced in April 2026 was invalid due t"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-000931",
+      "filed": "2026-07-13",
+      "form": "8-K",
+      "file_number": "001-40623",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000931/0001731122-26-000931-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000931/e7774_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-000768",
+      "filed": "2026-05-20",
+      "form": "8-K",
+      "file_number": "001-40623",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000768/0001731122-26-000768-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000768/e7663_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-000687",
+      "filed": "2026-05-07",
+      "form": "10-Q",
+      "file_number": "001-40623",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000687/0001731122-26-000687-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000687/e7609_10-q.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-000632",
+      "filed": "2026-04-30",
+      "form": "8-K",
+      "file_number": "001-40623",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000632/0001731122-26-000632-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000632/e7587_8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-000609",
+      "filed": "2026-04-23",
+      "form": "8-K",
+      "file_number": "001-40623",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000609/0001731122-26-000609-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000609/e7576_8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-000557",
+      "filed": "2026-04-13",
+      "form": "8-K",
+      "file_number": "001-40623",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000557/0001731122-26-000557-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000557/e7547_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-000530",
+      "filed": "2026-04-03",
+      "form": "8-K",
+      "file_number": "001-40623",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000530/0001731122-26-000530-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000530/e7524_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-000483",
+      "filed": "2026-03-25",
+      "form": "8-K",
+      "file_number": "001-40623",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000483/0001731122-26-000483-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000483/e7490_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-000474",
+      "filed": "2026-03-24",
+      "form": "424B5",
+      "file_number": "333-293911",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000474/0001731122-26-000474-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000474/e7487_424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-000460",
+      "filed": "2026-03-19",
+      "form": "8-K",
+      "file_number": "001-40623",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000460/0001731122-26-000460-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000460/e7476_8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-000410",
+      "filed": "2026-03-17",
+      "form": "424B5",
+      "file_number": "333-293911",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000410/0001731122-26-000410-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000410/e7449_424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-000404",
+      "filed": "2026-03-16",
+      "form": "8-K",
+      "file_number": "001-40623",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000404/0001731122-26-000404-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000404/e7447_8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-000362",
+      "filed": "2026-03-09",
+      "form": "424B5",
+      "file_number": "333-293911",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000362/0001731122-26-000362-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000362/e7398_424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-000737",
+      "filed": "2026-03-05",
+      "form": "EFFECT",
+      "file_number": "333-293911",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855509/999999999526000737/9999999995-26-000737-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1855509/999999999526000737/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-000342",
+      "filed": "2026-03-05",
+      "form": "S-3/A",
+      "file_number": "333-293911",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000342/0001731122-26-000342-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000342/e7402_s-3a2.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-000340",
+      "filed": "2026-03-05",
+      "form": "S-3/A",
+      "file_number": "333-292661",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000340/0001731122-26-000340-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000340/e7399_s-3a.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-000321",
+      "filed": "2026-02-27",
+      "form": "S-3",
+      "file_number": "333-293911",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000321/0001731122-26-000321-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000321/e7380_s-3.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-000317",
+      "filed": "2026-02-27",
+      "form": "10-K",
+      "file_number": "001-40623",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000317/0001731122-26-000317-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000317/e7378_10-k.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-000289",
+      "filed": "2026-02-24",
+      "form": "8-K/A",
+      "file_number": "001-40623",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000289/0001731122-26-000289-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000289/e7365_8ka.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

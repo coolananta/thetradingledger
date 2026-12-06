@@ -1,0 +1,426 @@
+{
+  "version": 2,
+  "ticker": "YXT",
+  "cik": 1872090,
+  "company": "YXT.COM GROUP HOLDING Ltd",
+  "snapshot_checked_at": "2026-12-04T20:53:31+00:00",
+  "counts": {
+    "primary": 0,
+    "excerpt": 6,
+    "metadata": 19
+  },
+  "term_count": 2,
+  "topics": [
+    "Convertible securities",
+    "Equity line",
+    "Offering",
+    "Resale",
+    "Reverse split",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-08-17",
+  "amount_count": 0,
+  "records": [
+    {
+      "accession": "0001104659-26-097832",
+      "filed": "2026-08-17",
+      "form": "6-K",
+      "file_number": "001-42209",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926097832/0001104659-26-097832-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926097832/tm2623300d1_6k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Offering",
+          "excerpt": "by check mark whether the registrant files or will file annual reports under cover of Form 20-F or Form 40-F. Form 20-F x Form 40-F ¨ Registered Direct Offering On August 14, 2026, YXT.COM Group Holding Limited (the “Company”) entered into that certain securities purchase agreement (the “Purchase Agreement”) with a non-affiliated institutional inve"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-097706",
+      "filed": "2026-08-17",
+      "form": "424B5",
+      "file_number": "333-292185",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926097706/0001104659-26-097706-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926097706/tm2623315d1_424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "public offering price",
+          "price": "11.00",
+          "unit": "ADS",
+          "match": "public offering price of $11.00 per ADS",
+          "excerpt": "r PRC subsidiaries and the contractual arrangements with Radnova Intelligence. We completed our initial public offering in August 2024, in which we offered ADSs at an initial public offering price of $11.00 per ADS, with each ADS then representing three (3) Class A ordinary shares. Effective July 14, 2026, we changed the ADS ratio so tha"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "OCEEDS 5 DESCRIPTION OF SHARE CAPITAL 6 DESCRIPTION OF AMERICAN DEPOSITARY SHARES 16 DESCRIPTION OF PREFERRED SHARES 25 DESCRIPTION OF WARRANTS 27 DESCRIPTION OF SUBSCRIPTION RIGHTS 28 DESCRIPTION OF UNITS 29 ENFORCEABILITY OF CIVIL LIABILITIES 30 TAXATION 32 SELLING SHAREHOLDERS 33 PLAN OF DISTRIBUTION 34 LEGAL MATTERS 36 EXPERTS"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "IPTION OF WARRANTS 27 DESCRIPTION OF SUBSCRIPTION RIGHTS 28 DESCRIPTION OF UNITS 29 ENFORCEABILITY OF CIVIL LIABILITIES 30 TAXATION 32 SELLING SHAREHOLDERS 33 PLAN OF DISTRIBUTION 34 LEGAL MATTERS 36 EXPERTS 37 WHERE YOU CAN FIND MORE INFORMATION A"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "that we have sufficient funds for our current or future operating plans. If we raise additional capital through the sale of equity or convertible debt securities, the issuance of such securities could result in further dilution to our stockholders. S- 10 DESCRIPTION OF OUR SECURITIES WE ARE OFFERING American Depositary Shares The material"
+        },
+        {
+          "topic": "Equity line",
+          "excerpt": "usiness or the market for the ADSs or (ii) enter into, or effect a transaction under, any agreement, including, but not limited to, an equity line of credit or other variable-priced arrangement, whereby we may issue securities at a future determined price, subject to certain exemptions. Furthermore, each of our directors and officers has agreed"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "accurate as of any date other than its filing date. No action is being taken in any jurisdiction outside the United States to permit a public offering of the Units or possession or distribution of this prospectus supplement or the accompanying prospectus in that jurisdiction. Persons who come into possession of this prospectus supplement"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": ", 2026. Under Nasdaq Listing Rule 5810(c)(3)(A)(iv), a company that fails to meet the minimum bid price requirement and has effected a reverse stock split during the prior one-year period is not eligible for any compliance period, and Nasdaq will instead issue a delisting determination. If Nasdaq treats the ADS ratio change as a reverse stock"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-095428",
+      "filed": "2026-08-13",
+      "form": "6-K",
+      "file_number": "001-42209",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926095428/0001104659-26-095428-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926095428/tm2622962d1_6k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-092688",
+      "filed": "2026-08-07",
+      "form": "6-K",
+      "file_number": "001-42209",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926092688/0001104659-26-092688-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926092688/tm2622534d1_6k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Offering",
+          "excerpt": "by check mark whether the registrant files or will file annual reports under cover of Form 20-F or Form 40-F. Form 20-F x Form 40-F ¨ Registered Direct Offering On August 6, 2026, YXT.COM Group Holding Limited (the “Company”) entered into that certain securities purchase agreement (the “Purchase Agreement”) with a non-affiliated institutional inves"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-092557",
+      "filed": "2026-08-07",
+      "form": "424B5",
+      "file_number": "333-292185",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926092557/0001104659-26-092557-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926092557/tm2622425d1_424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "public offering price",
+          "price": "11.00",
+          "unit": "ADS",
+          "match": "public offering price of $11.00 per ADS",
+          "excerpt": "r PRC subsidiaries and the contractual arrangements with Radnova Intelligence. We completed our initial public offering in August 2024, in which we offered ADSs at an initial public offering price of $11.00 per ADS, with each ADS then representing three (3) Class A ordinary shares. Effective July 14, 2026, we changed the ADS ratio so tha"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "OCEEDS 5 DESCRIPTION OF SHARE CAPITAL 6 DESCRIPTION OF AMERICAN DEPOSITARY SHARES 16 DESCRIPTION OF PREFERRED SHARES 25 DESCRIPTION OF WARRANTS 27 DESCRIPTION OF SUBSCRIPTION RIGHTS 28 DESCRIPTION OF UNITS 29 ENFORCEABILITY OF CIVIL LIABILITIES 30 TAXATION 32 SELLING SHAREHOLDERS 33 PLAN OF DISTRIBUTION 34 LEGAL MATTERS 36 EXPERTS"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "IPTION OF WARRANTS 27 DESCRIPTION OF SUBSCRIPTION RIGHTS 28 DESCRIPTION OF UNITS 29 ENFORCEABILITY OF CIVIL LIABILITIES 30 TAXATION 32 SELLING SHAREHOLDERS 33 PLAN OF DISTRIBUTION 34 LEGAL MATTERS 36 EXPERTS 37 WHERE YOU CAN FIND MORE INFORMATION A"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "that we have sufficient funds for our current or future operating plans. If we raise additional capital through the sale of equity or convertible debt securities, the issuance of such securities could result in further dilution to our stockholders. S- 10 DESCRIPTION OF OUR SECURITIES WE ARE OFFERING American Depositary Shares The material"
+        },
+        {
+          "topic": "Equity line",
+          "excerpt": "usiness or the market for the ADSs or (ii) enter into, or effect a transaction under, any agreement, including, but not limited to, an equity line of credit or other variable-priced arrangement, whereby we may issue securities at a future determined price, subject to certain exemptions. Furthermore, each of our directors and officers has agreed"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "accurate as of any date other than its filing date. No action is being taken in any jurisdiction outside the United States to permit a public offering of the Units or possession or distribution of this prospectus supplement or the accompanying prospectus in that jurisdiction. Persons who come into possession of this prospectus supplement"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": ", 2026. Under Nasdaq Listing Rule 5810(c)(3)(A)(iv), a company that fails to meet the minimum bid price requirement and has effected a reverse stock split during the prior one-year period is not eligible for any compliance period, and Nasdaq will instead issue a delisting determination. If Nasdaq treats the ADS ratio change as a reverse stock"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-088990",
+      "filed": "2026-07-31",
+      "form": "6-K",
+      "file_number": "001-42209",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926088990/0001104659-26-088990-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926088990/tm2621802d1_6k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-082409",
+      "filed": "2026-07-10",
+      "form": "6-K",
+      "file_number": "001-42209",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926082409/0001104659-26-082409-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926082409/tm2619924d1_6k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-002144",
+      "filed": "2026-06-29",
+      "form": "EFFECT",
+      "file_number": "333-292185",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872090/999999999526002144/9999999995-26-002144-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1872090/999999999526002144/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-284087",
+      "filed": "2026-06-26",
+      "form": "F-3/A",
+      "file_number": "333-292185",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872090/000119312526284087/0001193125-26-284087-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1872090/000119312526284087/d88705df3a.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-051465",
+      "filed": "2026-04-29",
+      "form": "20-F",
+      "file_number": "001-42209",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926051465/0001104659-26-051465-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926051465/yxt-20251231x20f.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-037242",
+      "filed": "2026-03-31",
+      "form": "6-K",
+      "file_number": "001-42209",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926037242/0001104659-26-037242-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926037242/tm2610586d1_6k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-011748",
+      "filed": "2026-02-09",
+      "form": "6-K",
+      "file_number": "001-42209",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926011748/0001104659-26-011748-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926011748/tm265612d1_6k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-025562",
+      "filed": "2026-01-28",
+      "form": "6-K",
+      "file_number": "001-42209",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872090/000119312526025562/0001193125-26-025562-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1872090/000119312526025562/d925809d6k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-25-321644",
+      "filed": "2025-12-17",
+      "form": "F-3",
+      "file_number": "333-292185",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872090/000119312525321644/0001193125-25-321644-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1872090/000119312525321644/d78417df3.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-25-321610",
+      "filed": "2025-12-17",
+      "form": "6-K",
+      "file_number": "001-42209",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872090/000119312525321610/0001193125-25-321610-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1872090/000119312525321610/d41866d6k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-25-246861",
+      "filed": "2025-10-22",
+      "form": "6-K",
+      "file_number": "001-42209",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872090/000119312525246861/0001193125-25-246861-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1872090/000119312525246861/d26577d6k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-25-183630",
+      "filed": "2025-08-20",
+      "form": "6-K",
+      "file_number": "001-42209",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872090/000119312525183630/0001193125-25-183630-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1872090/000119312525183630/d99463d6k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-25-152091",
+      "filed": "2025-06-30",
+      "form": "6-K",
+      "file_number": "001-42209",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872090/000119312525152091/0001193125-25-152091-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1872090/000119312525152091/d77052d6k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-25-116867",
+      "filed": "2025-05-09",
+      "form": "6-K",
+      "file_number": "001-42209",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872090/000119312525116867/0001193125-25-116867-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1872090/000119312525116867/d857693d6k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-25-092148",
+      "filed": "2025-04-24",
+      "form": "20-F",
+      "file_number": "001-42209",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872090/000119312525092148/0001193125-25-092148-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1872090/000119312525092148/d914461d20f.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-25-065596",
+      "filed": "2025-03-27",
+      "form": "6-K",
+      "file_number": "001-42209",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872090/000119312525065596/0001193125-25-065596-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1872090/000119312525065596/d943281d6k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001171843-24-006603",
+      "filed": "2024-11-26",
+      "form": "6-K",
+      "file_number": "001-42209",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872090/000117184324006603/0001171843-24-006603-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1872090/000117184324006603/f6k_112624.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001171843-24-006602",
+      "filed": "2024-11-26",
+      "form": "6-K",
+      "file_number": "001-42209",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872090/000117184324006602/0001171843-24-006602-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1872090/000117184324006602/f6k_112624.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001171843-24-006601",
+      "filed": "2024-11-26",
+      "form": "6-K",
+      "file_number": "001-42209",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872090/000117184324006601/0001171843-24-006601-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1872090/000117184324006601/f6k_112524.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001171843-24-005915",
+      "filed": "2024-10-31",
+      "form": "6-K",
+      "file_number": "001-42209",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872090/000117184324005915/0001171843-24-005915-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1872090/000117184324005915/f6k_103024.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

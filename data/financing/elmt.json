@@ -1,0 +1,425 @@
+{
+  "version": 2,
+  "ticker": "ELMT",
+  "cik": 2101698,
+  "company": "Elmet Group Co.",
+  "snapshot_checked_at": "2026-12-03T15:06:14+00:00",
+  "counts": {
+    "primary": 0,
+    "excerpt": 7,
+    "metadata": 18
+  },
+  "term_count": 2,
+  "topics": [
+    "Convertible securities",
+    "Offering",
+    "Resale",
+    "Reverse split",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-12-01",
+  "amount_count": 0,
+  "records": [
+    {
+      "accession": "9999999995-26-003671",
+      "filed": "2026-12-01",
+      "form": "EFFECT",
+      "file_number": "333-300247",
+      "url": "https://www.sec.gov/Archives/edgar/data/2101698/999999999526003671/9999999995-26-003671-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2101698/999999999526003671/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-125551",
+      "filed": "2026-12-01",
+      "form": "424B3",
+      "file_number": "333-300247",
+      "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026125551/0001213900-26-125551-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026125551/ea0313848-424b3_elmet.htm",
+      "stage": "Prospectus filing",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.001",
+          "unit": "share",
+          "match": "exercise price of $0.001 per share",
+          "excerpt": "ant to an investment agreement, dated September 11, 2026 (the “Investment Agreement”), which closed on September 14, 2026. The Penny Warrants and Strike Price Warrant have an exercise price of $0.001 per share and $15.92 per"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "iled pursuant to Rule 424(b)(3) Registration No. 333-300247 Up to 5,675,506 Shares of Common Stock Issuable upon Exercise of the Penny Warrant Up to 1,891,835 Shares of Common Stock Issuable upon Exercise of the Strike Price Warrant This prospectus relates to the resale from time to time of up to an aggregate of 7,567,341 shares o"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "in annual gross revenues; (ii) the end of fiscal year 2031; (iii) our issuance, in a three year period, of more than $1 billion in non-convertible debt; and (iv) the end of the fiscal year in which the market value of our common stock held by non-affiliates exceeds $700 million on the last business day of our second fiscal quarter. We have"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "ng the fifth anniversary of our initial public offering; ● the date on which we have, during the previous three-year period, issued more than $1 billion in non-convertible debt; or ● the date on which we are deemed to be a “large accelerated fil"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "stock”), of The Elmet Group Co., a Delaware corporation (which we refer to herein as “we,” “us,” “our,” or the “Company”), held by the selling stockholders identified in this prospectus or its permitted transferees (the “Selling Stockholder”). The shares of our common stock registered for resale pursuant to the registration statement of which"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "he exercise price of the original award. Equitable Adjustments In the event of a merger, consolidation, recapitalization, stock split, reverse stock split, reorganization, split-up, spin-off, combination, repurchase or other change in corporate structure affecting the Shares, the Administrator will adjust (i) the number and class of shares wh"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-123746",
+      "filed": "2026-11-24",
+      "form": "8-K",
+      "file_number": "001-43245",
+      "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026123746/0001213900-26-123746-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026123746/ea0313207-8k_elmet.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-123658",
+      "filed": "2026-11-24",
+      "form": "S-1",
+      "file_number": "333-300247",
+      "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026123658/0001213900-26-123658-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026123658/ea0313202-s1_elmet.htm",
+      "stage": "Registration filing",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.001",
+          "unit": "share",
+          "match": "exercise price of $0.001 per share",
+          "excerpt": "ant to an investment agreement, dated September 11, 2026 (the “Investment Agreement”), which closed on September 14, 2026. The Penny Warrants and Strike Price Warrant have an exercise price of $0.001 per share and $15.92 per"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "Y PROSPECTUS SUBJECT TO COMPLETION, DATED NOVEMBER 24, 2026 Up to 5,675,506 Shares of Common Stock Issuable upon Exercise of the Penny Warrant Up to 1,891,835 Shares of Common Stock Issuable upon Exercise of the Strike Price Warrant This prospectus relates to the resale from time to time of up to an aggregate of 7,567,341 shares o"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "in annual gross revenues; (ii) the end of fiscal year 2031; (iii) our issuance, in a three year period, of more than $1 billion in non-convertible debt; and (iv) the end of the fiscal year in which the market value of our common stock held by non-affiliates exceeds $700 million on the last business day of our second fiscal quarter. We have"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "ng the fifth anniversary of our initial public offering; ● the date on which we have, during the previous three-year period, issued more than $1 billion in non-convertible debt; or ● the date on which we are deemed to be a “large accelerated fil"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "stock”), of The Elmet Group Co., a Delaware corporation (which we refer to herein as “we,” “us,” “our,” or the “Company”), held by the selling stockholders identified in this prospectus or its permitted transferees (the “Selling Stockholder”). The shares of our common stock registered for resale pursuant to the registration statement of which"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "he exercise price of the original award. Equitable Adjustments In the event of a merger, consolidation, recapitalization, stock split, reverse stock split, reorganization, split-up, spin-off, combination, repurchase or other change in corporate structure affecting the Shares, the Administrator will adjust (i) the number and class of shares wh"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-118059",
+      "filed": "2026-11-10",
+      "form": "8-K",
+      "file_number": "001-43245",
+      "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026118059/0001213900-26-118059-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026118059/ea0311601-8k_elmet.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-072288",
+      "filed": "2026-11-09",
+      "form": "8-K",
+      "file_number": "001-43245",
+      "url": "https://www.sec.gov/Archives/edgar/data/2101698/000162828026072288/0001628280-26-072288-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2101698/000162828026072288/elmt-20261109.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-072286",
+      "filed": "2026-11-09",
+      "form": "10-Q",
+      "file_number": "001-43245",
+      "url": "https://www.sec.gov/Archives/edgar/data/2101698/000162828026072286/0001628280-26-072286-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2101698/000162828026072286/elmt-20261002.htm",
+      "stage": "Periodic report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "based compensation — — — — — — — — 2,074 — — 2,074 Currency translation adjustment — — — — — — — — — — ( 282 ) ( 282 ) Issuance of TEG Warrants (Note 15) — — — — — — — — 9,259 — — 9,259 Issuance of Class A Redeemable Preferred Stock, net of issuance costs (Note 14) 200,000 119,744 — — — — — — — — — — Accrued dividends on Class A Re"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "ing of stock appreciation rights, net of shares withheld for taxes — — — — — — 326,135 — ( 4,371 ) — — ( 4,371 ) Proceeds from initial public offering, net of issuance costs and underwriter fees — — — — — 9,857,142 10 125,353 — — 125,363 Conversion of Class A Common Stock to Common Stock in connection with initial public offering — — ( 20"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-111199",
+      "filed": "2026-10-21",
+      "form": "8-K",
+      "file_number": "001-43245",
+      "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026111199/0001213900-26-111199-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026111199/ea0309114-8k_elmet.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": ") in a private placement transaction, with each Unit comprised of one common share of Blue Moon (“BM Share”) and one BM Share purchase warrant (“BM Warrant”) at a price per unit of CAD 10.00 (the “BM Investment”). As part of the BM Investment, the Company and Blue Moon also entered into an Investor Rights Agreement (as defined bel"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "00,000 units (the “Units”) in a private placement transaction, with each Unit comprised of one common share of Blue Moon (“BM Share”) and one BM Share purchase warrant (“BM Warrant”) at a price per unit of CAD 10.00 (the “BM Investment”)."
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-106420",
+      "filed": "2026-10-02",
+      "form": "8-K",
+      "file_number": "001-43245",
+      "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026106420/0001213900-26-106420-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026106420/ea0307420-8k_elmet.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-104913",
+      "filed": "2026-09-30",
+      "form": "8-K",
+      "file_number": "001-43245",
+      "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026104913/0001213900-26-104913-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026104913/ea0306882-8k_elmet.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-102840",
+      "filed": "2026-09-24",
+      "form": "8-K",
+      "file_number": "001-43245",
+      "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026102840/0001213900-26-102840-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026102840/ea0306067-8k_elmet.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-102242",
+      "filed": "2026-09-22",
+      "form": "8-K",
+      "file_number": "001-43245",
+      "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026102242/0001213900-26-102242-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026102242/ea0306073-8k_elmet.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-101918",
+      "filed": "2026-09-22",
+      "form": "8-K",
+      "file_number": "001-43245",
+      "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026101918/0001213900-26-101918-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026101918/ea0306130-8k_elmet.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-099734",
+      "filed": "2026-09-14",
+      "form": "8-K",
+      "file_number": "001-43245",
+      "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026099734/0001213900-26-099734-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026099734/ea0304682-8k_elmet.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-097862",
+      "filed": "2026-09-08",
+      "form": "8-K",
+      "file_number": "001-43245",
+      "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026097862/0001213900-26-097862-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026097862/ea0304152-8k_elmet.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-056460",
+      "filed": "2026-08-13",
+      "form": "10-Q",
+      "file_number": "001-43245",
+      "url": "https://www.sec.gov/Archives/edgar/data/2101698/000162828026056460/0001628280-26-056460-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2101698/000162828026056460/elmt-20260703.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-088714",
+      "filed": "2026-08-13",
+      "form": "8-K",
+      "file_number": "001-43245",
+      "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026088714/0001213900-26-088714-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026088714/ea0301662-8k_elmet.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-062434",
+      "filed": "2026-05-29",
+      "form": "8-K",
+      "file_number": "001-43245",
+      "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026062434/0001213900-26-062434-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026062434/ea0292205-8k_elmet.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-062433",
+      "filed": "2026-05-29",
+      "form": "10-Q",
+      "file_number": "001-43245",
+      "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026062433/0001213900-26-062433-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026062433/ea0291959-10q_elmet.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-060728",
+      "filed": "2026-05-26",
+      "form": "8-K",
+      "file_number": "001-43245",
+      "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026060728/0001213900-26-060728-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026060728/ea0291413-8k_elmet.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-047521",
+      "filed": "2026-04-24",
+      "form": "8-K",
+      "file_number": "001-43245",
+      "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026047521/0001213900-26-047521-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026047521/ea0287495-8k_elmet.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-047144",
+      "filed": "2026-04-23",
+      "form": "424B4",
+      "file_number": "333-294725",
+      "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026047144/0001213900-26-047144-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026047144/ea0270360-06.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-001297",
+      "filed": "2026-04-22",
+      "form": "EFFECT",
+      "file_number": "333-294725",
+      "url": "https://www.sec.gov/Archives/edgar/data/2101698/999999999526001297/9999999995-26-001297-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2101698/999999999526001297/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-043190",
+      "filed": "2026-04-14",
+      "form": "S-1/A",
+      "file_number": "333-294725",
+      "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026043190/0001213900-26-043190-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026043190/ea0270360-05.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-035970",
+      "filed": "2026-03-30",
+      "form": "S-1",
+      "file_number": "333-294725",
+      "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026035970/0001213900-26-035970-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026035970/ea0270360-04.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{{ define "main" }}
+{{ $css := resources.Get "css/financing.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+{{ $stocks := where site.RegularPages "Section" "stocks" }}
+{{ $rows := slice }}{{ $radar := slice }}{{ $primary := 0 }}{{ $excerpts := 0 }}{{ $terms := 0 }}{{ $reviewed := 0 }}{{ $matched := 0 }}
+{{ range $stocks }}
+  {{ $p := . }}{{ $d := index (default dict hugo.Data.financing) (lower .Params.ticker) }}
+  {{ if and $d .Params.sec (eq (printf "%v" $d.cik) (printf "%v" .Params.sec.cik)) }}
+    {{ $n := len .Params.reviewed_financing }}{{ $reviewed = add $reviewed $n }}{{ $primary = add $primary $d.counts.primary }}{{ $excerpts = add $excerpts $d.counts.excerpt }}{{ $terms = add $terms $d.term_count }}
+    {{ if or $d.topics $n }}{{ $matched = add $matched 1 }}{{ end }}
+    {{ $map := index (default dict (index hugo.Data "reference-maps")) (lower $d.ticker) }}
+    {{ $priced := 0 }}{{ if and $map (eq (printf "%v" $map.cik) (printf "%v" $d.cik)) }}{{ $priced = $map.reviewed_count }}{{ end }}
+    {{ $rows = $rows | append (dict "entry" $d "page" $p "reviewed" $n "priced" $priced) }}
+    {{ range $d.records }}{{ if in (slice "Prospectus filing" "Registration filing" "Effectiveness notice" "Withdrawal request") .stage }}
+      {{ $radar = $radar | append (dict "record" . "ticker" $d.ticker "profile" $p.RelPermalink) }}
+    {{ end }}{{ end }}
+  {{ end }}
+{{ end }}
+<div class="fin-shell">
+  <nav class="fin-breadcrumb"><a href="/research/">Research</a> / Financing intelligence</nav>
+  <header class="fin-heading"><p class="eyebrow">SEC EVIDENCE WORKSPACE</p><h1>Financing intelligence</h1><p>Check disclosed financing terms and filing history before you investigate a trade. No live prices, tradable-float estimates or assumed active issuance.</p></header>
+  <div class="fin-stats">
+    <div><small>Covered issuers</small><strong>{{ len $rows }}</strong><span>{{ $matched }} with topic or reviewed evidence</span></div>
+    <div><small>Primary documents processed</small><strong>{{ $primary }}</strong><span>{{ $excerpts }} excerpt-only records</span></div>
+    <div><small>Automated price references</small><strong>{{ $terms }}</strong><span>Occurrences, not distinct deals</span></div>
+    <div><small>Source-reviewed terms</small><strong>{{ $reviewed }}</strong><span>Dated; not current inventory</span></div>
+  </div>
+  <div class="fin-callout"><strong>Start with the ticker. Then open the evidence.</strong><p>Registration and effectiveness are not equivalent to selling. A prospectus may concern resale, conditional financing or historical terms. A keyword match is a research lead, not a confirmed financing.</p></div>
+  <section class="fin-panel" aria-labelledby="fin-find-title" data-fin-directory>
+    <h2 id="fin-find-title">Find financing disclosures</h2>
+    <div class="fin-controls">
+      <label for="fin-query">Ticker, company, or ticker list<input id="fin-query" type="search" placeholder="e.g. NXL, VEEA, CLRO" autocomplete="off" data-fin-query></label>
+      <label for="fin-filter">Evidence<select id="fin-filter" data-fin-filter><option value="all">All covered stocks</option><option value="reviewed">Source-reviewed terms</option><option value="map">Reviewed reference price maps</option><option value="price">Automated price references</option><option value="amount">Disclosed amounts / sale wording</option><option value="ATM">ATM mentions</option><option value="Equity line">Equity line mentions</option><option value="Warrants">Warrant mentions</option><option value="Convertible securities">Convertible mentions</option><option value="Offering">Offering mentions</option><option value="Resale">Resale mentions</option><option value="Reverse split">Reverse split mentions</option><option value="metadata">Metadata only</option></select></label>
+      <label for="fin-sort">Order<select id="fin-sort" data-fin-sort><option value="recent">Latest matched filing</option><option value="ticker">Ticker A–Z</option></select></label>
+    </div>
+    <p class="fin-muted">Paste a comma-separated watchlist to filter covered stocks; nothing is uploaded.</p><p class="fin-muted" data-fin-count role="status">{{ len $rows }} covered issuers</p>
+    <div class="fin-table"><table><thead><tr><th scope="col">Company</th><th scope="col">Evidence</th><th scope="col">Latest matched filing</th><th scope="col">Coverage</th></tr></thead><tbody data-fin-body>
+    {{ range sort $rows "entry.latest_evidence" "desc" }}{{ $d := .entry }}
+    <tr data-fin-row data-ticker="{{ $d.ticker }}" data-company="{{ $d.company }}" data-date="{{ $d.latest_evidence }}" data-reviewed="{{ .reviewed }}" data-map="{{ .priced }}" data-price="{{ $d.term_count }}" data-amount="{{ $d.amount_count }}" data-primary="{{ $d.counts.primary }}" data-excerpt="{{ $d.counts.excerpt }}" data-topics="{{ delimit $d.topics "|" }}">
+      <td><a href="{{ .page.RelPermalink }}#financing-evidence"><strong>{{ $d.ticker }} →</strong></a><small>{{ $d.company }}</small><small><a href="{{ .page.RelPermalink }}#financing-reference-levels">Price map{{ if .priced }} ({{ .priced }} reviewed){{ end }} →</a></small></td>
+      <td>{{ if .reviewed }}<span class="fin-chip fin-reviewed">{{ .reviewed }} reviewed</span>{{ end }}{{ if $d.term_count }}<span class="fin-chip">{{ $d.term_count }} price leads</span>{{ end }}{{ if $d.amount_count }}<span class="fin-chip">{{ $d.amount_count }} amount leads</span>{{ end }}{{ range $d.topics }}<span class="fin-chip">{{ . }}</span>{{ end }}{{ if not (or .reviewed $d.topics $d.term_count) }}<span class="fin-muted">No matched terms</span>{{ end }}</td>
+      <td>{{ $d.latest_evidence | default "—" }}<small>Metadata checked {{ substr $d.snapshot_checked_at 0 10 }}</small></td>
+      <td>{{ $d.counts.primary }} primary · {{ $d.counts.excerpt }} excerpt<small>{{ $d.counts.metadata }} metadata-only records</small></td>
+    </tr>
+    {{ end }}
+    </tbody></table></div>
+    <p hidden data-fin-empty>No matching covered issuers. Try another ticker or reset the filter. Absence is not evidence that a company has no financing.</p>
+    <noscript>Search filters require JavaScript. All covered tickers and their evidence pages remain available above.</noscript>
+  </section>
+  <section class="fin-panel"><h2>Latest archived prospectus &amp; registration filings</h2>
+    <p class="fin-muted">Most recent 25 filings across covered issuers, by filing date. These are filing events, not confirmed sales. Open a filing or the issuer's evidence board.</p>
+    <div class="fin-table"><table><thead><tr><th scope="col">Filed</th><th scope="col">Ticker</th><th scope="col">Form</th><th scope="col">Disclosure stage</th><th scope="col">Source</th></tr></thead><tbody>
+    {{ range first 25 (sort $radar "record.filed" "desc") }}<tr><td>{{ .record.filed }}</td><td><a href="{{ .profile }}#financing-evidence">{{ .ticker }}</a></td><td>{{ .record.form }}</td><td>{{ .record.stage }}</td><td><a href="{{ .record.url }}">SEC filing →</a></td></tr>{{ end }}
+    </tbody></table></div></section>
+  <section class="fin-panel"><h2>How to read the evidence</h2><div class="fin-guide">
+    <div><strong>1 · Reviewed terms</strong><p>Individually reviewed, dated facts with reported quantity, basis and source where available.</p></div>
+    <div><strong>2 · Automated price references</strong><p>Explicit dollar-per-share or ADS language found in filing text. May be historical, conditional, adjusted, or repeated across forms.</p></div>
+    <div><strong>3 · Topic mentions and metadata</strong><p>Find relevant filings and registration notices. Metadata-only records have not had their primary text processed by this engine.</p></div>
+  </div><p class="fin-muted">Coverage is bounded to 60 recent archived accessions per issuer, not complete EDGAR history. Primary text is not an exhibit review; the parser can miss terms, tables and complex contracts. There is no ranking of trading risk or remaining issuance capacity.</p><a href="/methodology/">Existing SEC methodology and limitations →</a></section>
+</div>
+{{ $js := resources.Get "js/financing.js" | minify | fingerprint }}<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+{{ end }}

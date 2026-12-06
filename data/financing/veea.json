@@ -1,0 +1,503 @@
+{
+  "version": 2,
+  "ticker": "VEEA",
+  "cik": 1840317,
+  "company": "VEEA INC.",
+  "snapshot_checked_at": "2026-12-04T20:54:13+00:00",
+  "counts": {
+    "primary": 1,
+    "excerpt": 5,
+    "metadata": 19
+  },
+  "term_count": 11,
+  "topics": [
+    "ATM",
+    "Convertible securities",
+    "Equity line",
+    "Offering",
+    "Resale",
+    "Reverse split",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-11-12",
+  "amount_count": 2,
+  "records": [
+    {
+      "accession": "0001213900-26-118215",
+      "filed": "2026-11-12",
+      "form": "10-Q",
+      "file_number": "001-40218",
+      "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026118215/0001213900-26-118215-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026118215/ea0311070-10q_veea.htm",
+      "stage": "Periodic report",
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "230.00",
+          "unit": "share",
+          "match": "exercise price of $230.00 per share",
+          "excerpt": "ch exchange on which registered Common Stock, par value $0.0001 per share VEEA The Nasdaq Stock Market LLC Warrants, each whole warrant exercisable for one Common Stock at an exercise price of $230.00 per share VEEAW The Nasdaq Stock Market LLC Indicate by check mark whether the Registrant (1) has filed all reports required to be fil"
+        },
+        {
+          "kind": "conversion price",
+          "price": "150.00",
+          "unit": "share",
+          "match": "conversion price of $ 150.00 per share",
+          "excerpt": "for the Borrowers. The outstanding obligations under each September 2024 Note were convertible in whole or in part into shares of common stock (the “Conversion Shares”) at a conversion price of $ 150.00 per share (subject to equitable adjustment for stock splits, stock dividends and the like with respect to the common stock after the F"
+        },
+        {
+          "kind": "exercise price",
+          "price": "22.00",
+          "unit": "share",
+          "match": "exercise price of $ 22.00 per share",
+          "excerpt": "y received aggregate cash gross proceeds of approximately $ 6.0 million, before deducting placement agent fees and other offering expenses. The 2025 Investor Warrants have an exercise price of $ 22.00 per share, are exercisable immediately, and will expire five years from the original issuance date. Included in the aggregate securiti"
+        },
+        {
+          "kind": "conversion price",
+          "price": "0.20",
+          "unit": "share",
+          "match": "conversion price of $ 0.20 per share",
+          "excerpt": "rants Upon the Closing of the Business Combination, the NLabs Legacy Warrants were exercised in whole, on a net basis, for 194,000 shares of common stock of Private Veea at a conversion price of $ 0.20 per share for an aggregate purchase price of $ 38,800 . A total of 1,090 shares of common stock were surrendered in payment of the pur"
+        },
+        {
+          "kind": "offering price",
+          "price": "20.00",
+          "unit": "share",
+          "match": "offering price of $ 20.00 per share",
+          "excerpt": "ggregate amount of $ 3,239,096 , with the issuance of 161,955 shares of common stock with accompanying common warrants issued in the August 2025 Public Offering, based on the offering price of $ 20.00 per share. From October 2025 through March 2026, NLabs made additional loans to the Company in the aggregate principal amount of $ 18,"
+        },
+        {
+          "kind": "exercise price",
+          "price": "10.06",
+          "unit": "share",
+          "match": "exercise price of $ 10.06 per share",
+          "excerpt": "amount of each such note to give effect to an additional discount of 13.04 % and (ii) provide for the issuance of warrants to purchase 1,677,574 shares of common stock at an exercise price of $ 10.06 per share. Further, on March 30, 2026, the Company entered into separate conversion agreements with each of NLabs and 83 rd Street pur"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "ote Purchase Agreement, waived certain of White Lion’s rights (including rollover and consent rights) in connection with the Company’s at-the-market offering program with Roth Capital Partners, LLC, and amended certain other provisions of the Note Purchase Agreement, as defined in the agreement. In connection with the White Lion Waiver Agreement"
+        },
+        {
+          "topic": "Equity line",
+          "excerpt": "ock issued upon conversion of White Lion Convertible Notes - - 822,249 82 1,102,737 - - 1,102,819 Common stock issued upon draw on the equity line of credit - - 115,174 12 32,324 - - 32,336 Common stock issued for services rendered - - 26,294 3 124,997 - - 125,000 Stock based compensation - - - - 22,650 - - 22,650 Foreign currency translation g"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "Trading Symbol(s) Name of each exchange on which registered Common Stock, par value $0.0001 per share VEEA The Nasdaq Stock Market LLC Warrants, each whole warrant exercisable for one Common Stock at an exercise price of $230.00 per share VEEAW The Nasdaq Stock Market LLC Indicate by check mark whether the Registrant (1) has filed"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "Related party liabilities 293,784 4,215,980 Deferred payables, current 2,257,457 2,257,457 Notes payable, current 2,168,415 1,762,415 Convertible notes payable, net - current 1,321,153 1,662,371 Related party note payable 3,400,000 2,335,000 Other current liabilities 63,620 - Total current liabilities 13,649,659 31,818,244 Warrant liabilit"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "323,384 $ ( 10,932,589 ) Stock based compensation for stock options - - - - 319,211 - - 319,211 Common stock issued in connection with public offering, net of equity issuance costs - - 459,455 46 4,937,456 - - 4,937,502 Common stock issued upon exercise of stock options - - 726 - 7 - - 7 Common stock issued upon vesting of RSUs - - 1,530"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "on stock underlying the warrants under the Securities Act is not then effective or available (or a prospectus is not available for the resale of shares of common stock underlying the warrants), then in lieu of making the cash payment otherwise contemplated to be made to the Company upon such exercise in payment of the aggregate exer"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "rants to the Nasdaq Capital Market, effective at the opening of business on April 9, 2026. Further, the Company implemented a 1-for-20 reverse stock split, effective August 28, 2026 (further discussed below). Based on these actions, Nasdaq determined that the Company had regained compliance with the applicable listing standards. On June 2, 20"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "net proceeds of approximately $ 0.5 million",
+          "excerpt": "s proceeds of up to $ 2.5 million. At the initial closing, the Company issued a convertible note with a face amount of approximately $ 0.6 million and received net proceeds of approximately $ 0.5 million, net of original issuance discount and certain transaction expenses. The notes mature in 12 months, bear interest at 5 % per annum, and are convertib"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $ 6.0 million",
+          "excerpt": "of common stock (the “2025 Investor Warrants”) at a combined offering price of $ 20.00 per share and accompanying warrant. The Company received aggregate cash gross proceeds of approximately $ 6.0 million, before deducting placement agent fees and other offering expenses. The 2025 Investor Warrants have an exercise price of $ 22.00 per share, are exerc"
+        }
+      ]
+    },
+    {
+      "accession": "0001213900-26-108466",
+      "filed": "2026-10-09",
+      "form": "8-K",
+      "file_number": "001-40218",
+      "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026108466/0001213900-26-108466-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026108466/ea0308208-8k_veea.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "11.50",
+          "unit": "share",
+          "match": "exercise price of $11.50 per share",
+          "excerpt": "ge on which registered Common stock, par value $0.0001 per share VEEA The Nasdaq Stock Market LLC Warrants, each whole warrant exercisable for one share of common stock at an exercise price of $11.50 per share VEEAW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "Trading Symbol(s) Name of each exchange on which registered Common stock, par value $0.0001 per share VEEA The Nasdaq Stock Market LLC Warrants, each whole warrant exercisable for one share of common stock at an exercise price of $11.50 per share VEEAW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-107305",
+      "filed": "2026-10-06",
+      "form": "8-K",
+      "file_number": "001-40218",
+      "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026107305/0001213900-26-107305-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026107305/ea0307897-8k_veea.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "11.50",
+          "unit": "share",
+          "match": "exercise price of $11.50 per share",
+          "excerpt": "ge on which registered Common stock, par value $0.0001 per share VEEA The Nasdaq Stock Market LLC Warrants, each whole warrant exercisable for one share of common stock at an exercise price of $11.50 per share VEEAW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "Trading Symbol(s) Name of each exchange on which registered Common stock, par value $0.0001 per share VEEA The Nasdaq Stock Market LLC Warrants, each whole warrant exercisable for one share of common stock at an exercise price of $11.50 per share VEEAW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-106421",
+      "filed": "2026-10-02",
+      "form": "8-K",
+      "file_number": "001-40218",
+      "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026106421/0001213900-26-106421-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026106421/ea0307544-8k_veea.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "11.50",
+          "unit": "share",
+          "match": "exercise price of $11.50 per share",
+          "excerpt": "ge on which registered Common stock, par value $0.0001 per share VEEA The Nasdaq Stock Market LLC Warrants, each whole warrant exercisable for one share of common stock at an exercise price of $11.50 per share VEEAW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "Trading Symbol(s) Name of each exchange on which registered Common stock, par value $0.0001 per share VEEA The Nasdaq Stock Market LLC Warrants, each whole warrant exercisable for one share of common stock at an exercise price of $11.50 per share VEEAW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-100507",
+      "filed": "2026-09-16",
+      "form": "8-K",
+      "file_number": "001-40218",
+      "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026100507/0001213900-26-100507-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026100507/ea0305721-8k_veea.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "11.50",
+          "unit": "share",
+          "match": "exercise price of $11.50 per share",
+          "excerpt": "ge on which registered Common stock, par value $0.0001 per share VEEA The Nasdaq Stock Market LLC Warrants, each whole warrant exercisable for one share of common stock at an exercise price of $11.50 per share VEEAW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "Trading Symbol(s) Name of each exchange on which registered Common stock, par value $0.0001 per share VEEA The Nasdaq Stock Market LLC Warrants, each whole warrant exercisable for one share of common stock at an exercise price of $11.50 per share VEEAW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-093996",
+      "filed": "2026-08-26",
+      "form": "8-K",
+      "file_number": "001-40218",
+      "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026093996/0001213900-26-093996-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026093996/ea0303433-8k_veea.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "11.50",
+          "unit": "share",
+          "match": "exercise price of $11.50 per share",
+          "excerpt": "ge on which registered Common stock, par value $0.0001 per share VEEA The Nasdaq Stock Market LLC Warrants, each whole warrant exercisable for one share of common stock at an exercise price of $11.50 per share VEEAW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "Trading Symbol(s) Name of each exchange on which registered Common stock, par value $0.0001 per share VEEA The Nasdaq Stock Market LLC Warrants, each whole warrant exercisable for one share of common stock at an exercise price of $11.50 per share VEEAW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "o amend the Company’s Amended and Restated Certificate of Incorporation (as amended, the “ Certificate of Incorporation ”) to effect a reverse stock split of its issued and outstanding shares of common stock, par value $0.0001 per share, at a ratio not less than one-for-two and not more than one-for-twenty, to be determined in the sole discre"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-091206",
+      "filed": "2026-08-18",
+      "form": "8-K/A",
+      "file_number": "001-40218",
+      "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026091206/0001213900-26-091206-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026091206/ea0302406-8ka1_veea.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-088713",
+      "filed": "2026-08-13",
+      "form": "8-K",
+      "file_number": "001-40218",
+      "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026088713/0001213900-26-088713-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026088713/ea0301833-8k_veea.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-088706",
+      "filed": "2026-08-13",
+      "form": "424B5",
+      "file_number": "333-297083",
+      "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026088706/0001213900-26-088706-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026088706/ea0301578-424b5_veea.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-087946",
+      "filed": "2026-08-12",
+      "form": "10-Q",
+      "file_number": "001-40218",
+      "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026087946/0001213900-26-087946-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026087946/ea0301195-10q_veea.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-087343",
+      "filed": "2026-08-10",
+      "form": "8-K",
+      "file_number": "001-40218",
+      "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026087343/0001213900-26-087343-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026087343/ea0301389-8k_veeainc.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-085763",
+      "filed": "2026-08-05",
+      "form": "8-K",
+      "file_number": "001-40218",
+      "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026085763/0001213900-26-085763-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026085763/ea0300722-8k_veeainc.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-002184",
+      "filed": "2026-07-01",
+      "form": "EFFECT",
+      "file_number": "333-297083",
+      "url": "https://www.sec.gov/Archives/edgar/data/1840317/999999999526002184/9999999995-26-002184-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1840317/999999999526002184/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-072701",
+      "filed": "2026-06-26",
+      "form": "S-3",
+      "file_number": "333-297083",
+      "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026072701/0001213900-26-072701-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026072701/ea0295954-s3_veea.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-072610",
+      "filed": "2026-06-26",
+      "form": "8-K",
+      "file_number": "001-40218",
+      "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026072610/0001213900-26-072610-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026072610/ea0296031-8k_veea.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-067858",
+      "filed": "2026-06-11",
+      "form": "8-K",
+      "file_number": "001-40218",
+      "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026067858/0001213900-26-067858-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026067858/ea0294499-8k_veea.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-065392",
+      "filed": "2026-06-04",
+      "form": "8-K",
+      "file_number": "001-40218",
+      "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026065392/0001213900-26-065392-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026065392/ea0293670-8k_veea.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-065391",
+      "filed": "2026-06-04",
+      "form": "8-K",
+      "file_number": "001-40218",
+      "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026065391/0001213900-26-065391-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026065391/ea0293670-8k_veea.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-060560",
+      "filed": "2026-05-22",
+      "form": "8-K",
+      "file_number": "001-40218",
+      "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026060560/0001213900-26-060560-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026060560/ea0292026-8k_veea.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-057059",
+      "filed": "2026-05-15",
+      "form": "10-Q",
+      "file_number": "001-40218",
+      "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026057059/0001213900-26-057059-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026057059/ea0290631-10q_veea.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-001585",
+      "filed": "2026-05-12",
+      "form": "EFFECT",
+      "file_number": "333-293529",
+      "url": "https://www.sec.gov/Archives/edgar/data/1840317/999999999526001585/9999999995-26-001585-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1840317/999999999526001585/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-001582",
+      "filed": "2026-05-12",
+      "form": "EFFECT",
+      "file_number": "333-288878",
+      "url": "https://www.sec.gov/Archives/edgar/data/1840317/999999999526001582/9999999995-26-001582-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1840317/999999999526001582/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-001581",
+      "filed": "2026-05-12",
+      "form": "EFFECT",
+      "file_number": "333-283775",
+      "url": "https://www.sec.gov/Archives/edgar/data/1840317/999999999526001581/9999999995-26-001581-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1840317/999999999526001581/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-054003",
+      "filed": "2026-05-08",
+      "form": "POS AM",
+      "file_number": "333-288878",
+      "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026054003/0001213900-26-054003-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026054003/ea0289388-posam_veea.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-053995",
+      "filed": "2026-05-08",
+      "form": "POS AM",
+      "file_number": "333-283775",
+      "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026053995/0001213900-26-053995-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026053995/ea0289384-posam_veeainc.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{{ $p := . }}{{ $d := index (default dict hugo.Data.financing) (lower .Params.ticker) }}
+{{ if and $d .Params.sec (eq (printf "%v" $d.cik) (printf "%v" .Params.sec.cik)) }}
+{{ $css := resources.Get "css/financing.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+<section id="financing-evidence" class="fin-shell fin-profile">
+  <header class="fin-heading"><p class="eyebrow">FINANCING INTELLIGENCE · {{ .Params.ticker }}</p><h2>Financing evidence board</h2><p>Identify the disclosed terms, then verify their context and status. <a href="/research/financing-intelligence/">Compare covered issuers →</a></p></header>
+  <div class="fin-stats">
+    <div><small>Source-reviewed terms</small><strong>{{ len .Params.reviewed_financing }}</strong><span>Individually dated</span></div>
+    <div><small>Automated price references</small><strong>{{ $d.term_count }}</strong><span>Not reviewed or deduplicated by transaction</span></div>
+    <div><small>Text coverage</small><strong>{{ $d.counts.primary }} / {{ add $d.counts.primary $d.counts.excerpt $d.counts.metadata }}</strong><span>Primary documents · {{ $d.counts.excerpt }} excerpt-only</span></div>
+  </div>
+  <p class="fin-muted">SEC snapshot checked {{ substr $d.snapshot_checked_at 0 10 }}. Latest matched filing: {{ $d.latest_evidence | default "none" }}. Filing date ≠ transaction date. Metadata-only does not mean no financing.</p>
+  <div class="fin-panel">
+    <h3>Reviewed financing terms</h3>
+    {{ with .Params.reviewed_financing }}
+      <div class="fin-term-grid">{{ range . }}<article class="fin-term"><span class="fin-chip fin-reviewed">Reviewed · {{ .asof }}</span><h4>{{ .kind | humanize }}{{ with .price }} · ${{ printf "%v" . }}{{ end }}</h4><p>{{ .label }}</p><p class="fin-muted">{{ .status | humanize }} · {{ .basis }}</p><a href="{{ .source }}">Original SEC disclosure →</a></article>{{ end }}</div>
+    {{ else }}<p>No individually reviewed financing terms available. Use the automated leads and SEC filing links below.</p>{{ end }}
+  </div>
+  <div class="fin-panel" data-fin-profile>
+    <h3>Automated evidence &amp; filing timeline</h3>
+    <p class="fin-muted">Nominal prices as stated in the source; share/ADS basis may differ and split adjustments may be required. These are leads, not trade levels or an estimate of current sellable securities. The same transaction can appear in multiple filings.</p>
+    <div class="fin-controls"><label for="fin-record-filter">Show<select id="fin-record-filter" data-fin-record-filter><option value="all">All archived filings</option><option value="price">Price references</option><option value="amount">Disclosed amount / sale wording</option><option value="topic">Financing topic mentions</option><option value="registration">Registration / effectiveness / withdrawal / prospectus</option><option value="metadata">Metadata only</option></select></label></div>
+    <p class="fin-muted" data-fin-record-count role="status">{{ len $d.records }} archived records</p>
+    {{ range $d.records }}
+    <details class="fin-record" data-fin-record data-price="{{ len .terms }}" data-topic="{{ len .topics }}" data-amount="{{ len .amounts }}" data-coverage="{{ .coverage }}" data-stage="{{ .stage }}">
+      <summary><span class="fin-record-date">{{ .filed }}</span><strong>{{ .form }}</strong><span>{{ .stage }}</span><span class="fin-chip">{{ if eq .coverage "primary" }}Primary text searched{{ else if eq .coverage "excerpt" }}Excerpt only{{ else }}Metadata only{{ end }}</span>{{ if .terms }}<span class="fin-chip">{{ len .terms }} price leads</span>{{ end }}</summary>
+      <div class="fin-record-body"><p><a href="{{ .url }}">SEC accession {{ .accession }} →</a> · <a href="{{ .document }}">Primary document →</a>{{ with .file_number }} · File {{ . }}{{ end }}</p>
+      {{ if .terms }}<h4>Explicit price references · unreviewed</h4><div class="fin-term-grid">{{ range .terms }}<article class="fin-term"><span class="fin-chip">Automated match</span><h4>${{ .price }} / {{ .unit }}</h4><p>{{ .kind | humanize }}</p><blockquote>…{{ .excerpt }}…</blockquote><p class="fin-muted">Search in the source: “{{ .match }}”</p></article>{{ end }}</div>{{ end }}
+      {{ if .amounts }}<h4>Disclosed amount or sale wording · unreviewed</h4><p class="fin-muted">These are literal text references, not calculated remaining capacity, verified transactions, or current share supply.</p>{{ range .amounts }}<div class="fin-topic"><strong>{{ .kind }}</strong><p>{{ .match }}</p><blockquote>…{{ .excerpt }}…</blockquote></div>{{ end }}{{ end }}
+      {{ if .topics }}<h4>Topic mentions · unreviewed</h4>{{ range .topics }}<div class="fin-topic"><strong>{{ .topic }}</strong><blockquote>…{{ .excerpt }}…</blockquote></div>{{ end }}{{ end }}
+      {{ if not (or .terms .topics .amounts) }}<p class="fin-muted">{{ if eq .coverage "metadata" }}Primary text has not been processed by this engine. Open the SEC source to investigate.{{ else }}No priced or topic references matched the current rules. This does not establish absence.{{ end }}</p>{{ end }}</div>
+    </details>
+    {{ end }}
+    <p data-fin-record-empty hidden>No records match this filter.</p>
+  </div>
+  <div class="fin-callout"><strong>Three checks before using a disclosed price</strong><ol><li>Is it an executed, proposed, historical or amending transaction? Read the filing and related exhibits.</li><li>Has there been a reverse split, adjustment, expiry, exercise or redemption since the disclosure?</li><li>Is the price for common shares, ADSs, a combined unit, or a pre-funded warrant? Do not treat it as chart support or resistance.</li></ol><p>Neither a registration, an EFFECT notice nor a warrant price proves selling today. We do not estimate active supply.</p></div>
+</section>
+{{ $js := resources.Get "js/financing.js" | minify | fingerprint }}<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+{{ end }}

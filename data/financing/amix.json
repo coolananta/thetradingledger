@@ -1,0 +1,425 @@
+{
+  "version": 2,
+  "ticker": "AMIX",
+  "cik": 1617867,
+  "company": "Autonomix Medical, Inc.",
+  "snapshot_checked_at": "2026-12-04T20:54:11+00:00",
+  "counts": {
+    "primary": 1,
+    "excerpt": 5,
+    "metadata": 19
+  },
+  "term_count": 0,
+  "topics": [
+    "ATM",
+    "Convertible securities",
+    "Equity line",
+    "Offering",
+    "Resale",
+    "Reverse split",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-11-10",
+  "amount_count": 1,
+  "records": [
+    {
+      "accession": "0001437749-26-037802",
+      "filed": "2026-11-20",
+      "form": "8-K",
+      "file_number": "001-41940",
+      "url": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926037802/0001437749-26-037802-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926037802/amix20261119_8k.htm",
+      "stage": "Current report",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001437749-26-036033",
+      "filed": "2026-11-10",
+      "form": "10-Q",
+      "file_number": "001-41940",
+      "url": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926036033/0001437749-26-036033-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926036033/amix20260930_10q.htm",
+      "stage": "Periodic report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "0 0 0 0 0 0 0 0 0 0 0 1 5 1 1 52 39 13 3,122 418 627 3.3 1 1 5.5 450 3.76 0 20 5 false false false false Amount includes 1,534 common warrants; 8,606 Representative's Warrants, 2,643 Series A Warrants, 70,366 Series B Warrants, 535,913 Series E -1 Warrants and 535,913 Series E-2 Warrants. 0001617867 2026-04-01 2026-09-30 xbrli:sha"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "er share - basic and diluted $ ( 2.53 ) $ ( 53.35 ) Weighted average shares outstanding - basic and diluted 4,266,388 202,189 Note 2 – Convertible Notes Payable Warrants On September 9, 2023, the Company's Board authorized an offering of up to $ 2.0 million in unsecured, non-interest-bearing convertible promissory notes (the “Notes”) and ac"
+        },
+        {
+          "topic": "Equity line",
+          "excerpt": "warrants exercised, net of costs 73 - 2,254 - 2,254 Issuance of common stock, net of costs 18 - 473 - 473 Issuance of common stock for equity line of credit commitment fee 12 - 267 - 267 ​ ​ ​ ​ ​ Balance September 30, 2025 294 - 67,612 ( 61,167 ) 6,445 ​ ​ ​ ​ ​ Balance March 31, 2026 542 1 72,988 ( 67,094 ) 5,895 ​ ​ ​ ​ ​ Net loss - - - ( 2,"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "2025, the Company entered into a Securities Purchase Agreement (the \"Agreement\") with an institutional investor, pursuant to which the investor purchased in a private placement: (i) pre-funded warrants to purchase 214,366 shares of the Company’s common"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "ction 4 (a)( 2 ) of the Securities Act of 1933, as amended (the “Securities Act”), with an exercise term of 5 years from issuance. The resale of the shares of Company common stock issuable upon exercise of the Existing Warrants has been registered for resale pursuant to an effective registration statement on Form S- 3 (File No. 333"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "94 ) 5,895 ​ ​ ​ ​ ​ Net loss - - - ( 2,728 ) ( 2,728 ) Stock-based compensation - - 2 - 2 Fractional share buyback in connection with reverse stock split - - ( 7 ) - ( 7 ) ​ ​ ​ ​ ​ Balance June 30, 2026 542 1 72,983 ( 69,822 ) 3,162 ​ ​ ​ ​ ​ Net loss - - - ( 3,126 ) ( 3,126 ) Stock-based compensation - - 53 - 53 Issuance of common stock -"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001437749-26-034696",
+      "filed": "2026-11-03",
+      "form": "8-K",
+      "file_number": "001-41940",
+      "url": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926034696/0001437749-26-034696-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926034696/amix20261029_8k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Reverse split",
+          "excerpt": "an amendment to the Company's amended and restated certificate of incorporation to grant our Board of Directors authority to affect a reverse stock split of the outstanding shares of the Company’s common stock, at a reverse stock split ratio of between 1-for-2 to 1-for-25 (or any whole number in between), as determined by the Board in its so"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001437749-26-030570",
+      "filed": "2026-09-16",
+      "form": "424B3",
+      "file_number": "333-298774",
+      "url": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926030570/0001437749-26-030570-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926030570/amix20260911_424b3.htm",
+      "stage": "Prospectus filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "3) Registration No. 333-298774﻿ PROSPECTUS AUTONOMIX MEDICAL, INC. 1,071,826 Shares of Common Stock Issuable Upon Exercise of Series E Warrants This prospectus relates to the resale, from time to time, by the Selling Stockholder identified in this prospectus under the caption “Selling Stockholder,” of up to 1,071,826 shares of our"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "ng if we become a “large accelerated filer,” our annual gross revenues exceed $1.235 billion or we issue more than $1.0 billion of non-convertible debt in any three-year period, we will cease to be an emerging growth company prior to the end of such five-year period. The JOBS Act provides that an emerging growth company can take advantage"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": ". 3 We may use these provisions until the last day of our fiscal year following the fifth anniversary of the completion of our initial public offering. However, if certain events occur prior to the end of such five-year period, including if we become a “large accelerated filer,” our annual gross revenues exceed $1.235 billion or we issue"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "fter issuance, there is no effective registration statement registering, or the prospectus contained therein is not available for, the resale of the shares of common stock underlying the Warrants by the Selling Stockholder. The holder of a Warrant may not exercise any such Warrant to the extent that such exercise would result in the"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "These potential applications remain under evaluation and will require further development and clinical validation. Recent Developments Reverse Stock Split On June 24, 2026, we effected a one-for-twenty-one (1:21) reverse stock split of our outstanding common stock (the “Reverse Stock Split”). The Reverse Stock Split was approved by our stockh"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001437749-26-030505",
+      "filed": "2026-09-16",
+      "form": "8-K",
+      "file_number": "001-41940",
+      "url": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926030505/0001437749-26-030505-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926030505/amix20260914_8k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-002973",
+      "filed": "2026-09-15",
+      "form": "EFFECT",
+      "file_number": "333-298774",
+      "url": "https://www.sec.gov/Archives/edgar/data/1617867/999999999526002973/9999999995-26-002973-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1617867/999999999526002973/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001437749-26-030188",
+      "filed": "2026-09-11",
+      "form": "424B5",
+      "file_number": "333-285464",
+      "url": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926030188/0001437749-26-030188-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926030188/amix20260820_424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "NASDAQ, was $4.58 per share. Sales of our common stock, if any, under this prospectus supplement may be made in sales deemed to be an “at the market offering” as defined in Rule 415(a)(4) promulgated under the Securities Act of 1933, as amended (the “Securities Act”). If authorized by us in writing, Ladenburg may also sell shares of our common s"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "3 USE OF PROCEEDS 4 DESCRIPTION OF COMMON STOCK 4 DESCRIPTION OF PREFERRED STOCK 7 DESCRIPTION OF DEBT SECURITIES 7 DESCRIPTION OF THE WARRANTS 14 DESCRIPTION OF THE PURCHASE CONTRACTS 15 DESCRIPTION OF UNITS 16 PLAN OF DISTRIBUTION 16 LEGAL MATTERS 18 EXPERTS 18 ABOUT THIS PROSPECTUS SUPPLEMENT This prospectus supplement and the a"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "ctus supplement and in the accompanying prospectus. No action is being taken in any jurisdiction outside the United States to permit a public offering of these securities or possession or distribution of this prospectus supplement or the accompanying prospectus in that jurisdiction. Persons who come into possession of this prospectus supp"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "5% of the shares issued and twelve months after the closing of our IPO for the remainder of the shares. We have agreed to register the resale of the shares of common stock underlying the warrant upon a notice of 20 business days by the warrant holder. Pre-IPO Warrants As of December 31, 2024, we have outstanding warrants to purchase"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Stated offering/program ceiling",
+          "match": "aggregate offering price of up to $10.525 million",
+          "excerpt": "on Stock Offered Shares of our common stock having an aggregate offering price of up to $10.525 million﻿ pursuant to the ATM Agreement. Manner of the Offering “At the market offering” that may be made from time to time through or to Ladenburg as sales a"
+        }
+      ]
+    },
+    {
+      "accession": "0001437749-26-029712",
+      "filed": "2026-09-04",
+      "form": "S-3",
+      "file_number": "333-298774",
+      "url": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926029712/0001437749-26-029712-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926029712/amix20260831_s3.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001437749-26-029024",
+      "filed": "2026-08-26",
+      "form": "8-K",
+      "file_number": "001-41940",
+      "url": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926029024/0001437749-26-029024-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926029024/amix20260826_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001437749-26-027429",
+      "filed": "2026-08-13",
+      "form": "10-Q",
+      "file_number": "001-41940",
+      "url": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926027429/0001437749-26-027429-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926027429/amix20260630_10q.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-002539",
+      "filed": "2026-08-04",
+      "form": "EFFECT",
+      "file_number": "333-297760",
+      "url": "https://www.sec.gov/Archives/edgar/data/1617867/999999999526002539/9999999995-26-002539-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1617867/999999999526002539/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001437749-26-025250",
+      "filed": "2026-07-31",
+      "form": "424B5",
+      "file_number": "333-285464",
+      "url": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926025250/0001437749-26-025250-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926025250/amix20260729_424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001437749-26-024697",
+      "filed": "2026-07-28",
+      "form": "S-3",
+      "file_number": "333-297760",
+      "url": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926024697/0001437749-26-024697-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926024697/amix20260721_s3.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001437749-26-024597",
+      "filed": "2026-07-28",
+      "form": "8-K",
+      "file_number": "001-41940",
+      "url": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926024597/0001437749-26-024597-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926024597/amix20260728_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001437749-26-023638",
+      "filed": "2026-07-15",
+      "form": "8-K",
+      "file_number": "001-41940",
+      "url": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926023638/0001437749-26-023638-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926023638/amix20260714c_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001437749-26-023248",
+      "filed": "2026-07-10",
+      "form": "8-K",
+      "file_number": "001-41940",
+      "url": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926023248/0001437749-26-023248-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926023248/amix20260709_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001437749-26-021495",
+      "filed": "2026-06-24",
+      "form": "8-K",
+      "file_number": "001-41940",
+      "url": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926021495/0001437749-26-021495-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926021495/amix20260619_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001437749-26-020686",
+      "filed": "2026-06-15",
+      "form": "10-K/A",
+      "file_number": "001-41940",
+      "url": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926020686/0001437749-26-020686-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926020686/amix20260331c_10ka.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001437749-26-018573",
+      "filed": "2026-05-27",
+      "form": "10-K",
+      "file_number": "001-41940",
+      "url": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926018573/0001437749-26-018573-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926018573/amix20260331_10k.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001437749-26-003816",
+      "filed": "2026-02-11",
+      "form": "10-Q",
+      "file_number": "001-41940",
+      "url": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926003816/0001437749-26-003816-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926003816/amix20251231_10q.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001437749-26-001381",
+      "filed": "2026-01-16",
+      "form": "8-K",
+      "file_number": "001-41940",
+      "url": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926001381/0001437749-26-001381-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926001381/amix20260114_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001437749-26-000937",
+      "filed": "2026-01-09",
+      "form": "8-K",
+      "file_number": "001-41940",
+      "url": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926000937/0001437749-26-000937-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926000937/amix20260108_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001437749-25-037748",
+      "filed": "2025-12-12",
+      "form": "424B3",
+      "file_number": "333-291825",
+      "url": "https://www.sec.gov/Archives/edgar/data/1617867/000143774925037748/0001437749-25-037748-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1617867/000143774925037748/amix20251211_424b3.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-25-003678",
+      "filed": "2025-12-11",
+      "form": "EFFECT",
+      "file_number": "333-291825",
+      "url": "https://www.sec.gov/Archives/edgar/data/1617867/999999999525003678/9999999995-25-003678-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1617867/999999999525003678/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001437749-25-036460",
+      "filed": "2025-11-26",
+      "form": "S-3",
+      "file_number": "333-291825",
+      "url": "https://www.sec.gov/Archives/edgar/data/1617867/000143774925036460/0001437749-25-036460-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1617867/000143774925036460/amix20251121_s3.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

@@ -1,0 +1,393 @@
+{
+  "version": 2,
+  "ticker": "MEDS",
+  "cik": 2030763,
+  "company": "DataMeds AI, Inc.",
+  "snapshot_checked_at": "2026-12-03T15:06:27+00:00",
+  "counts": {
+    "primary": 0,
+    "excerpt": 7,
+    "metadata": 18
+  },
+  "term_count": 0,
+  "topics": [
+    "ATM",
+    "Convertible securities",
+    "Offering",
+    "Resale",
+    "Reverse split",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-11-30",
+  "amount_count": 0,
+  "records": [
+    {
+      "accession": "0001493152-26-055021",
+      "filed": "2026-12-02",
+      "form": "8-K",
+      "file_number": "001-42530",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226055021/0001493152-26-055021-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226055021/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-003651",
+      "filed": "2026-11-30",
+      "form": "EFFECT",
+      "file_number": "333-298154",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030763/999999999526003651/9999999995-26-003651-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2030763/999999999526003651/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-054680",
+      "filed": "2026-11-30",
+      "form": "8-K",
+      "file_number": "001-42530",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226054680/0001493152-26-054680-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226054680/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Convertible securities",
+          "excerpt": "utstanding shares of the Company’s common stock. On November 30, 2026, the Company also filed a Certificate of Designation of Series A Convertible Preferred Stock (the “Certificate of Designation”) with the Secretary of State of the State of Delaware, designating 25,000 shares of the Company’s authorized preferred stock as Series A Convertible"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-054462",
+      "filed": "2026-11-27",
+      "form": "S-1/A",
+      "file_number": "333-298154",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226054462/0001493152-26-054462-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226054462/forms-1a.htm",
+      "stage": "Registration filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "ditions (including effectiveness of a resale registration statement and receipt of required stockholder approvals), together with PIPE warrants and placement agent warrants. The notes, the PIPE warrants, the placement agent warrants, the Series A Convertible Preferred Stock issuable upon conversion of the notes, and the shares of c"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "s), together with PIPE warrants and placement agent warrants. The notes, the PIPE warrants, the placement agent warrants, the Series A Convertible Preferred Stock issuable upon conversion of the notes, and the shares of common stock issuable upon conversion of"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "Act and Rule 506(b) promulgated thereunder. On January 5, 2026, we entered into a note purchase agreement providing for the sale, in a private placement, of up to an aggregate principal amount of $3,125,000 of convertible promissory notes. The notes were offered and sold without registration under the Securities Act of 1933, as amended, in"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-054450",
+      "filed": "2026-11-27",
+      "form": "8-K",
+      "file_number": "001-42530",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226054450/0001493152-26-054450-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226054450/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-053451",
+      "filed": "2026-11-20",
+      "form": "8-K",
+      "file_number": "001-42530",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226053451/0001493152-26-053451-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226053451/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-052900",
+      "filed": "2026-11-17",
+      "form": "424B5",
+      "file_number": "333-295078",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226052900/0001493152-26-052900-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226052900/form424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "ubject to the terms and conditions of the Sales Agreement, the Sales Agent may sell shares of common stock by methods deemed to be an “at the market offering” as defined in Rule 415(a)(4) promulgated under the Securities Act of 1933, as amended (the “Securities Act”). The Sales Agent will use its commercially reasonable efforts consistent with i"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "ION OF THE SECURITIES 6 DESCRIPTION OF COMMON STOCK 7 DESCRIPTION OF PREFERRED STOCK 8 DESCRIPTION OF DEBT SECURITIES 9 DESCRIPTION OF WARRANTS 10 DESCRIPTION OF RIGHTS 11 DESCRIPTION OF UNITS 11 FORMS OF SECURITIES 13 PLAN OF DISTRIBUTION 15 CERTAIN PROVISIONS OF DELAWARE LAW AND OUR CERTIFICATE OF INCORPORATION AND BYLAWS 18 INFO"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "that we have sufficient funds for our current or future operating plans. If we raise additional capital through the sale of equity or convertible debt securities, the issuance of these securities could result in further dilution to our stockholders. S- 9 DESCRIPTION OF SECURITIES WE ARE OFFERING The following description is a summary of s"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "es. S- 8 DILUTION If you invest in our securities, your ownership interest will be diluted to the extent of the difference between the public offering price per share of our common stock and the pro forma as adjusted net tangible book value per share of our common stock immediately after this offering. As of September 30, 2026, we had a h"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "may be deemed to be underwriters under the Securities Act and any discounts or commissions they receive from us and any profit on the resale of securities they realize may be deemed to be underwriting discounts and commissions under the Securities Act. The applicable prospectus supplement will, where applicable: ● identify any such"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "f 1-to-1,677,000, resulting in 191,458,151 shares of issued and outstanding shares of Common Stock. On December 5, 2024, we effected a reverse stock split of all issued and outstanding shares of Common Stock at a ratio of 1-for-3.75, resulting in 51,055,508 shares of issued and outstanding shares of Common Stock. On February 24, 2025, we clos"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-052897",
+      "filed": "2026-11-17",
+      "form": "8-K",
+      "file_number": "001-42530",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226052897/0001493152-26-052897-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226052897/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-051966",
+      "filed": "2026-11-16",
+      "form": "424B5",
+      "file_number": "333-295078",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226051966/0001493152-26-051966-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226051966/form424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-051924",
+      "filed": "2026-11-16",
+      "form": "8-K",
+      "file_number": "001-42530",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226051924/0001493152-26-051924-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226051924/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-051830",
+      "filed": "2026-11-13",
+      "form": "10-Q",
+      "file_number": "001-42530",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226051830/0001493152-26-051830-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226051830/form10-q.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-051734",
+      "filed": "2026-11-13",
+      "form": "8-K",
+      "file_number": "001-42530",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226051734/0001493152-26-051734-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226051734/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-050986",
+      "filed": "2026-11-10",
+      "form": "S-1/A",
+      "file_number": "333-298154",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226050986/0001493152-26-050986-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226050986/forms-1a.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-050033",
+      "filed": "2026-11-05",
+      "form": "8-K",
+      "file_number": "001-42530",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226050033/0001493152-26-050033-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226050033/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-048573",
+      "filed": "2026-10-26",
+      "form": "8-K",
+      "file_number": "001-42530",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226048573/0001493152-26-048573-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226048573/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-047711",
+      "filed": "2026-10-20",
+      "form": "8-K",
+      "file_number": "001-42530",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226047711/0001493152-26-047711-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226047711/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-047451",
+      "filed": "2026-10-16",
+      "form": "8-K",
+      "file_number": "001-42530",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226047451/0001493152-26-047451-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226047451/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-046887",
+      "filed": "2026-10-13",
+      "form": "8-K",
+      "file_number": "001-42530",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226046887/0001493152-26-046887-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226046887/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-046608",
+      "filed": "2026-10-09",
+      "form": "S-1/A",
+      "file_number": "333-298154",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226046608/0001493152-26-046608-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226046608/forms-1a.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-043169",
+      "filed": "2026-09-17",
+      "form": "8-K",
+      "file_number": "001-42530",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226043169/0001493152-26-043169-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226043169/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-042951",
+      "filed": "2026-09-16",
+      "form": "8-K",
+      "file_number": "001-42530",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226042951/0001493152-26-042951-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226042951/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-038891",
+      "filed": "2026-08-18",
+      "form": "8-K",
+      "file_number": "001-42530",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226038891/0001493152-26-038891-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226038891/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-038581",
+      "filed": "2026-08-17",
+      "form": "10-Q",
+      "file_number": "001-42530",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226038581/0001493152-26-038581-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226038581/form10-q.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-038475",
+      "filed": "2026-08-14",
+      "form": "8-K",
+      "file_number": "001-42530",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226038475/0001493152-26-038475-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226038475/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-036665",
+      "filed": "2026-08-07",
+      "form": "S-1",
+      "file_number": "333-298154",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226036665/0001493152-26-036665-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226036665/forms-1.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

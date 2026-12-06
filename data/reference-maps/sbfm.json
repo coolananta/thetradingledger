@@ -1,0 +1,51 @@
+{
+  "ticker": "SBFM",
+  "cik": 1402328,
+  "snapshot": "2026-12-04T20:53:57+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [
+    {
+      "price": "0.66",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826007758/sunshine_8k.htm",
+          "filed": "2026-10-09",
+          "form": "8-K",
+          "coverage": "excerpt",
+          "excerpt": "closing of the Offering. The Series D Warrants are exercisable immediately upon issuance at an initial exercise price of $0.66 per share (equal to 120% of the public offering price per Common Unit) and will expire five years from the date of issuance. If the Co",
+          "match": "exercise price of $0.66 per share"
+        }
+      ]
+    }
+  ],
+  "scale": {},
+  "split_leads": [
+    {
+      "filed": "2026-11-25",
+      "form": "424B3",
+      "source": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826009144/sunshine_424b3.htm",
+      "excerpt": "n stock maintain a minimum bid price of at least $1.00 to maintain its listing on Nasdaq (the “Bid Price Rule”). Prior to our 20-for-1 reverse stock split that was effective on October 26, 2026, our common stock had recently traded at prices below the $1.00 Nasdaq required minimum bid price requirement. In addition, the Company is and will re"
+    },
+    {
+      "filed": "2026-11-18",
+      "form": "S-1",
+      "source": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826008932/sunshine_s1.htm",
+      "excerpt": "n stock maintain a minimum bid price of at least $1.00 to maintain its listing on Nasdaq (the “Bid Price Rule”). Prior to our 20-for-1 reverse stock split that was effective on October 26, 2026, our common stock had recently traded at prices below the $1.00 Nasdaq required minimum bid price requirement. In addition, the Company is and will re"
+    },
+    {
+      "filed": "2026-10-09",
+      "form": "424B4",
+      "source": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826007757/sunshine_424b4.htm",
+      "excerpt": "le”). Our common stock has recently traded at prices below the $1.00 required minimum bid price requirement, and prior to our 10-for-1 reverse stock split that was effective on June 1, 2026, our common stock had also traded at prices below the $1.00 Nasdaq required minimum bid price requirement. In addition, the Company is and will remain, un"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 1
+}

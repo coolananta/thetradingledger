@@ -1,0 +1,22 @@
+{
+  "ticker": "NRSN",
+  "cik": 1875091,
+  "snapshot": "2026-12-04T20:53:59+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [],
+  "scale": {},
+  "split_leads": [
+    {
+      "filed": "2026-12-02",
+      "form": "F-1",
+      "source": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/ea0313828-f1_neuro.htm",
+      "excerpt": "YA under a registration statement on Form F-1 (File No. 333-283338), or the Prior Registration Statement, as adjusted for our 1-for-20 reverse share split that was effective September 14, 2026. The Advance Shares covered by this prospectus were not registered under that prior registration statement. The Selling Shareholder may sell the ordina"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 0
+}

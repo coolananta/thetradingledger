@@ -1,0 +1,51 @@
+{
+  "ticker": "LUCY",
+  "cik": 1808377,
+  "snapshot": "2026-12-04T20:53:45+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [
+    {
+      "price": "1.1",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626007808/innovativeeye_s1.htm",
+          "filed": "2026-07-23",
+          "form": "S-1",
+          "coverage": "excerpt",
+          "excerpt": "able upon exercise of series J warrants (the “Series J Investor Warrants”) at an exercise price of $1.10 per share originally issued by us on July 9, 2026 in a private placement of warrants pursuant to inducement offer letters dated July 8",
+          "match": "exercise price of $1.10 per share"
+        }
+      ]
+    }
+  ],
+  "scale": {},
+  "split_leads": [
+    {
+      "filed": "2026-11-18",
+      "form": "8-K",
+      "source": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626012567/innovativeeye_8k.htm",
+      "excerpt": "2026. The voting results were as follows: For Against Abstain 4,524,861 507,164 47,953 Proposal No. 3 - Approval of an amendment (the “Reverse Stock Split Amendment”) to the Company’s Articles of Incorporation The Company’s stockholders approved the Reverse Stock Split Amendment to the Company’s Articles of Incorporation, as amended, to effec"
+    },
+    {
+      "filed": "2026-11-09",
+      "form": "10-Q",
+      "source": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626012133/innovative_10q.htm",
+      "excerpt": "of stockholders scheduled for November 16, 2026, stockholders will vote on a proposal to authorize the Board of Directors to effect a reverse stock split of the Company’s common stock at a ratio of between 1-for-2 and 1-for-12 . See Part II, Item 1A of this Form 10-Q for further information. Restricted Stock Unit Awards On October 29, 2026,"
+    },
+    {
+      "filed": "2026-10-15",
+      "form": "8-K",
+      "source": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626011182/innovativeeyewear_8k.htm",
+      "excerpt": "e Company provides written notice to Nasdaq of its intention to cure the deficiency during the second compliance period by effecting a reverse stock split, if necessary. In the event it appears to the Staff that the Company will not be able to cure the deficiency, or if the Company is not otherwise eligible for the second grace period, the St"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 1
+}

@@ -1,0 +1,48 @@
+{
+  "ticker": "BIVI",
+  "cik": 1580149,
+  "snapshot": "2026-12-03T15:06:03+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [
+    {
+      "price": "1.6",
+      "unit": "share",
+      "kind": "offering price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000460/bivi-20261105_8k.htm",
+          "filed": "2026-11-06",
+          "form": "8-K",
+          "coverage": "excerpt",
+          "excerpt": "ing (the “ Registered Direct Offering ”), (i) 960,000 shares (the “ Shares ”) of the Company’s Class A common stock, par value $0.0001 per share (the “ Common Stock ”), at an offering price of $1.60 per Share, and (ii) in lieu of Sha",
+          "match": "offering price of $1.60 per Share"
+        }
+      ]
+    },
+    {
+      "price": "1.6",
+      "unit": "share",
+      "kind": "offering price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000461/bivi-20260930_10q.htm",
+          "filed": "2026-11-06",
+          "form": "10-Q",
+          "coverage": "excerpt",
+          "excerpt": "register direct offering (the “Registered Direct Offering”), (i) 960,000 shares of the Company’s Class A common stock, par value $0.0001 per share (the “Common Stock”), at an offering price of $1.60 per Share, and (ii) in lieu of Shares, 2,002,500 pre-funded warrants (the “Pre-Funded Wa",
+          "match": "offering price of $1.60 per Share"
+        }
+      ]
+    }
+  ],
+  "scale": {},
+  "split_leads": [],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 2
+}

@@ -1,0 +1,51 @@
+{
+  "ticker": "SNTI",
+  "cik": 1854270,
+  "snapshot": "2026-12-02T10:57:41+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [
+    {
+      "price": "75.9",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1854270/000114036126045721/ny20086453x1_s3.htm",
+          "filed": "2026-11-25",
+          "form": "S-3",
+          "coverage": "excerpt",
+          "excerpt": "rcise price of $420.10 per share; • 961,683 shares of Common Stock issuable upon the exercise of warrants to purchase shares of Common Stock outstanding at a weighted-average exercise price of $75.90 per share; • 19,532 shares of Common Stock issuable upon the vesting and settlement of outstanding restricted stock units under our eq",
+          "match": "exercise price of $75.90 per share"
+        }
+      ]
+    }
+  ],
+  "scale": {},
+  "split_leads": [
+    {
+      "filed": "2026-11-25",
+      "form": "S-3",
+      "source": "https://www.sec.gov/Archives/edgar/data/1854270/000114036126045721/ny20086453x1_s3.htm",
+      "excerpt": "April 24, 2026 3.2 Certificate of Amendment to Amended and Restated Certificate of Incorporation of Senti Biosciences Holdings, Inc. (Reverse Stock Split Amendment) 8-K 001-40440 3.1 November 18, 2026 3.3 Amended and Restated Bylaws of Senti Biosciences Holdings, Inc. 8-K 001-40440 3.2 April 24, 2026 3.4 Certificate of Merger 8-K 001-40440 3"
+    },
+    {
+      "filed": "2026-11-18",
+      "form": "8-K",
+      "source": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026074812/snti-20261118.htm",
+      "excerpt": "of Amendment”) to its Amended and Restated Certificate of Incorporation, as amended and/or restated from time to time, to effectuate a reverse stock split of the Company’s issued and outstanding shares of common stock, par value $0.0001 per share (the “Common Stock”). As previously disclosed, at the Company’s 2026 Annual Meeting of Stockholde"
+    },
+    {
+      "filed": "2026-11-16",
+      "form": "10-Q",
+      "source": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026074183/snti-20260930.htm",
+      "excerpt": "d. 33 Table of Contents SENTI BIOSCIENCES HOLDINGS, INC. Notes to Condensed Consolidated Financial Statements— (Continued) (Unaudited) Reverse Stock Split On October 15, 2026, the Company’s stockholders approved of an amendment to the Company’s Amended and Restated Certificate of Incorporation to effect a reverse stock split of the Company’s"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 1
+}

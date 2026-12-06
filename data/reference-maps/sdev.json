@@ -1,0 +1,45 @@
+{
+  "ticker": "SDEV",
+  "cik": 1389545,
+  "snapshot": "2026-12-04T20:53:47+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [
+    {
+      "price": "0.05",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926038070/sdev20261118_s3.htm",
+          "filed": "2026-11-23",
+          "form": "S-3",
+          "coverage": "excerpt",
+          "excerpt": "he “January 2026 Private Placement”) for pre-funded warrants (the “January 2026 Pre-Funded Warrants”) exercisable for an aggregate of 167,539,227 shares of Common Stock at an exercise price of $0.05 per share, for aggregate gro",
+          "match": "exercise price of $0.05 per share"
+        }
+      ]
+    }
+  ],
+  "scale": {},
+  "split_leads": [
+    {
+      "filed": "2026-11-23",
+      "form": "S-3",
+      "source": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926038070/sdev20261118_s3.htm",
+      "excerpt": "this prospectus refer to Stablecoin Development Corporation. 1 Table of Contents On February 20, 2026, the Company effected a 1-for-5 reverse stock split (the “Reverse Stock Split”). All share numbers and per-share figures in this prospectus are presented on a post-split basis, unless otherwise indicated. PROSPECTUS SUMMARY This summary high"
+    },
+    {
+      "filed": "2026-11-16",
+      "form": "S-3/A",
+      "source": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926037180/sdev20261114_s3a.htm",
+      "excerpt": "ame from “NovaBay Pharmaceuticals, Inc.” to “Stablecoin Development Corporation.” On February 20, 2026, the Company effected a 1-for-5 reverse stock split (the “Reverse Stock Split”). All share numbers and per-share figures in this prospectus are presented on a post-split basis, unless otherwise indicated. 1 Table of Contents PROSPECTUS SUMMA"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 1
+}

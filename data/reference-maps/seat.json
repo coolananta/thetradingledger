@@ -1,0 +1,28 @@
+{
+  "ticker": "SEAT",
+  "cik": 1856031,
+  "snapshot": "2026-12-04T20:54:03+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [],
+  "scale": {},
+  "split_leads": [
+    {
+      "filed": "2026-11-09",
+      "form": "10-Q",
+      "source": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526452578/seat-20260930.htm",
+      "excerpt": "ent of equity incentive awards — ( 6,078 ) — — — ( 106 ) — — — — ( 106 ) Repurchase and retirement of fractional shares resulting from Reverse Stock Split — ( 189 ) — — — ( 5 ) — — — — ( 5 ) Subsequent remeasurement of redeemable noncontrolling interests ( 54,188 ) — — — — 54,188 — — — — 54,188 Balances at September 30, 2025 $ 63,344 7,456,74"
+    },
+    {
+      "filed": "2026-08-04",
+      "form": "10-Q",
+      "source": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526331507/seat-20260630.htm",
+      "excerpt": "s, including those of our consolidated subsidiaries. All intercompany transactions and balances have been eliminated in consolidation. Reverse Stock Split On August 5, 2025, we effected a 1-for-20 reverse stock split of our common stock, pursuant to which every 20 shares of Class A and Class B common stock were combined into one share of Clas"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 0
+}

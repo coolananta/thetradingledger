@@ -1,0 +1,22 @@
+{
+  "ticker": "LASE",
+  "cik": 1807887,
+  "snapshot": "2026-12-04T20:53:48+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [],
+  "scale": {},
+  "split_leads": [
+    {
+      "filed": "2026-11-12",
+      "form": "10-Q",
+      "source": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226051194/form10-q.htm",
+      "excerpt": "eligible for an additional 180-day period if it satisfies the conditions in Listing Rule 5810(c)(3)(A), which may include effecting a reverse stock split. There can be no assurance that we will regain compliance or that our common stock will remain listed on The Nasdaq Capital Market. Receipt of the notice was reported on a Current Report on"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 0
+}

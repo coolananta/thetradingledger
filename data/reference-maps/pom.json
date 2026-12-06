@@ -1,0 +1,22 @@
+{
+  "ticker": "POM",
+  "cik": 1877971,
+  "snapshot": "2026-12-04T20:53:50+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [],
+  "scale": {},
+  "split_leads": [
+    {
+      "filed": "2026-10-09",
+      "form": "6-K",
+      "source": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026108499/ea0308146-6k_pomdoctor.htm",
+      "excerpt": "owever, pursuant to Nasdaq Listing Rule 5810(c)(3)(A)(iv), a company is not eligible for such a compliance period if it has effected a reverse stock split during the prior one-year period. Because the Company effected a 1-for-18 reverse stock split on June 22, 2026, within the prior one-year period, the Company is not eligible for a complianc"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 0
+}

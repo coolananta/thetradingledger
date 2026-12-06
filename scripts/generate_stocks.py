@@ -111,3 +111,9 @@ generate_historical()
 
 from scripts.generate_desk import main as generate_desk
 generate_desk()
+
+# Offline, deterministic financing workspace rebuild. Never requests SEC here.
+from engine.financing import assemble as generate_financing
+print("Financing evidence:", generate_financing())
+from engine.reference_map import generate as generate_reference_maps
+generate_reference_maps()

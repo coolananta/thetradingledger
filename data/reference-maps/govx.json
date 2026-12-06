@@ -1,0 +1,40 @@
+{
+  "ticker": "GOVX",
+  "cik": 832489,
+  "snapshot": "2026-12-04T20:53:28+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [],
+  "scale": {},
+  "split_leads": [
+    {
+      "filed": "2026-11-30",
+      "form": "S-1/A",
+      "source": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005677/govxs1a1112226.htm",
+      "excerpt": "9 INCORPORATION OF CERTAIN INFORMATION BY REFERENCE 40 SUPPLEMENTAL SHARE AND PER-SHARE INFORMATION GIVING EFFECT TO THE NOVEMBER 2026 REVERSE STOCK SPLIT 41 i Table of Contents ABOUT THIS PROSPECTUS The registration statement on Form S-1 of which this prospectus forms a part and that we have filed with the SEC, includes exhibits that provide"
+    },
+    {
+      "filed": "2026-11-30",
+      "form": "8-K",
+      "source": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005675/govx8k112726.htm",
+      "excerpt": "e hearing, the Company presented its plan to regain compliance with the Bid Price Rule and the Equity Rule, which included effecting a reverse stock split of the Company’s common stock and completing one or more capital raising transactions. On November 24, 2026, the Company received a written decision from the Panel granting the Company’s re"
+    },
+    {
+      "filed": "2026-11-12",
+      "form": "10-Q",
+      "source": "https://www.sec.gov/Archives/edgar/data/832489/000143774926036546/govx20260930_10q.htm",
+      "excerpt": "vices provided or expenses incurred to date, or cancellation penalties depending on the time of cancellation. 5. Stockholders ’ Equity Reverse Stock Split On January 9, 2026, we effected a one-for- twenty-five reverse split of our common stock and on November 11, 2026, we effected a one-for-twenty-four reverse split of our common stock. The a"
+    },
+    {
+      "filed": "2026-11-12",
+      "form": "8-K",
+      "source": "https://www.sec.gov/Archives/edgar/data/832489/000143774926036297/govx20261110_8k.htm",
+      "excerpt": "em 3.03 Material Modification to Rights of Security Holders To the extent required by Item 3.03 of Form 8-K, information regarding the Reverse Stock Split (as defined in Item 5.03 below) contained in Item 5.03 of this Current Report on Form 8-K is incorporated by reference herein. Item 5.03 Amendments to Articles of Incorporation or Bylaws; C"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 0
+}

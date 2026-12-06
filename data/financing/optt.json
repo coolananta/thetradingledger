@@ -1,0 +1,417 @@
+{
+  "version": 2,
+  "ticker": "OPTT",
+  "cik": 1378140,
+  "company": "Ocean Power Technologies, Inc.",
+  "snapshot_checked_at": "2026-12-04T20:54:01+00:00",
+  "counts": {
+    "primary": 0,
+    "excerpt": 6,
+    "metadata": 19
+  },
+  "term_count": 1,
+  "topics": [
+    "Convertible securities",
+    "Offering",
+    "Resale",
+    "Reverse split",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-11-24",
+  "amount_count": 0,
+  "records": [
+    {
+      "accession": "0001493152-26-054056",
+      "filed": "2026-11-24",
+      "form": "8-K",
+      "file_number": "001-33417",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226054056/0001493152-26-054056-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226054056/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Convertible securities",
+          "excerpt": "suance in connection with the Exchange Agreements dated September 25, 2026 with certain investors who beneficially own Series D Senior Convertible Notes of the Company Number of Votes Voted For Number of Votes Voted Against Number of Votes Abstaining Number of Broker Non-Votes 692,489 478,825 47,345 2,842,077 - To authorize the Board of Dir"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "irectors of the Company (the “Board”), in its sole and absolute discretion, without further action of the stockholders, to implement a reverse stock split of our common stock at a ratio of not greater than 1-for-6.6, within one year from the date of the meeting, with the exact ratio to be determined by the Board Number of Votes Voted For Numb"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-053479",
+      "filed": "2026-11-20",
+      "form": "8-K",
+      "file_number": "001-33417",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226053479/0001493152-26-053479-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226053479/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-051977",
+      "filed": "2026-11-16",
+      "form": "8-K",
+      "file_number": "001-33417",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226051977/0001493152-26-051977-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226051977/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "pursuant to which the Company offered for sale to the Purchasers an aggregate of 6,000,000 shares of common stock together with common warrants to purchase up to 6,000,000 shares of its common stock. The combined purchase price per share of common stock and accompanying common warrant was $0.50. The offering was made pursuant to a"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "Section 27A of the Securities Act of 1933 and Section 21E of the Securities Exchange Act of 1934, including statements related to the Registered Direct Offering. The words “may,” “will,” “could,” “would,” “should,” “expect,” “intend,” “plan,” “anticipate,” “believe,” “estimate,” “predict,” “project,” “potential,” “continue,” “ongoing” and similar e"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-051974",
+      "filed": "2026-11-16",
+      "form": "424B4",
+      "file_number": "333-298786",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226051974/0001493152-26-051974-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226051974/form424b4.htm",
+      "stage": "Prospectus filing",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "public offering price",
+          "price": "0.50",
+          "unit": "share",
+          "match": "public offering price of $0.50 per share",
+          "excerpt": "ok value per share of our outstanding common stock, and accordingly investors in this offering will experience immediate and substantial dilution. Based on the public offering price of $0.50 per share of our common stock and accompanying common warrants, if you purchase securities in this offering you will experience immedi"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "424B4 1 form424b4.htm 424B4 PROSPECTUS DATED NOVEMBER 12, 2026 File No. 333-298786 6,000,000 Shares of Common Stock Common Warrants to purchase up to 6,000,000 Shares of Common Stock Up to 6,000,000 Shares of Common Stock underlying the Common Warrants Pursuant to this prospectus, we are offering an aggregate of 6,000,0"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "tible securities, including shares issuable upon exercise of outstanding stock options and warrants, and conversion of our outstanding convertible notes. All information presented in this prospectus has been retrospectively restated to give effect to our 1-for-30 reverse split of our outstanding shares of common stock, and unless otherwise"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "of common stock. You will experience immediate dilution in the net tangible book value per share of the common stock you purchase. The public offering price per share of our common stock being offered is substantially higher than the net tangible book value per share of our outstanding common stock, and accordingly investors in this offer"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "atement registering, or the prospectus contained therein is not available for, the issuance of the warrant shares to the holder or the resale of the warrant shares by the holder, the holder may, in its sole discretion, elect a cashless exercise in lieu of payment of the aggregate exercise price in cash. The net number of shares of c"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "e effected a 1-for-30 reverse split of our outstanding shares of common stock. No fractional shares were issued in connection with the reverse stock split and all such fractional interests were rounded up to the nearest whole number of shares of common stock. The conversion and/or exercise prices of our issued and outstanding convertible secu"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-003518",
+      "filed": "2026-11-12",
+      "form": "EFFECT",
+      "file_number": "333-298786",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378140/999999999526003518/9999999995-26-003518-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1378140/999999999526003518/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-050261",
+      "filed": "2026-11-05",
+      "form": "S-1/A",
+      "file_number": "333-298786",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226050261/0001493152-26-050261-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226050261/forms-1a.htm",
+      "stage": "Registration filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "le is not permitted. PRELIMINARY PROSPECTUS SUBJECT TO COMPLETION DATED NOVEMBER 5, 2026 Up to 9,375,000 Shares of Common Stock Common Warrants to purchase up to 9,375,000 Shares of Common Stock Up to 9,375,000 Shares of Common Stock underlying the Common Warrants Pursuant to this prospectus, we are offering an aggregate of up to 9"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "tible securities, including shares issuable upon exercise of outstanding stock options and warrants, and conversion of our outstanding convertible notes. All information presented in this prospectus has been retrospectively restated to give effect to our 1-for-30 reverse split of our outstanding shares of common stock, and unless otherwise"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "s offering Up to 19,961,732 shares (assuming the sale of the maximum number of shares of common stock in this offering, at the assumed public offering price of $0.64, the closing sale price of our common stock on the NYSE on October 22, 2026, and no exercise of any common warrants). Use of proceeds We estimate that our net proceeds from t"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "atement registering, or the prospectus contained therein is not available for, the issuance of the warrant shares to the holder or the resale of the warrant shares by the holder, the holder may, in its sole discretion, elect a cashless exercise in lieu of payment of the aggregate exercise price in cash. The net number of shares of c"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "e effected a 1-for-30 reverse split of our outstanding shares of common stock. No fractional shares were issued in connection with the reverse stock split and all such fractional interests were rounded up to the nearest whole number of shares of common stock. The conversion and/or exercise prices of our issued and outstanding convertible secu"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-049788",
+      "filed": "2026-11-03",
+      "form": "8-K",
+      "file_number": "001-33417",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226049788/0001493152-26-049788-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226049788/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-049198",
+      "filed": "2026-10-29",
+      "form": "S-1/A",
+      "file_number": "333-298786",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226049198/0001493152-26-049198-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226049198/forms-1a.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-048802",
+      "filed": "2026-10-28",
+      "form": "8-K",
+      "file_number": "001-33417",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226048802/0001493152-26-048802-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226048802/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-003237",
+      "filed": "2026-10-14",
+      "form": "EFFECT",
+      "file_number": "333-298559",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378140/999999999526003237/9999999995-26-003237-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1378140/999999999526003237/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-047060",
+      "filed": "2026-10-14",
+      "form": "424B5",
+      "file_number": "333-298559",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226047060/0001493152-26-047060-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226047060/form424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-046139",
+      "filed": "2026-10-07",
+      "form": "8-K/A",
+      "file_number": "001-33417",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226046139/0001493152-26-046139-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226046139/form8-ka.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-046028",
+      "filed": "2026-10-07",
+      "form": "8-K",
+      "file_number": "001-33417",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226046028/0001493152-26-046028-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226046028/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-044343",
+      "filed": "2026-09-25",
+      "form": "S-1/A",
+      "file_number": "333-298559",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226044343/0001493152-26-044343-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226044343/forms-1a.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-044336",
+      "filed": "2026-09-25",
+      "form": "8-K",
+      "file_number": "001-33417",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226044336/0001493152-26-044336-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226044336/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-043115",
+      "filed": "2026-09-17",
+      "form": "8-K",
+      "file_number": "001-33417",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226043115/0001493152-26-043115-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226043115/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-042579",
+      "filed": "2026-09-14",
+      "form": "10-Q",
+      "file_number": "001-33417",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226042579/0001493152-26-042579-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226042579/form10-q.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-042282",
+      "filed": "2026-09-11",
+      "form": "8-K",
+      "file_number": "001-33417",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226042282/0001493152-26-042282-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226042282/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-041658",
+      "filed": "2026-09-08",
+      "form": "S-1",
+      "file_number": "333-298786",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226041658/0001493152-26-041658-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226041658/forms-1.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-040052",
+      "filed": "2026-08-25",
+      "form": "S-1",
+      "file_number": "333-298559",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226040052/0001493152-26-040052-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226040052/forms-1.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-039793",
+      "filed": "2026-08-24",
+      "form": "8-K",
+      "file_number": "001-33417",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226039793/0001493152-26-039793-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226039793/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-039393",
+      "filed": "2026-08-20",
+      "form": "8-K",
+      "file_number": "001-33417",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226039393/0001493152-26-039393-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226039393/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-039261",
+      "filed": "2026-08-19",
+      "form": "10-K",
+      "file_number": "001-33417",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226039261/0001493152-26-039261-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226039261/form10-k.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-038739",
+      "filed": "2026-08-17",
+      "form": "8-K",
+      "file_number": "001-33417",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226038739/0001493152-26-038739-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226038739/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-036203",
+      "filed": "2026-08-05",
+      "form": "8-K",
+      "file_number": "001-33417",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226036203/0001493152-26-036203-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226036203/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

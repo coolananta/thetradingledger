@@ -1,0 +1,34 @@
+{
+  "ticker": "AMIX",
+  "cik": 1617867,
+  "snapshot": "2026-12-04T20:54:11+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [],
+  "scale": {},
+  "split_leads": [
+    {
+      "filed": "2026-11-10",
+      "form": "10-Q",
+      "source": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926036033/amix20260930_10q.htm",
+      "excerpt": "94 ) 5,895 ​ ​ ​ ​ ​ Net loss - - - ( 2,728 ) ( 2,728 ) Stock-based compensation - - 2 - 2 Fractional share buyback in connection with reverse stock split - - ( 7 ) - ( 7 ) ​ ​ ​ ​ ​ Balance June 30, 2026 542 1 72,983 ( 69,822 ) 3,162 ​ ​ ​ ​ ​ Net loss - - - ( 3,126 ) ( 3,126 ) Stock-based compensation - - 53 - 53 Issuance of common stock -"
+    },
+    {
+      "filed": "2026-11-03",
+      "form": "8-K",
+      "source": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926034696/amix20261029_8k.htm",
+      "excerpt": "an amendment to the Company's amended and restated certificate of incorporation to grant our Board of Directors authority to affect a reverse stock split of the outstanding shares of the Company’s common stock, at a reverse stock split ratio of between 1-for-2 to 1-for-25 (or any whole number in between), as determined by the Board in its so"
+    },
+    {
+      "filed": "2026-09-16",
+      "form": "424B3",
+      "source": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926030570/amix20260911_424b3.htm",
+      "excerpt": "These potential applications remain under evaluation and will require further development and clinical validation. Recent Developments Reverse Stock Split On June 24, 2026, we effected a one-for-twenty-one (1:21) reverse stock split of our outstanding common stock (the “Reverse Stock Split”). The Reverse Stock Split was approved by our stockh"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 0
+}

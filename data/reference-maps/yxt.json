@@ -1,0 +1,53 @@
+{
+  "ticker": "YXT",
+  "cik": 1872090,
+  "snapshot": "2026-12-04T20:53:31+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [
+    {
+      "price": "11",
+      "unit": "ADS",
+      "kind": "public offering price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926097706/tm2623315d1_424b5.htm",
+          "filed": "2026-08-17",
+          "form": "424B5",
+          "coverage": "excerpt",
+          "excerpt": "r PRC subsidiaries and the contractual arrangements with Radnova Intelligence. We completed our initial public offering in August 2024, in which we offered ADSs at an initial public offering price of $11.00 per ADS, with each ADS then representing three (3) Class A ordinary shares. Effective July 14, 2026, we changed the ADS ratio so tha",
+          "match": "public offering price of $11.00 per ADS"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926092557/tm2622425d1_424b5.htm",
+          "filed": "2026-08-07",
+          "form": "424B5",
+          "coverage": "excerpt",
+          "excerpt": "r PRC subsidiaries and the contractual arrangements with Radnova Intelligence. We completed our initial public offering in August 2024, in which we offered ADSs at an initial public offering price of $11.00 per ADS, with each ADS then representing three (3) Class A ordinary shares. Effective July 14, 2026, we changed the ADS ratio so tha",
+          "match": "public offering price of $11.00 per ADS"
+        }
+      ]
+    }
+  ],
+  "scale": {},
+  "split_leads": [
+    {
+      "filed": "2026-08-17",
+      "form": "424B5",
+      "source": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926097706/tm2623315d1_424b5.htm",
+      "excerpt": ", 2026. Under Nasdaq Listing Rule 5810(c)(3)(A)(iv), a company that fails to meet the minimum bid price requirement and has effected a reverse stock split during the prior one-year period is not eligible for any compliance period, and Nasdaq will instead issue a delisting determination. If Nasdaq treats the ADS ratio change as a reverse stock"
+    },
+    {
+      "filed": "2026-08-07",
+      "form": "424B5",
+      "source": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926092557/tm2622425d1_424b5.htm",
+      "excerpt": ", 2026. Under Nasdaq Listing Rule 5810(c)(3)(A)(iv), a company that fails to meet the minimum bid price requirement and has effected a reverse stock split during the prior one-year period is not eligible for any compliance period, and Nasdaq will instead issue a delisting determination. If Nasdaq treats the ADS ratio change as a reverse stock"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 1
+}

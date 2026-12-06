@@ -1,0 +1,203 @@
+{
+  "ticker": "VEEE",
+  "cik": 1855509,
+  "snapshot": "2026-12-02T10:57:21+00:00",
+  "chain": [
+    {
+      "effective": "2025-04-07",
+      "old": 10,
+      "new": 1,
+      "source": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001404/e8039_10q.htm",
+      "proof": "The November quarterly report describes the one-for-ten split effective April 7, 2025."
+    },
+    {
+      "effective": "2026-05-04",
+      "old": 37,
+      "new": 1,
+      "source": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001404/e8039_10q.htm",
+      "proof": "The November quarterly report describes the one-for-37 split effective May 4, 2026."
+    }
+  ],
+  "mapped": [
+    {
+      "id": "veee-mar-2026-a",
+      "price": "14.06",
+      "kind": "public offering",
+      "status": "issued",
+      "status_label": "Historical issuance / exercise",
+      "asof": "2026-03-17",
+      "label": "March 2026 Offering A closed March 17; 120,892 common shares at $14.06; reported net proceeds approximately $1.31 million.",
+      "basis": "Note 11 retrospectively adjusted to the May 2026 split basis; historical issuance.",
+      "unit": "common share",
+      "source": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001404/e8039_10q.htm",
+      "shares": 120892,
+      "display_price": "14.06",
+      "factor": "1",
+      "basis_date": "2026-05-04",
+      "adjustments": []
+    },
+    {
+      "id": "veee-mar-2026-b",
+      "price": "14.21",
+      "kind": "best-efforts public offering",
+      "status": "issued",
+      "status_label": "Historical issuance / exercise",
+      "asof": "2026-03-24",
+      "label": "March 2026 Offering B closed March 24; 175,457 common shares at $14.21 per share; net proceeds approximately $2,058,559.",
+      "basis": "Note 11 split-adjusted historical issuance, not new supply today.",
+      "unit": "common share",
+      "source": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001404/e8039_10q.htm",
+      "shares": 175457,
+      "display_price": "14.21",
+      "factor": "1",
+      "basis_date": "2026-05-04",
+      "adjustments": []
+    },
+    {
+      "id": "veee-feb-2026",
+      "price": "17.39",
+      "kind": "best-efforts public offering",
+      "status": "issued",
+      "status_label": "Historical issuance / exercise",
+      "asof": "2026-02-23",
+      "label": "February 2026 offering closed on February 23; 172,513 common shares at $17.39 per share; reported net proceeds approximately $2,427,605.",
+      "basis": "Note 11 retrospectively adjusts shares and prices for May 4, 2026 one-for-37 and April 7, 2025 one-for-10 splits.",
+      "unit": "common share",
+      "source": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001404/e8039_10q.htm",
+      "shares": 172513,
+      "display_price": "17.39",
+      "factor": "1",
+      "basis_date": "2026-05-04",
+      "adjustments": []
+    }
+  ],
+  "other": [],
+  "leads": [
+    {
+      "price": "14.06",
+      "unit": "share",
+      "kind": "public offering price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001404/e8039_10q.htm",
+          "filed": "2026-11-05",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "e agreed to issue and sell directly to various investors in a best-efforts public offering (the “March 2026 Offering”) an aggregate of 120,892 shares of our common stock at a public offering price of $ 14.06 per share. The shares were sold pursuant to a registration statement on Form S-3 (File No. 333-293911) filed with the SEC which became",
+          "match": "public offering price of $ 14.06 per share"
+        }
+      ]
+    },
+    {
+      "price": "14.21",
+      "unit": "share",
+      "kind": "public offering price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001404/e8039_10q.htm",
+          "filed": "2026-11-05",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "arch 2026 Offering B” and, together with the February 2026 Offering and the March 2026 Offering, the “2026 Offerings”) an aggregate of 175,457 shares of our common stock at a public offering price of $ 14.21 per share. The shares were sold pursuant to a registration statement on Form S-3 (File No. 333-293911) filed with the SEC which became",
+          "match": "public offering price of $ 14.21 per share"
+        }
+      ]
+    },
+    {
+      "price": "17.39",
+      "unit": "share",
+      "kind": "public offering price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001404/e8039_10q.htm",
+          "filed": "2026-11-05",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "greed to issue and sell directly to various investors in a best-efforts public offering (the “February 2026 Offering”) an aggregate of 172,513 shares of our common stock at a public offering price of $ 17.39 per share. The shares were sold pursuant to a registration statement on Form S-1 (File No. 333-292661) filed with the Securities and E",
+          "match": "public offering price of $ 17.39 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001024/e7829_10q.htm",
+          "filed": "2026-08-06",
+          "form": "10-Q",
+          "coverage": "excerpt",
+          "excerpt": "greed to issue and sell directly to various investors in a best efforts public offering (the “February 2026 Offering”) an aggregate of 172,513 shares of our common stock at a public offering price of $ 17.39 per share. The shares were sold pursuant to a registration statement on Form S-1 (File No. 333-292661) filed",
+          "match": "public offering price of $ 17.39 per share"
+        }
+      ]
+    },
+    {
+      "price": "2775",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001404/e8039_10q.htm",
+          "filed": "2026-11-05",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "one-for-37 reverse stock split effective May 4, 2026 and the one-for ten reverse stock split effective April 7, 2025): ● warrants to purchase 405 shares of common stock at an exercise price of $ 2,775.00 per share that were issued to the representative of the underwriters on July 23, 2021, in connection with the Company’s IPO. The repre",
+          "match": "exercise price of $ 2,775.00 per share"
+        }
+      ]
+    }
+  ],
+  "scale": {
+    "low": "14.06",
+    "high": "17.39",
+    "points": [
+      {
+        "price": "14.06",
+        "cx": "25",
+        "count": 1,
+        "label": "Historical issuance / exercise"
+      },
+      {
+        "price": "14.21",
+        "cx": "67.79279279279279279279279279",
+        "count": 1,
+        "label": "Historical issuance / exercise"
+      },
+      {
+        "price": "17.39",
+        "cx": "975",
+        "count": 1,
+        "label": "Historical issuance / exercise"
+      }
+    ]
+  },
+  "split_leads": [
+    {
+      "filed": "2026-11-05",
+      "form": "10-Q",
+      "source": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001404/e8039_10q.htm",
+      "excerpt": "Liabilities and Stockholders’ Equity $ 18,305,427 $ 16,234,369 All share numbers have been retrospectively adjusted for the one-for-37 reverse stock split effective May 4, 2026 and the one-for-ten reverse stock split effective April 7, 2025. The accompanying notes are an integral part of these unaudited condensed consolidated financial statem"
+    },
+    {
+      "filed": "2026-09-09",
+      "form": "8-K",
+      "source": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001209/e7927_8k.htm",
+      "excerpt": "filed with the DE Secretary of State a Certificate of Validation of Certificate of Amendment (the “Certificate”) to give effect to the Reverse Stock Split (as defined below). The Certificate was deemed to have become effective as of May 4, 2026 at 12:01 a.m., Eastern Time. A copy of the Certificate is attached hereto as Exhibit 3.1 and is inc"
+    },
+    {
+      "filed": "2026-08-06",
+      "form": "10-Q",
+      "source": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001024/e7829_10q.htm",
+      "excerpt": "Liabilities and Stockholders’ Equity $ 20,651,788 $ 16,234,369 All share numbers have been retrospectively adjusted for the one-for-37 reverse stock split effective May 4, 2026 and the one-for-ten reverse stock split effective April 7, 2025. The accompanying notes are an integral part of these unaudited condensed consolidated financial statem"
+    },
+    {
+      "filed": "2026-08-05",
+      "form": "8-K",
+      "source": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001019/e7832_8-k.htm",
+      "excerpt": "other things, the Company announced that it is seeking stockholder approval for the ratification of the previously announced 1-for-37 reverse stock split, under Section 204 of the Delaware General Corporation Law, in light of the Company’s recent discovery that its purported reincorporation to Nevada announced in April 2026 was invalid due t"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "2026-05-04",
+  "reviewed_count": 3,
+  "lead_count": 4
+}

@@ -1,0 +1,32 @@
+{
+  "ticker": "IBRX",
+  "cik": 1326110,
+  "snapshot": "2026-12-03T15:06:19+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [
+    {
+      "price": "3.24",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526471020/d206985d424b5.htm",
+          "filed": "2026-11-23",
+          "form": "424B5",
+          "coverage": "excerpt",
+          "excerpt": "eptember 30, 2026; • 1,638,000 shares of our common stock subject to an outstanding warrant that will become exercisable if certain performance conditions are satisfied at an exercise price of $3.24 per share; • approximately 48.1 million shares of our common stock that were available for future grants under the Immunit",
+          "match": "exercise price of $3.24 per share"
+        }
+      ]
+    }
+  ],
+  "scale": {},
+  "split_leads": [],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 1
+}

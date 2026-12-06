@@ -35,6 +35,7 @@
 {{ end }}
 <div class="page-title-block"><p class="eyebrow">CROSS-STOCK INTELLIGENCE</p><h1>{{ .Title }}</h1>{{ .Content }}</div>
 <p class="research-intro">Choose a research workspace. Dated disclosures across {{ len $stocks }} covered stocks; not a real-time scanner.</p>
+{{ partial "financing-feature.html" . }}
 {{ partial "biotech-feature.html" . }}
 <section class="research-directory" aria-labelledby="workspace-title">
 <p class="eyebrow">RESEARCH WORKSPACES</p><h2 id="workspace-title">Explore by research question</h2>

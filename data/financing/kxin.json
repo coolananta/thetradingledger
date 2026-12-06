@@ -1,0 +1,396 @@
+{
+  "version": 2,
+  "ticker": "KXIN",
+  "cik": 1713539,
+  "company": "Kaixin Holdings",
+  "snapshot_checked_at": "2026-12-02T10:57:38+00:00",
+  "counts": {
+    "primary": 0,
+    "excerpt": 6,
+    "metadata": 19
+  },
+  "term_count": 0,
+  "topics": [
+    "Convertible securities",
+    "Equity line",
+    "Offering",
+    "Resale",
+    "Reverse split",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-06-17",
+  "amount_count": 0,
+  "records": [
+    {
+      "accession": "0001104659-26-108260",
+      "filed": "2026-09-16",
+      "form": "6-K",
+      "file_number": "001-38261",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465926108260/0001104659-26-108260-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1713539/000110465926108260/tm2625541d1_6k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-105296",
+      "filed": "2026-09-04",
+      "form": "6-K",
+      "file_number": "001-38261",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465926105296/0001104659-26-105296-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1713539/000110465926105296/tm2624825d1_6k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-102451",
+      "filed": "2026-08-27",
+      "form": "6-K",
+      "file_number": "001-38261",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465926102451/0001104659-26-102451-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1713539/000110465926102451/tm2624193d1_6k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-002197",
+      "filed": "2026-07-06",
+      "form": "EFFECT",
+      "file_number": "333-291748",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713539/999999999526002197/9999999995-26-002197-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1713539/999999999526002197/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-075133",
+      "filed": "2026-06-17",
+      "form": "F-3/A",
+      "file_number": "333-291748",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465926075133/0001104659-26-075133-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1713539/000110465926075133/tm2618055d1_f3a.htm",
+      "stage": "Registration filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "separately, our class A ordinary shares with a par value of US$20.25 per share (“Ordinary Shares”), preferred shares, debt securities, warrants, rights, and units, or any combination, which are currently registered and remain unsold under the Company’s registration statement on Form F-3 (File No. 333-272954) with the U.S. Securitie"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "ary shares of a par value of US$20.25 each, (b) 20,000,000 Class B ordinary shares of a par value of US$20.25 each, (c) 6,000 Series A convertible preferred shares of a par value of US$0.0001 each, (d) 6,000 Series D convertible preferred shares of a par value of US$0.0001 each, (e) 50,005 Series F convertible preferred shares of a par value of"
+        },
+        {
+          "topic": "Equity line",
+          "excerpt": "e with the operational obligations for the management of our Dealerships. In the event that the operating obligations as agreed in the equity purchase agreement are not fulfilled, we are entitled to recourse against the seller of the Dealership or terminate the equity purchase agreement. We also have the option to terminate the equity purchase agre"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "eller, issues of integrity or criminal conviction of the seller, material default by the seller, or our failure to complete an initial public offering within three years following signing of the relevant equity purchase agreement due to third-party reasons or force majeure. A seller may suspend or terminate Dealership services voluntarily"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "ate of 43,415,633 of our Ordinary Shares, that may be issued by us to the selling securityholders identified in this prospectus under “Selling Shareholders” (including (i) 199,572 Ordinary Shares, (ii) 2,000,000 Ordinary Shares issuable upon the conversion of 2,000 convertible Series F Preferred Shares, (iii) 12,800,000 Ordinary Shares issuabl"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-042010",
+      "filed": "2026-04-10",
+      "form": "6-K",
+      "file_number": "001-38261",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465926042010/0001104659-26-042010-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1713539/000110465926042010/tm2611599d1_6k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-040360",
+      "filed": "2026-04-07",
+      "form": "20-F",
+      "file_number": "001-38261",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465926040360/0001104659-26-040360-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1713539/000110465926040360/kxin-20251231x20f.htm",
+      "stage": "Periodic report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "ency exchange gain (loss) ​ (10) ​ (0.0) ​ 7 ​ — ​ 5 ​ 3.9 Interest expense, net (525) (1.7) (342) — (7) (5.4) Change in fair value of warrants ​ (208) ​ (0.7) ​ 210 ​ — ​ 22 ​ 17.1 Impairment of other receivables ​ (8,848) ​ (28.1) ​ — ​ — ​ — ​ — Impairment of intangible assets ​ — ​ — ​ — ​ — ​ (16,946) ​ (13,136.4) Impairment o"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "so have an adverse effect on our ability to obtain debt financing. If we raise additional funds through further issuances of equity or convertible debt securities, our existing shareholders could suffer significant dilution, and any new equity securities that we issue could have rights, preferences and privileges superior to those holders"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "ered into a securities purchase agreement with Stanley Star, pursuant to which, the Company subsequently issued to Stanley Star an aggregate of 50,000 Series F Convertible Preferred Shares, each of which is convertible into 1,000 o"
+        },
+        {
+          "topic": "Equity line",
+          "excerpt": "ng our relationships with the Dealership operators once they have earned the share payouts to which they are entitled. Pursuant to our equity purchase agreements with the Dealership operators, they are entitled to payment of consideration in our ordinary shares based on the Dealerships’ performance over five 12-month performance benchmark periods."
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "n of Distribution. Not applicable. C. Markets. Our ordinary shares are listed on the Nasdaq Capital Market under the symbol “KXIN”. D. Selling Shareholders. Not applicable. E. Dilution. Not applicable. F. Expenses of the Issue. Not applicable. ​ ITEM 10. ADDITIONAL INFORMATION. A. Share Capital. Not applicable. B. Memorandum and Articles of As"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "spond/present to the hearings panel as provided by Listing Rule 5815(d)(4)(C). 46 Table of Contents On December 1, 2025, we effected a reverse stock split of our authorized, issued and unissued ordinary shares, par value $0.045 each, at a ratio of 1-for-30 so that every thirty Class A and every thirty Class B ordinary shares authorized issued"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-018591",
+      "filed": "2026-02-23",
+      "form": "6-K",
+      "file_number": "001-38261",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465926018591/0001104659-26-018591-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1713539/000110465926018591/tm267040d1_6k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-010623",
+      "filed": "2026-02-05",
+      "form": "6-K",
+      "file_number": "001-38261",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465926010623/0001104659-26-010623-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1713539/000110465926010623/tm264906d1_6k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-002492",
+      "filed": "2026-01-09",
+      "form": "6-K",
+      "file_number": "001-38261",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465926002492/0001104659-26-002492-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1713539/000110465926002492/tm262732d1_6k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-25-121145",
+      "filed": "2025-12-15",
+      "form": "F-3/A",
+      "file_number": "333-291748",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465925121145/0001104659-25-121145-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1713539/000110465925121145/tm2532022d3_f3a.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-25-117797",
+      "filed": "2025-12-02",
+      "form": "6-K",
+      "file_number": "001-38261",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465925117797/0001104659-25-117797-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1713539/000110465925117797/tm2532572d1_6k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-25-115962",
+      "filed": "2025-11-25",
+      "form": "6-K",
+      "file_number": "001-38261",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465925115962/0001104659-25-115962-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1713539/000110465925115962/tm2532051d1_6k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-25-115398",
+      "filed": "2025-11-24",
+      "form": "F-3",
+      "file_number": "333-291748",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465925115398/0001104659-25-115398-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1713539/000110465925115398/tm2532022d1_f3.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-25-096934",
+      "filed": "2025-10-06",
+      "form": "6-K",
+      "file_number": "001-38261",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465925096934/0001104659-25-096934-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1713539/000110465925096934/tm2527960d1_6k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-25-090409",
+      "filed": "2025-09-16",
+      "form": "6-K",
+      "file_number": "001-38261",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465925090409/0001104659-25-090409-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1713539/000110465925090409/tm2526199d1_6k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-25-089526",
+      "filed": "2025-09-12",
+      "form": "6-K",
+      "file_number": "001-38261",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465925089526/0001104659-25-089526-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1713539/000110465925089526/tm2525967d1_6k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-25-084299",
+      "filed": "2025-08-28",
+      "form": "6-K",
+      "file_number": "001-38261",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465925084299/0001104659-25-084299-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1713539/000110465925084299/tm2524496d1_6k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001410578-25-000574",
+      "filed": "2025-03-31",
+      "form": "20-F",
+      "file_number": "001-38261",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713539/000141057825000574/0001410578-25-000574-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1713539/000141057825000574/kxin-20241231x20f.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-24-118650",
+      "filed": "2024-11-14",
+      "form": "424B5",
+      "file_number": "333-272954",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465924118650/0001104659-24-118650-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1713539/000110465924118650/tm2428466d1_424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-24-118355",
+      "filed": "2024-11-14",
+      "form": "6-K",
+      "file_number": "001-38261",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465924118355/0001104659-24-118355-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1713539/000110465924118355/tm2428470d1_6k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-24-107703",
+      "filed": "2024-10-10",
+      "form": "6-K",
+      "file_number": "001-38261",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465924107703/0001104659-24-107703-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1713539/000110465924107703/tm2425972d1_6k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-24-105826",
+      "filed": "2024-10-03",
+      "form": "6-K",
+      "file_number": "001-38261",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465924105826/0001104659-24-105826-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1713539/000110465924105826/tm2425530d1_6k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-24-099529",
+      "filed": "2024-09-13",
+      "form": "6-K",
+      "file_number": "001-38261",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465924099529/0001104659-24-099529-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1713539/000110465924099529/tm2424004d1_6k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-24-096027",
+      "filed": "2024-09-03",
+      "form": "6-K/A",
+      "file_number": "001-38261",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465924096027/0001104659-24-096027-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1713539/000110465924096027/tm2423208d1_6ka.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

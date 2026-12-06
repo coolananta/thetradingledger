@@ -1,0 +1,129 @@
+{
+  "ticker": "FCUV",
+  "cik": 1590418,
+  "snapshot": "2026-12-04T20:53:30+00:00",
+  "chain": [
+    {
+      "effective": "2026-06-23",
+      "old": 4,
+      "new": 1,
+      "source": "https://www.sec.gov/Archives/edgar/data/1590418/000168316826008451/focus_i10q-093026.htm",
+      "proof": "The quarterly report states the company effected a four-to-one reverse stock split June 23, 2026; report figures reflect the split except as stated."
+    }
+  ],
+  "mapped": [
+    {
+      "id": "fcuv-series-a-price",
+      "price": "13.32",
+      "kind": "Series A warrant exercise",
+      "status": "issued",
+      "status_label": "Historical issuance / exercise",
+      "asof": "2026-09-08",
+      "label": "All 279,330 Series A warrants exercised for cash at $13.32; 279,330 common shares issued September 8. None remained as of September 30.",
+      "basis": "Post-June split basis; completed historical issuance, not a remaining instrument.",
+      "unit": "common share",
+      "source": "https://www.sec.gov/Archives/edgar/data/1590418/000168316826008451/focus_i10q-093026.htm",
+      "shares": 279330,
+      "display_price": "13.32",
+      "factor": "1",
+      "basis_date": "2026-06-23",
+      "adjustments": []
+    },
+    {
+      "id": "fcuv-series-b-price",
+      "price": "13.32",
+      "kind": "Series B warrant",
+      "status": "potentially_issuable",
+      "status_label": "Reported outstanding / potential at disclosed date",
+      "asof": "2026-09-30",
+      "label": "279,330 Series B warrants remained outstanding and exercisable at $13.32 at September 30, 2026; reported expiry April 7, 2031.",
+      "basis": "Post-June split basis; outstanding only at the dated report, not verified today.",
+      "unit": "common share",
+      "source": "https://www.sec.gov/Archives/edgar/data/1590418/000168316826008451/focus_i10q-093026.htm",
+      "shares": 279330,
+      "display_price": "13.32",
+      "factor": "1",
+      "basis_date": "2026-06-23",
+      "adjustments": []
+    }
+  ],
+  "other": [
+    {
+      "id": "fcuv-prefunded-residual",
+      "price": "0.00001",
+      "kind": "pre-funded warrant residual exercise",
+      "status": "issued",
+      "status_label": "Historical issuance / exercise",
+      "asof": "2026-09-30",
+      "label": "Nominal residual $0.00001 exercise price; all pre-funded warrants exercised before June 30, 2026 per the activity table.",
+      "basis": "Residual exercise price, not the total purchase price of common stock.",
+      "unit": "pre-funded residual",
+      "source": "https://www.sec.gov/Archives/edgar/data/1590418/000168316826008451/focus_i10q-093026.htm",
+      "display_price": "0.00001"
+    }
+  ],
+  "leads": [
+    {
+      "price": "0.00001",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1590418/000168316826008451/focus_i10q-093026.htm",
+          "filed": "2026-11-10",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "PE Common Warrant (“Series B Common Warrant”) to purchase one (1) share of common stock. Each Pre-Funded Warrant is exercisable for one (1) share of common stock at a nominal exercise price of $0.00001 per share, with the aggregate exercise price having been pre-funded to the Company and is exercisable immediately upon issuance until",
+          "match": "exercise price of $0.00001 per share"
+        }
+      ]
+    },
+    {
+      "price": "13.32",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1590418/000168316826008451/focus_i10q-093026.htm",
+          "filed": "2026-11-10",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "gistering the issuance or resale of the warrant shares at the time of exercise. During September 2026, Armistice exercised all 279,330 Series A Common Warrants for cash at an exercise price of $ 13.32 per share. The Company received aggregate gross proceeds of $ 3,720,676 and issued 279,330 shares of common stock on September 8, 2026",
+          "match": "exercise price of $ 13.32 per share"
+        }
+      ]
+    }
+  ],
+  "scale": {
+    "low": "13.32",
+    "high": "13.32",
+    "points": [
+      {
+        "price": "13.32",
+        "cx": "500",
+        "count": 2,
+        "label": "Historical issuance / exercise; Reported outstanding / potential at disclosed date"
+      }
+    ]
+  },
+  "split_leads": [
+    {
+      "filed": "2026-11-10",
+      "form": "10-Q",
+      "source": "https://www.sec.gov/Archives/edgar/data/1590418/000168316826008451/focus_i10q-093026.htm",
+      "excerpt": "he conversion price and floor price calculations of the Series B Preferred Stock in the event that the Company approves a subdivision, reverse stock split, or similar transaction. The amendment to Series B Designation also provided for voluntary redemption rights at the option of the holder of Series B Preferred Stock and upon the occurrence"
+    },
+    {
+      "filed": "2026-08-14",
+      "form": "10-Q",
+      "source": "https://www.sec.gov/Archives/edgar/data/1590418/000168316826006446/focus_i10q-63026.htm",
+      "excerpt": "he conversion price and floor price calculations of the Series B Preferred Stock in the event that the Company approves a subdivision, reverse stock split, or similar transaction. The amendment to Series B Designation also provided for voluntary redemption rights at the option of the holder of Series B Preferred Stock and upon the occurrence"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "2026-06-23",
+  "reviewed_count": 3,
+  "lead_count": 2
+}

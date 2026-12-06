@@ -1,0 +1,456 @@
+{
+  "version": 2,
+  "ticker": "WFF",
+  "cik": 1980210,
+  "company": "WF Holding Ltd",
+  "snapshot_checked_at": "2026-12-04T20:53:43+00:00",
+  "counts": {
+    "primary": 0,
+    "excerpt": 6,
+    "metadata": 19
+  },
+  "term_count": 4,
+  "topics": [
+    "ATM",
+    "Convertible securities",
+    "Equity line",
+    "Offering",
+    "Resale",
+    "Reverse split",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-10-28",
+  "amount_count": 0,
+  "records": [
+    {
+      "accession": "0001213900-26-113160",
+      "filed": "2026-10-28",
+      "form": "6-K",
+      "file_number": "001-42566",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026113160/0001213900-26-113160-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026113160/ea0309924-6k_wfholding.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "cover of Form 20-F or Form 40-F. Form 20-F ☒ Form 40-F ☐ Information contained in this report Amendment to the Ordinary Share Purchase Warrant As previously disclosed, on October 14, 2026, WF Holding Limited (the “Company”) entered into a securities purchase agreement (the “Purchase Agreement”) with certain investors in connection"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "to the Ordinary Share Purchase Warrant As previously disclosed, on October 14, 2026, WF Holding Limited (the “Company”) entered into a securities purchase agreement (the “Purchase Agreement”) with certain investors in connection with a registered direct offering of up"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-113145",
+      "filed": "2026-10-28",
+      "form": "424B5",
+      "file_number": "333-296397",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026113145/0001213900-26-113145-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026113145/ea0309923-424b5_wfholding.htm",
+      "stage": "Prospectus filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "October 14, 2026 and Prospectus dated June 10, 2026) Up to 12,000,000 Units, each consisting of one Ordinary Share, or one Pre-Funded Warrant to purchase one Ordinary Share in lieu thereof, and one Warrant to purchase one Ordinary Share 12,000,000 Ordinary Shares, or Pre-Funded Warrants to purchase Ordinary Shares in lieu thereof"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-112759",
+      "filed": "2026-10-27",
+      "form": "6-K",
+      "file_number": "001-42566",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026112759/0001213900-26-112759-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026112759/ea0309803-6k_wfholding.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.001",
+          "unit": "share",
+          "match": "exercise price of $0.001 per share",
+          "excerpt": "h a par value of $0.00025 per share (each, an “Ordinary Share”) or in lieu thereof, one pre-funded warrant (each, a “Pre-Funded Warrant”) to purchase one Ordinary Share at an exercise price of $0.001 per share, and (ii) one warrant (each, a “Warrant” and, collectively with the Ordinary Shares, the Pre-Funded Warrants and the Ordinar"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "ne ordinary share of the Company with a par value of $0.00025 per share (each, an “Ordinary Share”) or in lieu thereof, one pre-funded warrant (each, a “Pre-Funded Warrant”) to purchase one Ordinary Share at an exercise price of $0.001 per share, and (ii) one warrant (each, a “Warrant” and, collectively with the Ordinary Shares, t"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "4, 2026, WF Holding Limited (the “Company”) entered into a securities purchase agreement (the “Purchase Agreement”) with certain investors in connection with a registered direct offering for the offer and sale of 12,000,000 units (each, a “Unit”), with each Unit consisting of ("
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-111403",
+      "filed": "2026-10-21",
+      "form": "6-K",
+      "file_number": "001-42566",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026111403/0001213900-26-111403-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026111403/ea0309289-6k_wfholding.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.001",
+          "unit": "share",
+          "match": "exercise price of $0.001 per share",
+          "excerpt": "h a par value of $0.00025 per share (each, an “Ordinary Share”) or in lieu thereof, one pre-funded warrant (each, a “Pre-Funded Warrant”) to purchase one Ordinary Share at an exercise price of $0.001 per share, and (ii) one warrant (each, a “Warrant” and, collectively with the Ordinary Shares, the Pre-Funded Warrants and the Ordinar"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "ne ordinary share of the Company with a par value of $0.00025 per share (each, an “Ordinary Share”) or in lieu thereof, one pre-funded warrant (each, a “Pre-Funded Warrant”) to purchase one Ordinary Share at an exercise price of $0.001 per share, and (ii) one warrant (each, a “Warrant” and, collectively with the Ordinary Shares, t"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "4, 2026, WF Holding Limited (the “Company”) entered into a securities purchase agreement (the “Purchase Agreement”) with certain investors in connection with a registered direct offering for the offer and sale of 12,000,000 units (each, a “Unit”), with each Unit consisting of ("
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-109881",
+      "filed": "2026-10-15",
+      "form": "6-K",
+      "file_number": "001-42566",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026109881/0001213900-26-109881-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026109881/ea0308720-6k_wfholding.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.001",
+          "unit": "share",
+          "match": "exercise price of $0.001 per share",
+          "excerpt": "h a par value of $0.00025 per share (each, an “Ordinary Share”) or in lieu thereof, one pre-funded warrant (each, a “Pre-Funded Warrant”) to purchase one Ordinary Share at an exercise price of $0.001 per share, and (ii) one warrant (each, a “Warrant” and, collectively with the Ordinary Shares, the Pre-Funded Warrants and the Ordinar"
+        },
+        {
+          "kind": "exercise price",
+          "price": "1.50",
+          "unit": "share",
+          "match": "exercise price of $1.50 per Ordinary Share",
+          "excerpt": "at a purchase price of $1.50 per Unit (or $1.499 per Unit including a Pre-Funded Warrant) in a registered direct offering (such offering, the “Offering”). Each Warrant has an exercise price of $1.50 per Ordinary Share, is exercisable immediately upon issuance and will expire on October 14, 2027. The Warrants include provisions for cashless"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "ited until the date that is forty-five (45) calendar days following the initial closing date, and not to enter into or utilize any new at-the-market offering, equity line of credit or similar facility during such period without the consent of investors holding a majority in interest of the Securities. In addition, the Company’s directors, office"
+        },
+        {
+          "topic": "Equity line",
+          "excerpt": "is forty-five (45) calendar days following the initial closing date, and not to enter into or utilize any new at-the-market offering, equity line of credit or similar facility during such period without the consent of investors holding a majority in interest of the Securities. In addition, the Company’s directors, officers and holders of 5% or"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "ne ordinary share of the Company with a par value of $0.00025 per share (each, an “Ordinary Share”) or in lieu thereof, one pre-funded warrant (each, a “Pre-Funded Warrant”) to purchase one Ordinary Share at an exercise price of $0.001 per share, and (ii) one warrant (each, a “Warrant” and, collectively with the Ordinary Shares, t"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "4, 2026, WF Holding Limited (the “Company”) entered into a securities purchase agreement (the “Purchase Agreement”) with certain investors in connection with a registered direct offering for the offer and sale of 12,000,000 units (each, a “Unit”), with each Unit consisting of ("
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-109619",
+      "filed": "2026-10-15",
+      "form": "424B5",
+      "file_number": "333-296397",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026109619/0001213900-26-109619-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026109619/ea0308716-424b5_wfholding.htm",
+      "stage": "Prospectus filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "00,000 Units and 12,000,000 additional Units (for the Additional Allocation), each consisting of one Ordinary Share, or one Pre-Funded Warrant to purchase one Ordinary Share in lieu thereof, and one Warrant to purchase one Ordinary Share 12,000,000 Ordinary Shares, or Pre-Funded Warrants to purchase Ordinary Shares in lieu thereof"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "e applicable prospectus supplement, as trustee. Debt securities, whether senior, senior subordinated or subordinated, may be issued as convertible debt securities or exchangeable debt securities. We have summarized the general features of the debt securities to be governed by the indenture in this prospectus and the form of indenture has b"
+        },
+        {
+          "topic": "Equity line",
+          "excerpt": "n actual basis; and ● on a pro forma basis, to give effect to the issuance of 5,509,336 Ordinary Shares in connection with the Standby Equity Purchase Agreement dated July 20, 2027. ● on a pro forma as adjusted basis, to give effect to the issuance of 12,000,000 Ordinary Shares and 108,000,000 Warrant Shares (assuming the zero price exercise of all"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "agreed to pay the Placement Agent the Placement Agent fees set forth in the table below. Per Share and Accompanying Warrant Total (2) Public offering price $ 1.50 $ 18,000,000 Placement agent fees (7.0%) (1) $ 0.105 $ 1,260,000 Proceeds, before expenses, to us (2) $ 1.395 $ 16,740,000 (1) Represents a cash fee equal to 7.0% of the aggreg"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "writer within the meaning of Section 2(a)(11) of the Securities Act, and any commissions received by it and any profit realized on the resale of the securities sold by it while acting as principal might be deemed to be underwriting discounts or commissions under the Securities Act. As an underwriter, the Placement Agent would be req"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "are. We previously received a notification from Nasdaq in October 2025 regarding a minimum bid price deficiency and effected a 1-for-5 reverse share split in April 2026. In addition, to maintain a listing on the Nasdaq Capital Market, we must satisfy minimum financial and other continued listing requirements and standards, including those reg"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-106372",
+      "filed": "2026-10-02",
+      "form": "6-K",
+      "file_number": "001-42566",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026106372/0001213900-26-106372-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026106372/ea0307158-6k_wfholding.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-083640",
+      "filed": "2026-07-31",
+      "form": "424B5",
+      "file_number": "333-296397",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026083640/0001213900-26-083640-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026083640/ea0299868-424b5_wfholding.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-083635",
+      "filed": "2026-07-31",
+      "form": "6-K",
+      "file_number": "001-42566",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026083635/0001213900-26-083635-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026083635/ea0299863-6k_wfholding.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-078704",
+      "filed": "2026-07-16",
+      "form": "6-K",
+      "file_number": "001-42566",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026078704/0001213900-26-078704-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026078704/ea0298260-6k_wfhold.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-073791",
+      "filed": "2026-06-30",
+      "form": "6-K",
+      "file_number": "001-42566",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026073791/0001213900-26-073791-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026073791/ea0296445-6k_wfhold.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-067823",
+      "filed": "2026-06-11",
+      "form": "6-K",
+      "file_number": "001-42566",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026067823/0001213900-26-067823-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026067823/ea0294505-6k_wfhold.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-001949",
+      "filed": "2026-06-10",
+      "form": "EFFECT",
+      "file_number": "333-296397",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980210/999999999526001949/9999999995-26-001949-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/999999999526001949/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-063548",
+      "filed": "2026-06-01",
+      "form": "F-3",
+      "file_number": "333-296397",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026063548/0001213900-26-063548-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026063548/ea0292671-f3_wfholding.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-062175",
+      "filed": "2026-05-28",
+      "form": "6-K",
+      "file_number": "001-42566",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026062175/0001213900-26-062175-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026062175/ea0292526-6k_wfholding.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-050362",
+      "filed": "2026-04-30",
+      "form": "20-F",
+      "file_number": "001-42566",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026050362/0001213900-26-050362-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026050362/ea0287906-20f_wfhold.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-050287",
+      "filed": "2026-04-30",
+      "form": "6-K",
+      "file_number": "001-42566",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026050287/0001213900-26-050287-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026050287/ea0288552-6k_wfholding.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-041742",
+      "filed": "2026-04-09",
+      "form": "6-K",
+      "file_number": "001-42566",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026041742/0001213900-26-041742-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026041742/ea0285636-6k_wfholding.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-034071",
+      "filed": "2026-03-25",
+      "form": "6-K",
+      "file_number": "001-42566",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026034071/0001213900-26-034071-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026034071/ea0283432-6k_wfholding.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-025720",
+      "filed": "2026-03-10",
+      "form": "6-K",
+      "file_number": "001-42566",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026025720/0001213900-26-025720-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026025720/ea0280833-6k_wfholding.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-000449",
+      "filed": "2026-01-02",
+      "form": "6-K",
+      "file_number": "001-42566",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026000449/0001213900-26-000449-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026000449/ea0271647-6k_wfhold.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-25-127109",
+      "filed": "2025-12-31",
+      "form": "6-K",
+      "file_number": "001-42566",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390025127109/0001213900-25-127109-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390025127109/ea0271331-6k_wfhold.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-25-124599",
+      "filed": "2025-12-22",
+      "form": "6-K",
+      "file_number": "001-42566",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390025124599/0001213900-25-124599-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390025124599/ea0270351-6k_wfhold.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-25-104135",
+      "filed": "2025-10-30",
+      "form": "6-K",
+      "file_number": "001-42566",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390025104135/0001213900-25-104135-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390025104135/ea0263202-6k_wfhold.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-25-040644",
+      "filed": "2025-05-07",
+      "form": "6-K",
+      "file_number": "001-42566",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390025040644/0001213900-25-040644-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390025040644/ea0241267-6k_wfholding.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

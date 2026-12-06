@@ -1,0 +1,493 @@
+{
+  "version": 2,
+  "ticker": "DAIC",
+  "cik": 2033770,
+  "company": "CID Holdco, Inc.",
+  "snapshot_checked_at": "2026-12-02T10:57:33+00:00",
+  "counts": {
+    "primary": 0,
+    "excerpt": 7,
+    "metadata": 18
+  },
+  "term_count": 7,
+  "topics": [
+    "Convertible securities",
+    "Equity line",
+    "Offering",
+    "Resale",
+    "Reverse split",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-11-30",
+  "amount_count": 0,
+  "records": [
+    {
+      "accession": "0001213900-26-125029",
+      "filed": "2026-11-30",
+      "form": "8-K/A",
+      "file_number": "001-42711",
+      "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026125029/0001213900-26-125029-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026125029/ea0313812-8ka1_cidhold.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "287.50",
+          "unit": "share",
+          "match": "exercise price of $287.50 per share",
+          "excerpt": "of each exchange on which registered Common Stock, par value $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share DAICW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "Trading Symbol(s) Name of each exchange on which registered Common Stock, par value $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share DAICW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging grow"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "25 (the “Loan Agreement”), originally entered into with J.J. Astor & Co. Under the Loan Agreement, the Company issued a Senior Secured Convertible Note dated December 4, 2025, in the original principal amount of $2,600,000 (the “Senior Note”). The Senior Note was secured by a Pledge and Security Agreement. On June 22, 2026, J.J. Astor & Co"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-123252",
+      "filed": "2026-11-23",
+      "form": "10-Q",
+      "file_number": "001-42711",
+      "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026123252/0001213900-26-123252-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026123252/ea0312526-10q_cidholdco.htm",
+      "stage": "Periodic report",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "287.50",
+          "unit": "share",
+          "match": "exercise price of $287.50 per share",
+          "excerpt": "each exchange on which registered Common Stock, par value of $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share DAICW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant (1) has filed all reports required to be fil"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "ding Symbol(s) Name of each exchange on which registered Common Stock, par value of $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share DAICW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant (1) has filed all r"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "terest expense ( 215,258 ) - ( 1,324,449 ) ( 328,763 ) Change in fair value of SAFE notes - - - ( 17,368,415 ) Change in fair value of convertible note payable and derivative liabilities ( 4,907,186 ) - ( 4,925,050 ) - Other income (expense), net - - - ( 2,726,183 ) Loss on extinguishment of debt ( 2,851,371 ) - ( 2,851,371 ) ( 5,728,295 )"
+        },
+        {
+          "topic": "Equity line",
+          "excerpt": "vative Financial Instruments The Company evaluates its financial instruments and agreements, including warrants, convertible notes and equity purchase agreements, to determine whether they are, or contain features that qualify as, derivatives or embedded derivatives under ASC 815. Derivative financial instruments that are accounted for as liabiliti"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "te Lion Capital LLC (“White Lion”), an accredited investor, pursuant to which the Company agreed to issue and sell to White Lion, in a private placement (the “Private Placement”), an aggregate of $300,000 of shares (the “Shares”) of the Company’s common stock, par value $0.0001 per share (the “Common Stock”), and/or pre-funded warrants to p"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "ounts owed. Amounts that arise after the agreements are not affected. The Company agreed to file a registration statement covering the resale of the shares by November 30, 2026 and to pay the registration expenses. The shares are subject to a lock-up through April 15, 2027. Nasdaq Listing On October 28, 2026, the Nasdaq Hearings Pan"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "684 (a) All share information, common stock balances, and additional paid-in capital balances have been adjusted to reflect a 1-for-25 reverse stock split effective May 29, 2026. The accompanying notes are an integral part of these condensed consolidated financial statements. 1 CID HOLDCO, INC. CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-116211",
+      "filed": "2026-11-05",
+      "form": "RW",
+      "file_number": "333-293031",
+      "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026116211/0001213900-26-116211-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026116211/ea0311029-rw_cidhold.htm",
+      "stage": "Withdrawal request",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-113813",
+      "filed": "2026-10-29",
+      "form": "8-K",
+      "file_number": "001-42711",
+      "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026113813/0001213900-26-113813-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026113813/ea0310124-8k_cidhold.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "287.50",
+          "unit": "share",
+          "match": "exercise price of $287.50 per share",
+          "excerpt": "of each exchange on which registered Common Stock, par value $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share DAICW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "Trading Symbol(s) Name of each exchange on which registered Common Stock, par value $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share DAICW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging grow"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-110296",
+      "filed": "2026-10-16",
+      "form": "8-K",
+      "file_number": "001-42711",
+      "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026110296/0001213900-26-110296-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026110296/ea0308918-8k_cidhold.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "287.50",
+          "unit": "share",
+          "match": "exercise price of $287.50 per share",
+          "excerpt": "of each exchange on which registered Common Stock, par value $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share DAICW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "Trading Symbol(s) Name of each exchange on which registered Common Stock, par value $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share DAICW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging grow"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "the Executive Loans described above. Under each Settlement Agreement, the Company agreed to file a registration statement covering the resale of the Settlement Shares on or before November 30, 2026, to use commercially reasonable efforts to have the registration statement declared effective by the Securities and Exchange Commission"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-109108",
+      "filed": "2026-10-13",
+      "form": "8-K",
+      "file_number": "001-42711",
+      "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026109108/0001213900-26-109108-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026109108/ea0308419-8k_cidhold.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "287.50",
+          "unit": "share",
+          "match": "exercise price of $287.50 per share",
+          "excerpt": "each exchange on which registered Common Stock, par value of $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share DAICW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "ding Symbol(s) Name of each exchange on which registered Common Stock, par value of $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share DAICW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging grow"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "into Common Stock, the Company may not issue, or enter into any agreement to issue, any equity or equity-linked securities (including convertible notes, warrants and options) without the prior written consent of the Requisite Holders, other than Exempt Issuances, and without limiting BladeRanger’s consent rights under the Purchase Agreemen"
+        },
+        {
+          "topic": "Equity line",
+          "excerpt": "ferred Stock into shares of Common Stock, (ii) the conversion of the H Capital Convertible Note, (iii) any issuances under the standby equity purchase agreement contemplated by the Purchase Agreement requiring stockholder approval under applicable Nasdaq rules, (iv) the change of control and other stockholder approvals required under Nasdaq Listing"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "ctions applicable to BladeRanger under the Purchase Agreement. The Company has agreed to cause the registration statement to cover the resale of the Blink Conversion Shares by the initial recipients thereof, to use its reasonable best efforts to maintain the effectiveness of such registration statement, and to cooperate with Blink a"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "ules, (iv) the change of control and other stockholder approvals required under Nasdaq Listing Rules 5635(a), (b) and (d), and (v) any reverse stock split necessary to achieve a $4.00 initial listing bid price, and against any action that would reasonably be expected to impede, interfere with, frustrate, delay or postpone the Stockholder Appr"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-106414",
+      "filed": "2026-10-02",
+      "form": "10-Q/A",
+      "file_number": "001-42711",
+      "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026106414/0001213900-26-106414-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026106414/ea0307584-10qa1_cidhold.htm",
+      "stage": "Periodic report",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "287.5",
+          "unit": "share",
+          "match": "exercise price of $287.5 per share",
+          "excerpt": "each exchange on which registered Common Stock, par value of $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.5 per share DAICW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant (1) has filed all reports required to be fil"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "ding Symbol(s) Name of each exchange on which registered Common Stock, par value of $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.5 per share DAICW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant (1) has filed all re"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-104296",
+      "filed": "2026-09-29",
+      "form": "8-K",
+      "file_number": "001-42711",
+      "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026104296/0001213900-26-104296-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026104296/ea0306797-8k_cidhold.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "287.50",
+          "unit": "share",
+          "match": "exercise price of $287.50 per share",
+          "excerpt": "each exchange on which registered Common Stock, par value of $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share DAICW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "ding Symbol(s) Name of each exchange on which registered Common Stock, par value of $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share DAICW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging grow"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "to BladeRanger, which represent 9.99% of shares outstanding immediately prior to Closing; and (ii) shares of newly authorized Series C Convertible Preferred Stock (the “Series C Preferred” ), of which 8,433,123 shares will be issued to BladeRanger . As discussed in more detail below, the holder (the “ Envoy Convertible Noteholder ”) of a $12.5"
+        },
+        {
+          "topic": "Equity line",
+          "excerpt": "ol and prior to issuance of shares of Common Stock upon conversion of the Series C Preferred or the H Capital Note, or pursuant to any equity line of credit entered into in connection with Closing, to the extent such issuances exceed applicable Nasdaq limitations. Stockholder approval is not a condition to Closing, and the parties are required"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-103514",
+      "filed": "2026-09-25",
+      "form": "10-Q",
+      "file_number": "001-42711",
+      "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026103514/0001213900-26-103514-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026103514/ea0306501-10q_cidhold.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-100595",
+      "filed": "2026-09-16",
+      "form": "8-K",
+      "file_number": "001-42711",
+      "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026100595/0001213900-26-100595-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026100595/ea0305699-8k_cidhold.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-096294",
+      "filed": "2026-09-01",
+      "form": "8-K",
+      "file_number": "001-42711",
+      "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026096294/0001213900-26-096294-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026096294/ea030431201-8k_cidholdco.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-091288",
+      "filed": "2026-08-18",
+      "form": "8-K",
+      "file_number": "001-42711",
+      "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026091288/0001213900-26-091288-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026091288/ea0302597-8k_cidhold.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-088070",
+      "filed": "2026-08-12",
+      "form": "8-K",
+      "file_number": "001-42711",
+      "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026088070/0001213900-26-088070-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026088070/ea0301685-8k_cidhold.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-082509",
+      "filed": "2026-07-29",
+      "form": "8-K",
+      "file_number": "001-42711",
+      "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026082509/0001213900-26-082509-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026082509/ea0299621-8k_cidhold.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-080208",
+      "filed": "2026-07-22",
+      "form": "8-K",
+      "file_number": "001-42711",
+      "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026080208/0001213900-26-080208-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026080208/ea0298826-8k_cidhold.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-074608",
+      "filed": "2026-07-02",
+      "form": "8-K",
+      "file_number": "001-42711",
+      "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026074608/0001213900-26-074608-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026074608/ea0296821-8k_cidhold.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-067086",
+      "filed": "2026-06-10",
+      "form": "8-K",
+      "file_number": "001-42711",
+      "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026067086/0001213900-26-067086-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026067086/ea0294267-8k_cidhold.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-064773",
+      "filed": "2026-06-03",
+      "form": "8-K",
+      "file_number": "001-42711",
+      "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026064773/0001213900-26-064773-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026064773/ea0293434-8k_cidhold.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-062902",
+      "filed": "2026-05-29",
+      "form": "8-K",
+      "file_number": "001-42711",
+      "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026062902/0001213900-26-062902-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026062902/ea0292819-8k_cidhold.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-061794",
+      "filed": "2026-05-28",
+      "form": "8-K",
+      "file_number": "001-42711",
+      "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026061794/0001213900-26-061794-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026061794/ea0292442-8k_cidhold.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-055200",
+      "filed": "2026-05-12",
+      "form": "8-K",
+      "file_number": "001-42711",
+      "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026055200/0001213900-26-055200-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026055200/ea029044501-8k_cidhold.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-055091",
+      "filed": "2026-05-12",
+      "form": "10-Q",
+      "file_number": "001-42711",
+      "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026055091/0001213900-26-055091-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026055091/ea0289794-10q_cidhold.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-001414",
+      "filed": "2026-04-30",
+      "form": "EFFECT",
+      "file_number": "333-295288",
+      "url": "https://www.sec.gov/Archives/edgar/data/2033770/999999999526001414/9999999995-26-001414-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2033770/999999999526001414/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-050382",
+      "filed": "2026-04-30",
+      "form": "424B3",
+      "file_number": "333-295288",
+      "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026050382/0001213900-26-050382-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026050382/ea0288115-424b3_cidhold.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-050104",
+      "filed": "2026-04-30",
+      "form": "8-K",
+      "file_number": "001-42711",
+      "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026050104/0001213900-26-050104-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026050104/ea028857701-8k_cidhold.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

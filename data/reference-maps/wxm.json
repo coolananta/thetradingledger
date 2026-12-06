@@ -1,0 +1,61 @@
+{
+  "ticker": "WXM",
+  "cik": 1979610,
+  "snapshot": "2026-12-03T15:05:52+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [
+    {
+      "price": "1.1",
+      "unit": "share",
+      "kind": "offering price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001226/e7935_6k.htm",
+          "filed": "2026-09-11",
+          "form": "6-K",
+          "coverage": "excerpt",
+          "excerpt": "d issue to the Purchasers, in a registered direct offering (the “ Offering ”), 5,000,000 ordinary shares, par value $0.00001 per share, of the Company (the “ Shares ”), at an offering price of $1.10 per share. The Offering is expected to close on September 14, 2026. The Shares are offere",
+          "match": "offering price of $1.10 per share"
+        }
+      ]
+    },
+    {
+      "price": "1.5",
+      "unit": "share",
+      "kind": "offering price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001112/e7877_6-k.htm",
+          "filed": "2026-08-20",
+          "form": "6-K",
+          "coverage": "excerpt",
+          "excerpt": "and issue to the Purchasers, in a registered direct offering (the “ Offering ”), 111,333 ordinary shares, par value $0.00001 per share, of the Company (the “ Shares ”), at an offering price of $1.50 per share. The Offering is expected to close on August 21, 2026. The Shares are offered and",
+          "match": "offering price of $1.50 per share"
+        }
+      ]
+    }
+  ],
+  "scale": {},
+  "split_leads": [
+    {
+      "filed": "2026-09-11",
+      "form": "424B5",
+      "source": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001223/e7933_424b5.htm",
+      "excerpt": "irement, and provide written notice to Nasdaq of our intent to cure the deficiency during this second compliance period by effecting a reverse stock split if necessary. However, if it appears to the Nasdaq Staff that we will not be able to cure the deficiency, or if we are otherwise not eligible, Nasdaq will provide notice to us that our ordi"
+    },
+    {
+      "filed": "2026-08-20",
+      "form": "424B5",
+      "source": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001111/e7872_424b5.htm",
+      "excerpt": "irement, and provide written notice to Nasdaq of our intent to cure the deficiency during this second compliance period by effecting a reverse stock split if necessary. However, if it appears to the Nasdaq Staff that we will not be able to cure the deficiency, or if we are otherwise not eligible, Nasdaq will provide notice to us that our ordi"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 2
+}

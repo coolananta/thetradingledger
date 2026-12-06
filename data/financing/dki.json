@@ -1,0 +1,371 @@
+{
+  "version": 2,
+  "ticker": "DKI",
+  "cik": 2058584,
+  "company": "DarkIris Inc.",
+  "snapshot_checked_at": "2026-12-02T10:57:40+00:00",
+  "counts": {
+    "primary": 0,
+    "excerpt": 6,
+    "metadata": 19
+  },
+  "term_count": 0,
+  "topics": [
+    "Offering",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-11-25",
+  "amount_count": 1,
+  "records": [
+    {
+      "accession": "0001493152-26-054513",
+      "filed": "2026-11-27",
+      "form": "6-K",
+      "file_number": "001-42795",
+      "url": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226054513/0001493152-26-054513-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226054513/form6-k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-054230",
+      "filed": "2026-11-25",
+      "form": "6-K",
+      "file_number": "001-42795",
+      "url": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226054230/0001493152-26-054230-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226054230/form6-k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Offering",
+          "excerpt": "into a share purchase agreement with Hong Zhifang, its Chief Executive Officer, Chairman of the board of directors and director (the “Private Placement”). The Company also entered into certain mobile games purchase agreements with certain mobile games companies to purchase certain mobile games (the “Mobile Game Purchase Agreements”). The P"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-054135",
+      "filed": "2026-11-25",
+      "form": "6-K/A",
+      "file_number": "001-42795",
+      "url": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226054135/0001493152-26-054135-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226054135/form6-ka.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-054034",
+      "filed": "2026-11-24",
+      "form": "6-K",
+      "file_number": "001-42795",
+      "url": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226054034/0001493152-26-054034-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226054034/form6-k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "r value $0.08 per share, of the Company (“Class A Ordinary Shares”) at a price of $1.20 per Class A Ordinary Share; and (ii) 2,500,000 warrants (the “Warrants”, and the Class A Ordinary Shares underlying such Warrants, the “Warrant Shares”) to subscribe for Class A Ordinary Shares. The initial exercise price of each Warrant Share i"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "dinary Shares”) at a price of $1.20 per Class B Ordinary Share, for an aggregate subscription amount of approximately US$504,000 (the “Private Placement”). The closing of the Private Placement is expected to occur on or about November 25, 2026, subject to the satisfaction of customary closing conditions. The management of the Company will h"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-049880",
+      "filed": "2026-11-04",
+      "form": "6-K/A",
+      "file_number": "001-42795",
+      "url": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226049880/0001493152-26-049880-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226049880/form6-ka.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Offering",
+          "excerpt": "THIS REPORT ON FORM 6-K Darkiris Inc. (the “Company”) is furnishing this Form 6-K/A to correct the net proceeds from its best efforts public offering reported in its Form 6-K filed on October 9, 2026 (the “Original 6-K”), which incorrectly stated net proceeds of $4.59 million instead of approximately $5.58 million. All other information"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "net proceeds of $4.59 million",
+          "excerpt": "correct the net proceeds from its best efforts public offering reported in its Form 6-K filed on October 9, 2026 (the “Original 6-K”), which incorrectly stated net proceeds of $4.59 million instead of approximately $5.58 million. All other information in the Original 6-K remains unchanged. S"
+        }
+      ]
+    },
+    {
+      "accession": "0001493152-26-049713",
+      "filed": "2026-11-03",
+      "form": "6-K",
+      "file_number": "001-42795",
+      "url": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226049713/0001493152-26-049713-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226049713/form6-k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-046619",
+      "filed": "2026-10-09",
+      "form": "6-K",
+      "file_number": "001-42795",
+      "url": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226046619/0001493152-26-046619-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226046619/form6-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-046432",
+      "filed": "2026-10-09",
+      "form": "424B4",
+      "file_number": "333-299200",
+      "url": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226046432/0001493152-26-046432-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226046432/form424b4.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-046431",
+      "filed": "2026-10-09",
+      "form": "424B4",
+      "file_number": "333-299359",
+      "url": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226046431/0001493152-26-046431-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226046431/form424b4.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-003191",
+      "filed": "2026-10-08",
+      "form": "EFFECT",
+      "file_number": "333-299200",
+      "url": "https://www.sec.gov/Archives/edgar/data/2058584/999999999526003191/9999999995-26-003191-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2058584/999999999526003191/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-045828",
+      "filed": "2026-10-06",
+      "form": "6-K",
+      "file_number": "001-42795",
+      "url": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226045828/0001493152-26-045828-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226045828/form6-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-045029",
+      "filed": "2026-09-30",
+      "form": "6-K",
+      "file_number": "001-42795",
+      "url": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226045029/0001493152-26-045029-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226045029/form6-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-045008",
+      "filed": "2026-09-30",
+      "form": "F-1",
+      "file_number": "333-299200",
+      "url": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226045008/0001493152-26-045008-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226045008/formf-1.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-043350",
+      "filed": "2026-09-18",
+      "form": "6-K",
+      "file_number": "001-42795",
+      "url": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226043350/0001493152-26-043350-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226043350/form6-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-041561",
+      "filed": "2026-09-04",
+      "form": "6-K",
+      "file_number": "001-42795",
+      "url": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226041561/0001493152-26-041561-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226041561/form6-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-037590",
+      "filed": "2026-08-13",
+      "form": "6-K",
+      "file_number": "001-42795",
+      "url": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226037590/0001493152-26-037590-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226037590/form6-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-037001",
+      "filed": "2026-08-11",
+      "form": "6-K",
+      "file_number": "001-42795",
+      "url": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226037001/0001493152-26-037001-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226037001/form6-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-034094",
+      "filed": "2026-07-21",
+      "form": "6-K",
+      "file_number": "001-42795",
+      "url": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226034094/0001493152-26-034094-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226034094/form6-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-032061",
+      "filed": "2026-07-06",
+      "form": "6-K",
+      "file_number": "001-42795",
+      "url": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226032061/0001493152-26-032061-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226032061/form6-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-025724",
+      "filed": "2026-05-29",
+      "form": "6-K",
+      "file_number": "001-42795",
+      "url": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226025724/0001493152-26-025724-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226025724/form6-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-025524",
+      "filed": "2026-05-28",
+      "form": "6-K",
+      "file_number": "001-42795",
+      "url": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226025524/0001493152-26-025524-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226025524/form6-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-018919",
+      "filed": "2026-04-24",
+      "form": "6-K",
+      "file_number": "001-42795",
+      "url": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226018919/0001493152-26-018919-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226018919/form6-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-015821",
+      "filed": "2026-04-09",
+      "form": "6-K",
+      "file_number": "001-42795",
+      "url": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226015821/0001493152-26-015821-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226015821/form6-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-015713",
+      "filed": "2026-04-08",
+      "form": "6-K",
+      "file_number": "001-42795",
+      "url": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226015713/0001493152-26-015713-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226015713/form6-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-006949",
+      "filed": "2026-02-17",
+      "form": "6-K",
+      "file_number": "001-42795",
+      "url": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226006949/0001493152-26-006949-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226006949/form6-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

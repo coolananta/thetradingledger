@@ -1,0 +1,453 @@
+{
+  "version": 2,
+  "ticker": "BIAF",
+  "cik": 1712762,
+  "company": "bioAffinity Technologies, Inc.",
+  "snapshot_checked_at": "2026-12-04T20:54:09+00:00",
+  "counts": {
+    "primary": 0,
+    "excerpt": 7,
+    "metadata": 18
+  },
+  "term_count": 0,
+  "topics": [
+    "ATM",
+    "Convertible securities",
+    "Offering",
+    "Resale",
+    "Reverse split",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-12-03",
+  "amount_count": 0,
+  "records": [
+    {
+      "accession": "9999999995-26-003696",
+      "filed": "2026-12-03",
+      "form": "EFFECT",
+      "file_number": "333-300264",
+      "url": "https://www.sec.gov/Archives/edgar/data/1712762/999999999526003696/9999999995-26-003696-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/999999999526003696/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-055272",
+      "filed": "2026-12-03",
+      "form": "424B3",
+      "file_number": "333-300194",
+      "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226055272/0001493152-26-055272-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226055272/form424b3.htm",
+      "stage": "Prospectus filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "value $0.007 per share (“Common Stock”), which are comprised of (i) 980,072 shares of Common Stock issuable upon exercise of Series C warrants (the “Private Placement Warrants”) issued pursuant to a securities purchase agreement entered into by and between us and one of the selling stockholders dated October 8, 2026 (the “Purchase"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "er share (“Common Stock”), which are comprised of (i) 980,072 shares of Common Stock issuable upon exercise of Series C warrants (the “Private Placement Warrants”) issued pursuant to a securities purchase agreement entered into by and between us and one of the selling stockholders dated October 8, 2026 (the “Purchase Agreement”), and (ii) 1"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "ts (the “Private Placement Warrants”) issued pursuant to a securities purchase agreement entered into by and between us and one of the selling stockholders dated October 8, 2026 (the “Purchase Agreement”), and (ii) 19,601 shares of"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "1.235 billion, (3) the date on which we have, during the immediately preceding three-year period, issued more than $1.0 billion in non-convertible debt securities or (4) the date on which we are deemed to be a large accelerated filer under the rules of the SEC. We may choose to take advantage of some but not all of these reduced burdens. F"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "A Preferred Stock. The conversion rate of Series A Preferred Stock into Common Stock is initially 1 for 7 (as adjusted for the 1-for-7 reverse stock split) but is subject to further adjustment in the event of a stock split, stock dividend or similar event. Following the automatic conversion of the Series A Preferred Stock shares into Common S"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-054778",
+      "filed": "2026-12-01",
+      "form": "8-K",
+      "file_number": "001-41463",
+      "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054778/0001493152-26-054778-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054778/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "of each exchange on which registered Common Stock, par value $0.007 per share BIAF The Nasdaq Stock Market LLC (Nasdaq Capital Market) Warrants to purchase Common Stock BIAFW The Nasdaq Stock Market LLC (Nasdaq Capital Market) Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-003646",
+      "filed": "2026-11-27",
+      "form": "EFFECT",
+      "file_number": "333-300194",
+      "url": "https://www.sec.gov/Archives/edgar/data/1712762/999999999526003646/9999999995-26-003646-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/999999999526003646/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-054208",
+      "filed": "2026-11-25",
+      "form": "S-1/A",
+      "file_number": "333-300194",
+      "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054208/0001493152-26-054208-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054208/forms-1a.htm",
+      "stage": "Registration filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "value $0.007 per share (“Common Stock”), which are comprised of (i) 980,072 shares of Common Stock issuable upon exercise of Series C warrants (the “Private Placement Warrants”) issued pursuant to a securities purchase agreement entered into by and between us and one of the selling stockholders dated October 8, 2026 (the “Purchase"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "er share (“Common Stock”), which are comprised of (i) 980,072 shares of Common Stock issuable upon exercise of Series C warrants (the “Private Placement Warrants”) issued pursuant to a securities purchase agreement entered into by and between us and one of the selling stockholders dated October 8, 2026 (the “Purchase Agreement”), and (ii) 1"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "ts (the “Private Placement Warrants”) issued pursuant to a securities purchase agreement entered into by and between us and one of the selling stockholders dated October 8, 2026 (the “Purchase Agreement”), and (ii) 19,601 shares of"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "1.235 billion, (3) the date on which we have, during the immediately preceding three-year period, issued more than $1.0 billion in non-convertible debt securities or (4) the date on which we are deemed to be a large accelerated filer under the rules of the SEC. We may choose to take advantage of some but not all of these reduced burdens. F"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "A Preferred Stock. The conversion rate of Series A Preferred Stock into Common Stock is initially 1 for 7 (as adjusted for the 1-for-7 reverse stock split) but is subject to further adjustment in the event of a stock split, stock dividend or similar event. Following the automatic conversion of the Series A Preferred Stock shares into Common S"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-054052",
+      "filed": "2026-11-24",
+      "form": "S-3",
+      "file_number": "333-300264",
+      "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054052/0001493152-26-054052-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054052/forms-3.htm",
+      "stage": "Registration filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "nts and underwriters may engage in transactions with, or perform services for, us in the ordinary course of business. We may engage in at-the-market offerings into an existing trading market in accordance with Rule 415(a)(4) under the Securities Act. In addition, we may enter into derivative transactions with third parties (including the writing"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "SUBJECT TO COMPLETION DATED NOVEMBER 24, 2026 bioAffinity Technologies, Inc. $37,072,421 Common Stock Preferred Stock Debt Securities Warrants Units We may offer and sell, from time to time in one or more offerings, any combination of common stock, $0.007 par value (“Common Stock”), preferred stock, debt securities, warrants to pu"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "llion or more during such fiscal year (as indexed for inflation), (iii) the date on which we have issued more than $1.0 billion in non-convertible debt in the prior three-year period or (iv) December 31, 2027. We are also a smaller reporting company as defined in the Securities Exchange Act of 1934, as amended (the “Exchange Act”). We may"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "from us; ● any agency fees or underwriting discounts and other items constituting agents’ or underwriters’ compensation; ● any initial public offering price; ● any discounts or concessions allowed or re-allowed or paid to dealers; and ● any securities exchanges or markets on which such securities may be listed. Only underwriters named in"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "sell the securities, may be deemed to be underwriters, and any discounts or commissions received by them from us and any profit on the resale of the common stock by them may be deemed to be underwriting discounts and commissions under the Securities Act. We may provide agents and underwriters with indemnification against particular"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-053534",
+      "filed": "2026-11-20",
+      "form": "8-K",
+      "file_number": "001-41463",
+      "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226053534/0001493152-26-053534-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226053534/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "of each exchange on which registered Common Stock, par value $0.007 per share BIAF The Nasdaq Stock Market LLC (Nasdaq Capital Market) Warrants to purchase Common Stock BIAFW The Nasdaq Stock Market LLC (Nasdaq Capital Market) Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "n aggregate of 1,128,272 shares of Common Stock issuable upon exercise of Common Stock purchase warrants issued in connection with the private placement offering that closed on August 14, 2026. Votes For Votes Against Abstentions Broker Non-Votes 61,862 35,286 834 427,784 Proposal No. 2: October Warrant Exercise Proposal The stockholders ap"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-053519",
+      "filed": "2026-11-20",
+      "form": "S-1",
+      "file_number": "333-300194",
+      "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226053519/0001493152-26-053519-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226053519/forms-1.htm",
+      "stage": "Registration filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "value $0.007 per share (“Common Stock”), which are comprised of (i) 980,072 shares of Common Stock issuable upon exercise of Series C warrants (the “Private Placement Warrants”) issued pursuant to a securities purchase agreement entered into by and between us and one of the selling stockholders dated October 8, 2026 (the “Purchase"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "er share (“Common Stock”), which are comprised of (i) 980,072 shares of Common Stock issuable upon exercise of Series C warrants (the “Private Placement Warrants”) issued pursuant to a securities purchase agreement entered into by and between us and one of the selling stockholders dated October 8, 2026 (the “Purchase Agreement”), and (ii) 1"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "ts (the “Private Placement Warrants”) issued pursuant to a securities purchase agreement entered into by and between us and one of the selling stockholders dated October 8, 2026 (the “Purchase Agreement”), and (ii) 19,601 shares of"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "1.235 billion, (3) the date on which we have, during the immediately preceding three-year period, issued more than $1.0 billion in non-convertible debt securities or (4) the date on which we are deemed to be a large accelerated filer under the rules of the SEC. We may choose to take advantage of some but not all of these reduced burdens. F"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "A Preferred Stock. The conversion rate of Series A Preferred Stock into Common Stock is initially 1 for 7 (as adjusted for the 1-for-7 reverse stock split) but is subject to further adjustment in the event of a stock split, stock dividend or similar event. Following the automatic conversion of the Series A Preferred Stock shares into Common S"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-053172",
+      "filed": "2026-11-19",
+      "form": "8-K",
+      "file_number": "001-41463",
+      "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226053172/0001493152-26-053172-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226053172/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "of each exchange on which registered Common Stock, par value $0.007 per share BIAF The Nasdaq Stock Market LLC (Nasdaq Capital Market) Warrants to purchase Common Stock BIAFW The Nasdaq Stock Market LLC (Nasdaq Capital Market) Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-052713",
+      "filed": "2026-11-17",
+      "form": "8-K",
+      "file_number": "001-41463",
+      "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226052713/0001493152-26-052713-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226052713/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-050541",
+      "filed": "2026-11-06",
+      "form": "8-K",
+      "file_number": "001-41463",
+      "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226050541/0001493152-26-050541-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226050541/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-050540",
+      "filed": "2026-11-06",
+      "form": "10-Q",
+      "file_number": "001-41463",
+      "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226050540/0001493152-26-050540-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226050540/form10-q.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-049806",
+      "filed": "2026-11-03",
+      "form": "424B5",
+      "file_number": "333-275608",
+      "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226049806/0001493152-26-049806-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226049806/form424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-049637",
+      "filed": "2026-11-02",
+      "form": "424B5",
+      "file_number": "333-275608",
+      "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226049637/0001493152-26-049637-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226049637/form424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-049188",
+      "filed": "2026-10-29",
+      "form": "8-K",
+      "file_number": "001-41463",
+      "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226049188/0001493152-26-049188-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226049188/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-047168",
+      "filed": "2026-10-15",
+      "form": "8-K",
+      "file_number": "001-41463",
+      "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226047168/0001493152-26-047168-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226047168/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-046755",
+      "filed": "2026-10-13",
+      "form": "8-K",
+      "file_number": "001-41463",
+      "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226046755/0001493152-26-046755-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226046755/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-046548",
+      "filed": "2026-10-09",
+      "form": "8-K",
+      "file_number": "001-41463",
+      "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226046548/0001493152-26-046548-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226046548/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-046454",
+      "filed": "2026-10-09",
+      "form": "424B5",
+      "file_number": "333-275608",
+      "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226046454/0001493152-26-046454-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226046454/form424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-046449",
+      "filed": "2026-10-09",
+      "form": "424B5",
+      "file_number": "333-275608",
+      "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226046449/0001493152-26-046449-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226046449/form424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-046266",
+      "filed": "2026-10-08",
+      "form": "8-K",
+      "file_number": "001-41463",
+      "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226046266/0001493152-26-046266-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226046266/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-045867",
+      "filed": "2026-10-06",
+      "form": "8-K",
+      "file_number": "001-41463",
+      "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226045867/0001493152-26-045867-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226045867/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-045034",
+      "filed": "2026-09-30",
+      "form": "8-K",
+      "file_number": "001-41463",
+      "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226045034/0001493152-26-045034-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226045034/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-043654",
+      "filed": "2026-09-22",
+      "form": "8-K",
+      "file_number": "001-41463",
+      "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226043654/0001493152-26-043654-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226043654/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-043052",
+      "filed": "2026-09-17",
+      "form": "8-K",
+      "file_number": "001-41463",
+      "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226043052/0001493152-26-043052-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226043052/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "ticker": "HCTI",
+  "cik": 1839285,
+  "snapshot": "2026-12-03T15:05:56+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [],
+  "scale": {},
+  "split_leads": [
+    {
+      "filed": "2026-11-13",
+      "form": "10-Q",
+      "source": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026119847/ea0310042-10q_healthcare.htm",
+      "excerpt": "le transaction to repurchase 127,248 shares of its common stock (equivalent to approximately 6,362 shares following the one-for-twenty reverse stock split effective October 26, 2026, before fractional-share adjustments). As of September 30, 2026, the transfer of these shares to the Company remained pending. Upon completion of the transfer, th"
+    },
+    {
+      "filed": "2026-10-27",
+      "form": "8-K",
+      "source": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026112972/ea0309716-8k_healthcare.htm",
+      "excerpt": "the Company’s outstanding warrants, stock options, and convertible securities, in each case, in accordance with the terms thereof. The Reverse Stock Split reduced the number of shares of Common Stock issued and outstanding from 17,730,008 to 886,587 shares of Comm"
+    },
+    {
+      "filed": "2026-10-02",
+      "form": "8-K",
+      "source": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026106533/ea0307459-8k_healthcare.htm",
+      "excerpt": "ts over the prior two-year period with a cumulative ratio of 250 shares or more to one. Specifically, the Company effected a 1-for-249 reverse stock split on August 1, 2025, and a 1-for-60 reverse stock split on February 10, 2026,"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 0
+}

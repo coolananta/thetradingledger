@@ -41,7 +41,7 @@ async function load(value){const id=++serial;const q=value.trim().toUpperCase();
  const h=el('div',null,'intel-output-heading');h.append(el('h2',d.ticker+' · '+d.company),href('https://www.sec.gov/edgar/browse/?CIK='+d.cik,'Issuer on EDGAR ↗'));output.append(h);
  status.textContent='SEC snapshot: '+d.checked_at+' · '+d.documents.length+'/'+d.eligible_documents+' eligible primary documents analyzed';
  const other=mode==='dilution'?'catalysts':'dilution';output.append(href('/tools/'+other+'/?ticker='+encodeURIComponent(d.ticker),mode==='dilution'?'Open catalyst intelligence →':'Open dilution intelligence →'));
- if(mode==='dilution')dilution(d);else catalysts(d);
+ if(mode==='dilution'){output.append(href('/research/financing-intelligence/?ticker='+encodeURIComponent(d.ticker)+'#fin-find-title','Open financing reference map →'));dilution(d);}else catalysts(d);
  
  history.replaceState(null,'','?ticker='+encodeURIComponent(d.ticker));
  }catch(e){if(id===serial){output.replaceChildren();status.textContent='Unable to load this snapshot. Retry later.'}}

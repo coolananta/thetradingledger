@@ -1,0 +1,28 @@
+{
+  "ticker": "GRML",
+  "cik": 1907223,
+  "snapshot": "2026-12-02T10:57:19+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [],
+  "scale": {},
+  "split_leads": [
+    {
+      "filed": "2026-11-16",
+      "form": "10-Q",
+      "source": "https://www.sec.gov/Archives/edgar/data/1907223/000162828026074054/grml-20260930.htm",
+      "excerpt": "ding as of January 1, 2025 and all share amounts through June 30, 2026 have been retroactively restated for the effect of the 1-for-50 reverse stock split effective August 24, 2026. Fractional shares were rounded up and are included in the restated share amounts See accompanying notes to the unaudited condensed consolidated financial statemen"
+    },
+    {
+      "filed": "2026-09-28",
+      "form": "424B5",
+      "source": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026104114/ea0306753-424b5_green.htm",
+      "excerpt": "well as diseases in larger patient populations. The following table describes our α-Klotho product pipeline. S- 1 Recent Developments Reverse Stock Split On August 24, 2026, we filed an amendment to our amended and restated certificate of incorporation, as amended, with the Secretary of State of the State of Delaware to effect a reverse stoc"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 0
+}

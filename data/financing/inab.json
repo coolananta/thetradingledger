@@ -1,0 +1,433 @@
+{
+  "version": 2,
+  "ticker": "INAB",
+  "cik": 1740279,
+  "company": "IN8BIO, INC.",
+  "snapshot_checked_at": "2026-12-04T20:53:38+00:00",
+  "counts": {
+    "primary": 0,
+    "excerpt": 6,
+    "metadata": 19
+  },
+  "term_count": 2,
+  "topics": [
+    "ATM",
+    "Convertible securities",
+    "Offering",
+    "Resale",
+    "Reverse split",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-11-05",
+  "amount_count": 0,
+  "records": [
+    {
+      "accession": "0001193125-26-449876",
+      "filed": "2026-11-05",
+      "form": "10-Q",
+      "file_number": "001-39692",
+      "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526449876/0001193125-26-449876-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526449876/inab-20260930.htm",
+      "stage": "Periodic report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "hich Cantor Fitzgerald and Truist agreed to act as sales agents to sell shares of the Company’s common stock, from time to time, in an at-the-market offering program. In March 2024, the Company delivered a termination notice to Truist, removing them as sales agent under the sales agreement, and on May 29, 2026, the Company and Cantor Fitzgerald"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": ") $ 14,478 Issuance of common stock, net of issuance costs 245,428 1 3,734 — 3,735 Issuance of common stock upon exercise of Series C warrants, net of issuance costs 47,088 — 383 — 383 Stock-based compensation expense — — 831 — 831 Net loss — — — ( 5,550 ) ( 5,550 ) Balance at March 31, 2025 2,708,582 8 141,075 ( 127,206 ) 13,877"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "d, we may not be able to raise it on terms acceptable to us, or at all. If we raise additional funds through the issuance of equity or convertible debt securities, it may result in dilution to our existing stockholders. If we raise funds through strategic collaboration, licensing or other arrangements, we may relinquish significant rights"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "ations, licensing or other arrangements to support development of the Company’s product candidates. 5 In connection with the Company’s private placement completed in December 2025"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "All share amounts and per share amounts disclosed in this Quarterly Report on Form 10-Q have been restated to reflect a one-for-thirty reverse stock split effected in June 2025. See Note 1, Organization and Nature of Operations, for details. The accompanying notes are an integral part of these unaudited condensed financial statements. 3 IN8BI"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-449820",
+      "filed": "2026-11-05",
+      "form": "8-K",
+      "file_number": "001-39692",
+      "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526449820/0001193125-26-449820-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526449820/inab-20261105.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-338012",
+      "filed": "2026-08-06",
+      "form": "10-Q",
+      "file_number": "001-39692",
+      "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526338012/0001193125-26-338012-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526338012/inab-20260630.htm",
+      "stage": "Periodic report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "hich Cantor Fitzgerald and Truist agreed to act as sales agents to sell shares of the Company’s common stock, from time to time, in an at-the-market offering program. In March 2024, the Company delivered a termination notice to Truist, removing them as sales agent under the sales agreement, and on May 29, 2026, the Company and Cantor mutually ag"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": ") $ 14,478 Issuance of common stock, net of issuance costs 245,428 1 3,734 — 3,735 Issuance of common stock upon exercise of Series C warrants, net of issuance costs 47,088 — 383 — 383 Stock-based compensation expense — — 831 — 831 Net loss — — — ( 5,550 ) ( 5,550 ) Balance at March 31, 2025 2,708,582 8 141,075 ( 127,206 ) 13,877"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "d, we may not be able to raise it on terms acceptable to us, or at all. If we raise additional funds through the issuance of equity or convertible debt securities, it may result in dilution to our existing stockholders. If we raise funds through strategic collaboration, licensing or other arrangements, we may relinquish significant rights"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "ations, licensing or other arrangements to support development of the Company’s product candidates. 5 In connection with the Company’s private placement completed in December 2025"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "All share amounts and per share amounts disclosed in this Quarterly Report on Form 10-Q have been restated to reflect a one-for-thirty reverse stock split effected in June 2025. See Note 1, Organization and Nature of Operations, for details. The accompanying notes are an integral part of these unaudited condensed financial statements. 3 IN8BI"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-337944",
+      "filed": "2026-08-06",
+      "form": "8-K",
+      "file_number": "001-39692",
+      "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526337944/0001193125-26-337944-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526337944/inab-20260806.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-249684",
+      "filed": "2026-06-01",
+      "form": "8-K",
+      "file_number": "001-39692",
+      "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526249684/0001193125-26-249684-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526249684/d100941d8k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "on Demand TM Sales Agreement (the “ Sales Agreement ”) with JonesTrading Institutional Services LLC (the “ Agent ”) with respect to an at the market offering program under which the Company may issue and sell, from time to time at its sole discretion, shares (the “ Placement Shares ”) of its common stock, par value $0.0001 per share (the “ Commo"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-249564",
+      "filed": "2026-06-01",
+      "form": "424B5",
+      "file_number": "333-291393",
+      "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526249564/0001193125-26-249564-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526249564/d18796d424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "26.56",
+          "unit": "share",
+          "match": "exercise price of $26.56 per share",
+          "excerpt": ", 2026, with a weighted-average exercise price of $26.56 per share; • 9,620,002 shares of our common stock issuable upon the exercise of outstanding pre-funded warrants as of March 31, 2026,"
+        },
+        {
+          "kind": "exercise price",
+          "price": "0.0001",
+          "unit": "share",
+          "match": "exercise price of $0.0001 per share",
+          "excerpt": "price of $26.56 per share; • 9,620,002 shares of our common stock issuable upon the exercise of outstanding pre-funded warrants as of March 31, 2026, with a weighted-average exercise price of $0.0001 per share; • 995,827 shares of our common stock issuable upon the exercise of outstanding Series B warrants and Series C warrants as o"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "stock was $1.87 per share. Sales of our common stock, if any, under this prospectus supplement will be made in sales deemed to be an “at the market offering” as defined in Rule 415(a)(4) promulgated under the Securities Act of 1933, as amended, or the Securities Act. The Sales Agent is not required to sell any specific amount of securities, but"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "GARDING FORWARD-LOOKING STATEMENTS 6 USE OF PROCEEDS 8 DESCRIPTION OF CAPITAL STOCK 9 DESCRIPTION OF DEBT SECURITIES 14 DESCRIPTION OF WARRANTS 21 DESCRIPTION OF RIGHTS 23 DESCRIPTION OF UNITS 24 LEGAL OWNERSHIP OF SECURITIES 26 PLAN OF DISTRIBUTION 30 LEGAL MATTERS 32 EXPERTS 32 WHERE YOU CAN FIND ADDITIONAL INFORMATION 32 INCORPO"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "non-affiliates exceeds $700 million as of the prior June 30th, or (iv) the date on which we have issued more than $1.0 billion of non-convertible debt over the prior three-year period. For so long as we remain an emerging growth company, we are permitted, and intend, to rely on exemptions from certain disclosure requirements that are appl"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "tstanding after this offering Up to 11,344,415 shares, assuming the sale of 1,497,326 shares of our common stock in this offering at a public offering price of $1.87 per share, which was the last reported sale price of our common stock on the Nasdaq Capital Market on May 29, 2026. The actual number of shares issued will vary depending on"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "and agents participating in the distribution of the securities may be deemed to be underwriters, and compensation received by them on resale of the securities may be deemed to be underwriting discounts. If such dealers or agents were deemed to be underwriters, they may be subject to statutory liabilities under the Securities Act. I"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-001697",
+      "filed": "2026-05-19",
+      "form": "EFFECT",
+      "file_number": "333-291393",
+      "url": "https://www.sec.gov/Archives/edgar/data/1740279/999999999526001697/9999999995-26-001697-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1740279/999999999526001697/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-229132",
+      "filed": "2026-05-18",
+      "form": "S-3/A",
+      "file_number": "333-291393",
+      "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526229132/0001193125-26-229132-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526229132/d147989ds3a.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-212135",
+      "filed": "2026-05-07",
+      "form": "10-Q",
+      "file_number": "001-39692",
+      "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526212135/0001193125-26-212135-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526212135/inab-20260331.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-212128",
+      "filed": "2026-05-07",
+      "form": "8-K",
+      "file_number": "001-39692",
+      "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526212128/0001193125-26-212128-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526212128/inab-20260507.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-104181",
+      "filed": "2026-03-12",
+      "form": "10-K",
+      "file_number": "001-39692",
+      "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526104181/0001193125-26-104181-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526104181/inab-20251231.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-104144",
+      "filed": "2026-03-12",
+      "form": "8-K",
+      "file_number": "001-39692",
+      "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526104144/0001193125-26-104144-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526104144/inab-20260312.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-082539",
+      "filed": "2026-02-27",
+      "form": "8-K",
+      "file_number": "001-39692",
+      "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526082539/0001193125-26-082539-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526082539/d915471d8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-041975",
+      "filed": "2026-02-09",
+      "form": "8-K",
+      "file_number": "001-39692",
+      "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526041975/0001193125-26-041975-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526041975/d50284d8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-031886",
+      "filed": "2026-01-30",
+      "form": "424B3",
+      "file_number": "333-292830",
+      "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526031886/0001193125-26-031886-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526031886/d23459d424b3.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-000335",
+      "filed": "2026-01-28",
+      "form": "EFFECT",
+      "file_number": "333-292830",
+      "url": "https://www.sec.gov/Archives/edgar/data/1740279/999999999526000335/9999999995-26-000335-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1740279/999999999526000335/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-016752",
+      "filed": "2026-01-20",
+      "form": "S-3",
+      "file_number": "333-292830",
+      "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526016752/0001193125-26-016752-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526016752/d23459ds3.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-25-327097",
+      "filed": "2025-12-19",
+      "form": "8-K",
+      "file_number": "001-39692",
+      "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312525327097/0001193125-25-327097-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1740279/000119312525327097/d145007d8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-25-292057",
+      "filed": "2025-11-24",
+      "form": "8-K",
+      "file_number": "001-39692",
+      "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312525292057/0001193125-25-292057-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1740279/000119312525292057/d11812d8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-25-272565",
+      "filed": "2025-11-07",
+      "form": "S-3",
+      "file_number": "333-291393",
+      "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312525272565/0001193125-25-272565-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1740279/000119312525272565/d73909ds3.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-25-269447",
+      "filed": "2025-11-06",
+      "form": "10-Q",
+      "file_number": "001-39692",
+      "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312525269447/0001193125-25-269447-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1740279/000119312525269447/inab-20250930.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-25-269442",
+      "filed": "2025-11-06",
+      "form": "8-K",
+      "file_number": "001-39692",
+      "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312525269442/0001193125-25-269442-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1740279/000119312525269442/inab-20251106.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-25-250756",
+      "filed": "2025-10-27",
+      "form": "8-K",
+      "file_number": "001-39692",
+      "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312525250756/0001193125-25-250756-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1740279/000119312525250756/d65132d8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0000950170-25-105028",
+      "filed": "2025-08-07",
+      "form": "10-Q",
+      "file_number": "001-39692",
+      "url": "https://www.sec.gov/Archives/edgar/data/1740279/000095017025105028/0000950170-25-105028-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1740279/000095017025105028/inab-20250630.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0000950170-25-104986",
+      "filed": "2025-08-07",
+      "form": "8-K",
+      "file_number": "001-39692",
+      "url": "https://www.sec.gov/Archives/edgar/data/1740279/000095017025104986/0000950170-25-104986-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1740279/000095017025104986/inab-20250807.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

@@ -1,0 +1,458 @@
+{
+  "version": 2,
+  "ticker": "BFRG",
+  "cik": 1829247,
+  "company": "BullFrog AI Holdings, Inc.",
+  "snapshot_checked_at": "2026-12-03T15:06:23+00:00",
+  "counts": {
+    "primary": 0,
+    "excerpt": 7,
+    "metadata": 18
+  },
+  "term_count": 0,
+  "topics": [
+    "ATM",
+    "Convertible securities",
+    "Equity line",
+    "Offering",
+    "Resale",
+    "Reverse split",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-12-03",
+  "amount_count": 0,
+  "records": [
+    {
+      "accession": "0001628280-26-076909",
+      "filed": "2026-12-03",
+      "form": "8-K",
+      "file_number": "001-41600",
+      "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026076909/0001628280-26-076909-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026076909/bfrg-20261201.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "on which registered Common Stock, par value $0.00001 per share BFRG The Nasdaq Stock Market LLC (The Nasdaq Capital Market) Tradeable Warrants BFRGW The Nasdaq Stock Market LLC (The Nasdaq Capital Market) Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 12b-2 of the Exchange Act. Emerg"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-054121",
+      "filed": "2026-11-25",
+      "form": "8-K",
+      "file_number": "001-41600",
+      "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226054121/0001493152-26-054121-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226054121/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "on which registered Common Stock, par value $0.00001 per share BFRG The Nasdaq Stock Market LLC (The Nasdaq Capital Market) Tradeable Warrants BFRGW The Nasdaq Stock Market LLC (The Nasdaq Capital Market) Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 193"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "er Events. On November 25, 2026, BullFrog AI Holdings, Inc. (the “Company”) issued a press release announcing a one-for-ten (1-for-10) reverse stock split of the Company’s issued and outstanding common stock, par value $0.00001 per share. A copy of the press release is filed herewith as Exhibit 99.1 to this Current Report on Form 8-K and is i"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-073811",
+      "filed": "2026-11-13",
+      "form": "10-Q",
+      "file_number": "001-41600",
+      "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026073811/0001628280-26-073811-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026073811/bfrg-20260930.htm",
+      "stage": "Periodic report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "026, the Company received net cash proceeds of approximately $ 2.0 million from the sale of its common stock pursuant to the Company’s At-The-Market Sales Agreement with BTIG, LLC (the “ATM Agreement”). Also, during the nine months ended September 30, 2026, the Company sold common stock for net cash proceeds of approximately $ 5.8 million und"
+        },
+        {
+          "topic": "Equity line",
+          "excerpt": "onths ended September 30, 2026, the Company sold common stock for net cash proceeds of approximately $ 5.8 million under the Company’s equity line of credit f"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "e on which registered Common Stock $0.00001 par value per share BFRG The Nasdaq Stock Market LLC (The Nasdaq Capital Market) Tradeable Warrants BFRGW The Nasdaq Stock Market LLC (The Nasdaq Capital Market) The number of shares of the registrant’s common stock issued and outstanding as of November 12, 2026 was 18,693,280 . Table of"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "insurance financing 45,516 — Total current liabilities 719,310 672,022 Total liabilities 719,310 672,022 Stockholders’ equity Series A Convertible Preferred stock, $ 0.00001 par value, 5,500,000 shares authorized; 73,449 shares issued and outstanding as of September 30, 2026 and December 31, 2025. 1 1 Common stock, $ 0.00001 par value, 100,000,"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "er 30, 2025, the Company issued 302,386 shares of common stock upon the cashless exercise of prefunded warrants originally issued in a registered direct offering completed in October 2024. The Company did not receive any proceeds from the exercise of the prefunded warrants. In April 2025, the Company entered into the ATM Agreement with BTIG, LLC (“B"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "iod, the Company provided notice to Nasdaq that, if not cured organically, it intended to cure the bid price deficiency by effecting a reverse stock split prior to the end of the Second Compliance Period. Notably, at a Special Meeting of Stockholders in October 2025, the Company received stockholder approval to effect a reverse stock split at"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-058143",
+      "filed": "2026-08-20",
+      "form": "8-K",
+      "file_number": "001-41600",
+      "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026058143/0001628280-26-058143-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026058143/bfrg-20260818.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "on which registered Common Stock, par value $0.00001 per share BFRG The Nasdaq Stock Market LLC (The Nasdaq Capital Market) Tradeable Warrants BFRGW The Nasdaq Stock Market LLC (The Nasdaq Capital Market) Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 12b-2 of the Exchange Act. Emerg"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "iod, the Company provided notice to Nasdaq that, if not cured organically, it intended to cure the bid price deficiency by effecting a reverse stock split prior to the end of the Second Compliance Period. Notably, at a Special Meeting of Stockholders in October 2025, the Company received stockholder approval to effect a reverse stock split at"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-057121",
+      "filed": "2026-08-14",
+      "form": "10-Q",
+      "file_number": "001-41600",
+      "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026057121/0001628280-26-057121-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026057121/bfrg-20260630.htm",
+      "stage": "Periodic report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "026, the Company received net cash proceeds of approximately $ 2.0 million from the sale of its common stock pursuant to the Company’s At-The-Market Sales Agreement with BTIG, LLC (the “ATM Agreement”). Also, during the six months ended June 30, 2026, the Company sold common stock for net cash proceeds of approximately $ 5.8 million under the"
+        },
+        {
+          "topic": "Equity line",
+          "excerpt": "six months ended June 30, 2026, the Company sold common stock for net cash proceeds of approximately $ 5.8 million under the Company’s equity line of credit facilit"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "e on which registered Common Stock $0.00001 par value per share BFRG The Nasdaq Stock Market LLC (The Nasdaq Capital Market) Tradeable Warrants BFRGW The Nasdaq Stock Market LLC (The Nasdaq Capital Market) The number of shares of the registrant’s common stock issued and outstanding as of August 13, 2026 was 18,541,651 . Table of Co"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "insurance financing 90,138 — Total current liabilities 706,590 672,022 Total liabilities 706,590 672,022 Stockholders’ equity Series A Convertible Preferred stock, $ 0.00001 par value, 5,500,000 shares authorized; 73,449 shares issued and outstanding as of June 30, 2026 and December 31, 2025. 1 1 Common stock, $ 0.00001 par value, 100,000,000 s"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "ne 30, 2025, the Company issued 302,386 shares of common stock upon the cashless exercise of prefunded warrants originally issued in a registered direct offering completed in October 2024. The Company did not receive any proceeds from the exercise of the prefunded warrants. In April 2025, the Company entered into the ATM Agreement with BTIG, LLC (“B"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "il the completion of the appeal process. While the Company plans to review all available options, including, if necessary, effecting a reverse stock split, there can be no assurance that the Company will regain compliance with the Minimum Bid Price Requirement during the compliance period, secure a second 180 -day period to regain compliance"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-032150",
+      "filed": "2026-07-06",
+      "form": "424B3",
+      "file_number": "333-296363",
+      "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226032150/0001493152-26-032150-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226032150/form424b3.htm",
+      "stage": "Prospectus filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "”), aided by the receipt of the IPO proceeds in addition to the proceeds from our February 2024 and October 2024 offerings,our ongoing At-The-Market Sales Agreement with BTIG, LLC (the “ATM Agreement”), and equity line of credit created pursuant to our purchase agreement with Lincoln Park Capital Fund, LLC (the “ELOC Facility”), we have imple"
+        },
+        {
+          "topic": "Equity line",
+          "excerpt": "from our February 2024 and October 2024 offerings,our ongoing At-The-Market Sales Agreement with BTIG, LLC (the “ATM Agreement”), and equity line of credit created pursuant to our purchase agreement with Lincoln Park Capital Fund, LLC (the “ELOC Facility”), we have implemented several initiatives including: in"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "ments. In consideration of the rights granted to the Company under the original License Agreement, the Company granted JHU-APL 178,571 warrants exercisable to purchase shares of common stock at $2.10 per share. In July 2022, we entered into an exclusive, worldwide, royalty-bearing license from JHU-APL that provides additional intel"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "s of the last business day of our prior second fiscal quarter, and (ii) the date on which we have issued more than $1.0 billion in non-convertible debt during the prior three-year period. In addition, Section 107 of the JOBS Act also provides that an emerging growth company can take advantage of the exemption from complying with new or rev"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "which has already been successfully applied in multiple sectors. We operate and have staffed our business using funds from our initial public offering and subsequent financings, have entered into partnerships and relationships, completed our first commercial service contract with a leading rare disease non-profit organization for AI/ML an"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "this prospectus by the selling stockholder. We will pay the expenses incurred in registering, under the Securities Act, the offer and resale of such shares of common stock by the selling stockholder, including legal and accounting fees. See “Plan of Distribution”. Our common stock is listed on the Nasdaq Capital Market LLC (“Nasdaq"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "ing requirements. Notably, at a Special Meeting of Stockholders in October 2025, the Company received stockholder approval to effect a reverse stock split at a ratio of not less than 1-to-2 and not more than 1-to-15, such ratio and timing to be determined in the discretion of the Company’s Board of Directors. The Company intends to monitor th"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-028747",
+      "filed": "2026-06-15",
+      "form": "8-K",
+      "file_number": "001-41600",
+      "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226028747/0001493152-26-028747-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226028747/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "on which registered Common Stock, par value $0.00001 per share BFRG The Nasdaq Stock Market LLC (The Nasdaq Capital Market) Tradeable Warrants BFRGW The Nasdaq Stock Market LLC (The Nasdaq Capital Market) Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 193"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-001948",
+      "filed": "2026-06-10",
+      "form": "EFFECT",
+      "file_number": "333-296363",
+      "url": "https://www.sec.gov/Archives/edgar/data/1829247/999999999526001948/9999999995-26-001948-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1829247/999999999526001948/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-026390",
+      "filed": "2026-05-29",
+      "form": "S-1",
+      "file_number": "333-296363",
+      "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226026390/0001493152-26-026390-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226026390/forms-1.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-023068",
+      "filed": "2026-05-14",
+      "form": "10-Q",
+      "file_number": "001-41600",
+      "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226023068/0001493152-26-023068-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226023068/form10-q.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-018458",
+      "filed": "2026-04-22",
+      "form": "8-K",
+      "file_number": "001-41600",
+      "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226018458/0001493152-26-018458-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226018458/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-018365",
+      "filed": "2026-04-21",
+      "form": "8-K",
+      "file_number": "001-41600",
+      "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226018365/0001493152-26-018365-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226018365/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-016378",
+      "filed": "2026-04-13",
+      "form": "8-K",
+      "file_number": "001-41600",
+      "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226016378/0001493152-26-016378-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226016378/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-014685",
+      "filed": "2026-04-01",
+      "form": "424B5",
+      "file_number": "333-281341",
+      "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226014685/0001493152-26-014685-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226014685/form424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-014595",
+      "filed": "2026-04-01",
+      "form": "8-K",
+      "file_number": "001-41600",
+      "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226014595/0001493152-26-014595-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226014595/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-013684",
+      "filed": "2026-03-30",
+      "form": "8-K",
+      "file_number": "001-41600",
+      "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226013684/0001493152-26-013684-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226013684/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-011644",
+      "filed": "2026-03-19",
+      "form": "10-K",
+      "file_number": "001-41600",
+      "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226011644/0001493152-26-011644-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226011644/form10-k.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-007656",
+      "filed": "2026-02-23",
+      "form": "8-K",
+      "file_number": "001-41600",
+      "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226007656/0001493152-26-007656-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226007656/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-007142",
+      "filed": "2026-02-17",
+      "form": "8-K",
+      "file_number": "001-41600",
+      "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226007142/0001493152-26-007142-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226007142/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-25-029636",
+      "filed": "2025-12-30",
+      "form": "8-K",
+      "file_number": "001-41600",
+      "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315225029636/0001493152-25-029636-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1829247/000149315225029636/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-25-025570",
+      "filed": "2025-12-01",
+      "form": "424B3",
+      "file_number": "333-290840",
+      "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315225025570/0001493152-25-025570-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1829247/000149315225025570/form424b3.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-25-003387",
+      "filed": "2025-11-25",
+      "form": "EFFECT",
+      "file_number": "333-290840",
+      "url": "https://www.sec.gov/Archives/edgar/data/1829247/999999999525003387/9999999995-25-003387-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1829247/999999999525003387/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-25-023496",
+      "filed": "2025-11-14",
+      "form": "10-Q",
+      "file_number": "001-41600",
+      "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315225023496/0001493152-25-023496-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1829247/000149315225023496/form10-q.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-25-021283",
+      "filed": "2025-11-07",
+      "form": "424B5",
+      "file_number": "333-281341",
+      "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315225021283/0001493152-25-021283-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1829247/000149315225021283/form424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-25-019360",
+      "filed": "2025-10-24",
+      "form": "8-K",
+      "file_number": "001-41600",
+      "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315225019360/0001493152-25-019360-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1829247/000149315225019360/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

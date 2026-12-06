@@ -1,0 +1,93 @@
+{
+  "ticker": "DAIC",
+  "cik": 2033770,
+  "snapshot": "2026-12-02T10:57:33+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [
+    {
+      "price": "287.5",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026125029/ea0313812-8ka1_cidhold.htm",
+          "filed": "2026-11-30",
+          "form": "8-K/A",
+          "coverage": "excerpt",
+          "excerpt": "of each exchange on which registered Common Stock, par value $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share DAICW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in",
+          "match": "exercise price of $287.50 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026123252/ea0312526-10q_cidholdco.htm",
+          "filed": "2026-11-23",
+          "form": "10-Q",
+          "coverage": "excerpt",
+          "excerpt": "each exchange on which registered Common Stock, par value of $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share DAICW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant (1) has filed all reports required to be fil",
+          "match": "exercise price of $287.50 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026113813/ea0310124-8k_cidhold.htm",
+          "filed": "2026-10-29",
+          "form": "8-K",
+          "coverage": "excerpt",
+          "excerpt": "of each exchange on which registered Common Stock, par value $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share DAICW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in",
+          "match": "exercise price of $287.50 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026110296/ea0308918-8k_cidhold.htm",
+          "filed": "2026-10-16",
+          "form": "8-K",
+          "coverage": "excerpt",
+          "excerpt": "of each exchange on which registered Common Stock, par value $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share DAICW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in",
+          "match": "exercise price of $287.50 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026109108/ea0308419-8k_cidhold.htm",
+          "filed": "2026-10-13",
+          "form": "8-K",
+          "coverage": "excerpt",
+          "excerpt": "each exchange on which registered Common Stock, par value of $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share DAICW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in",
+          "match": "exercise price of $287.50 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026106414/ea0307584-10qa1_cidhold.htm",
+          "filed": "2026-10-02",
+          "form": "10-Q/A",
+          "coverage": "excerpt",
+          "excerpt": "each exchange on which registered Common Stock, par value of $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.5 per share DAICW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant (1) has filed all reports required to be fil",
+          "match": "exercise price of $287.5 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026104296/ea0306797-8k_cidhold.htm",
+          "filed": "2026-09-29",
+          "form": "8-K",
+          "coverage": "excerpt",
+          "excerpt": "each exchange on which registered Common Stock, par value of $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share DAICW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in",
+          "match": "exercise price of $287.50 per share"
+        }
+      ]
+    }
+  ],
+  "scale": {},
+  "split_leads": [
+    {
+      "filed": "2026-11-23",
+      "form": "10-Q",
+      "source": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026123252/ea0312526-10q_cidholdco.htm",
+      "excerpt": "684 (a) All share information, common stock balances, and additional paid-in capital balances have been adjusted to reflect a 1-for-25 reverse stock split effective May 29, 2026. The accompanying notes are an integral part of these condensed consolidated financial statements. 1 CID HOLDCO, INC. CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS"
+    },
+    {
+      "filed": "2026-10-13",
+      "form": "8-K",
+      "source": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026109108/ea0308419-8k_cidhold.htm",
+      "excerpt": "ules, (iv) the change of control and other stockholder approvals required under Nasdaq Listing Rules 5635(a), (b) and (d), and (v) any reverse stock split necessary to achieve a $4.00 initial listing bid price, and against any action that would reasonably be expected to impede, interfere with, frustrate, delay or postpone the Stockholder Appr"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 1
+}

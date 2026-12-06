@@ -1,11 +1,13 @@
 {{ define "main" }}
 <article>
 <div class="page-title-block"><p><a href="/stocks/">Stock research</a> / {{ .Params.ticker }}</p><h1 class="title">{{ .Title }}</h1>{{ with .Params.sec }}<p>{{ .company }} · SEC snapshot {{ substr .checked_at 0 10 }}</p>{{ end }}</div>
-{{ with .Params.sec }}<p class="desk-actions"><a href="/tools/dilution/?ticker={{ $.Params.ticker }}">Dilution intelligence →</a> · <a href="/tools/catalysts/?ticker={{ $.Params.ticker }}">Catalyst intelligence →</a></p>{{ end }}
+{{ with .Params.sec }}<p class="desk-actions"><a href="#financing-reference-levels">Financing reference levels →</a> · <a href="/tools/dilution/?ticker={{ $.Params.ticker }}">Dilution intelligence →</a> · <a href="/tools/catalysts/?ticker={{ $.Params.ticker }}">Catalyst intelligence →</a></p>{{ end }}
 {{ $css := resources.Get "css/profile-research.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
 {{ partial "profile-summary.html" . }}
+{{ partial "reference-map.html" . }}
+{{ partial "financing-evidence.html" . }}
 {{ if index (index hugo.Data "biotech-config") .Params.ticker }}<p><a href="/research/biotech/#{{ lower .Params.ticker }}">Clinical milestones and FDA application research →</a></p>{{ end }}
-{{ if .Params.sec }}{{ partial "desk-v13.html" . }}{{ end }}
+{{ if .Params.sec }}<details class="profile-block"><summary><strong>Historical share-supply activity and reference ladder</strong></summary>{{ partial "desk-v13.html" . }}</details>{{ end }}
 {{ with .Params.reviewed_context }}
 <section class="profile-block"><h2>Reviewed corporate developments</h2>{{ range . }}<div class="profile-event"><strong>{{ .date }} · {{ .category }}</strong><p>{{ .detail }} <a href="{{ .source }}">Original disclosure</a></p></div>{{ end }}</section>
 {{ end }}

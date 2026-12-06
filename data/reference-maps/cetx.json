@@ -1,0 +1,40 @@
+{
+  "ticker": "CETX",
+  "cik": 1435064,
+  "snapshot": "2026-12-03T15:06:01+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [],
+  "scale": {},
+  "split_leads": [
+    {
+      "filed": "2026-12-01",
+      "form": "8-K",
+      "source": "https://www.sec.gov/Archives/edgar/data/1435064/000143774926038564/cetx20261201_8k.htm",
+      "excerpt": "tion or Bylaws; Change in Fiscal Year. The Board of Directors of Cemtrex, Inc., a Delaware corporation (the “Company”), has approved a reverse stock split of the Company’s issued and outstanding shares of common stock, par value $0.001 per share (“Common Stock”), at a ratio of 1-for-6 (the “Reverse Split”). The Reverse Split will become effec"
+    },
+    {
+      "filed": "2026-08-14",
+      "form": "10-Q",
+      "source": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/form10-q.htm",
+      "excerpt": "company maintains long-standing relationships across the Missile Defense Agency and leading aerospace and defense primes. Common Stock Reverse Stock Split On September 29, 2025, and June 5, 2026, the Company completed 15:1 , and 10:1 respectively, reverse stock split on its common stock. All share and per share data have been retroactively ad"
+    },
+    {
+      "filed": "2026-07-06",
+      "form": "8-K",
+      "source": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226032187/form8-k.htm",
+      "excerpt": "incorporated herein by reference. Item 3.02 Unregistered Sales of Equity Securities Since the effectiveness of the Company’s 1-for-10 reverse stock split on June 5, 2026, the Company has issued approximately 609,000 shares of its common stock in unregistered transactions. These issuances were made pursuant to private placements and other exe"
+    },
+    {
+      "filed": "2026-06-02",
+      "form": "8-K",
+      "source": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226026874/form8-k.htm",
+      "excerpt": "tion or Bylaws; Change in Fiscal Year. The Board of Directors of Cemtrex, Inc., a Delaware corporation (the “Company”), has approved a reverse stock split of the Company’s issued and outstanding shares of common stock, par value $0.001 per share (“Common Stock”), at a ratio of 1-for-10 (the “Reverse Split”). The Reverse Split will become effe"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 0
+}

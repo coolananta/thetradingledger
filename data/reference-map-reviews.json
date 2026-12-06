@@ -1,0 +1,322 @@
+{
+  "version": 1,
+  "issuers": {
+    "NXL": {
+      "cik": 1527352,
+      "splits": [
+        {
+          "effective": "2026-08-28",
+          "old": 30,
+          "new": 1,
+          "source": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626010913/nexalintech_s1a.htm",
+          "proof": "The prospectus states the 1-for-30 reverse stock split was effected on August 28, 2026."
+        }
+      ],
+      "bases": {
+        "nxl-rdo-20260819": {
+          "price": "9.3",
+          "source": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626012319/nexalintechno_10q.htm",
+          "basis_date": "2026-08-28",
+          "unit": "common share"
+        },
+        "nxl-warrant-20260819": {
+          "price": "15",
+          "source": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626012319/nexalintechno_10q.htm",
+          "basis_date": "2026-08-28",
+          "unit": "common share"
+        }
+      },
+      "terms": [],
+      "variable_terms": [
+        {
+          "id": "nxl-ampa-pricing",
+          "source": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626012319/nexalintechno_10q.htm",
+          "asof": "2026-11-12",
+          "label": "Any Market Purchase Agreement (AMPA)",
+          "status": "historical",
+          "description": "Reported original $15 million commitment. Company may elect one of two purchase-price alternatives; effectiveness, ownership, per-notice and exchange-cap conditions apply. Current remaining capacity and agreement status not established.",
+          "options": [
+            {
+              "label": "92% of lowest daily VWAP during the three preceding business days",
+              "multiplier": "0.92",
+              "input_label": "Lowest of those three daily VWAPs (USD/share)"
+            },
+            {
+              "label": "97% of lowest traded price during the preceding business day",
+              "multiplier": "0.97",
+              "input_label": "Prior business day’s lowest traded price (USD/share)"
+            }
+          ]
+        }
+      ]
+    },
+    "VEEA": {
+      "cik": 1840317,
+      "splits": [
+        {
+          "effective": "2026-08-28",
+          "old": 20,
+          "new": 1,
+          "source": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026118215/ea0311070-10q_veea.htm",
+          "proof": "The company states it implemented a 1-for-20 reverse stock split effective August 28, 2026."
+        }
+      ],
+      "bases": {
+        "veea-assumed-warrants-20260930": {
+          "price": "203.8",
+          "source": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026118215/ea0311070-10q_veea.htm",
+          "basis_date": "2026-08-28",
+          "unit": "common share"
+        },
+        "veea-2025-investor-warrants": {
+          "price": "22",
+          "source": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026118215/ea0311070-10q_veea.htm",
+          "basis_date": "2026-08-28",
+          "unit": "common share"
+        }
+      },
+      "terms": [],
+      "variable_terms": []
+    },
+    "VEEE": {
+      "cik": 1855509,
+      "splits": [
+        {
+          "effective": "2025-04-07",
+          "old": 10,
+          "new": 1,
+          "source": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001404/e8039_10q.htm",
+          "proof": "The November quarterly report describes the one-for-ten split effective April 7, 2025."
+        },
+        {
+          "effective": "2026-05-04",
+          "old": 37,
+          "new": 1,
+          "source": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001404/e8039_10q.htm",
+          "proof": "The November quarterly report describes the one-for-37 split effective May 4, 2026."
+        }
+      ],
+      "bases": {
+        "veee-feb-2026": {
+          "price": "17.39",
+          "source": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001404/e8039_10q.htm",
+          "basis_date": "2026-05-04",
+          "unit": "common share"
+        },
+        "veee-mar-2026-b": {
+          "price": "14.21",
+          "source": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001404/e8039_10q.htm",
+          "basis_date": "2026-05-04",
+          "unit": "common share"
+        },
+        "veee-mar-2026-a": {
+          "price": "14.06",
+          "source": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001404/e8039_10q.htm",
+          "basis_date": "2026-05-04",
+          "unit": "common share"
+        }
+      },
+      "terms": [
+        {
+          "id": "veee-mar-2026-a",
+          "price": 14.06,
+          "kind": "public offering",
+          "status": "issued",
+          "asof": "2026-03-17",
+          "label": "March 2026 Offering A closed March 17; 120,892 common shares at $14.06; reported net proceeds approximately $1.31 million.",
+          "basis": "Note 11 retrospectively adjusted to the May 2026 split basis; historical issuance.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001404/e8039_10q.htm",
+          "reviewed_by": "Trading Ledger reference map: archived primary disclosure checked",
+          "proof": "",
+          "shares": 120892
+        }
+      ],
+      "variable_terms": []
+    },
+    "CLRO": {
+      "cik": 840715,
+      "splits": [
+        {
+          "effective": "2025-06-09",
+          "old": 15,
+          "new": 1,
+          "source": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002096/clro-20260930.htm",
+          "proof": "Quarterly report states a completed 1-for-15 common-stock reverse split effective June 9, 2025."
+        }
+      ],
+      "bases": {
+        "clro-nov-private-2026": {
+          "price": "4",
+          "source": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002234/MainDocument.htm",
+          "basis_date": "2025-06-09",
+          "unit": "common share"
+        },
+        "clro-cancelled-warrants-2026": {
+          "price": "5",
+          "source": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002234/MainDocument.htm",
+          "basis_date": "2025-06-09",
+          "unit": "common share"
+        },
+        "clro-conversion-2025": {
+          "price": "6.008",
+          "source": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002096/clro-20260930.htm",
+          "basis_date": "2025-06-09",
+          "unit": "common share"
+        },
+        "clro-proposed-warrant-2026": {
+          "price": "9",
+          "source": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002234/MainDocument.htm",
+          "basis_date": "2025-06-09",
+          "unit": "common share"
+        },
+        "clro-unit-offering-20261124": {
+          "price": "4.15",
+          "source": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002234/MainDocument.htm",
+          "basis_date": null,
+          "unit": "combined unit"
+        }
+      },
+      "terms": [
+        {
+          "id": "clro-nov-private-2026",
+          "price": 4,
+          "kind": "private placement",
+          "status": "issued",
+          "asof": "2026-11-24",
+          "label": "November equity transactions included 688,885 common shares at $4, $2,755,540 gross proceeds (as described in the amended registration).",
+          "basis": "Dated historical issuance; not an outstanding warrant or current sale.",
+          "source": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002234/MainDocument.htm",
+          "reviewed_by": "Trading Ledger reference map: archived primary disclosure checked",
+          "proof": "",
+          "shares": 688885
+        },
+        {
+          "id": "clro-cancelled-warrants-2026",
+          "price": 5,
+          "kind": "warrant",
+          "status": "terminated",
+          "asof": "2026-08-04",
+          "label": "All 437,500 warrants from the 2026 SPA at $5 were cancelled August 4, 2026 and no longer outstanding per November S-1/A.",
+          "basis": "Historical cancelled instrument; not current supply.",
+          "source": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002234/MainDocument.htm",
+          "reviewed_by": "Trading Ledger reference map: archived primary disclosure checked",
+          "proof": "",
+          "shares": 437500
+        },
+        {
+          "id": "clro-conversion-2025",
+          "price": 6.008,
+          "kind": "preferred conversion",
+          "status": "issued",
+          "asof": "2025-11-24",
+          "label": "All 3,026 Class B preferred shares converted into 503,662 common shares at fixed $6.008; no Class B preferred outstanding at September 30, 2026.",
+          "basis": "Historical conversion; not remaining conversion capacity.",
+          "source": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002096/clro-20260930.htm",
+          "reviewed_by": "Trading Ledger reference map: archived primary disclosure checked",
+          "proof": "",
+          "shares": 503662
+        },
+        {
+          "id": "clro-proposed-warrant-2026",
+          "price": 9,
+          "kind": "proposed warrant",
+          "status": "proposed",
+          "asof": "2026-11-24",
+          "label": "Amended registration describes initial $9 warrant exercise price, immediately exercisable on issuance and expiring six months from issuance; issuance conditional.",
+          "basis": "Proposed warrant term; not verified issued or outstanding.",
+          "source": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002234/MainDocument.htm",
+          "reviewed_by": "Trading Ledger reference map: archived primary disclosure checked",
+          "proof": ""
+        }
+      ],
+      "variable_terms": []
+    },
+    "FCUV": {
+      "cik": 1590418,
+      "splits": [
+        {
+          "effective": "2026-06-23",
+          "old": 4,
+          "new": 1,
+          "source": "https://www.sec.gov/Archives/edgar/data/1590418/000168316826008451/focus_i10q-093026.htm",
+          "proof": "The quarterly report states the company effected a four-to-one reverse stock split June 23, 2026; report figures reflect the split except as stated."
+        }
+      ],
+      "bases": {
+        "fcuv-series-a-price": {
+          "price": "13.32",
+          "source": "https://www.sec.gov/Archives/edgar/data/1590418/000168316826008451/focus_i10q-093026.htm",
+          "basis_date": "2026-06-23",
+          "unit": "common share"
+        },
+        "fcuv-series-b-price": {
+          "price": "13.32",
+          "source": "https://www.sec.gov/Archives/edgar/data/1590418/000168316826008451/focus_i10q-093026.htm",
+          "basis_date": "2026-06-23",
+          "unit": "common share"
+        },
+        "fcuv-prefunded-residual": {
+          "price": "1e-05",
+          "source": "https://www.sec.gov/Archives/edgar/data/1590418/000168316826008451/focus_i10q-093026.htm",
+          "basis_date": null,
+          "unit": "pre-funded residual"
+        }
+      },
+      "terms": [
+        {
+          "id": "fcuv-series-a-price",
+          "price": 13.32,
+          "kind": "Series A warrant exercise",
+          "status": "issued",
+          "asof": "2026-09-08",
+          "label": "All 279,330 Series A warrants exercised for cash at $13.32; 279,330 common shares issued September 8. None remained as of September 30.",
+          "basis": "Post-June split basis; completed historical issuance, not a remaining instrument.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1590418/000168316826008451/focus_i10q-093026.htm",
+          "reviewed_by": "Trading Ledger reference map: archived primary disclosure checked",
+          "proof": "",
+          "shares": 279330
+        },
+        {
+          "id": "fcuv-series-b-price",
+          "price": 13.32,
+          "kind": "Series B warrant",
+          "status": "potentially_issuable",
+          "asof": "2026-09-30",
+          "label": "279,330 Series B warrants remained outstanding and exercisable at $13.32 at September 30, 2026; reported expiry April 7, 2031.",
+          "basis": "Post-June split basis; outstanding only at the dated report, not verified today.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1590418/000168316826008451/focus_i10q-093026.htm",
+          "reviewed_by": "Trading Ledger reference map: archived primary disclosure checked",
+          "proof": "",
+          "shares": 279330
+        },
+        {
+          "id": "fcuv-prefunded-residual",
+          "price": 1e-05,
+          "kind": "pre-funded warrant residual exercise",
+          "status": "issued",
+          "asof": "2026-09-30",
+          "label": "Nominal residual $0.00001 exercise price; all pre-funded warrants exercised before June 30, 2026 per the activity table.",
+          "basis": "Residual exercise price, not the total purchase price of common stock.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1590418/000168316826008451/focus_i10q-093026.htm",
+          "reviewed_by": "Trading Ledger reference map: archived primary disclosure checked",
+          "proof": ""
+        }
+      ],
+      "variable_terms": []
+    },
+    "AKAN": {
+      "cik": 1888014,
+      "splits": [],
+      "bases": {
+        "akan-proposed-preferred-20261120": {
+          "price": "1.742",
+          "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026122719/ea0312840-f1a3_akanda.htm",
+          "basis_date": null,
+          "unit": "assumed common conversion"
+        }
+      },
+      "terms": [],
+      "variable_terms": []
+    }
+  }
+}

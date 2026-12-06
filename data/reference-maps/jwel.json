@@ -1,0 +1,47 @@
+{
+  "ticker": "JWEL",
+  "cik": 1805594,
+  "snapshot": "2026-12-03T15:05:47+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [
+    {
+      "price": "1.4",
+      "unit": "share",
+      "kind": "purchase price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1805594/000121390025111545/ea0265899-6k_jowell.htm",
+          "filed": "2025-11-17",
+          "form": "6-K",
+          "coverage": "excerpt",
+          "excerpt": "curities Purchase Agreement, the Company agreed to sell to the Purchaser in a private placement of 2,000,000 ordinary shares of the Company, par value $0.0016 per share, at a purchase price of $1.40 per share for an aggregate offering price of $2,800,000 (the “ Private Placement ”), as disclosed in the Form 6-K filed by the",
+          "match": "purchase price of $1.40 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1805594/000121390025100385/ea0261416-6k_jowell.htm",
+          "filed": "2025-10-20",
+          "form": "6-K",
+          "coverage": "excerpt",
+          "excerpt": "Agreement, the Company agreed to sell to the Purchaser in a private placement of 2,000,000 ordinary shares (the “ Shares ”) of the Company, par value $0.0016 per share, at a purchase price of $1.40 per share for an aggregate offering price of $2,800,000 (the “ Private Placement ”). The Private Placement wi",
+          "match": "purchase price of $1.40 per share"
+        }
+      ]
+    }
+  ],
+  "scale": {},
+  "split_leads": [
+    {
+      "filed": "2026-04-30",
+      "form": "20-F",
+      "source": "https://www.sec.gov/Archives/edgar/data/1805594/000121390026050429/ea0287826-20f_jowell.htm",
+      "excerpt": "rdinary shares at an initial offering price of US$7.00 per share on March 19, 2021, which is prior to the 1 for 16 share consolidation/reverse stock split of the ordinary shares and preferred shares of the Company in Octo"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 1
+}

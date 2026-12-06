@@ -1,0 +1,508 @@
+{
+  "version": 2,
+  "ticker": "NXL",
+  "cik": 1527352,
+  "company": "Nexalin Technology, Inc.",
+  "snapshot_checked_at": "2026-12-03T15:06:09+00:00",
+  "counts": {
+    "primary": 2,
+    "excerpt": 4,
+    "metadata": 19
+  },
+  "term_count": 5,
+  "topics": [
+    "ATM",
+    "Convertible securities",
+    "Equity line",
+    "Offering",
+    "Resale",
+    "Reverse split",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-11-12",
+  "amount_count": 7,
+  "records": [
+    {
+      "accession": "0001829126-26-012319",
+      "filed": "2026-11-12",
+      "form": "10-Q",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626012319/0001829126-26-012319-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626012319/nexalintechno_10q.htm",
+      "stage": "Periodic report",
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "purchase price",
+          "price": "9.30",
+          "unit": "share",
+          "match": "purchase price of $ 9.30 per share",
+          "excerpt": "ants in a concurrent private placement. The transaction closed on August 19, 2026. The Company issued 80,645 shares of common stock, on a post-Reverse Stock Split basis, at a purchase price of $ 9.30 per share, for aggregate gross proceeds of approximately $ 750,000 . After deducting cash offering costs of approximately $ 94,000 , t"
+        },
+        {
+          "kind": "exercise price",
+          "price": "15.00",
+          "unit": "share",
+          "match": "exercise price of $ 15.00 per share",
+          "excerpt": "ts, as described below. In the concurrent private placement, the Company issued warrants to purchase 40,323 shares of common stock, on a post-Reverse Stock Split basis, at an exercise price of $ 15.00 per share. The warrants were immediately exercisable upon issuance, are subject to a 9.99% beneficial ownership limitation and expire"
+        },
+        {
+          "kind": "offering price",
+          "price": "9.30",
+          "unit": "share",
+          "match": "offering price of $9.30 per share",
+          "excerpt": "ch it issued 80,645 shares of common stock and in a concurrent private placement, warrants to purchase 40,323 shares of common stock. The securities were issued at a combined offering price of $9.30 per share of common stock and accompanying warrant, resulting in gross proceeds of approximately $750,000 and net proceeds of approxim"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "red by outside consultants, certain employees and Board Members. “At-the-Market” Offering (“ATM”) On April 29, 2025 we entered into an equity distribution agreement, as amended on May 5, 2025 and October 15, 2025 with Maxim Group LLC (“Maxim”), under which we currently have the ability to issue and sell shares of our common stock, from time to time, th"
+        },
+        {
+          "topic": "Equity line",
+          "excerpt": "ng activities described above, pursuing additional equity financing, including potential sales under the ATM Program and the Company’s Any Market Purchase Agreement (the “AMPA”), subject to the satisfaction of applicable conditions, expanding international revenue opportunities, advancing its clinical and regulatory programs and managing operating expe"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "lieu thereof. Proportionate adjustments were made to the number of shares issuable upon the exercise of outstanding stock options and warrants and to their respective exercise prices. All common share and per-share amounts, including shares underlying stock options and warrants and their applicable exercise prices, presented in th"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "18,868 ) - ( 18,867 ) Shares issued in connection with asset acquisition of PONM, Inc. 14,208 14 - 149,308 - 149,322 Shares issued in registered direct offering, net of issuance costs 80,645 81 - 355,448 - 355,529 Cash paid in lieu of fractional shares in connection with reverse stock split ( 465 ) - - ( 3,491 ) - ( 3,491 ) Net loss - - - - ( 2,662"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "d-listing requirements. 48 Sales of common stock under our financing arrangements, the exercise of outstanding warrants and resales by selling stockholders may result in substantial dilution and could adversely affect the market price of our common stock. We have issued, and may continue to issue, a substantial number of shares of our common s"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "istered direct offering, net of issuance costs 80,645 81 - 355,448 - 355,529 Cash paid in lieu of fractional shares in connection with reverse stock split ( 465 ) - - ( 3,491 ) - ( 3,491 ) Net loss - - - - ( 2,662,068 ) ( 2,662,068 ) Balance as of September 30, 2026 828,934 $ 829 $ - $ 100,128,000 $ ( 99,865,487 ) $ 263,342 The accompanying n"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $ 605,000",
+          "excerpt": "eneficial ownership limitation and expire one year from the issuance date. If the warrants are exercised in full for cash, the Company would receive additional gross proceeds of approximately $ 605,000 . As of September 30, 2026, all 40,323 warrants remained outstanding and unexercised. The Company determined that the warrants are indexed to its own"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $ 1,900,000",
+          "excerpt": "yment of Promissory Note Subsequent to September 30, 2026, the Company sold 219,593 shares of common stock under its at-the-market offering program, generating gross proceeds of approximately $ 1,900,000 and net proceeds of approximately $ 1,644,000 , after deducting sales-agent commissions and other issuance costs. These issuance costs included a fee"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "net proceeds of approximately $ 1,644,000",
+          "excerpt": "30, 2026, the Company sold 219,593 shares of common stock under its at-the-market offering program, generating gross proceeds of approximately $ 1,900,000 and net proceeds of approximately $ 1,644,000 , after deducting sales-agent commissions and other issuance costs. These issuance costs included a fee of approximately $189,000 payable to Alumni C"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $750,000",
+          "excerpt": "0,323 shares of common stock. The securities were issued at a combined offering price of $9.30 per share of common stock and accompanying warrant, resulting in gross proceeds of approximately $750,000 and net proceeds of approximately $656,000, after deducting placement-agent fees and other offering expenses. The warrants are immediately exercisabl"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "net proceeds of approximately $656,000",
+          "excerpt": "were issued at a combined offering price of $9.30 per share of common stock and accompanying warrant, resulting in gross proceeds of approximately $750,000 and net proceeds of approximately $656,000, after deducting placement-agent fees and other offering expenses. The warrants are immediately exercisable at an exercise price of $15.00 per share"
+        }
+      ]
+    },
+    {
+      "accession": "9999999995-26-003253",
+      "filed": "2026-10-15",
+      "form": "EFFECT",
+      "file_number": "333-298744",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/999999999526003253/9999999995-26-003253-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/999999999526003253/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-26-010913",
+      "filed": "2026-10-08",
+      "form": "S-1/A",
+      "file_number": "333-298744",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626010913/0001829126-26-010913-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626010913/nexalintech_s1a.htm",
+      "stage": "Registration filing",
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "offering price",
+          "price": "9.30",
+          "unit": "share",
+          "match": "offering price of $9.30 per share",
+          "excerpt": "ugust 2026 SPA with the Investor, pursuant to which the Company agreed to issue and sell to such Investor in a registered direct offering 80,645 shares of Common Stock, at an offering price of $9.30 per share (as adjusted for the Reverse Stock Split) (such registered direct offering, the “Registered Offering”). Pursuant to the Augu"
+        },
+        {
+          "kind": "exercise price",
+          "price": "15.00",
+          "unit": "share",
+          "match": "exercise price of $15.00 per share",
+          "excerpt": "rice. Specifically, commencing on the date of issuance, the holder of the Common Warrants may acquire the shares of common stock issuable upon exercise of such warrants at an exercise price of $15.00 per share. Moreover, the market value of the Common Warrants is uncertain, and there can be no assurance that the market price of our"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "ibutor will purchase devices in excess of its required purchase orders or that we will realize meaningful revenue under the agreement. At-the-Market Sales and Promissory Note Prepayment . During the week ended October 2, 2026, we sold 219,593 shares of our common stock under our “at the market” offering program pursuant to our effective shelf"
+        },
+        {
+          "topic": "Equity line",
+          "excerpt": "of Common Stock that we may issue and sell to Alumni Capital, LP (the “Investor”) from time to time in our discretion pursuant to the Any Market Purchase Agreement, dated August 19, 2026, by and between the Company and the Investor (the “AMPA”); (ii) up to 112,500 shares of Common Stock (the “Commitment Shares”) issuable to the Investor in payment of"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "to the Investor in payment of a commitment fee in connection with the AMPA; and (iii) up to 40,323 shares of Common Stock (the “Common Warrant Shares”) issuable upon exercise of the common stock purchase warrants (the “Common Warrants”) issued to the Investor in a private placement pursuant to the Securities Purchase Agreement, da"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "xpect to finance our cash needs through equity offerings. To the extent that we raise additional capital through the sale of equity or convertible debt securities, your ownership interest will be diluted, and the terms of these securities may include liquidation or other preferences that adversely affect your rights as a stockholder. Debt"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "mmon Warrant Shares”) issuable upon exercise of the common stock purchase warrants (the “Common Warrants”) issued to the Investor in a private placement pursuant to the Securities Purchase Agreement, dated August 19, 2026, by and between the Company and the Investor (the “August 2026 SPA”). To the extent that the issuance of AMPA Shares or"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "y PROSPECTUS NEXALIN TECHNOLOGY, INC. Up to 5,752,823 Shares of Common Stock This prospectus relates to the offering and resale by the selling stockholders listed herein (the “Selling Stockholders”) of up to an aggregate of 5,752,823 shares of our common stock, par value $0.001 per share (the “Common Stock”), consisting of (i) up to 5,600,000"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "nd Restated Certificate of Incorporation (the “Certificate of Amendment”) with the Secretary of State of Delaware to effect a 1-for-30 reverse stock split (the “Reverse Stock Split”) of the outstanding shares of the Company’s Common Stock. Effective August 28, 2026 at 5:00 p.m. Eastern Time, every 30 shares of our Common Stock, either issued"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Reported sale wording",
+          "match": "sold 219,593 shares of our common stock",
+          "excerpt": "or that we will realize meaningful revenue under the agreement. At-the-Market Sales and Promissory Note Prepayment . During the week ended October 2, 2026, we sold 219,593 shares of our common stock under our “at the market” offering program pursuant to our effective shelf registration statement on Form S-3, for gross proceeds of approximately $1"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $5,250,000",
+          "excerpt": "consummated the public offering of 3 million shares (100,000 shares as adjusted for the Reverse Stock Split) of the Company’s common stock for total aggregate gross proceeds of approximately $5,250,000. On July 23, 2024, the Company received written notification from the Listing Qualifications Department of Nasdaq, confirming that, based on the info"
+        }
+      ]
+    },
+    {
+      "accession": "0001829126-26-010686",
+      "filed": "2026-10-01",
+      "form": "8-K",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626010686/0001829126-26-010686-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626010686/nexalintec_8k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-26-010685",
+      "filed": "2026-10-01",
+      "form": "8-K",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626010685/0001829126-26-010685-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626010685/nexalintec_8k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-26-010495",
+      "filed": "2026-09-28",
+      "form": "8-K",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626010495/0001829126-26-010495-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626010495/nexalintec_8k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-26-009723",
+      "filed": "2026-09-03",
+      "form": "S-1",
+      "file_number": "333-298744",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626009723/0001829126-26-009723-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626009723/nexalintech_s1.htm",
+      "stage": "Registration filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "uly 21, 2025 (incorporated herein by reference to Exhibit 10.1 to the Company’s Current Report on Form 8-K filed July 21, 2025). 10.20 Equity Distribution Agreement, dated April 23, 2025, between the Company and Maxim Group LLC (incorporated herein by reference to Exhibit 1.2 to the Company’s Resale Registration Statement on Form S-3 filed on April 23,"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "to the Investor in payment of a commitment fee in connection with the AMPA; and (iii) up to 40,323 shares of Common Stock (the “Common Warrant Shares”) issuable upon exercise of the common stock purchase warrants (the “Common Warrants”) issued to the Investor in a private placement pursuant to the Securities Purchase Agreement, da"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "mmon Warrant Shares”) issuable upon exercise of the common stock purchase warrants (the “Common Warrants”) issued to the Investor in a private placement pursuant to the Securities Purchase Agreement, dated August 19, 2026, by and between the"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "xpect to finance our cash needs through equity offerings. To the extent that we raise additional capital through the sale of equity or convertible debt securities, your ownership interest will be diluted, and the terms of these securities may include liquidation or other preferences that adversely affect your rights as a stockholder. Debt"
+        },
+        {
+          "topic": "Equity line",
+          "excerpt": "of Common Stock that we may issue and sell to Alumni Capital, LP (the “Investor”) from time to time in our discretion pursuant to the Any Market Purchase Agreement, dated August 19, 2026, by and between the Company and the Investor (the “AMPA”); (ii) up to 112,500 shares of Common Stock (the “Commitment Shares”) issuable to the Investor in payment of"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "y PROSPECTUS NEXALIN TECHNOLOGY, INC. Up to 5,752,823 Shares of Common Stock This prospectus relates to the offering and resale by the selling stockholders listed herein (the “Selling Stockholders”) of up to an aggregate of 5,752,823 shares of our common stock, par value $0.001 per share (the “Common Stock”), consisting of (i) up to 5,600,000"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "nd Restated Certificate of Incorporation (the “Certificate of Amendment”) with the Secretary of State of Delaware to effect a 1-for-30 reverse stock split (the “Reverse Stock Split”) of the outstanding shares of the Company’s Common Stock. Effective August 28, 2026 at 5:00 p.m. Eastern Time, every 30 shares of our Common Stock, either issued"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-26-009659",
+      "filed": "2026-09-02",
+      "form": "8-K",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626009659/0001829126-26-009659-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626009659/nexalintec_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-26-009387",
+      "filed": "2026-08-27",
+      "form": "8-K",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626009387/0001829126-26-009387-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626009387/nexalintec_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-26-009226",
+      "filed": "2026-08-21",
+      "form": "8-K",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626009226/0001829126-26-009226-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626009226/nexalintec_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-26-009173",
+      "filed": "2026-08-20",
+      "form": "8-K",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626009173/0001829126-26-009173-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626009173/nexalintec_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-26-009171",
+      "filed": "2026-08-20",
+      "form": "424B5",
+      "file_number": "333-286711",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626009171/0001829126-26-009171-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626009171/nexalintech_424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-26-008934",
+      "filed": "2026-08-17",
+      "form": "8-K",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626008934/0001829126-26-008934-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626008934/nexalintec_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-26-008709",
+      "filed": "2026-08-12",
+      "form": "10-Q",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626008709/0001829126-26-008709-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626008709/nexalintechno_10q.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-26-008621",
+      "filed": "2026-08-11",
+      "form": "8-K",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626008621/0001829126-26-008621-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626008621/nexalintec_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-26-008047",
+      "filed": "2026-07-29",
+      "form": "8-K",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626008047/0001829126-26-008047-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626008047/nexalintec_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-26-007891",
+      "filed": "2026-07-27",
+      "form": "8-K",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626007891/0001829126-26-007891-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626007891/nexalintec_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-26-006624",
+      "filed": "2026-06-17",
+      "form": "8-K",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626006624/0001829126-26-006624-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626006624/nexalintec_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-26-005453",
+      "filed": "2026-05-19",
+      "form": "8-K",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626005453/0001829126-26-005453-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626005453/nexalintec_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-26-004854",
+      "filed": "2026-05-08",
+      "form": "10-Q",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626004854/0001829126-26-004854-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626004854/nexalintechno_10q.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-26-003765",
+      "filed": "2026-04-22",
+      "form": "8-K",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626003765/0001829126-26-003765-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626003765/nexalintec_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-26-002673",
+      "filed": "2026-03-25",
+      "form": "10-K",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626002673/0001829126-26-002673-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626002673/nexalintech_10k.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-26-001634",
+      "filed": "2026-02-25",
+      "form": "8-K",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626001634/0001829126-26-001634-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626001634/nexalintec_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-26-000513",
+      "filed": "2026-01-23",
+      "form": "8-K",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626000513/0001829126-26-000513-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626000513/nexalintech_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-25-009755",
+      "filed": "2025-12-05",
+      "form": "8-K",
+      "file_number": "001-41507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912625009755/0001829126-25-009755-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912625009755/nexalintech_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

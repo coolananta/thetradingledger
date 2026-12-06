@@ -1,0 +1,22 @@
+{
+  "ticker": "AEMD",
+  "cik": 882291,
+  "snapshot": "2026-12-02T10:57:36+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [],
+  "scale": {},
+  "split_leads": [
+    {
+      "filed": "2026-11-12",
+      "form": "10-Q",
+      "source": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008623/aethlon_i10q-093026.htm",
+      "excerpt": "hanges to our significant accounting policies as described in our Annual Report on Form 10-K for the fiscal year ended March 31, 2026. Reverse Stock Split On July 31, 2026, the Company effected a 1-for-5 reverse stock split of its issued and outstanding shares of common stock. The Company’s common stock began trading on a split-adjusted basis"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 0
+}

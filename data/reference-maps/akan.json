@@ -1,0 +1,206 @@
+{
+  "ticker": "AKAN",
+  "cik": 1888014,
+  "snapshot": "2026-12-03T15:06:18+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [
+    {
+      "id": "akan-proposed-preferred-20261120",
+      "price": "1.742",
+      "kind": "proposed convertible preferred offering",
+      "status": "proposed",
+      "status_label": "Proposed / conditional",
+      "asof": "2026-11-20",
+      "label": "F-1/A proposes 10,000 Series A convertible preferred shares at assumed $1,000 each; up to 5,740,528 underlying common shares at assumed $1.742 conversion price",
+      "basis": "Assumed conversion terms in preliminary registration; not firm price or proof of issuance",
+      "unit": "assumed common conversion",
+      "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026122719/ea0312840-f1a3_akanda.htm",
+      "shares": 5740528,
+      "display_price": "1.742"
+    }
+  ],
+  "leads": [
+    {
+      "price": "140.625",
+      "unit": "share",
+      "kind": "purchase price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026122719/ea0312840-f1a3_akanda.htm",
+          "filed": "2026-11-20",
+          "form": "F-1/A",
+          "coverage": "primary",
+          "excerpt": "eement entered with Univest as the underwriter on October 2, 2024, the Company announced closing of underwritten public offering with the issuance of 1,841 common shares at a purchase price of $140.625 per share, and prefunded warrants to purchase 8,825 common shares at a price of $140.611 per share for gross proceeds of $1,500,000. T",
+          "match": "purchase price of $140.625 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026116544/ea0311106-f1a2_akanda.htm",
+          "filed": "2026-11-06",
+          "form": "F-1/A",
+          "coverage": "primary",
+          "excerpt": "eement entered with Univest as the underwriter on October 2, 2024, the Company announced closing of underwritten public offering with the issuance of 1,841 common shares at a purchase price of $140.625 per share, and prefunded warrants to purchase 8,825 common shares at a price of $140.611 per share for gross proceeds of $1,500,000. T",
+          "match": "purchase price of $140.625 per share"
+        }
+      ]
+    },
+    {
+      "price": "579.94",
+      "unit": "share",
+      "kind": "purchase price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026122719/ea0312840-f1a3_akanda.htm",
+          "filed": "2026-11-20",
+          "form": "F-1/A",
+          "coverage": "primary",
+          "excerpt": "greement entered with DRNK Beverage Corp. on the same day, the Company announced the first closing of a registered direct offering with the issuance of 442 common shares at a purchase price of $579.94 per share and prefunded warrants to purchase 3,867 common shares at a price of $579.38 per share for gross proceeds of $2,500,000. The",
+          "match": "purchase price of $579.94 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026116544/ea0311106-f1a2_akanda.htm",
+          "filed": "2026-11-06",
+          "form": "F-1/A",
+          "coverage": "primary",
+          "excerpt": "greement entered with DRNK Beverage Corp. on the same day, the Company announced the first closing of a registered direct offering with the issuance of 442 common shares at a purchase price of $579.94 per share and prefunded warrants to purchase 3,867 common shares at a price of $579.38 per share for gross proceeds of $2,500,000. The",
+          "match": "purchase price of $579.94 per share"
+        }
+      ]
+    },
+    {
+      "price": "684.56",
+      "unit": "share",
+      "kind": "purchase price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026122719/ea0312840-f1a3_akanda.htm",
+          "filed": "2026-11-20",
+          "form": "F-1/A",
+          "coverage": "primary",
+          "excerpt": "Securities, LLC (“ Univest ”) as the underwriter on March 25, 2024, the Company announced closing of underwritten public offering with the issuance of 548 common shares at a purchase price of $684.56 per share and prefunded warrants to purchase 8,866 common shares at a price of $684.00 per share for gross proceeds of $5,000,000. The",
+          "match": "purchase price of $684.56 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026116544/ea0311106-f1a2_akanda.htm",
+          "filed": "2026-11-06",
+          "form": "F-1/A",
+          "coverage": "primary",
+          "excerpt": "Securities, LLC (“ Univest ”) as the underwriter on March 25, 2024, the Company announced closing of underwritten public offering with the issuance of 548 common shares at a purchase price of $684.56 per share and prefunded warrants to purchase 8,866 common shares at a price of $684.00 per share for gross proceeds of $5,000,000. The",
+          "match": "purchase price of $684.56 per share"
+        }
+      ]
+    },
+    {
+      "price": "949.05",
+      "unit": "share",
+      "kind": "purchase price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026122719/ea0312840-f1a3_akanda.htm",
+          "filed": "2026-11-20",
+          "form": "F-1/A",
+          "coverage": "primary",
+          "excerpt": "es purchase agreement entered with Corbo Capital Inc. on March 4, 2024, the Company announced closing of registered direct offering with the issuance of 65 common shares at a purchase price of $949.05 per share and prefunded warrants to purchase 66 common shares at a price of $948.49 per share for gross proceeds of $125,000. The pref",
+          "match": "purchase price of $949.05 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026116544/ea0311106-f1a2_akanda.htm",
+          "filed": "2026-11-06",
+          "form": "F-1/A",
+          "coverage": "primary",
+          "excerpt": "es purchase agreement entered with Corbo Capital Inc. on March 4, 2024, the Company announced closing of registered direct offering with the issuance of 65 common shares at a purchase price of $949.05 per share and prefunded warrants to purchase 66 common shares at a price of $948.49 per share for gross proceeds of $125,000. The pref",
+          "match": "purchase price of $949.05 per share"
+        }
+      ]
+    },
+    {
+      "price": "1155.6",
+      "unit": "share",
+      "kind": "purchase price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026122719/ea0312840-f1a3_akanda.htm",
+          "filed": "2026-11-20",
+          "form": "F-1/A",
+          "coverage": "primary",
+          "excerpt": "es purchase agreement entered with Corbo Capital Inc. on March 1, 2024, the Company announced closing of registered direct offering with the issuance of 65 common shares at a purchase price of $1,155.60 per share and prefunded warrants to purchase 64 common shares at a price of $1,155.04 per share for gross proceeds of $150,000. The pr",
+          "match": "purchase price of $1,155.60 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026116544/ea0311106-f1a2_akanda.htm",
+          "filed": "2026-11-06",
+          "form": "F-1/A",
+          "coverage": "primary",
+          "excerpt": "es purchase agreement entered with Corbo Capital Inc. on March 1, 2024, the Company announced closing of registered direct offering with the issuance of 65 common shares at a purchase price of $1,155.60 per share and prefunded warrants to purchase 64 common shares at a price of $1,155.04 per share for gross proceeds of $150,000. The pr",
+          "match": "purchase price of $1,155.60 per share"
+        }
+      ]
+    },
+    {
+      "price": "2283.75",
+      "unit": "share",
+      "kind": "purchase price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026122719/ea0312840-f1a3_akanda.htm",
+          "filed": "2026-11-20",
+          "form": "F-1/A",
+          "coverage": "primary",
+          "excerpt": "purchase agreement entered with Corbo Capital Inc. on February 1, 2024, the Company announced closing of registered direct offering with the issuance of 49 common shares at a purchase price of $2,283.75 per share and prefunded warrants to purchase 260 common shares at a price of $2,283.19 per share for gross proceeds of $708,000. The p",
+          "match": "purchase price of $2,283.75 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026116544/ea0311106-f1a2_akanda.htm",
+          "filed": "2026-11-06",
+          "form": "F-1/A",
+          "coverage": "primary",
+          "excerpt": "purchase agreement entered with Corbo Capital Inc. on February 1, 2024, the Company announced closing of registered direct offering with the issuance of 49 common shares at a purchase price of $2,283.75 per share and prefunded warrants to purchase 260 common shares at a price of $2,283.19 per share for gross proceeds of $708,000. The p",
+          "match": "purchase price of $2,283.75 per share"
+        }
+      ]
+    }
+  ],
+  "scale": {},
+  "split_leads": [
+    {
+      "filed": "2026-11-20",
+      "form": "F-1/A",
+      "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026122719/ea0312840-f1a3_akanda.htm",
+      "excerpt": "the U.S. dollar, the legal currency of the United States (“USD”, “US$” or “$”). On August 26, 2025, the Company effected a 3.125-for-1 reverse stock split on its common shares, on January 12, 2026, the Company effected a 5-for-1 reverse stock split on its common shares and, on April 13, 2026, the Company effected a 4.5-for-1 reverse stock spl"
+    },
+    {
+      "filed": "2026-11-06",
+      "form": "F-1/A",
+      "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026116544/ea0311106-f1a2_akanda.htm",
+      "excerpt": "the U.S. dollar, the legal currency of the United States (“USD”, “US$” or “$”). On August 26, 2025, the Company effected a 3.125-for-1 reverse stock split on its common shares, on January 12, 2026, the Company effected a 5-for-1 reverse stock split on its common shares and, on April 13, 2026, the Company effected a 4.5-for-1 reverse stock spl"
+    },
+    {
+      "filed": "2026-10-19",
+      "form": "F-1/A",
+      "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026110457/ea0308777-f1a1_akanda.htm",
+      "excerpt": "the U.S. dollar, the legal currency of the United States (“USD”, “US$” or “$”). On August 26, 2025, the Company effected a 3.125-for-1 reverse stock split on its common shares, on January 12, 2026, the Company effected a 5-for-1 reverse stock split on its common shares and, on April 13, 2026, the Company effected a 4.5-for-1 reverse stock spl"
+    },
+    {
+      "filed": "2026-10-01",
+      "form": "F-1",
+      "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026105921/ea0302976-f1_akanda.htm",
+      "excerpt": "the U.S. dollar, the legal currency of the United States (“USD”, “US$” or “$”). On August 26, 2025, the Company effected a 3.125-for-1 reverse stock split on its common shares, on January 12, 2026, the Company effected a 5-for-1 reverse stock split on its common shares and, on April 13, 2026, the Company effected a 4.5-for-1 reverse stock spl"
+    },
+    {
+      "filed": "2026-09-30",
+      "form": "6-K",
+      "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026105355/ea0306489-6k_akanda.htm",
+      "excerpt": "nformation presented on June 30, 2026. On August 26, 2025, January 12, 2026 and April 13, 2026, Akanda Group implemented a 1-for-3.125 Reverse Stock Split, a 1-for-5 Reverse Stock Split and a 1-for-4.5 Reverse Stock Split on its common shares, respectively. No fractional shares were issued in connection with the Reverse Stock Split. Any fract"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 1,
+  "lead_count": 6
+}

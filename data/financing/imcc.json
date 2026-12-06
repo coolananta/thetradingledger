@@ -1,0 +1,396 @@
+{
+  "version": 2,
+  "ticker": "IMCC",
+  "cik": 1792030,
+  "company": "IM Cannabis Corp.",
+  "snapshot_checked_at": "2026-12-02T10:57:32+00:00",
+  "counts": {
+    "primary": 0,
+    "excerpt": 6,
+    "metadata": 19
+  },
+  "term_count": 0,
+  "topics": [
+    "Convertible securities",
+    "Offering",
+    "Resale",
+    "Reverse split",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-11-10",
+  "amount_count": 0,
+  "records": [
+    {
+      "accession": "0001178913-26-005308",
+      "filed": "2026-11-20",
+      "form": "6-K",
+      "file_number": "001-40065",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005308/0001178913-26-005308-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005308/zk2636456.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-003576",
+      "filed": "2026-11-18",
+      "form": "EFFECT",
+      "file_number": "333-299963",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792030/999999999526003576/9999999995-26-003576-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1792030/999999999526003576/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001178913-26-005279",
+      "filed": "2026-11-18",
+      "form": "6-K",
+      "file_number": "001-40065",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005279/0001178913-26-005279-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005279/zk2636432.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001178913-26-005212",
+      "filed": "2026-11-13",
+      "form": "6-K",
+      "file_number": "001-40065",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005212/0001178913-26-005212-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005212/zk2636388.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001178913-26-005120",
+      "filed": "2026-11-10",
+      "form": "F-3",
+      "file_number": "333-299963",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005120/0001178913-26-005120-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005120/zk2636369.htm",
+      "stage": "Registration filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "ased on a conversion price of US$0.1449, and (ii) up to 16,567,721 Common Shares issuable upon the exercise of a common share purchase warrant accompanying the Initial Promissory Note, or the Warrant, based on the Floor Price (as defined below). The Common Shares underlying the Initial Promissory Note and the Warrant are referred"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "Israeli medical cannabis operations while continuing to evaluate additional opportunities. 1 Recent Financing Activities November 2026 Private Placement On November 4, 2026, we entered into the November 2026 Purchase Agreement with the Selling Shareholder, pursuant to which we issued and sold to the Selling Shareholder in a private placemen"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "number of outstanding Common Shares . Accordingly, shareholders will experience significant dilution of their ownership interests. The resale of these additional Common Shares could also further cause the trading price of our Common Shares to decline. In addition, we may issue additional Common Shares or other equity securities in t"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "The Warrant does not provide for any adjustment to the exercise price or the number of shares issuable upon exercise in the event of a reverse share split (or similar consolidation), and the Warrant includes a “ratchet” provision that may reduce the exercise price in certain circumstances, each of which could adversely affect our shareholders"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001178913-26-005019",
+      "filed": "2026-11-04",
+      "form": "6-K",
+      "file_number": "001-40065",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005019/0001178913-26-005019-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005019/zk2636339.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "ts under cover Form 20-F or Form 40-F. Form 20-F ☒ Form 40-F ☐ CONTENTS Securities Purchase Agreement, Convertible Promissory Note and Warrant On November 4, 2026, IM Cannabis Corp. (the “ Company ”) entered into a Securities Purchase Agreement (the “ Purchase Agreement ”) with an institutional investor (the “ Investor ”), pursuan"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "or will file annual reports under cover Form 20-F or Form 40-F. Form 20-F ☒ Form 40-F ☐ CONTENTS Securities Purchase Agreement, Convertible Promissory Note and Warrant On November 4, 2026, IM Cannabis Corp. (the “ Company ”) entered into a Securities Purchase Agreement (the “ Purchase Agreement ”) with an instituti"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "ss Release On November 4, 2026, the Company issued a press release titled: “IM Cannabis Corp. Raises US$1,200,000 of Gross Proceeds in Convertible Note Financing”. A copy of this press release is furnished herewith as Exhibit 99.1 Incorporation by Reference This Report of Foreign Private Issuer on Form 6-K is incorporated by reference into"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-003302",
+      "filed": "2026-10-20",
+      "form": "EFFECT",
+      "file_number": "333-299370",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792030/999999999526003302/9999999995-26-003302-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1792030/999999999526003302/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001178913-26-004744",
+      "filed": "2026-10-08",
+      "form": "F-3",
+      "file_number": "333-299370",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004744/0001178913-26-004744-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004744/zk2636210.htm",
+      "stage": "Registration filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "interest on the September 2026 Promissory Note, (iv) up to 49,446 Common Shares issuable upon the exercise of a common share purchase warrant accompanying the July 2026 Promissory Note, or the July 2026 Warrant, (v) up to 68,418 Common Shares issuable upon the exercise of a common share purchase warrant accompanying the August 20"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "rated herein by reference to Exhibit 4.2 to Report of Foreign Private Issuer on Form 6-K filed with the SEC on September 2, 2026). 4.4 Convertible Note (incorporated herein by reference to Exhibit 4.1 to Report of Foreign Private Issuer on Form 6-K filed with the SEC on July 1, 2026) 4.5 Convertible Note (incorporated herein by reference t"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "ained Israeli medical cannabis operations while continuing to evaluate additional opportunities. Recent Financing Activities July 2026 Private Placement On July 1, 2026, we entered into the July 2026 Purchase Agreement with the PIPE Investor, pursuant to which we issued and sold to the PIPE Investor in a private placement, or the July 2026"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "ssion, acting pursuant to said Section 8(a), may determine. The information in this prospectus is not complete and may be changed. The selling shareholders may not sell these securities until the registration statement filed with the Securities and Exchange Commission is effective. This preliminary prospectus is not an offer to sell these secu"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001178913-26-004699",
+      "filed": "2026-10-02",
+      "form": "6-K",
+      "file_number": "001-40065",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004699/0001178913-26-004699-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004699/zk2636170.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001178913-26-004635",
+      "filed": "2026-09-28",
+      "form": "6-K",
+      "file_number": "001-40065",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004635/0001178913-26-004635-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004635/zk2636166.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001178913-26-004610",
+      "filed": "2026-09-25",
+      "form": "6-K",
+      "file_number": "001-40065",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004610/0001178913-26-004610-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004610/zk2636158.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001178913-26-004583",
+      "filed": "2026-09-24",
+      "form": "424B5",
+      "file_number": "333-288346",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004583/0001178913-26-004583-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004583/zk2636150.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001178913-26-004580",
+      "filed": "2026-09-24",
+      "form": "6-K",
+      "file_number": "001-40065",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004580/0001178913-26-004580-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004580/zk2636144.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001178913-26-004574",
+      "filed": "2026-09-23",
+      "form": "6-K",
+      "file_number": "001-40065",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004574/0001178913-26-004574-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004574/zk2636145.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001178913-26-004563",
+      "filed": "2026-09-23",
+      "form": "6-K",
+      "file_number": "001-40065",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004563/0001178913-26-004563-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004563/zk2636133.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001178913-26-004396",
+      "filed": "2026-09-02",
+      "form": "6-K",
+      "file_number": "001-40065",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004396/0001178913-26-004396-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004396/zk2636065.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001178913-26-004289",
+      "filed": "2026-08-27",
+      "form": "6-K",
+      "file_number": "001-40065",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004289/0001178913-26-004289-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004289/zk2636014.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001178913-26-004186",
+      "filed": "2026-08-18",
+      "form": "6-K",
+      "file_number": "001-40065",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004186/0001178913-26-004186-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004186/zk2635985.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001178913-26-004168",
+      "filed": "2026-08-17",
+      "form": "6-K",
+      "file_number": "001-40065",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004168/0001178913-26-004168-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004168/zk2635876.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001178913-26-004126",
+      "filed": "2026-08-13",
+      "form": "6-K",
+      "file_number": "001-40065",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004126/0001178913-26-004126-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004126/zk2635894.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001178913-26-003959",
+      "filed": "2026-08-07",
+      "form": "6-K",
+      "file_number": "001-40065",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326003959/0001178913-26-003959-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326003959/zk2635890.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001178913-26-003588",
+      "filed": "2026-07-27",
+      "form": "6-K",
+      "file_number": "001-40065",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326003588/0001178913-26-003588-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326003588/zk2635733.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001178913-26-003389",
+      "filed": "2026-07-01",
+      "form": "6-K",
+      "file_number": "001-40065",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326003389/0001178913-26-003389-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326003389/zk2635630.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001178913-26-003246",
+      "filed": "2026-06-18",
+      "form": "6-K",
+      "file_number": "001-40065",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326003246/0001178913-26-003246-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326003246/zk2635570.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-002025",
+      "filed": "2026-06-16",
+      "form": "EFFECT",
+      "file_number": "333-296637",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792030/999999999526002025/9999999995-26-002025-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1792030/999999999526002025/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

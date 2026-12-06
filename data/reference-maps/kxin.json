@@ -1,0 +1,22 @@
+{
+  "ticker": "KXIN",
+  "cik": 1713539,
+  "snapshot": "2026-12-02T10:57:38+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [],
+  "scale": {},
+  "split_leads": [
+    {
+      "filed": "2026-04-07",
+      "form": "20-F",
+      "source": "https://www.sec.gov/Archives/edgar/data/1713539/000110465926040360/kxin-20251231x20f.htm",
+      "excerpt": "spond/present to the hearings panel as provided by Listing Rule 5815(d)(4)(C). 46 Table of Contents On December 1, 2025, we effected a reverse stock split of our authorized, issued and unissued ordinary shares, par value $0.045 each, at a ratio of 1-for-30 so that every thirty Class A and every thirty Class B ordinary shares authorized issued"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 0
+}

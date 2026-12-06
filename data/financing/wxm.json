@@ -1,0 +1,417 @@
+{
+  "version": 2,
+  "ticker": "WXM",
+  "cik": 1979610,
+  "company": "WF International Ltd.",
+  "snapshot_checked_at": "2026-12-03T15:05:52+00:00",
+  "counts": {
+    "primary": 0,
+    "excerpt": 6,
+    "metadata": 19
+  },
+  "term_count": 2,
+  "topics": [
+    "Convertible securities",
+    "Offering",
+    "Resale",
+    "Reverse split",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-09-11",
+  "amount_count": 0,
+  "records": [
+    {
+      "accession": "0001731122-26-001226",
+      "filed": "2026-09-11",
+      "form": "6-K",
+      "file_number": "001-42452",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001226/0001731122-26-001226-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001226/e7935_6k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "offering price",
+          "price": "1.10",
+          "unit": "share",
+          "match": "offering price of $1.10 per share",
+          "excerpt": "d issue to the Purchasers, in a registered direct offering (the “ Offering ”), 5,000,000 ordinary shares, par value $0.00001 per share, of the Company (the “ Shares ”), at an offering price of $1.10 per share. The Offering is expected to close on September 14, 2026. The Shares are offere"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Offering",
+          "excerpt": "h certain investors (collectively, the “ Purchasers ”), pursuant to which the Company agreed to sell and issue to the Purchasers, in a registered direct offering (the “ Offering ”), 5,000,000 ordinary shares, par value $0.00001 per share, of the Company (the “ Shares ”), at an offering price of $1.10 per share. The Offering is expected to close on S"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-001223",
+      "filed": "2026-09-11",
+      "form": "424B5",
+      "file_number": "333-295778",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001223/0001731122-26-001223-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001223/e7933_424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "DISTRIBUTION 18 DESCRIPTION OF ORDINARY SHARES 21 DESCRIPTION OF PREFERENCE SHARES 21 DESCRIPTION OF DEBT SECURITIES 23 DESCRIPTION OF WARRANTS 26 DESCRIPTION OF SUBSCRIPTION RIGHTS 27 DESCRIPTION OF UNITS 28 EXPENSES 29 LEGAL MATTERS 29 EXPERTS 29 ENFORCEMENT OF CIVIL LIABILITIES 29 TAXATION 29 WHERE YOU CAN FIND MORE INFORMATION"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "The Trial Measures states that, any post-listing follow-on offering by an issuer in an overseas market, including issuance of shares, convertible notes, exchangeable notes and preferred shares, shall be subject to filing requirement within three business days after the completion of the offering. In the opinion of our PRC counsel, Yuan Tai"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "ion “Exchange Act” The Securities Exchange Act of 1934, as amended “HVAC” Heating, ventilation, and air conditioning “IPO” The initial public offering of our ordinary shares, which was closed on April 1, 2025. “Nasdaq” Nasdaq Stock Market LLC “ordinary shares” Our ordinary shares, par value $0.000001 per share “PCAOB” The Public Company A"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "may be underwriters as defined in the Securities Act, and any discounts or commissions received by them from us and any profit on the resale of the securities by them may be treated as underwriting discounts and commissions under the Securities Act. Any underwriters, dealers or agents used in the offer or sale of securities will be"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "irement, and provide written notice to Nasdaq of our intent to cure the deficiency during this second compliance period by effecting a reverse stock split if necessary. However, if it appears to the Nasdaq Staff that we will not be able to cure the deficiency, or if we are otherwise not eligible, Nasdaq will provide notice to us that our ordi"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-001221",
+      "filed": "2026-09-11",
+      "form": "6-K",
+      "file_number": "001-42452",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001221/0001731122-26-001221-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001221/e7934_6-k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-001112",
+      "filed": "2026-08-20",
+      "form": "6-K",
+      "file_number": "001-42452",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001112/0001731122-26-001112-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001112/e7877_6-k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "offering price",
+          "price": "1.50",
+          "unit": "share",
+          "match": "offering price of $1.50 per share",
+          "excerpt": "and issue to the Purchasers, in a registered direct offering (the “ Offering ”), 111,333 ordinary shares, par value $0.00001 per share, of the Company (the “ Shares ”), at an offering price of $1.50 per share. The Offering is expected to close on August 21, 2026. The Shares are offered and"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Offering",
+          "excerpt": "e certain investors (collectively, the “ Purchasers ”), pursuant to which the Company agreed to sell and issue to the Purchasers, in a registered direct offering (the “ Offering ”), 111,333 ordinary shares, par value $0.00001 per share, of the Company (the “ Shares ”), at an offering price of $1.50 per share. The Offering is expected to close on Aug"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-001111",
+      "filed": "2026-08-20",
+      "form": "424B5",
+      "file_number": "333-295778",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001111/0001731122-26-001111-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001111/e7872_424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "DISTRIBUTION 16 DESCRIPTION OF ORDINARY SHARES 19 DESCRIPTION OF PREFERENCE SHARES 19 DESCRIPTION OF DEBT SECURITIES 20 DESCRIPTION OF WARRANTS 23 DESCRIPTION OF SUBSCRIPTION RIGHTS 24 DESCRIPTION OF UNITS 25 EXPENSES 26 LEGAL MATTERS 26 EXPERTS 26 ENFORCEMENT OF CIVIL LIABILITIES 26 TAXATION 26 WHERE YOU CAN FIND MORE INFORMATION"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "The Trial Measures states that, any post-listing follow-on offering by an issuer in an overseas market, including issuance of shares, convertible notes, exchangeable notes and preferred shares, shall be subject to filing requirement within three business days after the completion of the offering. In the opinion of our PRC counsel, Yuan Tai"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "ion “Exchange Act” The Securities Exchange Act of 1934, as amended “HVAC” Heating, ventilation, and air conditioning “IPO” The initial public offering of our ordinary shares, which was closed on April 1, 2025. “Nasdaq” Nasdaq Stock Market LLC “ordinary shares” Our ordinary shares, par value $0.000001 per share “PCAOB” The Public Company A"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "may be underwriters as defined in the Securities Act, and any discounts or commissions received by them from us and any profit on the resale of the securities by them may be treated as underwriting discounts and commissions under the Securities Act. Any underwriters, dealers or agents used in the offer or sale of securities will be"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "irement, and provide written notice to Nasdaq of our intent to cure the deficiency during this second compliance period by effecting a reverse stock split if necessary. However, if it appears to the Nasdaq Staff that we will not be able to cure the deficiency, or if we are otherwise not eligible, Nasdaq will provide notice to us that our ordi"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-001104",
+      "filed": "2026-08-19",
+      "form": "6-K",
+      "file_number": "001-42452",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001104/0001731122-26-001104-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001104/e7874_6k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-001087",
+      "filed": "2026-08-17",
+      "form": "6-K/A",
+      "file_number": "001-42452",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001087/0001731122-26-001087-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001087/e7854_6ka.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-001034",
+      "filed": "2026-08-10",
+      "form": "6-K",
+      "file_number": "001-42452",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001034/0001731122-26-001034-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001034/e7826_6-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-000892",
+      "filed": "2026-06-26",
+      "form": "6-K",
+      "file_number": "001-42452",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000892/0001731122-26-000892-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000892/e7742_6-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-000887",
+      "filed": "2026-06-25",
+      "form": "6-K",
+      "file_number": "001-42452",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000887/0001731122-26-000887-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000887/e7741_6-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-000801",
+      "filed": "2026-06-01",
+      "form": "6-K",
+      "file_number": "001-42452",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000801/0001731122-26-000801-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000801/e7680_6k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-001770",
+      "filed": "2026-05-27",
+      "form": "EFFECT",
+      "file_number": "333-295778",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/999999999526001770/9999999995-26-001770-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/999999999526001770/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-001766",
+      "filed": "2026-05-27",
+      "form": "EFFECT",
+      "file_number": "333-290595",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/999999999526001766/9999999995-26-001766-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/999999999526001766/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-000707",
+      "filed": "2026-05-12",
+      "form": "POS AM",
+      "file_number": "333-290595",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000707/0001731122-26-000707-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000707/e7617_posam.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-000704",
+      "filed": "2026-05-11",
+      "form": "F-3",
+      "file_number": "333-295778",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000704/0001731122-26-000704-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000704/e7618_f3.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-000673",
+      "filed": "2026-05-05",
+      "form": "6-K",
+      "file_number": "001-42452",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000673/0001731122-26-000673-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000673/e7606_6k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-000520",
+      "filed": "2026-04-02",
+      "form": "6-K",
+      "file_number": "001-42452",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000520/0001731122-26-000520-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000520/e7509_6k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-000476",
+      "filed": "2026-03-24",
+      "form": "6-K",
+      "file_number": "001-42452",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000476/0001731122-26-000476-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000476/e7485_6k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-26-000158",
+      "filed": "2026-01-30",
+      "form": "20-F",
+      "file_number": "001-42452",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000158/0001731122-26-000158-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226000158/e7256_20-f.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-25-001747",
+      "filed": "2025-12-30",
+      "form": "6-K",
+      "file_number": "001-42452",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112225001747/0001731122-25-001747-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112225001747/e7172_6-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-25-001519",
+      "filed": "2025-11-12",
+      "form": "424B3",
+      "file_number": "333-290595",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112225001519/0001731122-25-001519-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112225001519/e7029_424b3.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-25-001503",
+      "filed": "2025-11-10",
+      "form": "6-K",
+      "file_number": "001-42452",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112225001503/0001731122-25-001503-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112225001503/e7020_6-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-25-001482",
+      "filed": "2025-11-05",
+      "form": "424B4",
+      "file_number": "333-290595",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112225001482/0001731122-25-001482-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112225001482/e7002_424b4.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-25-001389",
+      "filed": "2025-10-15",
+      "form": "F-1/A",
+      "file_number": "333-290595",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112225001389/0001731122-25-001389-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112225001389/e6951_f1a2.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001731122-25-001329",
+      "filed": "2025-09-30",
+      "form": "F-1/A",
+      "file_number": "333-290595",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112225001329/0001731122-25-001329-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112225001329/e6890_f1a.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

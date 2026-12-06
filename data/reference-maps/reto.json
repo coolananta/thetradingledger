@@ -1,0 +1,56 @@
+{
+  "ticker": "RETO",
+  "cik": 1687277,
+  "snapshot": "2026-12-03T15:06:30+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [
+    {
+      "price": "1.5",
+      "unit": "share",
+      "kind": "purchase price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026103587/ea0306668-6k_reto.htm",
+          "filed": "2026-09-25",
+          "form": "6-K",
+          "coverage": "excerpt",
+          "excerpt": ",000,000 Class A Shares of the Company, no par value per share (“Class A Shares”) at a purchase price of $1.50 per share, and 10,000,000 Class A Share purchase warrants (“Warrants”), at an exercise price of $2.75, in a registered direct offering",
+          "match": "purchase price of $1.50 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026101472/ea0305905-6k_reto.htm",
+          "filed": "2026-09-18",
+          "form": "6-K",
+          "coverage": "excerpt",
+          "excerpt": "10,000,000 Class A share of the Company, no par value per share (“Class A Share”) at a purchase price of $1.50 per share, and 10,000,000 Class A share purchase warrant (“Warrants”), at an exercise price of $2.75, in a registered direct offering",
+          "match": "purchase price of $1.50 per share"
+        }
+      ]
+    },
+    {
+      "price": "11000",
+      "unit": "share",
+      "kind": "public offering price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026103264/ea0306662-424b5_retoeco.htm",
+          "filed": "2026-09-25",
+          "form": "424B5",
+          "coverage": "excerpt",
+          "excerpt": "na, including but not limited to Beijing REIT, REIT Ordos, and REIT Technology. In November 2017, ReTo completed its initial public offering (“IPO”) of 161 common shares at a public offering price of $11,000 per share. In connection with the IPO, the Company’s common shares began trading on the Nasdaq Capital Market beginning on November 29",
+          "match": "public offering price of $11,000 per share"
+        }
+      ]
+    }
+  ],
+  "scale": {},
+  "split_leads": [],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 2
+}

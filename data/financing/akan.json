@@ -1,0 +1,580 @@
+{
+  "version": 2,
+  "ticker": "AKAN",
+  "cik": 1888014,
+  "company": "AKANDA CORP.",
+  "snapshot_checked_at": "2026-12-03T15:06:18+00:00",
+  "counts": {
+    "primary": 2,
+    "excerpt": 4,
+    "metadata": 19
+  },
+  "term_count": 12,
+  "topics": [
+    "Convertible securities",
+    "Offering",
+    "Resale",
+    "Reverse split",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-11-20",
+  "amount_count": 10,
+  "records": [
+    {
+      "accession": "9999999995-26-003669",
+      "filed": "2026-12-01",
+      "form": "EFFECT",
+      "file_number": "333-299253",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888014/999999999526003669/9999999995-26-003669-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1888014/999999999526003669/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-122719",
+      "filed": "2026-11-20",
+      "form": "F-1/A",
+      "file_number": "333-299253",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026122719/0001213900-26-122719-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026122719/ea0312840-f1a3_akanda.htm",
+      "stage": "Registration filing",
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "purchase price",
+          "price": "2283.75",
+          "unit": "share",
+          "match": "purchase price of $2,283.75 per share",
+          "excerpt": "purchase agreement entered with Corbo Capital Inc. on February 1, 2024, the Company announced closing of registered direct offering with the issuance of 49 common shares at a purchase price of $2,283.75 per share and prefunded warrants to purchase 260 common shares at a price of $2,283.19 per share for gross proceeds of $708,000. The p"
+        },
+        {
+          "kind": "purchase price",
+          "price": "1155.60",
+          "unit": "share",
+          "match": "purchase price of $1,155.60 per share",
+          "excerpt": "es purchase agreement entered with Corbo Capital Inc. on March 1, 2024, the Company announced closing of registered direct offering with the issuance of 65 common shares at a purchase price of $1,155.60 per share and prefunded warrants to purchase 64 common shares at a price of $1,155.04 per share for gross proceeds of $150,000. The pr"
+        },
+        {
+          "kind": "purchase price",
+          "price": "949.05",
+          "unit": "share",
+          "match": "purchase price of $949.05 per share",
+          "excerpt": "es purchase agreement entered with Corbo Capital Inc. on March 4, 2024, the Company announced closing of registered direct offering with the issuance of 65 common shares at a purchase price of $949.05 per share and prefunded warrants to purchase 66 common shares at a price of $948.49 per share for gross proceeds of $125,000. The pref"
+        },
+        {
+          "kind": "purchase price",
+          "price": "684.56",
+          "unit": "share",
+          "match": "purchase price of $684.56 per share",
+          "excerpt": "Securities, LLC (“ Univest ”) as the underwriter on March 25, 2024, the Company announced closing of underwritten public offering with the issuance of 548 common shares at a purchase price of $684.56 per share and prefunded warrants to purchase 8,866 common shares at a price of $684.00 per share for gross proceeds of $5,000,000. The"
+        },
+        {
+          "kind": "purchase price",
+          "price": "579.94",
+          "unit": "share",
+          "match": "purchase price of $579.94 per share",
+          "excerpt": "greement entered with DRNK Beverage Corp. on the same day, the Company announced the first closing of a registered direct offering with the issuance of 442 common shares at a purchase price of $579.94 per share and prefunded warrants to purchase 3,867 common shares at a price of $579.38 per share for gross proceeds of $2,500,000. The"
+        },
+        {
+          "kind": "purchase price",
+          "price": "140.625",
+          "unit": "share",
+          "match": "purchase price of $140.625 per share",
+          "excerpt": "eement entered with Univest as the underwriter on October 2, 2024, the Company announced closing of underwritten public offering with the issuance of 1,841 common shares at a purchase price of $140.625 per share, and prefunded warrants to purchase 8,825 common shares at a price of $140.611 per share for gross proceeds of $1,500,000. T"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "as a result of the sale into the market of registered Common Shares upon the conversion of outstanding convertible promissory notes or warrants. Nasdaq Stockholders Equity & Periodic Filing Requirement On May 20, 2026, the Company received a notification of non-compliance from the Listing Qualifications Department of Nasdaq, notify"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "alo owning 49.6% of our issued and outstanding Common Shares (the “ Halo Transfer ”) at the time. On March 14, 2024, and pursuant to a convertible debenture agreement between Akanda and Halo, Akanda issued 29 Common Shares to Halo to settle the principal amount and accrued interest (at the time of conversion) of $6,582,980 owing to Halo as per"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "Voting Preferred Shares, no par value, each with a stated value of $1,000 per share (the “ Series A Preferred Shares ”), at an assumed public offering price of $[1,000] per Series A Preferred Share, for gross proceeds of $10,000,000, and (b) up to 5,740,528 of our Common Shares, no par value (the “ Common Shares ”), issuable from time to"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "ales, could make it more difficult for us to sell equity or equity-related securities in the future at a desirable time and price. The resale of Common Shares by stockholders in the public market or otherwise or the perception that such sales could occur, could also harm the prevailing market price of our Common Shares. 31 We may no"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "the U.S. dollar, the legal currency of the United States (“USD”, “US$” or “$”). On August 26, 2025, the Company effected a 3.125-for-1 reverse stock split on its common shares, on January 12, 2026, the Company effected a 5-for-1 reverse stock split on its common shares and, on April 13, 2026, the Company effected a 4.5-for-1 reverse stock spl"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $320,000",
+          "excerpt": "on March 21 and 24, 2025, Akanda Group completed its private offering with the issuance of 3,250 common shares at a subscription price of $98.44 per share for gross proceeds of $320,000. (ii) On September 12, 2025, the Company closed the Securities Purchase Agreement entered on September 11, 2025 with certain institutional investors"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $708,000",
+          "excerpt": "uance of 49 common shares at a purchase price of $2,283.75 per share and prefunded warrants to purchase 260 common shares at a price of $2,283.19 per share for gross proceeds of $708,000. The prefunded warrants were immediately exercisable for $0.56 per share and may be exercised at any time until all of the prefunded warrants are exe"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $150,000",
+          "excerpt": "suance of 65 common shares at a purchase price of $1,155.60 per share and prefunded warrants to purchase 64 common shares at a price of $1,155.04 per share for gross proceeds of $150,000. The prefunded warrants were immediately exercisable for $0.56 per share and may be exercised at any time until all of the prefunded warrants are exe"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $125,000",
+          "excerpt": "e issuance of 65 common shares at a purchase price of $949.05 per share and prefunded warrants to purchase 66 common shares at a price of $948.49 per share for gross proceeds of $125,000. The prefunded warrants were immediately exercisable for $0.56 per share and may be exercised at any time until all of the prefunded warrants are exe"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $5,000,000",
+          "excerpt": "suance of 548 common shares at a purchase price of $684.56 per share and prefunded warrants to purchase 8,866 common shares at a price of $684.00 per share for gross proceeds of $5,000,000. The prefunded warrants are immediately exercisable for $0.56 per share and may be exercised at any time until all of the prefunded warrants are exer"
+        }
+      ]
+    },
+    {
+      "accession": "0001213900-26-116544",
+      "filed": "2026-11-06",
+      "form": "F-1/A",
+      "file_number": "333-299253",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026116544/0001213900-26-116544-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026116544/ea0311106-f1a2_akanda.htm",
+      "stage": "Registration filing",
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "purchase price",
+          "price": "2283.75",
+          "unit": "share",
+          "match": "purchase price of $2,283.75 per share",
+          "excerpt": "purchase agreement entered with Corbo Capital Inc. on February 1, 2024, the Company announced closing of registered direct offering with the issuance of 49 common shares at a purchase price of $2,283.75 per share and prefunded warrants to purchase 260 common shares at a price of $2,283.19 per share for gross proceeds of $708,000. The p"
+        },
+        {
+          "kind": "purchase price",
+          "price": "1155.60",
+          "unit": "share",
+          "match": "purchase price of $1,155.60 per share",
+          "excerpt": "es purchase agreement entered with Corbo Capital Inc. on March 1, 2024, the Company announced closing of registered direct offering with the issuance of 65 common shares at a purchase price of $1,155.60 per share and prefunded warrants to purchase 64 common shares at a price of $1,155.04 per share for gross proceeds of $150,000. The pr"
+        },
+        {
+          "kind": "purchase price",
+          "price": "949.05",
+          "unit": "share",
+          "match": "purchase price of $949.05 per share",
+          "excerpt": "es purchase agreement entered with Corbo Capital Inc. on March 4, 2024, the Company announced closing of registered direct offering with the issuance of 65 common shares at a purchase price of $949.05 per share and prefunded warrants to purchase 66 common shares at a price of $948.49 per share for gross proceeds of $125,000. The pref"
+        },
+        {
+          "kind": "purchase price",
+          "price": "684.56",
+          "unit": "share",
+          "match": "purchase price of $684.56 per share",
+          "excerpt": "Securities, LLC (“ Univest ”) as the underwriter on March 25, 2024, the Company announced closing of underwritten public offering with the issuance of 548 common shares at a purchase price of $684.56 per share and prefunded warrants to purchase 8,866 common shares at a price of $684.00 per share for gross proceeds of $5,000,000. The"
+        },
+        {
+          "kind": "purchase price",
+          "price": "579.94",
+          "unit": "share",
+          "match": "purchase price of $579.94 per share",
+          "excerpt": "greement entered with DRNK Beverage Corp. on the same day, the Company announced the first closing of a registered direct offering with the issuance of 442 common shares at a purchase price of $579.94 per share and prefunded warrants to purchase 3,867 common shares at a price of $579.38 per share for gross proceeds of $2,500,000. The"
+        },
+        {
+          "kind": "purchase price",
+          "price": "140.625",
+          "unit": "share",
+          "match": "purchase price of $140.625 per share",
+          "excerpt": "eement entered with Univest as the underwriter on October 2, 2024, the Company announced closing of underwritten public offering with the issuance of 1,841 common shares at a purchase price of $140.625 per share, and prefunded warrants to purchase 8,825 common shares at a price of $140.611 per share for gross proceeds of $1,500,000. T"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "as a result of the sale into the market of registered Common Shares upon the conversion of outstanding convertible promissory notes or warrants. Nasdaq Stockholders Equity & Periodic Filing Requirement On May 20, 2026, the Company received a notification of non-compliance from the Listing Qualifications Department of Nasdaq, notify"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "alo owning 49.6% of our issued and outstanding Common Shares (the “ Halo Transfer ”) at the time. On March 14, 2024, and pursuant to a convertible debenture agreement between Akanda and Halo, Akanda issued 29 Common Shares to Halo to settle the principal amount and accrued interest (at the time of conversion) of $6,582,980 owing to Halo as per"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "Voting Preferred Shares, no par value, each with a stated value of $1,000 per share (the “ Series A Preferred Shares ”), at an assumed public offering price of $[1,000] per Series A Preferred Share, for gross proceeds of $10,000,000, and (b) up to 11,312,217 of our Common Shares, no par value (the “ Common Shares ”), issuable from time to"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "ales, could make it more difficult for us to sell equity or equity-related securities in the future at a desirable time and price. The resale of Common Shares by stockholders in the public market or otherwise or the perception that such sales could occur, could also harm the prevailing market price of our Common Shares. 31 We may no"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "the U.S. dollar, the legal currency of the United States (“USD”, “US$” or “$”). On August 26, 2025, the Company effected a 3.125-for-1 reverse stock split on its common shares, on January 12, 2026, the Company effected a 5-for-1 reverse stock split on its common shares and, on April 13, 2026, the Company effected a 4.5-for-1 reverse stock spl"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $320,000",
+          "excerpt": "on March 21 and 24, 2025, Akanda Group completed its private offering with the issuance of 3,250 common shares at a subscription price of $98.44 per share for gross proceeds of $320,000. (ii) On September 12, 2025, the Company closed the Securities Purchase Agreement entered on September 11, 2025 with certain institutional investors"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $708,000",
+          "excerpt": "uance of 49 common shares at a purchase price of $2,283.75 per share and prefunded warrants to purchase 260 common shares at a price of $2,283.19 per share for gross proceeds of $708,000. The prefunded warrants were immediately exercisable for $0.56 per share and may be exercised at any time until all of the prefunded warrants are exe"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $150,000",
+          "excerpt": "suance of 65 common shares at a purchase price of $1,155.60 per share and prefunded warrants to purchase 64 common shares at a price of $1,155.04 per share for gross proceeds of $150,000. The prefunded warrants were immediately exercisable for $0.56 per share and may be exercised at any time until all of the prefunded warrants are exe"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $125,000",
+          "excerpt": "e issuance of 65 common shares at a purchase price of $949.05 per share and prefunded warrants to purchase 66 common shares at a price of $948.49 per share for gross proceeds of $125,000. The prefunded warrants were immediately exercisable for $0.56 per share and may be exercised at any time until all of the prefunded warrants are exe"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $5,000,000",
+          "excerpt": "suance of 548 common shares at a purchase price of $684.56 per share and prefunded warrants to purchase 8,866 common shares at a price of $684.00 per share for gross proceeds of $5,000,000. The prefunded warrants are immediately exercisable for $0.56 per share and may be exercised at any time until all of the prefunded warrants are exer"
+        }
+      ]
+    },
+    {
+      "accession": "0001213900-26-111554",
+      "filed": "2026-10-22",
+      "form": "RW",
+      "file_number": "333-292964",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026111554/0001213900-26-111554-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026111554/ea0309354-rw_akanda.htm",
+      "stage": "Withdrawal request",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-110457",
+      "filed": "2026-10-19",
+      "form": "F-1/A",
+      "file_number": "333-299253",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026110457/0001213900-26-110457-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026110457/ea0308777-f1a1_akanda.htm",
+      "stage": "Registration filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "mitted. SUBJECT TO COMPLETION DATED OCTOBER 19, 2026 PRELIMINARY PROSPECTUS Up to 10,869,565 Common Shares Up to 10,869,565 Pre-Funded Warrants to Purchase 10,869,565 Common Shares Up to 10,869,565 Common Shares Underlying the Pre-Funded Warrants Akanda Corp. We are offering up to 10,869,565 of our Common Shares, no par value (the"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "Funded Warrants Akanda Corp. We are offering up to 10,869,565 of our Common Shares, no par value (the “ Common Shares ”) at an assumed public offering price of $1.38, which is the latest reported sale price of our Common Share on The Nasdaq Capi"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "alo owning 49.6% of our issued and outstanding Common Shares (the “ Halo Transfer ”) at the time. On March 14, 2024, and pursuant to a convertible debenture agreement between Akanda and Halo, Akanda issued 29 Common Shares to Halo to settle the principal amount and accrued interest (at the time of conversion) of $6,582,980 owing to Halo as per"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "ales, could make it more difficult for us to sell equity or equity-related securities in the future at a desirable time and price. The resale of Common Shares by stockholders in the public market or otherwise or the perception that such sales could occur, could also harm the prevailing market price of our Common Shares. 30 We may no"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "the U.S. dollar, the legal currency of the United States (“USD”, “US$” or “$”). On August 26, 2025, the Company effected a 3.125-for-1 reverse stock split on its common shares, on January 12, 2026, the Company effected a 5-for-1 reverse stock split on its common shares and, on April 13, 2026, the Company effected a 4.5-for-1 reverse stock spl"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-105921",
+      "filed": "2026-10-01",
+      "form": "F-1",
+      "file_number": "333-299253",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026105921/0001213900-26-105921-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026105921/ea0302976-f1_akanda.htm",
+      "stage": "Registration filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "permitted. SUBJECT TO COMPLETION DATED OCTOBER 1, 2026 PRELIMINARY PROSPECTUS Up to 4,823,151 Common Shares Up to 4,823,151 Pre-Funded Warrants to Purchase 4,823,151 Common Shares Up to 4,823,151 Common Shares Underlying the Pre-Funded Warrants Akanda Corp. We are offering up to 4,823,151 of our Common Shares, no par value (the “ C"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "-Funded Warrants Akanda Corp. We are offering up to 4,823,151 of our Common Shares, no par value (the “ Common Shares ”) at an assumed public offering price of $3.11, which is the latest reported sale price of our Common Share on The Nasdaq Capit"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "alo owning 49.6% of our issued and outstanding Common Shares (the “ Halo Transfer ”) at the time. On March 14, 2024, and pursuant to a convertible debenture agreement between Akanda and Halo, Akanda issued 29 Common Shares to Halo to settle the principal amount and accrued interest (at the time of conversion) of $6,582,980 owing to Halo as per"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "ales, could make it more difficult for us to sell equity or equity-related securities in the future at a desirable time and price. The resale of Common Shares by stockholders in the public market or otherwise or the perception that such sales could occur, could also harm the prevailing market price of our Common Shares. 30 We may no"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "the U.S. dollar, the legal currency of the United States (“USD”, “US$” or “$”). On August 26, 2025, the Company effected a 3.125-for-1 reverse stock split on its common shares, on January 12, 2026, the Company effected a 5-for-1 reverse stock split on its common shares and, on April 13, 2026, the Company effected a 4.5-for-1 reverse stock spl"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-105355",
+      "filed": "2026-09-30",
+      "form": "6-K",
+      "file_number": "001-41324",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026105355/0001213900-26-105355-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026105355/ea0306489-6k_akanda.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Convertible securities",
+          "excerpt": "the six months ended June 30, 2026 was mainly due to a large amount of interest paid or accrued from secured promissory notes, secured convertible debentures and loans assumed by Akanda Group as a result of the acquisition of First Towers as compared to the same period in the prior year when we did not own First Towers. 7 Interest income Interes"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "nformation presented on June 30, 2026. On August 26, 2025, January 12, 2026 and April 13, 2026, Akanda Group implemented a 1-for-3.125 Reverse Stock Split, a 1-for-5 Reverse Stock Split and a 1-for-4.5 Reverse Stock Split on its common shares, respectively. No fractional shares were issued in connection with the Reverse Stock Split. Any fract"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-103621",
+      "filed": "2026-09-25",
+      "form": "6-K",
+      "file_number": "001-41324",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026103621/0001213900-26-103621-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026103621/ea0306755-6k_akanda.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-098448",
+      "filed": "2026-09-09",
+      "form": "6-K",
+      "file_number": "001-41324",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026098448/0001213900-26-098448-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026098448/ea030501701-6k_akanda.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-097448",
+      "filed": "2026-09-04",
+      "form": "6-K",
+      "file_number": "001-41324",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026097448/0001213900-26-097448-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026097448/ea0304628-6k_akanda.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-090813",
+      "filed": "2026-08-17",
+      "form": "6-K",
+      "file_number": "001-41324",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026090813/0001213900-26-090813-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026090813/ea0302396-6k_akanda.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-089076",
+      "filed": "2026-08-13",
+      "form": "6-K",
+      "file_number": "001-41324",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026089076/0001213900-26-089076-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026089076/ea0302055-6k_akanda.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-070188",
+      "filed": "2026-06-18",
+      "form": "6-K",
+      "file_number": "001-41324",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026070188/0001213900-26-070188-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026070188/ea029532801-6k_akanda.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-068010",
+      "filed": "2026-06-12",
+      "form": "6-K",
+      "file_number": "001-41324",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026068010/0001213900-26-068010-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026068010/ea0294577-6k_akanda.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-066800",
+      "filed": "2026-06-09",
+      "form": "20-F",
+      "file_number": "001-41324",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026066800/0001213900-26-066800-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026066800/ea0288681-20f_akanda.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-060602",
+      "filed": "2026-05-22",
+      "form": "6-K",
+      "file_number": "001-41324",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026060602/0001213900-26-060602-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026060602/ea029191401-6k_akanda.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-055970",
+      "filed": "2026-05-13",
+      "form": "6-K",
+      "file_number": "001-41324",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026055970/0001213900-26-055970-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026055970/ea0290713-6k_akanda.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-048856",
+      "filed": "2026-04-29",
+      "form": "6-K",
+      "file_number": "001-41324",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026048856/0001213900-26-048856-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026048856/ea0288146-6k_akanda.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-042596",
+      "filed": "2026-04-10",
+      "form": "6-K",
+      "file_number": "001-41324",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026042596/0001213900-26-042596-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026042596/ea0285935-6k_akanda.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-041841",
+      "filed": "2026-04-09",
+      "form": "6-K",
+      "file_number": "001-41324",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026041841/0001213900-26-041841-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026041841/ea0285632-6k_akanda.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-041103",
+      "filed": "2026-04-07",
+      "form": "6-K",
+      "file_number": "001-41324",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026041103/0001213900-26-041103-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026041103/ea0285355-6k_akanda.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-039528",
+      "filed": "2026-04-02",
+      "form": "6-K",
+      "file_number": "001-41324",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026039528/0001213900-26-039528-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026039528/ea0283634-6k_akanda.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-037156",
+      "filed": "2026-03-31",
+      "form": "6-K",
+      "file_number": "001-41324",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026037156/0001213900-26-037156-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026037156/ea0284265-6k_akanda.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-032446",
+      "filed": "2026-03-20",
+      "form": "F-1/A",
+      "file_number": "333-292964",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026032446/0001213900-26-032446-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026032446/ea0281971-f1a3_akanda.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-023275",
+      "filed": "2026-03-04",
+      "form": "F-1/A",
+      "file_number": "333-292964",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026023275/0001213900-26-023275-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026023275/ea0279475-f1a2_akanda.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

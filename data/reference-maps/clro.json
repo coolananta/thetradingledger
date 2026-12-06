@@ -1,0 +1,255 @@
+{
+  "ticker": "CLRO",
+  "cik": 840715,
+  "snapshot": "2026-12-03T15:06:29+00:00",
+  "chain": [
+    {
+      "effective": "2025-06-09",
+      "old": 15,
+      "new": 1,
+      "source": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002096/clro-20260930.htm",
+      "proof": "Quarterly report states a completed 1-for-15 common-stock reverse split effective June 9, 2025."
+    }
+  ],
+  "mapped": [
+    {
+      "id": "clro-nov-private-2026",
+      "price": "4",
+      "kind": "private placement",
+      "status": "issued",
+      "status_label": "Historical issuance / exercise",
+      "asof": "2026-11-24",
+      "label": "November equity transactions included 688,885 common shares at $4, $2,755,540 gross proceeds (as described in the amended registration).",
+      "basis": "Dated historical issuance; not an outstanding warrant or current sale.",
+      "unit": "common share",
+      "source": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002234/MainDocument.htm",
+      "shares": 688885,
+      "display_price": "4",
+      "factor": "1",
+      "basis_date": "2025-06-09",
+      "adjustments": []
+    },
+    {
+      "id": "clro-cancelled-warrants-2026",
+      "price": "5",
+      "kind": "warrant",
+      "status": "terminated",
+      "status_label": "Cancelled / terminated as reported",
+      "asof": "2026-08-04",
+      "label": "All 437,500 warrants from the 2026 SPA at $5 were cancelled August 4, 2026 and no longer outstanding per November S-1/A.",
+      "basis": "Historical cancelled instrument; not current supply.",
+      "unit": "common share",
+      "source": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002234/MainDocument.htm",
+      "shares": 437500,
+      "display_price": "5",
+      "factor": "1",
+      "basis_date": "2025-06-09",
+      "adjustments": []
+    },
+    {
+      "id": "clro-conversion-2025",
+      "price": "6.008",
+      "kind": "preferred conversion",
+      "status": "issued",
+      "status_label": "Historical issuance / exercise",
+      "asof": "2025-11-24",
+      "label": "All 3,026 Class B preferred shares converted into 503,662 common shares at fixed $6.008; no Class B preferred outstanding at September 30, 2026.",
+      "basis": "Historical conversion; not remaining conversion capacity.",
+      "unit": "common share",
+      "source": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002096/clro-20260930.htm",
+      "shares": 503662,
+      "display_price": "6.008",
+      "factor": "1",
+      "basis_date": "2025-06-09",
+      "adjustments": []
+    },
+    {
+      "id": "clro-proposed-warrant-2026",
+      "price": "9",
+      "kind": "proposed warrant",
+      "status": "proposed",
+      "status_label": "Proposed / conditional",
+      "asof": "2026-11-24",
+      "label": "Amended registration describes initial $9 warrant exercise price, immediately exercisable on issuance and expiring six months from issuance; issuance conditional.",
+      "basis": "Proposed warrant term; not verified issued or outstanding.",
+      "unit": "common share",
+      "source": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002234/MainDocument.htm",
+      "display_price": "9",
+      "factor": "1",
+      "basis_date": "2025-06-09",
+      "adjustments": []
+    }
+  ],
+  "other": [
+    {
+      "id": "clro-unit-offering-20261124",
+      "price": "4.15",
+      "kind": "proposed unit offering",
+      "status": "proposed",
+      "status_label": "Proposed / conditional",
+      "asof": "2026-11-24",
+      "label": "Best-efforts offering proposes 2,409,639–3,614,457 units at $4.15 per unit, each comprising one common share and one warrant; stockholder approval required",
+      "basis": "Proposed maximum common shares on initial exercise-free unit issuance; excludes warrant shares; unit price, not standalone stock price",
+      "unit": "combined unit",
+      "source": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002234/MainDocument.htm",
+      "shares": 3614457,
+      "display_price": "4.15"
+    }
+  ],
+  "leads": [
+    {
+      "price": "3",
+      "unit": "share",
+      "kind": "purchase price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002234/MainDocument.htm",
+          "filed": "2026-11-24",
+          "form": "S-1/A",
+          "coverage": "primary",
+          "excerpt": "res of Common Stock to First Finance Ltd. pursuant to a Securities Purchase Agreement dated as of October 30, 2025 by and between First Finance Ltd. and Edward D. Bagley at a purchase price of $3.00 per share of Common Stock . Effective November 24, 2025, First Finance Ltd. converted 3,026 shares of our Class B Preferred Stock into",
+          "match": "purchase price of $3.00 per share"
+        }
+      ]
+    },
+    {
+      "price": "4",
+      "unit": "share",
+      "kind": "purchase price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002234/MainDocument.htm",
+          "filed": "2026-11-24",
+          "form": "S-1/A",
+          "coverage": "primary",
+          "excerpt": "the Company to First Finance Ltd., and an aggregate of 688,885 shares of Common Stock issued to First Finance Ltd. and other accredited investors in a private placement at a purchase price of $4.00 per share for gross proceeds of $2,755,540 (together, the “November 2026 Equity Transactions”); and • on a pro forma as adjusted basis",
+          "match": "purchase price of $4.00 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002169/clro-20261113.htm",
+          "filed": "2026-11-17",
+          "form": "8-K",
+          "coverage": "primary",
+          "excerpt": "n investors, pursuant to which the investors subscribed for an aggregate of 688,885 shares of the Company’s common stock, par value $0.001 per share (the “Common Stock”) at a purchase price of $4.00 per share, for aggregate gross proceeds of $2,755,540. The Subscription Agreements contain customary representations, warranties and a",
+          "match": "purchase price of $4.00 per share"
+        }
+      ]
+    },
+    {
+      "price": "5",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002234/MainDocument.htm",
+          "filed": "2026-11-24",
+          "form": "S-1/A",
+          "coverage": "primary",
+          "excerpt": "se price of $4.00 per share, for aggregate gross proceeds of $1,750,000 (the “2026 SPA”). The 2026 SPA also included warrants to purchase 437,500 shares of Common Stock at an exercise price of $5.00 per share, all of which were cancelled on August 4, 2026 and are no longer outstanding. It is a condition to Vivani’s obligations to c",
+          "match": "exercise price of $5.00 per share"
+        }
+      ]
+    },
+    {
+      "price": "6.008",
+      "unit": "share",
+      "kind": "conversion price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002096/clro-20260930.htm",
+          "filed": "2026-11-10",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "y with no gain or loss. On November 24, 2025, First Finance converted all 3,026 shares of Class B Convertible Preferred Stock into 503,662 shares of common stock at the fixed conversion price of $ 6.008 per share. No shares of Class B Convertible Preferred Stock were issued or outstanding as of September 30 , 2026 or December 31, 2025.",
+          "match": "conversion price of $ 6.008 per share"
+        }
+      ]
+    },
+    {
+      "price": "7.5",
+      "unit": "share",
+      "kind": "purchase price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002096/clro-20260930.htm",
+          "filed": "2026-11-10",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "o which the Company agreed to issue and sell, in a private placement at-the-market offering of 133,334 shares of the Company’s common stock, par value $ 0.001 per share, at a purchase price of $ 7.50 per share of common stock. The Company received $ 1,000 in cash in connection with the sale. Mr. Bagley is an affiliate of the Company",
+          "match": "purchase price of $ 7.50 per share"
+        }
+      ]
+    },
+    {
+      "price": "9",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002234/MainDocument.htm",
+          "filed": "2026-11-24",
+          "form": "S-1/A",
+          "coverage": "primary",
+          "excerpt": "such securities. The Company obtained the requisite stockholder approval for purposes of Nasdaq Listing Rule 5635(d) on August 25 , 2026 . The Warrants will initially have an exercise price of $9.00 per share of Common Stock, will be exercisable immediately, and will expire six months from the date of issuance. Our Common Stock is",
+          "match": "exercise price of $9.00 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002096/clro-20260930.htm",
+          "filed": "2026-11-10",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "the \"Financing\"). Each Unit is comprised of one share of the Company’s common stock and one warrant to purchase one share of common stock. The warrants will initially have an exercise price of $ 9.00 per share, will be exercisable immediately, and will expire six months from the date of issuance. The Company has also agreed to grant",
+          "match": "exercise price of $ 9.00 per share"
+        }
+      ]
+    }
+  ],
+  "scale": {
+    "low": "4",
+    "high": "9",
+    "points": [
+      {
+        "price": "4",
+        "cx": "25",
+        "count": 1,
+        "label": "Historical issuance / exercise"
+      },
+      {
+        "price": "5",
+        "cx": "215",
+        "count": 1,
+        "label": "Cancelled / terminated as reported"
+      },
+      {
+        "price": "6.008",
+        "cx": "406.52",
+        "count": 1,
+        "label": "Historical issuance / exercise"
+      },
+      {
+        "price": "9",
+        "cx": "975",
+        "count": 1,
+        "label": "Proposed / conditional"
+      }
+    ]
+  },
+  "split_leads": [
+    {
+      "filed": "2026-11-10",
+      "form": "10-Q",
+      "source": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002096/clro-20260930.htm",
+      "excerpt": "onversion had no effect on the Company's financial position, results of operations, or cash flows. See Note 10 — Shareholders' Equity. Reverse Stock Split The Company completed a 1-for-15 reverse stock split of the Company's issued and outstanding common stock, par value $ 0.001 per share, effective at 5 : 00 p.m. Eastern Time on June 9, 2025"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "2025-06-09",
+  "reviewed_count": 5,
+  "lead_count": 6
+}

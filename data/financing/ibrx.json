@@ -1,0 +1,392 @@
+{
+  "version": 2,
+  "ticker": "IBRX",
+  "cik": 1326110,
+  "company": "ImmunityBio, Inc.",
+  "snapshot_checked_at": "2026-12-03T15:06:19+00:00",
+  "counts": {
+    "primary": 0,
+    "excerpt": 7,
+    "metadata": 18
+  },
+  "term_count": 1,
+  "topics": [
+    "ATM",
+    "Convertible securities",
+    "Offering",
+    "Resale",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-12-01",
+  "amount_count": 0,
+  "records": [
+    {
+      "accession": "0001193125-26-483057",
+      "filed": "2026-12-01",
+      "form": "8-K",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526483057/0001193125-26-483057-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526483057/d194503d8k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Resale",
+          "excerpt": "te securities laws, and upon compliance with applicable stock exchange rules. The Company is not obligated to register the issuance or resale of the Settlement Shares or to substitute cash or other consideration for the Settlement Shares if those conditions are not satisfied. Any amount not paid when due will accrue interest at the"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-471020",
+      "filed": "2026-11-23",
+      "form": "424B5",
+      "file_number": "333-278770",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526471020/0001193125-26-471020-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526471020/d206985d424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "3.24",
+          "unit": "share",
+          "match": "exercise price of $3.24 per share",
+          "excerpt": "eptember 30, 2026; • 1,638,000 shares of our common stock subject to an outstanding warrant that will become exercisable if certain performance conditions are satisfied at an exercise price of $3.24 per share; • approximately 48.1 million shares of our common stock that were available for future grants under the Immunit"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "urchasers may acquire and sell over the term of the Equitization Option. In addition, we may sell shares of our common stock under our at-the-market sales agreement during the same period, which could add to these effects. S-7 Table of Contents The Equitization Option may be unavailable when the Purchasers would otherwise exercise it, and we"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "se of Proceeds 10 Description of Capital Stock 11 Description of Debt Securities 12 Description of Depositary Shares 20 Description of Warrants 23 Description of Subscription Rights 24 Description of Purchase Contracts 25 Description of Units 26 Plan of Distribution 27 Legal Matters 29 Experts 29 Where You Can Find More Information"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "will describe the terms of the offering of the securities, including the following: • the name of the agent or any underwriters; • the public offering or purchase price; • any discounts and commissions to be allowed or paid to the agent or underwriters; • all other items constituting underwriting compensation; • any discounts and commissi"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-470955",
+      "filed": "2026-11-23",
+      "form": "8-K",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526470955/0001193125-26-470955-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526470955/d286740d8k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001326110-26-000099",
+      "filed": "2026-11-09",
+      "form": "10-Q",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000099/0001326110-26-000099-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000099/ibrx-20260930.htm",
+      "stage": "Periodic report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "ties, depositary shares, warrants, subscription rights, purchase contracts, or units, and an associated prospectus related to the ATM. At-the-Market Offering In 2021, we entered into the ATM under which we may offer and sell, from time to time at our sole discretion, shares of our common stock through our sales agent. In December 2025, we filed"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "ferred stock, debt securities, depositary shares, warrants, subscription rights, purchase contracts, or units, and an associated prospectus related to the ATM. At-the-Market Offering In 2021, we entered into the ATM under which we may offer and sel"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "organization CVR contingent value right DGCL Delaware General Corporation Law December 2024 Convertible Promissory Note Related-party convertible note due December 31, 2027 between ImmunityBio, Inc. and Nant Capital Dunkirk Facility a leasehold interest in a cGMP ISO Class 5 pharmaceutical manufacturing space in western New York EAP Expan"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "nine months ended September 30, 2026 QUILT QUantum Integrative Lifelong Trial rBCG recombinant BCG RCT randomized controlled trial RDO registered direct offering REMS Risk Evaluation and Mitigation Strategy Revenue Interest Payments with respect to each calendar quarter during the revenue interest period, the amount payable by the company to Oberlan"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001326110-26-000097",
+      "filed": "2026-11-09",
+      "form": "8-K",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000097/0001326110-26-000097-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000097/ibrx-20261109.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001326110-26-000091",
+      "filed": "2026-11-09",
+      "form": "8-K",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000091/0001326110-26-000091-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000091/ibrx-20261109.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-421820",
+      "filed": "2026-10-14",
+      "form": "8-K",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526421820/0001193125-26-421820-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526421820/d188887d8k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001326110-26-000079",
+      "filed": "2026-08-04",
+      "form": "10-Q",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000079/0001326110-26-000079-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000079/ibrx-20260630.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001326110-26-000077",
+      "filed": "2026-08-04",
+      "form": "8-K",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000077/0001326110-26-000077-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000077/ibrx-20260804.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001326110-26-000071",
+      "filed": "2026-07-30",
+      "form": "8-K",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000071/0001326110-26-000071-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000071/ibrx-20260729.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001326110-26-000064",
+      "filed": "2026-06-10",
+      "form": "8-K",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000064/0001326110-26-000064-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000064/ibrx-20260609.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-229153",
+      "filed": "2026-05-18",
+      "form": "8-K",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526229153/0001193125-26-229153-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526229153/d75270d8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001326110-26-000059",
+      "filed": "2026-05-07",
+      "form": "10-Q",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000059/0001326110-26-000059-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000059/ibrx-20260331.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001326110-26-000057",
+      "filed": "2026-05-07",
+      "form": "8-K",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000057/0001326110-26-000057-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000057/ibrx-20260507.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001326110-26-000036",
+      "filed": "2026-04-09",
+      "form": "8-K",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000036/0001326110-26-000036-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000036/ibrx-20260409.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-142932",
+      "filed": "2026-04-06",
+      "form": "8-K",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526142932/0001193125-26-142932-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526142932/d70606d8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-133363",
+      "filed": "2026-03-31",
+      "form": "8-K",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526133363/0001193125-26-133363-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526133363/d139829d8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001326110-26-000030",
+      "filed": "2026-02-23",
+      "form": "10-K",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000030/0001326110-26-000030-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000030/ibrx-20251231.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001326110-26-000025",
+      "filed": "2026-02-23",
+      "form": "8-K",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000025/0001326110-26-000025-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000025/ibrx-20260223.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001326110-26-000018",
+      "filed": "2026-02-18",
+      "form": "8-K",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000018/0001326110-26-000018-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000018/ibrx-20260218.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001326110-26-000014",
+      "filed": "2026-01-26",
+      "form": "8-K",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000014/0001326110-26-000014-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000014/ibrx-20260123.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001326110-26-000008",
+      "filed": "2026-01-15",
+      "form": "8-K",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000008/0001326110-26-000008-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000008/ibrx-20260115.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001326110-26-000004",
+      "filed": "2026-01-14",
+      "form": "8-K",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000004/0001326110-26-000004-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000004/ibrx-20260114.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-25-331244",
+      "filed": "2025-12-29",
+      "form": "8-K",
+      "file_number": "001-37507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312525331244/0001193125-25-331244-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000119312525331244/d61833d8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-25-331242",
+      "filed": "2025-12-29",
+      "form": "424B5",
+      "file_number": "333-278770",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312525331242/0001193125-25-331242-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000119312525331242/d19212d424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

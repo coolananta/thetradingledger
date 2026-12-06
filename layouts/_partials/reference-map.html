@@ -1,0 +1,75 @@
+{{ $d := index (default dict (index hugo.Data "reference-maps")) (lower .Params.ticker) }}
+{{ if and $d .Params.sec (eq (printf "%v" $d.cik) (printf "%v" .Params.sec.cik)) }}
+{{ $css := resources.Get "css/reference-map.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+<section class="refmap" id="financing-reference-levels" data-reference-map>
+  <header class="refmap-heading">
+    <div><p class="eyebrow">FINANCING REFERENCE MAP · {{ .Params.ticker }}</p><h2>Disclosed price levels</h2><p>Review financing prices and instrument status at a glance. These are disclosure references, not technical support, resistance, live selling pressure or trade signals.</p></div>
+    <a href="/research/financing-intelligence/">Compare covered issuers →</a>
+  </header>
+  <div class="refmap-metrics">
+    <div><small>Reviewed prices</small><strong>{{ $d.reviewed_count }}</strong><span>Individual dated instrument records</span></div>
+    <div><small>Known common-share basis</small><strong>{{ len $d.mapped }}</strong><span>Aligned using reviewed split events</span></div>
+    <div><small>Automatic price leads</small><strong>{{ $d.lead_count }}</strong><span>Grouped by nominal price, phrase and unit</span></div>
+  </div>
+  <p class="refmap-note">SEC snapshot checked {{ substr $d.snapshot 0 10 }}. Last reviewed effective split: {{ $d.latest_known_split | default "none in the reviewed split history" }}. Later splits, resets or adjustments may not be captured.</p>
+  {{ if $d.mapped }}
+  <section class="refmap-panel" aria-labelledby="refmap-reviewed-title">
+    <h3 id="refmap-reviewed-title">Reviewed common-share price ladder</h3>
+    <p class="refmap-note">Lowest to highest, on the latest <em>known</em> reviewed split basis. Equally spaced rows show ordering, not a scaled price chart. Two records at the same price may describe different instruments.</p>
+    <figure class="refmap-scale" data-ref-scale data-low="{{ $d.scale.low }}" data-high="{{ $d.scale.high }}">
+      <figcaption>Reviewed price ruler · numerical spacing (all statuses)</figcaption>
+      <svg class="refmap-axis" viewBox="0 0 1000 54" role="img" aria-label="Disclosed price range from {{ $d.scale.low }} to {{ $d.scale.high }} US dollars per common share. Exact values and states are listed below.">
+        <line x1="25" x2="975" y1="28" y2="28" class="refmap-axis-line"/>
+        {{ range $d.scale.points }}<circle cx="{{ .cx }}" cy="28" r="8" class="refmap-axis-dot"><title>USD {{ .price }} · {{ .count }} record(s) · {{ .label }}</title></circle>{{ end }}
+        <line data-ref-marker hidden x1="0" x2="0" y1="4" y2="50" class="refmap-axis-marker"/>
+      </svg>
+      <div class="refmap-axis-labels"><span>USD {{ $d.scale.low }}</span>{{ if ne $d.scale.low $d.scale.high }}<span>USD {{ $d.scale.high }}</span>{{ end }}</div>
+      <p class="refmap-note" data-ref-axis-note hidden></p>
+    </figure>
+    <div class="refmap-controls" data-ref-controls hidden>
+      <label for="refmap-status">Display<select id="refmap-status" data-ref-filter><option value="all">All reviewed levels</option><option value="potentially_issuable">Reported outstanding / potential</option><option value="proposed">Proposed / conditional</option><option value="past">Historical / cancelled / expired</option></select></label>
+      <label for="refmap-quote">Optional comparison price (USD/share)<input id="refmap-quote" data-ref-quote type="number" min="0.00000001" step="any" inputmode="decimal" placeholder="Enter a quote from your platform"></label>
+      <label class="refmap-check"><input type="checkbox" data-ref-confirm> I checked the quote uses the same common-share basis, including any subsequent splits.</label>
+    </div>
+    <p class="refmap-note" data-ref-message role="status" hidden></p>
+    <ol class="refmap-ladder" data-ref-ladder>
+      {{ range $d.mapped }}
+      <li class="refmap-level" data-ref-level data-status="{{ .status }}" data-price="{{ .display_price }}">
+        <div class="refmap-price"><strong>${{ .display_price }}</strong><small>USD/common share</small>{{ if ne .factor "1" }}<small>Original ${{ .price }} × {{ .factor }}</small>{{ end }}<span class="refmap-distance" data-ref-distance hidden></span></div>
+        <div class="refmap-level-info"><span class="refmap-badge" data-state="{{ .status }}">{{ .status_label }}</span><h4>{{ .kind | humanize }}</h4><small>As of {{ .asof }} · basis {{ .basis_date }}</small><p>{{ .label }}</p>
+          <details><summary>Basis &amp; source</summary><p>{{ .basis }}</p>{{ if .adjustments }}<ul>{{ range .adjustments }}<li>{{ .effective }} · {{ .old }} old for {{ .new }} new · <a href="{{ .source }}">SEC split source</a></li>{{ end }}</ul>{{ end }}<a href="{{ .source }}">Original SEC filing →</a></details>
+        </div>
+      </li>
+      {{ end }}
+    </ol>
+    <p class="refmap-note" data-ref-none hidden>No reviewed levels match that status.</p>
+    <p class="refmap-note">Comparison, if enabled, is only arithmetic distance from your supplied quote. We do not fetch live quotes or infer a trade level.</p>
+  </section>
+  {{ else }}
+  <div class="refmap-panel"><h3>Reviewed common-share price ladder</h3><p>No reviewed price with an explicitly established common-share split basis is currently available. This is a coverage gap, not evidence of no financing or dilution risk.</p></div>
+  {{ end }}
+  {{ with $d.other }}
+  <section class="refmap-panel"><h3>Reviewed prices requiring separate interpretation</h3><p class="refmap-note">These prices are intentionally not mixed into the common-share ladder: the instrument, proposal or split basis is not comparable.</p>
+    <div class="refmap-separate">{{ range . }}<article><strong>${{ .price }}</strong><span class="refmap-badge" data-state="{{ .status }}">{{ .status_label }}</span><h4>{{ .kind | humanize }}</h4><small>{{ .unit | humanize }} · {{ .asof }}</small><p>{{ .label }}</p><small>{{ .basis }} · <a href="{{ .source }}">SEC source</a></small></article>{{ end }}</div>
+  </section>
+  {{ end }}
+  {{ with $d.variable }}
+  <section class="refmap-panel"><h3>Variable-price financing</h3><p class="refmap-note">Source-reviewed formulas rather than fixed reference levels. Illustrative inputs below are optional; agreement availability, current pricing and eligibility are not established.</p>
+    {{ range . }}<article class="refmap-variable"><h4>{{ .label }}</h4><p>{{ .description }}</p><p><a href="{{ .source }}">SEC terms as of {{ .asof }}</a></p>
+      <div class="refmap-formulas">{{ range .options }}<div data-ref-formula data-multiplier="{{ .multiplier }}"><strong>{{ .label }}</strong><label data-ref-formula-control hidden>{{ .input_label }}<input data-ref-formula-input type="number" inputmode="decimal" min="0.00000001" step="any" placeholder="Optional scenario input"></label><output data-ref-formula-result aria-live="polite"></output></div>{{ end }}</div>
+    </article>{{ end }}
+  </section>
+  {{ end }}
+  {{ with $d.leads }}
+  <details class="refmap-panel refmap-leads"{{ if not (or $d.mapped $d.other) }} open{{ end }}><summary><strong>Automated nominal price leads ({{ len . }})</strong></summary><p class="refmap-note">Sorted original disclosed values, not split-adjusted, not status-verified and not included in the quote comparison. Repetitions may refer to the same deal. Prefunded residuals and other distinct unit bases may appear.</p>
+    <div class="refmap-lead-list">{{ range . }}<article class="refmap-lead"><div><strong>${{ .price }}</strong><small>per {{ .unit }}</small></div><div><span class="refmap-badge">Unreviewed match</span><h4>{{ .kind | humanize }}</h4>{{ with .qualifier }}<p class="refmap-note">{{ . }}</p>{{ end }}<details><summary>{{ len .sources }} source reference(s)</summary>{{ range .sources }}<p><a href="{{ .source }}">{{ .filed }} · {{ .form }}</a> · {{ .coverage }} text</p><blockquote>…{{ .excerpt }}…</blockquote>{{ end }}</details></div></article>{{ end }}</div>
+  </details>
+  {{ end }}
+  {{ if or $d.chain $d.split_leads }}<details class="refmap-panel"><summary><strong>Split basis audit trail</strong></summary><p>Only the source-reviewed effective events below enter the arithmetic. Automated split mentions never change a price; they may refer to old, proposed or hypothetical actions.</p>
+    {{ with $d.chain }}<ul>{{ range . }}<li><strong>{{ .effective }} · {{ .old }} old for {{ .new }} new</strong> — {{ .proof }} <a href="{{ .source }}">SEC source</a></li>{{ end }}</ul>{{ end }}
+    {{ with $d.split_leads }}<h4>Unreviewed split mentions (maximum 12)</h4><ul>{{ range . }}<li><a href="{{ .source }}">{{ .filed }} · {{ .form }}</a> — {{ .excerpt }}</li>{{ end }}</ul>{{ end }}
+  </details>{{ end }}
+  <p class="refmap-note">Open the <a href="#financing-evidence">financing evidence board</a> for original filing timelines and financing language. No remaining-capacity or currently sellable-share estimate is inferred.</p>
+</section>
+{{ $js := resources.Get "js/reference-map.js" | minify | fingerprint }}<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+{{ end }}

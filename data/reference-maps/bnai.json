@@ -1,0 +1,93 @@
+{
+  "ticker": "BNAI",
+  "cik": 1838163,
+  "snapshot": "2026-12-03T15:05:48+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [
+    {
+      "price": "115",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226054790/form8-k.htm",
+          "filed": "2026-12-01",
+          "form": "8-K",
+          "coverage": "excerpt",
+          "excerpt": "registered: Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in",
+          "match": "exercise price of $115.00 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226053892/form8-k.htm",
+          "filed": "2026-11-24",
+          "form": "8-K",
+          "coverage": "excerpt",
+          "excerpt": "registered Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in",
+          "match": "exercise price of $115.00 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226053627/form10-q.htm",
+          "filed": "2026-11-23",
+          "form": "10-Q",
+          "coverage": "excerpt",
+          "excerpt": "registered Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant (1) has filed all reports required to be fil",
+          "match": "exercise price of $115.00 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226053306/form10-ka.htm",
+          "filed": "2026-11-19",
+          "form": "10-K/A",
+          "coverage": "excerpt",
+          "excerpt": "registered Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Securities registered pursuant to Section 12(g) of the Exchange Act: None Indicate by chec",
+          "match": "exercise price of $115.00 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226052679/form8-k.htm",
+          "filed": "2026-11-17",
+          "form": "8-K",
+          "coverage": "excerpt",
+          "excerpt": "registered Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in",
+          "match": "exercise price of $115.00 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226047680/form8-k.htm",
+          "filed": "2026-10-20",
+          "form": "8-K",
+          "coverage": "excerpt",
+          "excerpt": "registered Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in",
+          "match": "exercise price of $115.00 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226047314/form8-k.htm",
+          "filed": "2026-10-16",
+          "form": "8-K",
+          "coverage": "excerpt",
+          "excerpt": "registered Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in",
+          "match": "exercise price of $115.00 per share"
+        }
+      ]
+    }
+  ],
+  "scale": {},
+  "split_leads": [
+    {
+      "filed": "2026-11-23",
+      "form": "10-Q",
+      "source": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226053627/form10-q.htm",
+      "excerpt": "lders’ equity 20,113,246 3,460,844 Total liabilities and stockholders’ equity $ 32,192,924 $ 15,303,500 (*) Adjusted retroactively for reverse stock split, see Note G (**) Derived from the audited information The accompanying notes are an integral part of these unaudited condensed consolidated financial statements. 4 Table of Contents BRAND E"
+    },
+    {
+      "filed": "2026-11-19",
+      "form": "10-K/A",
+      "source": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226053306/form10-ka.htm",
+      "excerpt": "st-Split $4.40 closing price as of such date was approximately $ 19,272,654 . On December 12, 2025, the registrant effected a 1-for-10 reverse stock split. All share and per-share amounts in this report have been retroactively adjusted to reflect the reverse stock split, except for the public float calculation above, which is presented on a p"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 1
+}

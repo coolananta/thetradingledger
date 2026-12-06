@@ -1,0 +1,393 @@
+{
+  "version": 2,
+  "ticker": "CETX",
+  "cik": 1435064,
+  "company": "CEMTREX INC",
+  "snapshot_checked_at": "2026-12-03T15:06:01+00:00",
+  "counts": {
+    "primary": 0,
+    "excerpt": 7,
+    "metadata": 18
+  },
+  "term_count": 0,
+  "topics": [
+    "Convertible securities",
+    "Offering",
+    "Reverse split",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-12-01",
+  "amount_count": 0,
+  "records": [
+    {
+      "accession": "0001437749-26-038564",
+      "filed": "2026-12-01",
+      "form": "8-K",
+      "file_number": "001-37464",
+      "url": "https://www.sec.gov/Archives/edgar/data/1435064/000143774926038564/0001437749-26-038564-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1435064/000143774926038564/cetx20261201_8k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "number of shares of common stock issued and outstanding will be reduced to one-sixth that amount, and (ii) all outstanding options and warrants (other than the Adjustable Warrants defined below) entitling the holders thereof to purchase shares of common stock will enable such holders to purchase, upon exercise of their options or w"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "tion or Bylaws; Change in Fiscal Year. The Board of Directors of Cemtrex, Inc., a Delaware corporation (the “Company”), has approved a reverse stock split of the Company’s issued and outstanding shares of common stock, par value $0.001 per share (“Common Stock”), at a ratio of 1-for-6 (the “Reverse Split”). The Reverse Split will become effec"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001437749-26-032398",
+      "filed": "2026-10-09",
+      "form": "8-K",
+      "file_number": "001-37464",
+      "url": "https://www.sec.gov/Archives/edgar/data/1435064/000143774926032398/0001437749-26-032398-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1435064/000143774926032398/cetx20261007_8k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "series of the Nevada corporation. Stockholders are not required to exchange certificates or book-entry positions. Outstanding options, warrants, and other rights to acquire capital stock continue on the same terms and entitle the holder to acquire the same number of shares of the corresponding Nevada security. The Company does not"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-043330",
+      "filed": "2026-09-18",
+      "form": "8-K",
+      "file_number": "001-37464",
+      "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226043330/0001493152-26-043330-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226043330/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-042895",
+      "filed": "2026-09-16",
+      "form": "8-K/A",
+      "file_number": "001-37464",
+      "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226042895/0001493152-26-042895-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226042895/form8-ka.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-038337",
+      "filed": "2026-08-14",
+      "form": "10-Q",
+      "file_number": "001-37464",
+      "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/0001493152-26-038337-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/form10-q.htm",
+      "stage": "Periodic report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "erating lease liabilities 1,585,473 1,153,221 Other long-term liabilities 290,000 289,483 Deferred revenue - long-term 341,058 482,978 Warrant liabilities 2,866,152 8,735,197 Total long-term liabilities 13,660,671 15,247,658 Total liabilities 38,007,906 39,070,817 Commitments and contingencies - - Stockholders’ equity Preferred st"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "t with Conversion and Other Options (Subtopic 470-20), which clarifies the requirements for determining whether certain settlements of convertible debt instruments should be accounted for as an induced conversion. ASU 2024-04 is effective for annual periods beginning after December 15, 2025, and interim reporting periods within those annua"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "and Series B warrants, in the event of an issuance below the current exercise price, the exercise price resets to the lower of (i) the public offering price, or (ii) the lowest VWAP during the period commencing five (5) consecutive trading days commencing on the public offering effective date and the number of warrants are adjusted as to"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "company maintains long-standing relationships across the Missile Defense Agency and leading aerospace and defense primes. Common Stock Reverse Stock Split On September 29, 2025, and June 5, 2026, the Company completed 15:1 , and 10:1 respectively, reverse stock split on its common stock. All share and per share data have been retroactively ad"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-032187",
+      "filed": "2026-07-06",
+      "form": "8-K",
+      "file_number": "001-37464",
+      "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226032187/0001493152-26-032187-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226032187/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Reverse split",
+          "excerpt": "incorporated herein by reference. Item 3.02 Unregistered Sales of Equity Securities Since the effectiveness of the Company’s 1-for-10 reverse stock split on June 5, 2026, the Company has issued approximately 609,000 shares of its common stock in unregistered transactions. These issuances were made pursuant to private placements and other exe"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-026874",
+      "filed": "2026-06-02",
+      "form": "8-K",
+      "file_number": "001-37464",
+      "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226026874/0001493152-26-026874-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226026874/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "er of shares of common stock issued and outstanding will be reduced to one-fifteenth that amount, and (ii) all outstanding options and warrants (other than the Adjustable Warrants defined below) entitling the holders thereof to purchase shares of common stock will enable such holders to purchase, upon exercise of their options or w"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "tion or Bylaws; Change in Fiscal Year. The Board of Directors of Cemtrex, Inc., a Delaware corporation (the “Company”), has approved a reverse stock split of the Company’s issued and outstanding shares of common stock, par value $0.001 per share (“Common Stock”), at a ratio of 1-for-10 (the “Reverse Split”). The Reverse Split will become effe"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-023803",
+      "filed": "2026-05-15",
+      "form": "10-Q",
+      "file_number": "001-37464",
+      "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226023803/0001493152-26-023803-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226023803/form10-q.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-023702",
+      "filed": "2026-05-15",
+      "form": "8-K",
+      "file_number": "001-37464",
+      "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226023702/0001493152-26-023702-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226023702/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-012363",
+      "filed": "2026-03-24",
+      "form": "8-K/A",
+      "file_number": "001-37464",
+      "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226012363/0001493152-26-012363-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226012363/form8-ka.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-011623",
+      "filed": "2026-03-19",
+      "form": "8-K",
+      "file_number": "001-37464",
+      "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226011623/0001493152-26-011623-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226011623/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-007122",
+      "filed": "2026-02-17",
+      "form": "10-Q",
+      "file_number": "001-37464",
+      "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226007122/0001493152-26-007122-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226007122/form10-q.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-006116",
+      "filed": "2026-02-11",
+      "form": "8-K",
+      "file_number": "001-37464",
+      "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226006116/0001493152-26-006116-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226006116/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-002503",
+      "filed": "2026-01-16",
+      "form": "10-K/A",
+      "file_number": "001-37464",
+      "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226002503/0001493152-26-002503-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226002503/form10-ka.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-001104",
+      "filed": "2026-01-09",
+      "form": "424B5",
+      "file_number": "333-283995",
+      "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226001104/0001493152-26-001104-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226001104/form424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-001101",
+      "filed": "2026-01-09",
+      "form": "8-K",
+      "file_number": "001-37464",
+      "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226001101/0001493152-26-001101-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226001101/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-000973",
+      "filed": "2026-01-08",
+      "form": "8-K",
+      "file_number": "001-37464",
+      "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226000973/0001493152-26-000973-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226000973/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-25-029649",
+      "filed": "2025-12-30",
+      "form": "424B5",
+      "file_number": "333-283995",
+      "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225029649/0001493152-25-029649-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225029649/form424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-25-029643",
+      "filed": "2025-12-30",
+      "form": "8-K",
+      "file_number": "001-37464",
+      "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225029643/0001493152-25-029643-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225029643/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-25-029383",
+      "filed": "2025-12-29",
+      "form": "10-K",
+      "file_number": "001-37464",
+      "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225029383/0001493152-25-029383-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225029383/form10-k.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-25-028991",
+      "filed": "2025-12-23",
+      "form": "424B5",
+      "file_number": "333-283995",
+      "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225028991/0001493152-25-028991-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225028991/form424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-25-028988",
+      "filed": "2025-12-23",
+      "form": "8-K",
+      "file_number": "001-37464",
+      "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225028988/0001493152-25-028988-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225028988/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-25-027260",
+      "filed": "2025-12-11",
+      "form": "8-K",
+      "file_number": "001-37464",
+      "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225027260/0001493152-25-027260-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225027260/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-25-027205",
+      "filed": "2025-12-11",
+      "form": "424B5",
+      "file_number": "333-283995",
+      "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225027205/0001493152-25-027205-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225027205/form424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-25-027163",
+      "filed": "2025-12-11",
+      "form": "8-K",
+      "file_number": "001-37464",
+      "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225027163/0001493152-25-027163-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225027163/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

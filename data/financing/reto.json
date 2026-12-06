@@ -1,0 +1,407 @@
+{
+  "version": 2,
+  "ticker": "RETO",
+  "cik": 1687277,
+  "company": "ReTo Eco-Solutions, Inc.",
+  "snapshot_checked_at": "2026-12-03T15:06:30+00:00",
+  "counts": {
+    "primary": 0,
+    "excerpt": 6,
+    "metadata": 19
+  },
+  "term_count": 3,
+  "topics": [
+    "Convertible securities",
+    "Offering",
+    "Resale",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-09-25",
+  "amount_count": 0,
+  "records": [
+    {
+      "accession": "0001213900-26-121874",
+      "filed": "2026-11-18",
+      "form": "6-K",
+      "file_number": "001-38307",
+      "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026121874/0001213900-26-121874-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026121874/ea0311642-6k_reto.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-119269",
+      "filed": "2026-11-13",
+      "form": "6-K",
+      "file_number": "001-38307",
+      "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026119269/0001213900-26-119269-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026119269/ea0311988-6k_reto.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-118503",
+      "filed": "2026-11-12",
+      "form": "424B5",
+      "file_number": "333-297016",
+      "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026118503/0001213900-26-118503-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026118503/ea0311987-424b5_retoeco.htm",
+      "stage": "Prospectus filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-103587",
+      "filed": "2026-09-25",
+      "form": "6-K",
+      "file_number": "001-38307",
+      "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026103587/0001213900-26-103587-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026103587/ea0306668-6k_reto.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "purchase price",
+          "price": "1.50",
+          "unit": "share",
+          "match": "purchase price of $1.50 per share",
+          "excerpt": ",000,000 Class A Shares of the Company, no par value per share (“Class A Shares”) at a purchase price of $1.50 per share, and 10,000,000 Class A Share purchase warrants (“Warrants”), at an exercise price of $2.75, in a registered direct offering"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "f the Company, no par value per share (“Class A Shares”) at a purchase price of $1.50 per share, and 10,000,000 Class A Share purchase warrants (“Warrants”), at an exercise price of $2.75, in a registered direct offering (such offering, the “Initial Offering”). The Initial Offering closed on September 18, 2026. Pursuant to the Secu"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "a purchase price of $1.50 per share, and 10,000,000 Class A Share purchase warrants (“Warrants”), at an exercise price of $2.75, in a registered direct offering (such offering, the “Initial Offering”). The Initial Offering closed on September 18, 2026. Pursuant to the Securities Purchase Agreement, during the te"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-103264",
+      "filed": "2026-09-25",
+      "form": "424B5",
+      "file_number": "333-297016",
+      "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026103264/0001213900-26-103264-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026103264/ea0306662-424b5_retoeco.htm",
+      "stage": "Prospectus filing",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "public offering price",
+          "price": "11000",
+          "unit": "share",
+          "match": "public offering price of $11,000 per share",
+          "excerpt": "na, including but not limited to Beijing REIT, REIT Ordos, and REIT Technology. In November 2017, ReTo completed its initial public offering (“IPO”) of 161 common shares at a public offering price of $11,000 per share. In connection with the IPO, the Company’s common shares began trading on the Nasdaq Capital Market beginning on November 29"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "3-297016 PROSPECTUS SUPPLEMENT (To Prospectus Dated June 25, 2026) ReTo Eco-Solutions, Inc. 10,000,000 Class A Shares Up to 10,000,000 Warrants to Purchase Class A Shares Up to 90,000,000 Class A Shares Underlying 10,000,000 Warrants (which contains a zero exercise price exercise option) ReTo Eco-Solutions, Inc. (the “Company,” “we"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "ass A Shares to acquire a new entity on February 7, 2026; (ii) the issuance of 396,542 Class A Shares in connection with conversion of convertible notes from January to April in 2026; (ii) the issuance of 3,125,000 Class A Shares at a per share price of $0.48 on May 12, 2026 in a private placement; (iii) the issuance of 2,968,747 Class A Sh"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "notes from January to April in 2026; (ii) the issuance of 3,125,000 Class A Shares at a per share price of $0.48 on May 12, 2026 in a private placement; (iii) the issuance of 2,968,747 Class A Shares and accompanying 5,937,494 warrants"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "writer within the meaning of Section 2(a)(11) of the Securities Act, and any commissions received by it and any profit realized on the resale of the securities sold by it while acting as principal might be deemed to be underwriting discounts or commissions under the Securities Act. As an underwriter, the Placement Agent would be req"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-101472",
+      "filed": "2026-09-18",
+      "form": "6-K",
+      "file_number": "001-38307",
+      "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026101472/0001213900-26-101472-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026101472/ea0305905-6k_reto.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "purchase price",
+          "price": "1.50",
+          "unit": "share",
+          "match": "purchase price of $1.50 per share",
+          "excerpt": "10,000,000 Class A share of the Company, no par value per share (“Class A Share”) at a purchase price of $1.50 per share, and 10,000,000 Class A share purchase warrant (“Warrants”), at an exercise price of $2.75, in a registered direct offering"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "of the Company, no par value per share (“Class A Share”) at a purchase price of $1.50 per share, and 10,000,000 Class A share purchase warrant (“Warrants”), at an exercise price of $2.75, in a registered direct offering (such offering, the “Offering”). The aggregate gross proceeds to the Company from the Offering were $15,000,000,"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "t a purchase price of $1.50 per share, and 10,000,000 Class A share purchase warrant (“Warrants”), at an exercise price of $2.75, in a registered direct offering (such offering, the “Offering”). The aggregate gross proceeds to the Company from the Offering were $15,000,000, before deducting placement agent fees a"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-101201",
+      "filed": "2026-09-18",
+      "form": "424B5",
+      "file_number": "333-297016",
+      "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026101201/0001213900-26-101201-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026101201/ea0305902-424b5_retoeco.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-086772",
+      "filed": "2026-08-07",
+      "form": "6-K",
+      "file_number": "001-38307",
+      "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026086772/0001213900-26-086772-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026086772/ea0300677-6k_reto.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-086731",
+      "filed": "2026-08-07",
+      "form": "424B5",
+      "file_number": "333-297016",
+      "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026086731/0001213900-26-086731-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026086731/ea0300676-424b5_reto.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-002226",
+      "filed": "2026-07-08",
+      "form": "EFFECT",
+      "file_number": "333-297016",
+      "url": "https://www.sec.gov/Archives/edgar/data/1687277/999999999526002226/9999999995-26-002226-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1687277/999999999526002226/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-075775",
+      "filed": "2026-07-07",
+      "form": "F-3/A",
+      "file_number": "333-297016",
+      "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026075775/0001213900-26-075775-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026075775/ea0297237-f3a1_reto.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-071764",
+      "filed": "2026-06-25",
+      "form": "F-3",
+      "file_number": "333-297016",
+      "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026071764/0001213900-26-071764-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026071764/ea0292924-f3_reto.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-002096",
+      "filed": "2026-06-24",
+      "form": "EFFECT",
+      "file_number": "333-267101",
+      "url": "https://www.sec.gov/Archives/edgar/data/1687277/999999999526002096/9999999995-26-002096-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1687277/999999999526002096/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-071286",
+      "filed": "2026-06-24",
+      "form": "POS AM",
+      "file_number": "333-267101",
+      "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026071286/0001213900-26-071286-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026071286/ea0295740-posam_retoeco.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-070649",
+      "filed": "2026-06-22",
+      "form": "6-K",
+      "file_number": "001-38307",
+      "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026070649/0001213900-26-070649-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026070649/ea0295085-6k_reto.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-068019",
+      "filed": "2026-06-12",
+      "form": "6-K",
+      "file_number": "001-38307",
+      "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026068019/0001213900-26-068019-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026068019/ea0294524-6k_reto.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-065472",
+      "filed": "2026-06-05",
+      "form": "6-K",
+      "file_number": "001-38307",
+      "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026065472/0001213900-26-065472-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026065472/ea0293691-6k_reto.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-064319",
+      "filed": "2026-06-03",
+      "form": "6-K",
+      "file_number": "001-38307",
+      "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026064319/0001213900-26-064319-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026064319/ea0293139-6k_reto.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-059524",
+      "filed": "2026-05-20",
+      "form": "6-K",
+      "file_number": "001-38307",
+      "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026059524/0001213900-26-059524-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026059524/ea0291652-6k_reto.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-056620",
+      "filed": "2026-05-14",
+      "form": "6-K",
+      "file_number": "001-38307",
+      "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026056620/0001213900-26-056620-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026056620/ea0290903-6k_retoeco.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-056605",
+      "filed": "2026-05-14",
+      "form": "6-K",
+      "file_number": "001-38307",
+      "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026056605/0001213900-26-056605-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026056605/ea0290845-6k_reto.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-055892",
+      "filed": "2026-05-13",
+      "form": "6-K",
+      "file_number": "001-38307",
+      "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026055892/0001213900-26-055892-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026055892/ea0290373-6k_retoeco.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-053332",
+      "filed": "2026-05-07",
+      "form": "6-K",
+      "file_number": "001-38307",
+      "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026053332/0001213900-26-053332-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026053332/ea0289545-6k_retoeco.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-050658",
+      "filed": "2026-05-01",
+      "form": "20-F",
+      "file_number": "001-38307",
+      "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026050658/0001213900-26-050658-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026050658/ea0287277-20f_retoeco.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-023443",
+      "filed": "2026-03-04",
+      "form": "6-K",
+      "file_number": "001-38307",
+      "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026023443/0001213900-26-023443-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026023443/ea0279380-6k_retoeco.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

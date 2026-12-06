@@ -1,0 +1,48 @@
+{
+  "ticker": "QNRX",
+  "cik": 1671502,
+  "snapshot": "2026-12-03T15:05:51+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [
+    {
+      "price": "0.0001",
+      "unit": "ADS",
+      "kind": "exercise price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926122776/tm2628246d2_424b5.htm",
+          "filed": "2026-11-04",
+          "form": "424B5",
+          "coverage": "excerpt",
+          "excerpt": "verage exercise price $14.78 per ADS; · 159,481,980 Ordinary Shares represented by 4,556,628 ADSs issuable upon the exercise of outstanding pre-funded warrants, which have an exercise price of $0.0001 per ADS; · 421,294,125 Ordinary Shares represented by 12,036,975 ADSs issuable upon the exercise of outstanding warrants, which have",
+          "match": "exercise price of $0.0001 per ADS"
+        }
+      ]
+    },
+    {
+      "price": "10.49",
+      "unit": "ADS",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926122776/tm2628246d2_424b5.htm",
+          "filed": "2026-11-04",
+          "form": "424B5",
+          "coverage": "excerpt",
+          "excerpt": "rcise price of $0.0001 per ADS; · 421,294,125 Ordinary Shares represented by 12,036,975 ADSs issuable upon the exercise of outstanding warrants, which have a weighted-average exercise price of $10.49 per ADS; ·",
+          "match": "exercise price of $10.49 per ADS"
+        }
+      ]
+    }
+  ],
+  "scale": {},
+  "split_leads": [],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 2
+}

@@ -5,7 +5,7 @@
     "count": 415,
     "issuers": 55,
     "verified": 261,
-    "recent": 68,
+    "recent": 59,
     "indexable": true
   },
   "atm": {
@@ -32,7 +32,7 @@
     "count": 81,
     "issuers": 48,
     "verified": 81,
-    "recent": 19,
+    "recent": 16,
     "indexable": true
   },
   "reverse-splits": {
@@ -50,7 +50,7 @@
     "count": 55,
     "issuers": 55,
     "verified": 55,
-    "recent": 31,
+    "recent": 26,
     "indexable": true
   },
   "convertibles": {

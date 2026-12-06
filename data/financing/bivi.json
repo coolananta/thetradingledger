@@ -1,0 +1,440 @@
+{
+  "version": 2,
+  "ticker": "BIVI",
+  "cik": 1580149,
+  "company": "BIOVIE INC.",
+  "snapshot_checked_at": "2026-12-03T15:06:03+00:00",
+  "counts": {
+    "primary": 0,
+    "excerpt": 6,
+    "metadata": 19
+  },
+  "term_count": 2,
+  "topics": [
+    "ATM",
+    "Convertible securities",
+    "Offering",
+    "Resale",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-11-24",
+  "amount_count": 1,
+  "records": [
+    {
+      "accession": "9999999995-26-003682",
+      "filed": "2026-12-02",
+      "form": "EFFECT",
+      "file_number": "333-300263",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/999999999526003682/9999999995-26-003682-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/999999999526003682/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001520138-26-000524",
+      "filed": "2026-11-24",
+      "form": "S-1",
+      "file_number": "333-300263",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000524/0001520138-26-000524-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000524/bivi_s1.htm",
+      "stage": "Registration filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": ", par value $0.0001 per share (the “Common Stock”), of BioVie Inc. (the “Company”) issuable upon the exercise of common stock purchase warrants (the “Common Warrants”) issued to the Selling Stockholder in a private placement that closed on November 5, 2026 (the “Private Placement”), concurrently with our registered direct offering"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "“Company”) issuable upon the exercise of common stock purchase warrants (the “Common Warrants”) issued to the Selling Stockholder in a private placement that closed on November 5, 2026 (the “Private Placement”), concurrently with our registered direct offering of shares of Common Stock and pre-funded"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "tion Schedule 14C 000-55292 July 13, 2018 Appendix A 3.4 Certificate of Designation of Preferences, Rights and Limitations of Series A Convertible Preferred Stock 8-K 000-55292 July 3, 2018 3.1 3.5 Certificate of Amendment to Articles of Incorporation S-1 333-231136 November 22, 2019 3.6 3.6 Certificate of Change 8-K 001-39015 August 1, 2024 3."
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "“Initial Exercise Date”), and will expire on the five-year anniversary of the Initial Exercise Date. We are registering the offer and resale of the Shares to satisfy the registration rights we granted to the Selling Stockholder under the Purchase Agreement. We will not receive any proceeds from the sale of the Shares by the Selling"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001520138-26-000471",
+      "filed": "2026-11-10",
+      "form": "8-K",
+      "file_number": "001-39015",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000471/0001520138-26-000471-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000471/bivi-20261110_8k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "Symbol(s) Name of each exchange on which registered Class A Common Stock, Par Value $0.0001 Per Share BIVI The Nasdaq Stock Market LLC Warrants to purchase Class A Common Stock, $0.0001 par value per share BIVIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rul"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001520138-26-000461",
+      "filed": "2026-11-06",
+      "form": "10-Q",
+      "file_number": "001-39015",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000461/0001520138-26-000461-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000461/bivi-20260930_10q.htm",
+      "stage": "Periodic report",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "offering price",
+          "price": "1.60",
+          "unit": "share",
+          "match": "offering price of $1.60 per Share",
+          "excerpt": "register direct offering (the “Registered Direct Offering”), (i) 960,000 shares of the Company’s Class A common stock, par value $0.0001 per share (the “Common Stock”), at an offering price of $1.60 per Share, and (ii) in lieu of Shares, 2,002,500 pre-funded warrants (the “Pre-Funded Wa"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "mbol(s) Name of each exchange on which registered== Class A Common Stock, $0.0001 par value per share BIVI The Nasdaq Stock Market LLC Warrants to purchase Class A Common Stock, $0.0001 par value per share BIVIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant (1) has filed all reports required to be filed"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "flect the potential dilution that could occur from common shares issuable through stock options, warrants, restricted stock units, and convertible debentures. For the three months ended September 30, 2026 and 2025, such amounts were excluded from the diluted loss since their effect was considered anti-dilutive due to the net loss for the periods"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "loss $ ( 5,605,000 ) $ ( 5,088,000 ) 10. Subsequent Event On November 5, 2026, the Company completed a register direct offering (the “Registered Direct Offering”), (i) 960,000 shares of the Company’s Class A common stock, par value $0.0001 per share (the “Common Stock”), at an offering price of $1.60 per Share, and (ii) in lieu of Shares, 2,002,500"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001520138-26-000460",
+      "filed": "2026-11-06",
+      "form": "8-K",
+      "file_number": "001-39015",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000460/0001520138-26-000460-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000460/bivi-20261105_8k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "offering price",
+          "price": "1.60",
+          "unit": "share",
+          "match": "offering price of $1.60 per Share",
+          "excerpt": "ing (the “ Registered Direct Offering ”), (i) 960,000 shares (the “ Shares ”) of the Company’s Class A common stock, par value $0.0001 per share (the “ Common Stock ”), at an offering price of $1.60 per Share, and (ii) in lieu of Sha"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "ymbol(s) Name of each exchange on which registered Class A Common Stock, Par Value $0.0001 Per Share BIVI The Nasdaq Stock Market, LLC Warrants to purchase Class A Common Stock, $0.0001 par value per share BIVIW The Nasdaq Stock Market, LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Ru"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "Purchase Agreement ”) with an institutional investor (the “ Purchaser ”), pursuant to which the Company agreed to issue and sell, in a registered direct offering (the “ Registered Direct Offering ”), (i) 960,000 shares (the “ Shares ”) of the Company’s Class A common stock, par value $0.0001 per share (the “ Common Stock ”), at an offering price of"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "of 60 days following the closing date of the Offering. The Company has also agreed to file a registration statement providing for the resale of the Common Warrant Shares. Also on November 3, 2026, the Company entered into a placement agency agreement (the “ Placement Agency Agreement ”) with A.G.P./Alliance Global Partners (the “ P"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001520138-26-000457",
+      "filed": "2026-11-05",
+      "form": "424B5",
+      "file_number": "333-296924",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000457/0001520138-26-000457-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000457/bivi-424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "onsiderations even if we believe we have sufficient funds for our current or future operating plans, including through sales under our at-the-market sales agreement with A.G.P. To the extent that additional capital is raised through the sale of equity or convertible debt securities, the issuance of these securities could result in further dil"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "ales under our at-the-market sales agreement with A.G.P. To the extent that additional capital is raised through the sale of equity or convertible debt securities, the issuance of these securities could result in further dilution to our stockholders or result in d"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "less exercise of 380,000 outstanding pre-funded warrants from August 12, 2026 through August 13, 2026, and the sale of 159,940 shares of common stock under our at-the-market sales agreement with A.G.P. during the three months ended September 30,"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "arrants (the “Pre-Funded Warrant Shares” and, together with the Shares and the Pre-Funded Warrants, the “Securities”). In a concurrent private placement (the “Concurrent Private Placement”), we are also selling to the purchasers of Shares and Pre-Funded Warrants in this offering 2,962,500 warrants (the “Common Warrants”) to purchase up to a"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "suant to this prospectus supplement and the accompanying prospectus. We have agreed to file a registration statement providing for the resale of the Common Warrant Shares within 30 calendar days of the date of the Purchase Agreement. See “Concurrent Private Placement Transaction.” Use of proceeds We estimate that the net proceeds fr"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "net proceeds of approximately $140,000",
+          "excerpt": ", 2026, and the sale of 159,940 shares of common stock under our at-the-market sales agreement with A.G.P. during the three months ended September 30, 2026 for net proceeds of approximately $140,000, our as adjusted net tangible book value as of June 30, 2026 would be $11.6 million or $1.33 per share of common st"
+        }
+      ]
+    },
+    {
+      "accession": "0001520138-26-000454",
+      "filed": "2026-11-05",
+      "form": "424B5",
+      "file_number": "333-296924",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000454/0001520138-26-000454-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000454/bivi-424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001520138-26-000450",
+      "filed": "2026-11-04",
+      "form": "424B5",
+      "file_number": "333-296924",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000450/0001520138-26-000450-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000450/bivi-424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001520138-26-000391",
+      "filed": "2026-09-14",
+      "form": "8-K",
+      "file_number": "001-39015",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000391/0001520138-26-000391-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000391/bivi-20260911_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001520138-26-000389",
+      "filed": "2026-09-14",
+      "form": "424B5",
+      "file_number": "333-296924",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000389/0001520138-26-000389-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000389/bivi-424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001520138-26-000350",
+      "filed": "2026-08-14",
+      "form": "S-1/A",
+      "file_number": "333-297552",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000350/0001520138-26-000350-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000350/bivi_s1a3-3.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001520138-26-000332",
+      "filed": "2026-08-13",
+      "form": "10-K",
+      "file_number": "001-39015",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000332/0001520138-26-000332-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000332/bivi-20260630_10kv8.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001520138-26-000313",
+      "filed": "2026-08-06",
+      "form": "S-1/A",
+      "file_number": "333-297552",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000313/0001520138-26-000313-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000313/bivi_s1a2.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001520138-26-000312",
+      "filed": "2026-08-06",
+      "form": "8-K",
+      "file_number": "001-39015",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000312/0001520138-26-000312-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000312/bivi-20260806_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001520138-26-000299",
+      "filed": "2026-07-31",
+      "form": "S-1/A",
+      "file_number": "333-297552",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000299/0001520138-26-000299-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000299/bivi_s1a1.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001520138-26-000276",
+      "filed": "2026-07-17",
+      "form": "S-1",
+      "file_number": "333-297552",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000276/0001520138-26-000276-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000276/bivi_s1.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-002154",
+      "filed": "2026-06-29",
+      "form": "EFFECT",
+      "file_number": "333-296924",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/999999999526002154/9999999995-26-002154-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/999999999526002154/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001520138-26-000244",
+      "filed": "2026-06-18",
+      "form": "S-3",
+      "file_number": "333-296924",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000244/0001520138-26-000244-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000244/bivi_s3.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001520138-26-000154",
+      "filed": "2026-05-11",
+      "form": "10-Q",
+      "file_number": "001-39015",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000154/0001520138-26-000154-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000154/bivi-20260331_10q.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001520138-26-000052",
+      "filed": "2026-02-06",
+      "form": "10-Q",
+      "file_number": "001-39015",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000052/0001520138-26-000052-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000052/bivi-20251231_10q.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-25-003311",
+      "filed": "2025-11-18",
+      "form": "EFFECT",
+      "file_number": "333-288525",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/999999999525003311/9999999995-25-003311-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/999999999525003311/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001520138-25-000352",
+      "filed": "2025-11-13",
+      "form": "8-K",
+      "file_number": "001-39015",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013825000352/0001520138-25-000352-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013825000352/bivi-20251113_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001520138-25-000347",
+      "filed": "2025-11-12",
+      "form": "8-K",
+      "file_number": "001-39015",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013825000347/0001520138-25-000347-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013825000347/bivi-20251110_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001520138-25-000343",
+      "filed": "2025-11-10",
+      "form": "10-Q",
+      "file_number": "001-39015",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013825000343/0001520138-25-000343-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013825000343/bivi-20250930_10q.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001520138-25-000294",
+      "filed": "2025-10-06",
+      "form": "POS AM",
+      "file_number": "333-288525",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013825000294/0001520138-25-000294-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013825000294/bivi_posam.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

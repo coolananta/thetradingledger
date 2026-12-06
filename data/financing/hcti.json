@@ -1,0 +1,394 @@
+{
+  "version": 2,
+  "ticker": "HCTI",
+  "cik": 1839285,
+  "company": "Healthcare Triangle, Inc.",
+  "snapshot_checked_at": "2026-12-03T15:05:56+00:00",
+  "counts": {
+    "primary": 0,
+    "excerpt": 6,
+    "metadata": 19
+  },
+  "term_count": 0,
+  "topics": [
+    "ATM",
+    "Convertible securities",
+    "Equity line",
+    "Offering",
+    "Reverse split",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-11-13",
+  "amount_count": 0,
+  "records": [
+    {
+      "accession": "0001213900-26-123975",
+      "filed": "2026-11-25",
+      "form": "8-K",
+      "file_number": "001-40903",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026123975/0001213900-26-123975-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026123975/ea0313550-8k_healthcare.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-119847",
+      "filed": "2026-11-13",
+      "form": "10-Q",
+      "file_number": "001-40903",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026119847/0001213900-26-119847-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026119847/ea0310042-10q_healthcare.htm",
+      "stage": "Periodic report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "e shares of its common stock up to a value of $ 50,000 (see note 13(D)[iii]). In addition, the Company continues to have access to its At-the-Market Sales Agreement dated November 18, 2025, pursuant to which the Company can issue its common stock at market prices. Accordingly, management has concluded that the Company has sufficient resources"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "additional paid-in capital ( 11 ) 11 - Effects of exchange translation reserve (OCI) - - - - - - - - 197 197 Common stock, pre-funded warrants and preferred stock issued for acquisition (1) - - - - 488,703 - 30,000 - - 30,000 Common stock issued for cash (ATM placements)- gross proceeds received - - - - 172,615 - 10,135 - - 10,135"
+        },
+        {
+          "topic": "Equity line",
+          "excerpt": ") for details on common stock and pre-funded warrants issued in connection with the acquisition. (2) See note 13(A)(ii) for details on equity line of credit – prefunded warrants. (3) During September 2026, pursuant to its previously announced share repurchase program, the Company ex"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "per voting preferred stock - 20,000 shares issued and outstanding as of each of September 30, 2026, and December 31, 2025 - - Series B convertible preferred stock, nil and 1,600,000 shares issued and outstanding as of September 30, 2026, and December 31, 2025, respectively - 7,435 Common stock, par value $ 0.00001 ; 2,000,000,000 authorized; 88"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "n earnings) 2,964 ( 41 ) Closing balance - fair value $ - $ 10,543 C. 2026 Convertible Notes On June 12, 2026, the Company completed a private placement to unrelated institutional investors of 15 % original issue discount senior convertible promissory notes (“2026 Debentures”) with an aggregate principal amount of approximately $ 4,235 for"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "le transaction to repurchase 127,248 shares of its common stock (equivalent to approximately 6,362 shares following the one-for-twenty reverse stock split effective October 26, 2026, before fractional-share adjustments). As of September 30, 2026, the transfer of these shares to the Company remained pending. Upon completion of the transfer, th"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-112972",
+      "filed": "2026-10-27",
+      "form": "8-K",
+      "file_number": "001-40903",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026112972/0001213900-26-112972-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026112972/ea0309716-8k_healthcare.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "to round up to the next whole share, at a participant level. Proportional adjustments have also been made to the Company’s outstanding warrants, stock options, and convertible securities, in each case, in accordance with the terms thereof. The Reverse Stock Split reduced the number of shares of Common Stock issued and outstanding f"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "the Company’s outstanding warrants, stock options, and convertible securities, in each case, in accordance with the terms thereof. The Reverse Stock Split reduced the number of shares of Common Stock issued and outstanding from 17,730,008 to 886,587 shares of Comm"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-112193",
+      "filed": "2026-10-23",
+      "form": "8-K",
+      "file_number": "001-40903",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026112193/0001213900-26-112193-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026112193/ea0309560-8k_healthcare.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-106533",
+      "filed": "2026-10-02",
+      "form": "8-K",
+      "file_number": "001-40903",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026106533/0001213900-26-106533-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026106533/ea0307459-8k_healthcare.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Reverse split",
+          "excerpt": "ts over the prior two-year period with a cumulative ratio of 250 shares or more to one. Specifically, the Company effected a 1-for-249 reverse stock split on August 1, 2025, and a 1-for-60 reverse stock split on February 10, 2026,"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-003111",
+      "filed": "2026-09-30",
+      "form": "EFFECT",
+      "file_number": "333-297397",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/999999999526003111/9999999995-26-003111-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1839285/999999999526003111/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-103624",
+      "filed": "2026-09-25",
+      "form": "POS AM",
+      "file_number": "333-297397",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026103624/0001213900-26-103624-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026103624/ea0306407-posam1_healthcare.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-103604",
+      "filed": "2026-09-25",
+      "form": "8-K",
+      "file_number": "001-40903",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026103604/0001213900-26-103604-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026103604/ea0306547-8k_healthcare.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Equity line",
+          "excerpt": "ptember 22, 2026, Healthcare Triangle, Inc. (“HCTI” or the “Company”), a Delaware corporation, entered into the First Amendment to the Equity Purchase Agreement (the “Amendment”), which amends the Equity Purchase Agreement dated as of June 12, 2026 (the “Equity Purchase Agreement”) with Hudson Global Ventures, LLC, a Nevada limited liability compan"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-097953",
+      "filed": "2026-09-08",
+      "form": "8-K",
+      "file_number": "001-40903",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026097953/0001213900-26-097953-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026097953/ea0304854-8k_healthcare.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-089241",
+      "filed": "2026-08-13",
+      "form": "10-Q",
+      "file_number": "001-40903",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026089241/0001213900-26-089241-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026089241/ea0299879-10q_healthcare.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-082514",
+      "filed": "2026-07-29",
+      "form": "8-K",
+      "file_number": "001-40903",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026082514/0001213900-26-082514-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026082514/ea0299551-8k_healthcare.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-079616",
+      "filed": "2026-07-20",
+      "form": "8-K",
+      "file_number": "001-40903",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026079616/0001213900-26-079616-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026079616/ea0298570-8k_healthcare.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-078700",
+      "filed": "2026-07-16",
+      "form": "424B3",
+      "file_number": "333-297397",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026078700/0001213900-26-078700-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026078700/ea0298207-424b3_healthcare.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-002318",
+      "filed": "2026-07-15",
+      "form": "EFFECT",
+      "file_number": "333-297397",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/999999999526002318/9999999995-26-002318-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1839285/999999999526002318/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-077268",
+      "filed": "2026-07-10",
+      "form": "S-1",
+      "file_number": "333-297397",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026077268/0001213900-26-077268-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026077268/ea0297552-s1_healthcare.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-076690",
+      "filed": "2026-07-09",
+      "form": "RW",
+      "file_number": "333-297283",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026076690/0001213900-26-076690-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026076690/ea0297572-rw_health.htm",
+      "stage": "Withdrawal request",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-075601",
+      "filed": "2026-07-06",
+      "form": "S-3",
+      "file_number": "333-297283",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026075601/0001213900-26-075601-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026075601/ea0297056-s3_healthcare.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-072674",
+      "filed": "2026-06-26",
+      "form": "8-K",
+      "file_number": "001-40903",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026072674/0001213900-26-072674-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026072674/ea0296054-8k_healthcare.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-068871",
+      "filed": "2026-06-15",
+      "form": "8-K",
+      "file_number": "001-40903",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026068871/0001213900-26-068871-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026068871/ea0294780-8k_healthcare.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-056096",
+      "filed": "2026-05-14",
+      "form": "10-Q",
+      "file_number": "001-40903",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026056096/0001213900-26-056096-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026056096/ea0290238-10q_healthcare.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-044671",
+      "filed": "2026-04-16",
+      "form": "10-K/A",
+      "file_number": "001-40903",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026044671/0001213900-26-044671-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026044671/ea0286705-10ka1_healthcare.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-044078",
+      "filed": "2026-04-15",
+      "form": "10-K",
+      "file_number": "001-40903",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026044078/0001213900-26-044078-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026044078/ea0284191-10k_healthcare.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-042597",
+      "filed": "2026-04-10",
+      "form": "8-K",
+      "file_number": "001-40903",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026042597/0001213900-26-042597-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026042597/ea0285959-8k_healthcare.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-041119",
+      "filed": "2026-04-07",
+      "form": "8-K/A",
+      "file_number": "001-40903",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026041119/0001213900-26-041119-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026041119/ea0285446-8ka1_healthcare.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-037401",
+      "filed": "2026-03-31",
+      "form": "424B5",
+      "file_number": "333-276382",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026037401/0001213900-26-037401-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026037401/ea0284441-424b5_health.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

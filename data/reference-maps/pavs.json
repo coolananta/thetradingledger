@@ -1,0 +1,39 @@
+{
+  "ticker": "PAVS",
+  "cik": 1751876,
+  "snapshot": "2026-12-03T15:06:33+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [
+    {
+      "price": "0.2",
+      "unit": "share",
+      "kind": "public offering price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000266/pavs_424b5.htm",
+          "filed": "2026-06-16",
+          "form": "424B5",
+          "coverage": "excerpt",
+          "excerpt": "t” or “Warrant”, and, collectively, the “Pre-Funded Warrants” or “Warrants”; the Class A Ordinary Shares underlying the Warrants, the “Warrant Shares”), at the public offering price of $0.20 per share (the “Offering”). The purchase price of each pre-funded warrant equals the price per share at which Class A ordinary shares",
+          "match": "public offering price of $0.20 per share"
+        }
+      ]
+    }
+  ],
+  "scale": {},
+  "split_leads": [
+    {
+      "filed": "2026-08-14",
+      "form": "20-F",
+      "source": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000454/pavs_20f.htm",
+      "excerpt": "arch 22, 2026. As of the termination date, the Company had sold approximately 4,900 Class A Ordinary Shares, adjusted for the 1-for-12 reverse share split effective March 31, 2026 and for the 1-for-100 reverse share split effective June 29, 2026, under the sales agreement. A copy of the sales agreement was filed as Exhibit 1.1 to the Current"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 1
+}

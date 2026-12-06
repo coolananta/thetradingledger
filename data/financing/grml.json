@@ -1,0 +1,425 @@
+{
+  "version": 2,
+  "ticker": "GRML",
+  "cik": 1907223,
+  "company": "Greenland Mines Ltd",
+  "snapshot_checked_at": "2026-12-02T10:57:19+00:00",
+  "counts": {
+    "primary": 1,
+    "excerpt": 6,
+    "metadata": 18
+  },
+  "term_count": 0,
+  "topics": [
+    "ATM",
+    "Convertible securities",
+    "Offering",
+    "Resale",
+    "Reverse split",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-11-30",
+  "amount_count": 0,
+  "records": [
+    {
+      "accession": "0001213900-26-124956",
+      "filed": "2026-11-30",
+      "form": "8-K",
+      "file_number": "001-41340",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026124956/0001213900-26-124956-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026124956/ea0313941-8k_greenland.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "the Act: Title of Each Class Trading Symbol(s) Name of Each Exchange on Which Registered Common Stock GRML The Nasdaq Stock Market LLC Warrants GRMLW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter)"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-122744",
+      "filed": "2026-11-20",
+      "form": "8-K",
+      "file_number": "001-41340",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026122744/0001213900-26-122744-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026122744/ea0313126-8k_greenland.htm",
+      "stage": "Current report",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "the Act: Title of Each Class Trading Symbol(s) Name of Each Exchange on Which Registered Common Stock GRML The Nasdaq Stock Market LLC Warrants GRMLW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter)"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "enting an aggregate purchase price of $8,993,787.90. The Repurchase Agreements contain customary representations and warranties by the selling stockholders regarding their authority to enter into the agreements, ownership of the shares being repurchased, and investment sophistication The shares of Series C Preferred Stock being repurchased wer"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-074054",
+      "filed": "2026-11-16",
+      "form": "10-Q",
+      "file_number": "001-41340",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000162828026074054/0001628280-26-074054-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000162828026074054/grml-20260930.htm",
+      "stage": "Periodic report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "et cash used in investing activities $ ( 20,923,643 ) $ - CASH FLOWS FROM FINANCING ACTIVITIES: Proceeds from registered offerings and at-the-market sales of common stock and warrants, net of issuance costs 77,972,133 5,300 Proceeds from private placements and other issuances of equity securities, net of issuance costs 11,500,000 12,394,218 P"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "20,923,643 ) $ - CASH FLOWS FROM FINANCING ACTIVITIES: Proceeds from registered offerings and at-the-market sales of common stock and warrants, net of issuance costs 77,972,133 5,300 Proceeds from private placements and other issuances of equity securities, net of issuance costs 11,500,000 12,394,218 Proceeds from exercise of warr"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "95,500 Issuance of shares for note payable conversions 29,168 3 - - 466,166 - - 466,169 Issuance of equity warrants in connection with convertible debt - - - - 679,577 - - 679,577 Termination of shares issued during merger under FPA agreement - - - - 46,100 - - 46,100 Net loss - - - - - - ( 2,116,726 ) ( 2,116,726 ) Balance, March 31, 2025"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "22 ) $ - Transfer to Level 2 $ ( 392,199 ) $ - Derivative liabilities, September 30 $ - $ 53,000 The warrants issued in the March 2026 Private Placement (the “Private Placement Warrants”) were classified in Level 3 until their exercise on September 22, 2026 because the Black-Scholes option pricing model used to determine their fair value re"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "ding as of January 1, 2025 and all share amounts through June 30, 2026 have been retroactively restated for the effect of the 1-for-50 reverse stock split effective August 24, 2026. Fractional shares were rounded up and are included in the restated share amounts See accompanying notes to the unaudited condensed consolidated financial statemen"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-119002",
+      "filed": "2026-11-12",
+      "form": "8-K",
+      "file_number": "001-41340",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026119002/0001213900-26-119002-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026119002/ea0312080-8k_greenland.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "the Act: Title of Each Class Trading Symbol(s) Name of Each Exchange on Which Registered Common Stock GRML The Nasdaq Stock Market LLC Warrants GRMLW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter)"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-003424",
+      "filed": "2026-11-03",
+      "form": "EFFECT",
+      "file_number": "333-299645",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/999999999526003424/9999999995-26-003424-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/999999999526003424/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-112563",
+      "filed": "2026-10-26",
+      "form": "S-1",
+      "file_number": "333-299645",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026112563/0001213900-26-112563-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026112563/ea0309329-s1_greenland.htm",
+      "stage": "Registration filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "ill go to the Selling Stockholders; provided that the Company will receive the exercise price paid by a holder upon an exercise of any Warrants. We expect that the Selling Stockholders will sell their Shares as described under “Plan of Distribution.” The Selling Stockholders will pay any underwriting discounts and commissions and e"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "ered by this prospectus will go to the Selling Stockholders; provided that the Company will receive the exercise price paid by a holder upon an exercise of any Warrants. We expect that the Selling Stockholders will sell their Shares as described und"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-106394",
+      "filed": "2026-10-02",
+      "form": "8-K",
+      "file_number": "001-41340",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026106394/0001213900-26-106394-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026106394/ea0307566-8k_greenland.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "the Act: Title of Each Class Trading Symbol(s) Name of Each Exchange on Which Registered Common Stock GRML The Nasdaq Stock Market LLC Warrants GRMLW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter)"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "orp.). During his tenure as Chief Executive Officer, he led a restructuring of the company and subsequently completed a US$425 million private placement in connection with the launch of its Ethereum treasury strategy. He has also served on the boards of Goldgroup Mining Inc. (NYSE American/TSXV: GORO) and Flair Airlines Ltd. At Goldgroup Mi"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-104114",
+      "filed": "2026-09-28",
+      "form": "424B5",
+      "file_number": "333-288533",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026104114/0001213900-26-104114-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026104114/ea0306753-424b5_green.htm",
+      "stage": "Prospectus filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "REGARDING FORWARD-LOOKING STATEMENTS 3 USE OF PROCEEDS 3 DESCRIPTION OF COMMON STOCK 4 DESCRIPTION OF PREFERRED STOCK 5 DESCRIPTION OF WARRANTS 7 DESCRIPTION OF UNITS 9 ANTI-TAKEOVER EFFECTS OF THE CHARTER AND THE BYLAWS 10 LEGAL OWNERSHIP OF SECURITIES 11 PLAN OF DISTRIBUTION 14 LEGAL MATTERS 16 EXPERTS 16 WHERE YOU CAN FIND ADDIT"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "ficient funds for our current or future operating plans. To the extent that additional capital is raised through the sale of equity or convertible debt securities, the issuance of these securities could result in further dilution to our stockholders. Unless otherwise indicated, all information contained in this prospectus supplement assume"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "dated July 25, 2025) 1,320,000 Shares of Common Stock GREENLAND MINES LTD We are offering to certain investors (the “Investors”) in a registered direct offering, 1,320,000 shares of our common stock, par value $0.0001 per share (“Common Stock”), pursuant to this prospectus supplement, the accompanying base prospectus, and a securities purchase agre"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "well as diseases in larger patient populations. The following table describes our α-Klotho product pipeline. S- 1 Recent Developments Reverse Stock Split On August 24, 2026, we filed an amendment to our amended and restated certificate of incorporation, as amended, with the Secretary of State of the State of Delaware to effect a reverse stoc"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-104099",
+      "filed": "2026-09-28",
+      "form": "8-K",
+      "file_number": "001-41340",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026104099/0001213900-26-104099-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026104099/ea0306751-8k_greenland.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-102710",
+      "filed": "2026-09-23",
+      "form": "424B5",
+      "file_number": "333-288533",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026102710/0001213900-26-102710-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026102710/ea0306362-424b5_green.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-102691",
+      "filed": "2026-09-23",
+      "form": "8-K",
+      "file_number": "001-41340",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026102691/0001213900-26-102691-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026102691/ea0306408-8k_greenland.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-102411",
+      "filed": "2026-09-23",
+      "form": "424B5",
+      "file_number": "333-288533",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026102411/0001213900-26-102411-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026102411/ea0306359-424b5_greenland.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-099294",
+      "filed": "2026-09-11",
+      "form": "8-K",
+      "file_number": "001-41340",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026099294/0001213900-26-099294-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026099294/ea0305282-8k_greenland.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-097770",
+      "filed": "2026-09-04",
+      "form": "8-K",
+      "file_number": "001-41340",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026097770/0001213900-26-097770-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026097770/ea0304732-8k_greenland.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-094429",
+      "filed": "2026-08-27",
+      "form": "8-K",
+      "file_number": "001-41340",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026094429/0001213900-26-094429-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026094429/ea0303537-8k_greenland.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-094216",
+      "filed": "2026-08-27",
+      "form": "424B5",
+      "file_number": "333-288533",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026094216/0001213900-26-094216-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026094216/ea0303562-424b5_green.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-093597",
+      "filed": "2026-08-25",
+      "form": "424B5",
+      "file_number": "333-288533",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026093597/0001213900-26-093597-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026093597/ea0303382-424b5_green.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-093122",
+      "filed": "2026-08-24",
+      "form": "8-K",
+      "file_number": "001-41340",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026093122/0001213900-26-093122-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026093122/ea0303162-8k_greenland.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-093106",
+      "filed": "2026-08-24",
+      "form": "424B5",
+      "file_number": "333-288533",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026093106/0001213900-26-093106-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026093106/ea0303090-424b5_greenland.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-090821",
+      "filed": "2026-08-17",
+      "form": "10-Q",
+      "file_number": "001-41340",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026090821/0001213900-26-090821-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026090821/ea0298606-10q_greenland.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-090289",
+      "filed": "2026-08-14",
+      "form": "10-Q/A",
+      "file_number": "001-41340",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026090289/0001213900-26-090289-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026090289/ea0301759-10qa1_greenland.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-090213",
+      "filed": "2026-08-14",
+      "form": "10-K/A",
+      "file_number": "001-41340",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026090213/0001213900-26-090213-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026090213/ea0301758-10ka1_greenland.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-087103",
+      "filed": "2026-08-10",
+      "form": "8-K",
+      "file_number": "001-41340",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026087103/0001213900-26-087103-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026087103/ea0301192-8k_greenland.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-080649",
+      "filed": "2026-07-23",
+      "form": "8-K",
+      "file_number": "001-41340",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026080649/0001213900-26-080649-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026080649/ea0298948-8k_greenland.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-080040",
+      "filed": "2026-07-21",
+      "form": "8-K",
+      "file_number": "001-41340",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026080040/0001213900-26-080040-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026080040/ea0298725-8k_greenland.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

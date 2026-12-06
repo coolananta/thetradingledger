@@ -1,0 +1,414 @@
+{
+  "version": 2,
+  "ticker": "WHLR",
+  "cik": 1527541,
+  "company": "Wheeler Real Estate Investment Trust, Inc.",
+  "snapshot_checked_at": "2026-12-03T15:06:25+00:00",
+  "counts": {
+    "primary": 3,
+    "excerpt": 3,
+    "metadata": 19
+  },
+  "term_count": 0,
+  "topics": [
+    "Convertible securities",
+    "Offering",
+    "Resale",
+    "Reverse split"
+  ],
+  "latest_evidence": "2026-11-24",
+  "amount_count": 0,
+  "records": [
+    {
+      "accession": "0001527541-26-000475",
+      "filed": "2026-11-24",
+      "form": "424B3",
+      "file_number": "333-298634",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000475/0001527541-26-000475-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000475/areversestocksplitnovember.htm",
+      "stage": "Prospectus filing",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Convertible securities",
+          "excerpt": "n Stock, $0.01 par value per share WHLR Nasdaq Capital Market Series B Preferred Stock WHLRP Nasdaq Capital Market Series D Cumulative Convertible Preferred Stock WHLRD Nasdaq Capital Market 7.00% Subordinated Convertible Notes due 2031 WHLRL Nasdaq Capital Market Item 3.03. Material Modification to Rights of Security Holders. To the extent req"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "f Series B Preferred Stock, without par value (the “ Series B Preferred Stock ”), of Wheeler Real Estate Investment Trust, Inc. by the selling stockholders identified in the Prospectus. Terms used but not defined in this Prospectus Supplement have the meanings ascribed to them in the Prospectus. We have attached to this Prospectus Supplement o"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "y reference. Item 5.03. Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year. Charter Amendments for One-for -Four Reverse Stock Split O n November 24, 2026 , in connection with a one- for-four reve rse stock split (the “ Reverse Stock Split ”) of the common stock, $0.01 par value per share (the \"Common Stock\"), of Wheeler"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001527541-26-000473",
+      "filed": "2026-11-24",
+      "form": "424B3",
+      "file_number": "333-299965",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000473/0001527541-26-000473-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000473/areversestocksplitnovember.htm",
+      "stage": "Prospectus filing",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Convertible securities",
+          "excerpt": "n Stock, $0.01 par value per share WHLR Nasdaq Capital Market Series B Preferred Stock WHLRP Nasdaq Capital Market Series D Cumulative Convertible Preferred Stock WHLRD Nasdaq Capital Market 7.00% Subordinated Convertible Notes due 2031 WHLRL Nasdaq Capital Market Item 3.03. Material Modification to Rights of Security Holders. To the extent req"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "y reference. Item 5.03. Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year. Charter Amendments for One-for -Four Reverse Stock Split O n November 24, 2026 , in connection with a one- for-four reve rse stock split (the “ Reverse Stock Split ”) of the common stock, $0.01 par value per share (the \"Common Stock\"), of Wheeler"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001527541-26-000471",
+      "filed": "2026-11-24",
+      "form": "424B3",
+      "file_number": "333-256699",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000471/0001527541-26-000471-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000471/areversestocksplitnovember.htm",
+      "stage": "Prospectus filing",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Convertible securities",
+          "excerpt": "e issuance from time to time by Wheeler Real Estate Investment Trust, Inc. of our Series B Preferred Stock and our Series D Cumulative Convertible Preferred Stock as interest payment on our 7.00% Subordinated Convertible Notes due 2031. Terms used but not defined in this Prospectus Supplement have the meanings ascribed to them in the Prospectus"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "y reference. Item 5.03. Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year. Charter Amendments for One-for -Four Reverse Stock Split O n November 24, 2026 , in connection with a one- for-four reve rse stock split (the “ Reverse Stock Split ”) of the common stock, $0.01 par value per share (the \"Common Stock\"), of Wheeler"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001527541-26-000469",
+      "filed": "2026-11-24",
+      "form": "8-K",
+      "file_number": "001-35713",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000469/0001527541-26-000469-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000469/whlr-20261124.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Convertible securities",
+          "excerpt": "n Stock, $0.01 par value per share WHLR Nasdaq Capital Market Series B Preferred Stock WHLRP Nasdaq Capital Market Series D Cumulative Convertible Preferred Stock WHLRD Nasdaq Capital Market 7.00% Subordinated Convertible Notes due 2031 WHLRL Nasdaq Capital Market Item 3.03. Material Modification to Rights of Security Holders. To the extent req"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "y reference. Item 5.03. Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year. Charter Amendments for One-for -Four Reverse Stock Split O n November 24, 2026 , in connection with a one- for-four reve rse stock split (the “ Reverse Stock Split ”) of the common stock, $0.01 par value per share (the \"Common Stock\"), of Wheeler"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001527541-26-000467",
+      "filed": "2026-11-20",
+      "form": "424B3",
+      "file_number": "333-298634",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000467/0001527541-26-000467-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000467/a8-kmicnotesnovember202026.htm",
+      "stage": "Prospectus filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Convertible securities",
+          "excerpt": "n Stock, $0.01 par value per share WHLR Nasdaq Capital Market Series B Preferred Stock WHLRP Nasdaq Capital Market Series D Cumulative Convertible Preferred Stock WHLRD Nasdaq Capital Market 7.00% Subordinated Convertible Notes due 2031 WHLRL Nasdaq Capital Market Item 1.01 Entry into a Material Definitive Agreement. Note Purchase Agreements As"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "ce into this Item 2.03. Item 3.02 Unregistered Sales of Equity Securities. The disclosures set forth in Item 1.01 above related to the private placement are incorporated by reference into this Item 3.02. The offer, sale and issuance of the Notes have not been and will not be registered under the Securities Act of 1933, as amended (the “Secu"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "f Series B Preferred Stock, without par value (the “ Series B Preferred Stock ”), of Wheeler Real Estate Investment Trust, Inc. by the selling stockholders identified in the Prospectus. Terms used but not defined in this Prospectus Supplement have the meanings ascribed to them in the Prospectus. We have attached to this Prospectus Supplement o"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001527541-26-000465",
+      "filed": "2026-11-20",
+      "form": "424B3",
+      "file_number": "333-299965",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000465/0001527541-26-000465-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000465/a8-kmicnotesnovember202026.htm",
+      "stage": "Prospectus filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Convertible securities",
+          "excerpt": "n Stock, $0.01 par value per share WHLR Nasdaq Capital Market Series B Preferred Stock WHLRP Nasdaq Capital Market Series D Cumulative Convertible Preferred Stock WHLRD Nasdaq Capital Market 7.00% Subordinated Convertible Notes due 2031 WHLRL Nasdaq Capital Market Item 1.01 Entry into a Material Definitive Agreement. Note Purchase Agreements As"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "ce into this Item 2.03. Item 3.02 Unregistered Sales of Equity Securities. The disclosures set forth in Item 1.01 above related to the private placement are incorporated by reference into this Item 3.02. The offer, sale and issuance of the Notes have not been and will not be registered under the Securities Act of 1933, as amended (the “Secu"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "e with Nasdaq Listing Rule 5635(d) (the “Stockholder Approval”), and (ii) the effectiveness of the registration statement covering the resale of all of the shares of Common Stock issuable pursuant to the Notes (the “Amortization Stock”)) have been satisfied. As of the date of this Current Report on Form 8-K, the Company has entered"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001527541-26-000463",
+      "filed": "2026-11-20",
+      "form": "424B3",
+      "file_number": "333-256699",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000463/0001527541-26-000463-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000463/a8-kmicnotesnovember202026.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001527541-26-000461",
+      "filed": "2026-11-20",
+      "form": "8-K",
+      "file_number": "001-35713",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000461/0001527541-26-000461-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000461/whlr-20261120.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001527541-26-000458",
+      "filed": "2026-11-19",
+      "form": "424B3",
+      "file_number": "333-298634",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000458/0001527541-26-000458-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000458/awhlrlinterestpaymentq42026.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001527541-26-000456",
+      "filed": "2026-11-19",
+      "form": "424B3",
+      "file_number": "333-299965",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000456/0001527541-26-000456-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000456/awhlrlinterestpaymentq42026.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001527541-26-000454",
+      "filed": "2026-11-19",
+      "form": "424B3",
+      "file_number": "333-256699",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000454/0001527541-26-000454-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000454/awhlrlinterestpaymentq42026.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001527541-26-000452",
+      "filed": "2026-11-19",
+      "form": "8-K",
+      "file_number": "001-35713",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000452/0001527541-26-000452-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000452/whlr-20261118.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-003577",
+      "filed": "2026-11-18",
+      "form": "EFFECT",
+      "file_number": "333-299965",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/999999999526003577/9999999995-26-003577-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/999999999526003577/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001527541-26-000450",
+      "filed": "2026-11-18",
+      "form": "424B3",
+      "file_number": "333-298634",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000450/0001527541-26-000450-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000450/a8-kmicnotes.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001527541-26-000448",
+      "filed": "2026-11-18",
+      "form": "424B3",
+      "file_number": "333-296944",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000448/0001527541-26-000448-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000448/a8-kmicnotes.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001527541-26-000446",
+      "filed": "2026-11-18",
+      "form": "424B3",
+      "file_number": "333-256699",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000446/0001527541-26-000446-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000446/a8-kmicnotes.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001527541-26-000444",
+      "filed": "2026-11-18",
+      "form": "8-K",
+      "file_number": "001-35713",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000444/0001527541-26-000444-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000444/whlr-20261117.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-121755",
+      "filed": "2026-11-18",
+      "form": "424B3",
+      "file_number": "333-299965",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000121390026121755/0001213900-26-121755-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000121390026121755/ea0312718-424b3_wheeler.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001527541-26-000441",
+      "filed": "2026-11-09",
+      "form": "424B3",
+      "file_number": "333-298634",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000441/0001527541-26-000441-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000441/a8-kexchangenovember32026.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001527541-26-000439",
+      "filed": "2026-11-09",
+      "form": "424B3",
+      "file_number": "333-296944",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000439/0001527541-26-000439-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000439/a8-kexchangenovember32026.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001527541-26-000437",
+      "filed": "2026-11-09",
+      "form": "424B3",
+      "file_number": "333-256699",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000437/0001527541-26-000437-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000437/a8-kexchangenovember32026.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001527541-26-000435",
+      "filed": "2026-11-09",
+      "form": "8-K",
+      "file_number": "001-35713",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000435/0001527541-26-000435-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000435/whlr-20261103.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001527541-26-000433",
+      "filed": "2026-11-06",
+      "form": "424B3",
+      "file_number": "333-298634",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000433/0001527541-26-000433-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000433/aredemptionupdatenovember5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001527541-26-000431",
+      "filed": "2026-11-06",
+      "form": "424B3",
+      "file_number": "333-296944",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000431/0001527541-26-000431-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000431/aredemptionupdatenovember5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001527541-26-000429",
+      "filed": "2026-11-06",
+      "form": "424B3",
+      "file_number": "333-256699",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000429/0001527541-26-000429-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000429/aredemptionupdatenovember5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

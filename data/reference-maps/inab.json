@@ -1,0 +1,61 @@
+{
+  "ticker": "INAB",
+  "cik": 1740279,
+  "snapshot": "2026-12-04T20:53:38+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [
+    {
+      "price": "0.0001",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526249564/d18796d424b5.htm",
+          "filed": "2026-06-01",
+          "form": "424B5",
+          "coverage": "excerpt",
+          "excerpt": "price of $26.56 per share; • 9,620,002 shares of our common stock issuable upon the exercise of outstanding pre-funded warrants as of March 31, 2026, with a weighted-average exercise price of $0.0001 per share; • 995,827 shares of our common stock issuable upon the exercise of outstanding Series B warrants and Series C warrants as o",
+          "match": "exercise price of $0.0001 per share"
+        }
+      ]
+    },
+    {
+      "price": "26.56",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526249564/d18796d424b5.htm",
+          "filed": "2026-06-01",
+          "form": "424B5",
+          "coverage": "excerpt",
+          "excerpt": ", 2026, with a weighted-average exercise price of $26.56 per share; • 9,620,002 shares of our common stock issuable upon the exercise of outstanding pre-funded warrants as of March 31, 2026,",
+          "match": "exercise price of $26.56 per share"
+        }
+      ]
+    }
+  ],
+  "scale": {},
+  "split_leads": [
+    {
+      "filed": "2026-11-05",
+      "form": "10-Q",
+      "source": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526449876/inab-20260930.htm",
+      "excerpt": "All share amounts and per share amounts disclosed in this Quarterly Report on Form 10-Q have been restated to reflect a one-for-thirty reverse stock split effected in June 2025. See Note 1, Organization and Nature of Operations, for details. The accompanying notes are an integral part of these unaudited condensed financial statements. 3 IN8BI"
+    },
+    {
+      "filed": "2026-08-06",
+      "form": "10-Q",
+      "source": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526338012/inab-20260630.htm",
+      "excerpt": "All share amounts and per share amounts disclosed in this Quarterly Report on Form 10-Q have been restated to reflect a one-for-thirty reverse stock split effected in June 2025. See Note 1, Organization and Nature of Operations, for details. The accompanying notes are an integral part of these unaudited condensed financial statements. 3 IN8BI"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 2
+}

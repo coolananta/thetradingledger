@@ -1,0 +1,71 @@
+{
+  "ticker": "WFF",
+  "cik": 1980210,
+  "snapshot": "2026-12-04T20:53:43+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [
+    {
+      "price": "0.001",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026112759/ea0309803-6k_wfholding.htm",
+          "filed": "2026-10-27",
+          "form": "6-K",
+          "coverage": "excerpt",
+          "excerpt": "h a par value of $0.00025 per share (each, an “Ordinary Share”) or in lieu thereof, one pre-funded warrant (each, a “Pre-Funded Warrant”) to purchase one Ordinary Share at an exercise price of $0.001 per share, and (ii) one warrant (each, a “Warrant” and, collectively with the Ordinary Shares, the Pre-Funded Warrants and the Ordinar",
+          "match": "exercise price of $0.001 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026111403/ea0309289-6k_wfholding.htm",
+          "filed": "2026-10-21",
+          "form": "6-K",
+          "coverage": "excerpt",
+          "excerpt": "h a par value of $0.00025 per share (each, an “Ordinary Share”) or in lieu thereof, one pre-funded warrant (each, a “Pre-Funded Warrant”) to purchase one Ordinary Share at an exercise price of $0.001 per share, and (ii) one warrant (each, a “Warrant” and, collectively with the Ordinary Shares, the Pre-Funded Warrants and the Ordinar",
+          "match": "exercise price of $0.001 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026109881/ea0308720-6k_wfholding.htm",
+          "filed": "2026-10-15",
+          "form": "6-K",
+          "coverage": "excerpt",
+          "excerpt": "h a par value of $0.00025 per share (each, an “Ordinary Share”) or in lieu thereof, one pre-funded warrant (each, a “Pre-Funded Warrant”) to purchase one Ordinary Share at an exercise price of $0.001 per share, and (ii) one warrant (each, a “Warrant” and, collectively with the Ordinary Shares, the Pre-Funded Warrants and the Ordinar",
+          "match": "exercise price of $0.001 per share"
+        }
+      ]
+    },
+    {
+      "price": "1.5",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026109881/ea0308720-6k_wfholding.htm",
+          "filed": "2026-10-15",
+          "form": "6-K",
+          "coverage": "excerpt",
+          "excerpt": "at a purchase price of $1.50 per Unit (or $1.499 per Unit including a Pre-Funded Warrant) in a registered direct offering (such offering, the “Offering”). Each Warrant has an exercise price of $1.50 per Ordinary Share, is exercisable immediately upon issuance and will expire on October 14, 2027. The Warrants include provisions for cashless",
+          "match": "exercise price of $1.50 per Ordinary Share"
+        }
+      ]
+    }
+  ],
+  "scale": {},
+  "split_leads": [
+    {
+      "filed": "2026-10-15",
+      "form": "424B5",
+      "source": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026109619/ea0308716-424b5_wfholding.htm",
+      "excerpt": "are. We previously received a notification from Nasdaq in October 2025 regarding a minimum bid price deficiency and effected a 1-for-5 reverse share split in April 2026. In addition, to maintain a listing on the Nasdaq Capital Market, we must satisfy minimum financial and other continued listing requirements and standards, including those reg"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 2
+}

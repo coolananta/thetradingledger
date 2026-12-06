@@ -1,0 +1,22 @@
+{
+  "ticker": "MEDS",
+  "cik": 2030763,
+  "snapshot": "2026-12-03T15:06:27+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [],
+  "scale": {},
+  "split_leads": [
+    {
+      "filed": "2026-11-17",
+      "form": "424B5",
+      "source": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226052900/form424b5.htm",
+      "excerpt": "f 1-to-1,677,000, resulting in 191,458,151 shares of issued and outstanding shares of Common Stock. On December 5, 2024, we effected a reverse stock split of all issued and outstanding shares of Common Stock at a ratio of 1-for-3.75, resulting in 51,055,508 shares of issued and outstanding shares of Common Stock. On February 24, 2025, we clos"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 0
+}

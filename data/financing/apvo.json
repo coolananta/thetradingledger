@@ -1,0 +1,455 @@
+{
+  "version": 2,
+  "ticker": "APVO",
+  "cik": 1671584,
+  "company": "Aptevo Therapeutics Inc.",
+  "snapshot_checked_at": "2026-12-04T20:53:52+00:00",
+  "counts": {
+    "primary": 0,
+    "excerpt": 7,
+    "metadata": 18
+  },
+  "term_count": 0,
+  "topics": [
+    "ATM",
+    "Convertible securities",
+    "Equity line",
+    "Offering",
+    "Resale",
+    "Reverse split",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-12-03",
+  "amount_count": 3,
+  "records": [
+    {
+      "accession": "0001193125-26-486942",
+      "filed": "2026-12-03",
+      "form": "424B4",
+      "file_number": "333-300184",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526486942/0001193125-26-486942-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526486942/apvo-2026-_november_424b.htm",
+      "stage": "Prospectus filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "re exercised, converted or exchanged, stockholders may experience further dilution. For example, on April 28, 2025, we entered into an At The Market Offering Agreement (the “Sales Agreement”) with Roth Capital Partners (“Roth”). The Sales Agreement provides that, upon the terms and subject to the conditions set forth therein, we may issue and se"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "Rule 424(b)(3) Registration No. 333-300184 PROSPECTUS Up to 13,888,890 Shares of Common Stock Issuable Upon the Exercise of Inducement Warrants This prospectus relates to the resale from time to time by certain selling stockholders named herein (the “Selling Stockholders”) of up to 13,888,890 shares of Common Stock, par value $0.00"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "s of Common Stock Issuable Upon the Exercise of Inducement Warrants This prospectus relates to the resale from time to time by certain selling stockholders named herein (the “Selling Stockholders”) of up to 13,888,890 shares of Common Stock, par value $0.001 per share (“Common Stock”), of Aptevo"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "exercise prices ranging from $428.40 to $17,982 per share. 2025 Equity Offerings and Common Warrants On April 4, 2025, we completed a registered direct offering and a concurrent private placement (the “April 4, 2025 Offering”), in which we issued 4,901 shares of common stock and accompanying common warrants to purchase up to an aggregate of 9,803 s"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "r ended September 30, 2026 and we believe we are in compliance with the Stockholders’ Equity Rule. On December 29, 2025, we effected a reverse stock split of our Common Stock at the reverse split ratio of 1-for-18. Nasdaq requires that we maintain a minimum closing bid price of $1.00 per share, among other requirements. If the closing bid pri"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-003679",
+      "filed": "2026-12-02",
+      "form": "EFFECT",
+      "file_number": "333-300184",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671584/999999999526003679/9999999995-26-003679-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671584/999999999526003679/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-470268",
+      "filed": "2026-11-20",
+      "form": "S-1",
+      "file_number": "333-300184",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526470268/0001193125-26-470268-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526470268/apvo-20261120.htm",
+      "stage": "Registration filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "re exercised, converted or exchanged, stockholders may experience further dilution. For example, on April 28, 2025, we entered into an At The Market Offering Agreement (the “Sales Agreement”) with Roth Capital Partners (“Roth”). The Sales Agreement provides that, upon the terms and subject to the conditions set forth therein, we may issue and se"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "etion, Dated November 20, 2026 PRELIMINARY PROSPECTUS Up to 13,888,890 Shares of Common Stock Issuable Upon the Exercise of Inducement Warrants This prospectus relates to the resale from time to time by certain selling stockholders named herein (the “Selling Stockholders”) of up to 13,888,890 shares of Common Stock, par value $0.00"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "s of Common Stock Issuable Upon the Exercise of Inducement Warrants This prospectus relates to the resale from time to time by certain selling stockholders named herein (the “Selling Stockholders”) of up to 13,888,890 shares of Common Stock, par value $0.001 per share (“Common Stock”), of Aptevo"
+        },
+        {
+          "topic": "Equity line",
+          "excerpt": "the Securities Act afforded by Section 4(a)(2) and/or Regulation D of the Securities Act. On June 16, 2025, we entered into a standby equity purchase agreement with YA II PN, LTD., a Cayman Islands exempt limited company (“YA” and the standby equity purchase agreement, the “June 2025 Purchase Agreement”), pursuant to which we have the right to sel"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "exercise prices ranging from $428.40 to $17,982 per share. 2025 Equity Offerings and Common Warrants On April 4, 2025, we completed a registered direct offering and a concurrent private placement (the “April 4, 2025 Offering”), in which we issued 4,901 shares of common stock and accompanying common warrants to purchase up to an aggregate of 9,803 s"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "r ended September 30, 2026 and we believe we are in compliance with the Stockholders’ Equity Rule. On December 29, 2025, we effected a reverse stock split of our Common Stock at the reverse split ratio of 1-for-18. Nasdaq requires that we maintain a minimum closing bid price of $1.00 per share, among other requirements. If the closing bid pri"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-462265",
+      "filed": "2026-11-16",
+      "form": "10-Q",
+      "file_number": "001-37746",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526462265/0001193125-26-462265-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526462265/apvo-20260930.htm",
+      "stage": "Periodic report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "kville in connection with both the First SEPA and Second SEPA, compared to $ 0.4 million for the nine months ended September 30, 2025. At The Market Offering Agreement On April 28, 2025, we entered into an At The Market Offering Agreement (the “ATM Agreement”) with Roth Capital Partners, LLC, as sales agent (“Roth”), for an aggregate offering pr"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "and equipment $ ( 156 ) — Net cash from investing activities ( 156 ) — Financing Activities Proceeds from issuance of common stock and warrants exercise, net of issuance costs (1) 5,917 32,703 Payments in lieu of fractional shares ( 1 ) — Net cash provided by financing activities 5,916 32,703 Increase (decrease) in cash and cash eq"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "hment of other activities that may be necessary to commercialize our product candidates, if approved. The sale of additional equity or convertible debt securities may result in additional dilution to our stockholders. If we raise additional funds through the issuance of debt securities or preferred stock or through credit facilities, these"
+        },
+        {
+          "topic": "Equity line",
+          "excerpt": "million. We have suffered recurring losses from operations and negative cash flows from operating activities. We entered into Standby Equity Purchase Agreements with YA II PN, LTD., a Cayman Islands exempted limited partnership (“Yorkville”), dated June 16, 2025 (the “First SEPA”) and January 8, 2026 (the “Second SEPA” and, together with the First"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "chase agreement with Niowave, and $ 2.3 million from SEPAs, less $ 0.4 million of issuance costs related to the warrant inducement and private placement and $ 0.9 million of fees related to the SEPAs. The accompanying notes are an integral part of these unaudited condensed consolidated financial statements. 5 Aptevo Therapeutics Inc. CONDEN"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "2026. Pursuant to the Registration Rights Agreement, we filed a registration statement on Form S-1 on August 21, 2026 to register the resale of an aggregate of 6,444,858 shares of common stock, consisting of the shares of common stock and the shares underlying the Inducement Warrants and the PIPE Warrants, which was declared effect"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "— — — — Issuances of common stock (3) 175,070 15 14,349 — 14,364 Payment in lieu of fractional shares in connection with the 1-for-20 reverse stock split effected on May 23, 2025 ( 1 ) — — — — Stock-based compensation — — ( 163 ) — ( 163 ) Net loss for the period — — — ( 6,204 ) ( 6,204 ) Balance at June 30, 2025 179,120 99 266,614 ( 260,189"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $ 1.0 million",
+          "excerpt": "al Cash Flow Information Warrant modification - incremental value — $ 586 Noncash equity issuance cost and deemed dividend $ ( 3,922 ) $ ( 1,479 ) (1) Includes gross proceeds of $ 1.0 million from warrant inducement, $ 3.5 million from the exercise of pre-funded"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $ 0.6 million",
+          "excerpt": "rse stock split effected on December 29, 2025. (2) Includes gross proceeds of $ 0.6 million from the Second SEPA, $ 4.5 million from the warrant inducement and private placement less issuance cost of $ 0.8 million. (3) Includes gross proceed"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $ 5.8 million",
+          "excerpt": "oceeds of $ 0.6 million from the Second SEPA, $ 4.5 million from the warrant inducement and private placement less issuance cost of $ 0.8 million. (3) Includes gross proceeds of $ 5.8 million less issuance costs of $ 1.3 million, which includes $ 0.5 million warrant modification incremental fair value. The accompanying notes are an integ"
+        }
+      ]
+    },
+    {
+      "accession": "0001193125-26-462254",
+      "filed": "2026-11-16",
+      "form": "8-K",
+      "file_number": "001-37746",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526462254/0001193125-26-462254-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526462254/apvo-20261116.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-458751",
+      "filed": "2026-11-12",
+      "form": "8-K",
+      "file_number": "001-37746",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526458751/0001193125-26-458751-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526458751/apvo-20261111.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "t. ☐ Item 1.01 Entry into a Material Definitive Agreement. On November 11, 2026, Aptevo Therapeutics Inc. (the “Company”) entered into Warrant Inducement and Reload Letters (the “Inducement Letters”) with certain holders (the “Holders”) of the Company’s inducement common stock purchase warrants and PIPE common stock purchase warra"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "eport is incorporated herein by reference. The Inducement Warrants and the Inducement Warrant Shares described above were offered in a private placement transaction pursuant to Section 4(a)(2) of the Securities Act and Rule 506 promulgated thereunder, as applicable, and have not been registered under the Securities Act and may not be offere"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "n addition, the Company has agreed that, for a period of one year following the closing date of the Transaction, the ratio of its next reverse stock split will not exceed 1-for-10. The foregoing descriptions of the Inducement Letters and the Inducement Warrants do not purport to be complete and are qualified in their entirety by reference to"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-452737",
+      "filed": "2026-11-09",
+      "form": "8-K",
+      "file_number": "001-37746",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526452737/0001193125-26-452737-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526452737/apvo-20261109.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-448714",
+      "filed": "2026-11-05",
+      "form": "8-K",
+      "file_number": "001-37746",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526448714/0001193125-26-448714-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526448714/apvo-20261105.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-442031",
+      "filed": "2026-11-02",
+      "form": "8-K",
+      "file_number": "001-37746",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526442031/0001193125-26-442031-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526442031/apvo-20261030.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-441770",
+      "filed": "2026-10-30",
+      "form": "424B5",
+      "file_number": "333-284969",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526441770/0001193125-26-441770-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526441770/apvo-2026-atm_sticker.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-431079",
+      "filed": "2026-10-26",
+      "form": "8-K",
+      "file_number": "001-37746",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526431079/0001193125-26-431079-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526431079/apvo-20261026.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-430419",
+      "filed": "2026-10-23",
+      "form": "8-K",
+      "file_number": "001-37746",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526430419/0001193125-26-430419-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526430419/apvo-20261023.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-421076",
+      "filed": "2026-10-14",
+      "form": "8-K",
+      "file_number": "001-37746",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526421076/0001193125-26-421076-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526421076/apvo-20261014.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-400213",
+      "filed": "2026-09-24",
+      "form": "8-K",
+      "file_number": "001-37746",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526400213/0001193125-26-400213-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526400213/apvo-20260924.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-399545",
+      "filed": "2026-09-23",
+      "form": "8-K",
+      "file_number": "001-37746",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526399545/0001193125-26-399545-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526399545/apvo-20260922.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-381149",
+      "filed": "2026-09-03",
+      "form": "424B4",
+      "file_number": "333-298483",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526381149/0001193125-26-381149-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526381149/apvo-august_2026-424b4.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-381098",
+      "filed": "2026-09-03",
+      "form": "8-K",
+      "file_number": "001-37746",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526381098/0001193125-26-381098-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526381098/apvo-20260903.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-002871",
+      "filed": "2026-09-02",
+      "form": "EFFECT",
+      "file_number": "333-298483",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671584/999999999526002871/9999999995-26-002871-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671584/999999999526002871/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-361103",
+      "filed": "2026-08-21",
+      "form": "S-1",
+      "file_number": "333-298483",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526361103/0001193125-26-361103-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526361103/apvo-20260821.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-361079",
+      "filed": "2026-08-21",
+      "form": "8-K",
+      "file_number": "001-37746",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526361079/0001193125-26-361079-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526361079/apvo-20260821.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-350559",
+      "filed": "2026-08-14",
+      "form": "10-Q",
+      "file_number": "001-37746",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526350559/0001193125-26-350559-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526350559/apvo-20260630.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-350537",
+      "filed": "2026-08-14",
+      "form": "8-K",
+      "file_number": "001-37746",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526350537/0001193125-26-350537-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526350537/apvo-20260814.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-349380",
+      "filed": "2026-08-13",
+      "form": "8-K",
+      "file_number": "001-37746",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526349380/0001193125-26-349380-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526349380/apvo-20260812.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-318056",
+      "filed": "2026-07-27",
+      "form": "8-K",
+      "file_number": "001-37746",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526318056/0001193125-26-318056-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526318056/apvo-20260727.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-290473",
+      "filed": "2026-06-30",
+      "form": "8-K",
+      "file_number": "001-37746",
+      "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526290473/0001193125-26-290473-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526290473/apvo-20260629.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

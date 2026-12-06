@@ -1,0 +1,402 @@
+{
+  "version": 2,
+  "ticker": "SEAT",
+  "cik": 1856031,
+  "company": "Vivid Seats Inc.",
+  "snapshot_checked_at": "2026-12-04T20:54:03+00:00",
+  "counts": {
+    "primary": 0,
+    "excerpt": 6,
+    "metadata": 19
+  },
+  "term_count": 0,
+  "topics": [
+    "Convertible securities",
+    "Resale",
+    "Reverse split",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-11-19",
+  "amount_count": 0,
+  "records": [
+    {
+      "accession": "0001140361-26-044808",
+      "filed": "2026-11-19",
+      "form": "8-K",
+      "file_number": "001-40926",
+      "url": "https://www.sec.gov/Archives/edgar/data/1856031/000114036126044808/0001140361-26-044808-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1856031/000114036126044808/ef20085996_8-k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "Symbol(s) Name of each exchange on which registered Class A common stock, par value $0.0001 per share SEAT The Nasdaq Stock Market LLC Warrants to purchase Class A common stock SEATW The Nasdaq Stock Market LLC* * On October 16, 2026, The Nasdaq Stock Market LLC filed a Form 25 with the Securities and Exchange Commission (the “SEC”"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-452579",
+      "filed": "2026-11-09",
+      "form": "8-K",
+      "file_number": "001-40926",
+      "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526452579/0001193125-26-452579-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526452579/seat-20261109.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "Symbol(s) Name of each exchange on which registered Class A common stock, par value $0.0001 per share SEAT The Nasdaq Stock Market LLC Warrants to purchase Class A common stock SEATW The Nasdaq Stock Market LLC* * On October 16, 2026, The Nasdaq Stock Market LLC filed a Form 25 with the Securities and Exchange Commission (the “SEC”"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-452578",
+      "filed": "2026-11-09",
+      "form": "10-Q",
+      "file_number": "001-40926",
+      "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526452578/0001193125-26-452578-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526452578/seat-20260930.htm",
+      "stage": "Periodic report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "Symbol(s) Name of each exchange on which registered Class A common stock, par value $0.0001 per share SEAT The Nasdaq Stock Market LLC Warrants to purchase Class A common stock SEATW The Nasdaq Stock Market LLC* * On October 16, 2026, The Nasdaq Stock Market LLC filed a Form 25 with the Securities and Exchange Commission (the “SEC”"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "December 31, 2026 or such earlier date on which we have, during the preceding three-year period, issued more than $1.0 billion in non-convertible debt securities. We will cease to be eligible to qualify as an SRC beginning with the periodic report covering the first quarter of the fiscal year subsequent to our public float equaling or exc"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "eir tickets on the secondary market. Certain jurisdictions have regulated ticket resale by enacting resale price caps, prohibiting the resale of tickets above their face value, and even banning ticket transferability. Some primary ticketing companies and rights holders have enacted policies that similarly restrict ticket resale, inc"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "ent of equity incentive awards — ( 6,078 ) — — — ( 106 ) — — — — ( 106 ) Repurchase and retirement of fractional shares resulting from Reverse Stock Split — ( 189 ) — — — ( 5 ) — — — — ( 5 ) Subsequent remeasurement of redeemable noncontrolling interests ( 54,188 ) — — — — 54,188 — — — — 54,188 Balances at September 30, 2025 $ 63,344 7,456,74"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-430446",
+      "filed": "2026-10-23",
+      "form": "8-K",
+      "file_number": "001-40926",
+      "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526430446/0001193125-26-430446-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526430446/seat-20261020.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "Symbol(s) Name of each exchange on which registered Class A common stock, par value $0.0001 per share SEAT The Nasdaq Stock Market LLC Warrants to purchase Class A common stock SEATW The Nasdaq Stock Market LLC* * On October 16, 2026, The Nasdaq Stock Market LLC filed a Form 25 with the Securities and Exchange Commission (the “SEC”"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-331507",
+      "filed": "2026-08-04",
+      "form": "10-Q",
+      "file_number": "001-40926",
+      "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526331507/0001193125-26-331507-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526331507/seat-20260630.htm",
+      "stage": "Periodic report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "Symbol(s) Name of each exchange on which registered Class A common stock, par value $0.0001 per share SEAT The Nasdaq Stock Market LLC Warrants to purchase Class A common stock SEATW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant (1) has filed all reports required to be filed by Section 13 or 15(d) of the"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "December 31, 2026 or such earlier date on which we have, during the preceding three-year period, issued more than $1.0 billion in non-convertible debt securities. We will cease to be eligible to qualify as an SRC beginning with the periodic report covering the first quarter of the fiscal year subsequent to our public float equaling or exc"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "eir tickets on the secondary market. Certain jurisdictions have regulated ticket resale by enacting resale price caps, prohibiting the resale of tickets above their face value, and even banning ticket transferability. Some primary ticketing companies and rights holders have enacted policies that similarly restrict ticket resale, inc"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "s, including those of our consolidated subsidiaries. All intercompany transactions and balances have been eliminated in consolidation. Reverse Stock Split On August 5, 2025, we effected a 1-for-20 reverse stock split of our common stock, pursuant to which every 20 shares of Class A and Class B common stock were combined into one share of Clas"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-331453",
+      "filed": "2026-08-04",
+      "form": "8-K",
+      "file_number": "001-40926",
+      "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526331453/0001193125-26-331453-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526331453/seat-20260804.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "Symbol(s) Name of each exchange on which registered Class A common stock, par value $0.0001 per share SEAT The Nasdaq Stock Market LLC Warrants to purchase Class A common stock SEATW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act o"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-271103",
+      "filed": "2026-06-15",
+      "form": "8-K",
+      "file_number": "001-40926",
+      "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526271103/0001193125-26-271103-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526271103/seat-20260609.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-204975",
+      "filed": "2026-05-05",
+      "form": "10-Q",
+      "file_number": "001-40926",
+      "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526204975/0001193125-26-204975-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526204975/seat-20260331.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001140361-26-018995",
+      "filed": "2026-05-05",
+      "form": "8-K",
+      "file_number": "001-40926",
+      "url": "https://www.sec.gov/Archives/edgar/data/1856031/000114036126018995/0001140361-26-018995-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1856031/000114036126018995/ef20072417_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-103023",
+      "filed": "2026-03-12",
+      "form": "10-K",
+      "file_number": "001-40926",
+      "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526103023/0001193125-26-103023-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526103023/seat-20251231.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-103009",
+      "filed": "2026-03-12",
+      "form": "8-K",
+      "file_number": "001-40926",
+      "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526103009/0001193125-26-103009-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526103009/seat-20260312.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-016594",
+      "filed": "2026-01-20",
+      "form": "8-K",
+      "file_number": "001-40926",
+      "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526016594/0001193125-26-016594-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526016594/seat-20260114.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-25-337122",
+      "filed": "2025-12-30",
+      "form": "8-K",
+      "file_number": "001-40926",
+      "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312525337122/0001193125-25-337122-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1856031/000119312525337122/seat-20251219.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-25-267994",
+      "filed": "2025-11-06",
+      "form": "8-K",
+      "file_number": "001-40926",
+      "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312525267994/0001193125-25-267994-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1856031/000119312525267994/seat-20251031.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-25-267993",
+      "filed": "2025-11-06",
+      "form": "10-Q",
+      "file_number": "001-40926",
+      "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312525267993/0001193125-25-267993-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1856031/000119312525267993/seat-20250930.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001140361-25-039086",
+      "filed": "2025-10-23",
+      "form": "8-K/A",
+      "file_number": "001-40926",
+      "url": "https://www.sec.gov/Archives/edgar/data/1856031/000114036125039086/0001140361-25-039086-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1856031/000114036125039086/ef20057615_8ka.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001140361-25-038568",
+      "filed": "2025-10-20",
+      "form": "8-K",
+      "file_number": "001-40926",
+      "url": "https://www.sec.gov/Archives/edgar/data/1856031/000114036125038568/0001140361-25-038568-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1856031/000114036125038568/ef20057412_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0000950170-25-102376",
+      "filed": "2025-08-05",
+      "form": "10-Q",
+      "file_number": "001-40926",
+      "url": "https://www.sec.gov/Archives/edgar/data/1856031/000095017025102376/0000950170-25-102376-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1856031/000095017025102376/seat-20250630.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0000950170-25-102372",
+      "filed": "2025-08-05",
+      "form": "8-K",
+      "file_number": "001-40926",
+      "url": "https://www.sec.gov/Archives/edgar/data/1856031/000095017025102372/0000950170-25-102372-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1856031/000095017025102372/seat-20250805.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001140361-25-027332",
+      "filed": "2025-07-25",
+      "form": "8-K",
+      "file_number": "001-40926",
+      "url": "https://www.sec.gov/Archives/edgar/data/1856031/000114036125027332/0001140361-25-027332-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1856031/000114036125027332/ef20052579_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001140361-25-021949",
+      "filed": "2025-06-09",
+      "form": "8-K",
+      "file_number": "001-40926",
+      "url": "https://www.sec.gov/Archives/edgar/data/1856031/000114036125021949/0001140361-25-021949-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1856031/000114036125021949/ef20050415_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0000950170-25-063944",
+      "filed": "2025-05-06",
+      "form": "10-Q",
+      "file_number": "001-40926",
+      "url": "https://www.sec.gov/Archives/edgar/data/1856031/000095017025063944/0000950170-25-063944-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1856031/000095017025063944/seat-20250331.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0000950170-25-063942",
+      "filed": "2025-05-06",
+      "form": "8-K",
+      "file_number": "001-40926",
+      "url": "https://www.sec.gov/Archives/edgar/data/1856031/000095017025063942/0000950170-25-063942-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1856031/000095017025063942/seat-20250506.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0000950170-25-038228",
+      "filed": "2025-03-13",
+      "form": "8-K/A",
+      "file_number": "001-40926",
+      "url": "https://www.sec.gov/Archives/edgar/data/1856031/000095017025038228/0000950170-25-038228-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1856031/000095017025038228/seat-20250312.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0000950170-25-037612",
+      "filed": "2025-03-12",
+      "form": "10-K",
+      "file_number": "001-40926",
+      "url": "https://www.sec.gov/Archives/edgar/data/1856031/000095017025037612/0000950170-25-037612-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1856031/000095017025037612/seat-20241231.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "ticker": "FTFT",
+  "cik": 1066923,
+  "snapshot": "2026-12-03T15:06:22+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [],
+  "scale": {},
+  "split_leads": [
+    {
+      "filed": "2026-11-18",
+      "form": "S-3",
+      "source": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026121861/ea0310966-s3_future.htm",
+      "excerpt": "iwan and, except where the context requires, Hong Kong and Macau. All share and per share data in this prospectus reflect the 1-for-10 reverse stock split effected in April 2025, the 1-for-4 reverse stock split effected in January 2026, the 1-for-4 reverse stock split effected in July 2026 and the 1-for-4 reverse stock split effected in Augus"
+    },
+    {
+      "filed": "2026-08-26",
+      "form": "8-K",
+      "source": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026094034/ea0303552-8k_future.htm",
+      "excerpt": "f Incorporation (the “ Articles of Amendment ”) with the Secretary of State of the State of Florida to effect a one-for-four (1-for-4) reverse stock split (the “ Reverse Stock Split ”) of the Company’s common stock, par value $0.001 per share (the “ Common Stock ”). The Articles of Amendment shall become effective at 4:00 p.m., Eastern Time,"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 0
+}

@@ -1,0 +1,442 @@
+{
+  "version": 2,
+  "ticker": "LUCY",
+  "cik": 1808377,
+  "company": "Innovative Eyewear Inc",
+  "snapshot_checked_at": "2026-12-04T20:53:45+00:00",
+  "counts": {
+    "primary": 0,
+    "excerpt": 8,
+    "metadata": 17
+  },
+  "term_count": 1,
+  "topics": [
+    "ATM",
+    "Convertible securities",
+    "Offering",
+    "Resale",
+    "Reverse split",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-12-01",
+  "amount_count": 0,
+  "records": [
+    {
+      "accession": "0001829126-26-013006",
+      "filed": "2026-12-01",
+      "form": "8-K",
+      "file_number": "001-41392",
+      "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626013006/0001829126-26-013006-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626013006/innovativeeye_8k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "ease the maximum number of shares (the “Shares”) of the Company’s common stock, par value $0.00001 per share, issuable pursuant to the At The Market Offering Agreement between the Company and H.C. Wainwright & Co., dated April 15, 2024. Attached hereto as Exhibit 5.1 to this Current Report is the opinion of Ellenoff Grossman & Schole LLP relatin"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "rading Symbol(s) Name of each exchange on which registered Common Stock, par value $0.00001 per share LUCY The Nasdaq Stock Market LLC Warrants to purchase Common Stock LUCYW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 ("
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-26-013005",
+      "filed": "2026-12-01",
+      "form": "424B5",
+      "file_number": "333-276938",
+      "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626013005/0001829126-26-013005-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626013005/innovativeeye_424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "by us of our common stock, par value $0.00001 per share, or the Common Stock, from time to time that may be issued and sold under the at the market offering agreement, or the Sales Agreement, dated April 15, 2024, by and between us and H.C. Wainwright & Co., LLC, or Wainwright, as sales agent. This prospectus supplement should be read in conjun"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-26-012567",
+      "filed": "2026-11-18",
+      "form": "8-K",
+      "file_number": "001-41392",
+      "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626012567/0001829126-26-012567-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626012567/innovativeeye_8k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "rading Symbol(s) Name of each exchange on which registered Common Stock, par value $0.00001 per share LUCY The Nasdaq Stock Market LLC Warrants to purchase Common Stock LUCYW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 ("
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "2026. The voting results were as follows: For Against Abstain 4,524,861 507,164 47,953 Proposal No. 3 - Approval of an amendment (the “Reverse Stock Split Amendment”) to the Company’s Articles of Incorporation The Company’s stockholders approved the Reverse Stock Split Amendment to the Company’s Articles of Incorporation, as amended, to effec"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-26-012133",
+      "filed": "2026-11-09",
+      "form": "10-Q",
+      "file_number": "001-41392",
+      "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626012133/0001829126-26-012133-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626012133/innovative_10q.htm",
+      "stage": "Periodic report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "kholders’ Shares Amount Capital Deficit Equity Balances as of January 1, 2026 5,479,861 $ 55 $ 41,393,203 $ ( 32,327,119 ) $ 9,066,139 At-the-Market Offerings 820,800 8 1,411,447 - 1,411,455 Stock-based compensation - - 200,992 - 200,992 Net loss - - - ( 2,309,368 ) ( 2,309,368 ) Balances as of March 31, 2026 6,300,661 $ 63 $ 43,005,642 $ ( 34,6"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "341,403 4 692,313 - 692,317 Issuance of shares related to vesting of restricted share units 35,400 - - - - Additional costs related to Warrant Inducement Transactions - - ( 52,390 ) - ( 52,390 ) Stock-based compensation - - 169,"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "o the Company or (b) in cash upon request of funds by the Company. Once funds or services are received by the Company, it will issue a convertible note to Lucyd Ltd. that will bear interest at 10 % per annum and include the option to convert the note into shares of the Company’s common stock upon certain defined events. Upon issuance, the"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "of stockholders scheduled for November 16, 2026, stockholders will vote on a proposal to authorize the Board of Directors to effect a reverse stock split of the Company’s common stock at a ratio of between 1-for-2 and 1-for-12 . See Part II, Item 1A of this Form 10-Q for further information. Restricted Stock Unit Awards On October 29, 2026,"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-26-011182",
+      "filed": "2026-10-15",
+      "form": "8-K",
+      "file_number": "001-41392",
+      "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626011182/0001829126-26-011182-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626011182/innovativeeyewear_8k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "rading Symbol(s) Name of each exchange on which registered Common Stock, par value $0.00001 per share LUCY The Nasdaq Stock Market LLC Warrants to purchase Common Stock LUCYW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 ("
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "e Company provides written notice to Nasdaq of its intention to cure the deficiency during the second compliance period by effecting a reverse stock split, if necessary. In the event it appears to the Staff that the Company will not be able to cure the deficiency, or if the Company is not otherwise eligible for the second grace period, the St"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-26-010910",
+      "filed": "2026-10-08",
+      "form": "8-K",
+      "file_number": "001-41392",
+      "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626010910/0001829126-26-010910-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626010910/innovativeeyewear_8k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "rading Symbol(s) Name of each exchange on which registered Common Stock, par value $0.00001 per share LUCY The Nasdaq Stock Market LLC Warrants to purchase Common Stock LUCYW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 ("
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-26-008847",
+      "filed": "2026-08-14",
+      "form": "10-Q",
+      "file_number": "001-41392",
+      "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626008847/0001829126-26-008847-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626008847/innovative_10q.htm",
+      "stage": "Periodic report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "kholders’ Shares Amount Capital Deficit Equity Balances as of January 1, 2026 5,479,861 $ 55 $ 41,393,203 $ ( 32,327,119 ) $ 9,066,139 At-the-Market Offerings 820,800 8 1,411,447 - 1,411,455 Stock-based compensation - - 200,992 - 200,992 Net loss - - - ( 2,309,368 ) ( 2,309,368 ) Balances as of March 31, 2026 6,300,661 $ 63 $ 43,005,642 $ ( 34,6"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": ",072,184 ) 3,665,912 Financing Activities Proceeds from at-the-market offerings of common stock 1,411,455 - Proceeds from exercises of warrants - 5,694,619 Proceeds from sale of common stock withheld from employees to cover withholding taxes on vested restricted share units 34,010 27,424 Incurrence of oblig"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "o the Company or (b) in cash upon request of funds by the Company. Once funds or services are received by the Company, it will issue a convertible note to Lucyd Ltd. that will bear interest at 10 % per annum and include the option to convert the note into shares of the Company’s common stock upon certain defined events. Upon issuance, the"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-002585",
+      "filed": "2026-08-07",
+      "form": "EFFECT",
+      "file_number": "333-297659",
+      "url": "https://www.sec.gov/Archives/edgar/data/1808377/999999999526002585/9999999995-26-002585-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1808377/999999999526002585/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-26-007808",
+      "filed": "2026-07-23",
+      "form": "S-1",
+      "file_number": "333-297659",
+      "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626007808/0001829126-26-007808-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626007808/innovativeeye_s1.htm",
+      "stage": "Registration filing",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "1.10",
+          "unit": "share",
+          "match": "exercise price of $1.10 per share",
+          "excerpt": "able upon exercise of series J warrants (the “Series J Investor Warrants”) at an exercise price of $1.10 per share originally issued by us on July 9, 2026 in a private placement of warrants pursuant to inducement offer letters dated July 8"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "nc. (“we,” “us,” “our,” or the “Company”), consisting of (a) up to 6,601,632 shares of common stock issuable upon exercise of series J warrants (the “Series J Investor Warrants”) at an exercise price of $1.10 per share originally issued by us on July 9, 2026 in a private placement of warrants pursuant to inducement offer letters da"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "ies J warrants (the “Series J Investor Warrants”) at an exercise price of $1.10 per share originally issued by us on July 9, 2026 in a private placement of warrants pursuant to inducement offer letters dated July 8, 2026 (the “Offering”), and ("
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "in annual gross revenues; (ii) the end of fiscal year 2028; (iii) our issuance, in a three year period, of more than $1 billion in non-convertible debt; and (iv) the end of the fiscal year in which the market value of our common stock held by non-affiliates exceeded $700 million on the last business day of our second fiscal quarter. We hav"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "TUS SUBJECT TO COMPLETION DATED JULY 23, 2026 Innovative Eyewear, Inc. 6,766,673 Shares of Common Stock This prospectus relates to the resale of up to 6,766,673 shares of common stock, par value $0.00001 per share, of Innovative Eyewear, Inc. (“we,” “us,” “our,” or the “Company”), consisting of (a) up to 6,601,632 shares of common s"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-26-007468",
+      "filed": "2026-07-09",
+      "form": "8-K",
+      "file_number": "001-41392",
+      "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626007468/0001829126-26-007468-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626007468/innovativeeyewear_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-26-005226",
+      "filed": "2026-05-14",
+      "form": "10-Q",
+      "file_number": "001-41392",
+      "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626005226/0001829126-26-005226-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626005226/innovative_10q.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-26-002695",
+      "filed": "2026-03-25",
+      "form": "10-K",
+      "file_number": "001-41392",
+      "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626002695/0001829126-26-002695-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626002695/innovativeeye_10k.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-26-000089",
+      "filed": "2026-01-07",
+      "form": "8-K",
+      "file_number": "001-41392",
+      "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626000089/0001829126-26-000089-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626000089/innovativeeye_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-25-009128",
+      "filed": "2025-11-13",
+      "form": "10-Q",
+      "file_number": "001-41392",
+      "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912625009128/0001829126-25-009128-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1808377/000182912625009128/innovative_10q.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-25-008926",
+      "filed": "2025-11-07",
+      "form": "8-K",
+      "file_number": "001-41392",
+      "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912625008926/0001829126-25-008926-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1808377/000182912625008926/innovativeeye_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-25-008525",
+      "filed": "2025-10-29",
+      "form": "8-K",
+      "file_number": "001-41392",
+      "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912625008525/0001829126-25-008525-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1808377/000182912625008525/innovativeeye_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-25-008181",
+      "filed": "2025-10-16",
+      "form": "8-K",
+      "file_number": "001-41392",
+      "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912625008181/0001829126-25-008181-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1808377/000182912625008181/innovativeeye_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-25-006785",
+      "filed": "2025-08-28",
+      "form": "8-K",
+      "file_number": "001-41392",
+      "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912625006785/0001829126-25-006785-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1808377/000182912625006785/innovativeeye_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-25-006385",
+      "filed": "2025-08-15",
+      "form": "8-K",
+      "file_number": "001-41392",
+      "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912625006385/0001829126-25-006385-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1808377/000182912625006385/innovativeeyewear_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-25-006384",
+      "filed": "2025-08-15",
+      "form": "424B5",
+      "file_number": "333-276938",
+      "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912625006384/0001829126-25-006384-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1808377/000182912625006384/innovativeeyewear_424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-25-006313",
+      "filed": "2025-08-14",
+      "form": "10-Q",
+      "file_number": "001-41392",
+      "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912625006313/0001829126-25-006313-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1808377/000182912625006313/innovative_10q.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-25-002375",
+      "filed": "2025-07-28",
+      "form": "EFFECT",
+      "file_number": "333-288777",
+      "url": "https://www.sec.gov/Archives/edgar/data/1808377/999999999525002375/9999999995-25-002375-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1808377/999999999525002375/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-25-005161",
+      "filed": "2025-07-18",
+      "form": "S-1",
+      "file_number": "333-288777",
+      "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912625005161/0001829126-25-005161-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1808377/000182912625005161/innovativeeye_s1.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-25-004807",
+      "filed": "2025-06-30",
+      "form": "8-K",
+      "file_number": "001-41392",
+      "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912625004807/0001829126-25-004807-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1808377/000182912625004807/innovativeeyewear_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001829126-25-004680",
+      "filed": "2025-06-24",
+      "form": "8-K",
+      "file_number": "001-41392",
+      "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912625004680/0001829126-25-004680-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1808377/000182912625004680/innovativeeyewear_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

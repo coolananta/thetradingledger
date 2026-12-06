@@ -1,0 +1,448 @@
+{
+  "version": 2,
+  "ticker": "SBFM",
+  "cik": 1402328,
+  "company": "Sunshine Biopharma Inc.",
+  "snapshot_checked_at": "2026-12-04T20:53:57+00:00",
+  "counts": {
+    "primary": 0,
+    "excerpt": 6,
+    "metadata": 19
+  },
+  "term_count": 1,
+  "topics": [
+    "ATM",
+    "Convertible securities",
+    "Offering",
+    "Resale",
+    "Reverse split",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-11-25",
+  "amount_count": 0,
+  "records": [
+    {
+      "accession": "9999999995-26-003634",
+      "filed": "2026-11-25",
+      "form": "EFFECT",
+      "file_number": "333-300133",
+      "url": "https://www.sec.gov/Archives/edgar/data/1402328/999999999526003634/9999999995-26-003634-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1402328/999999999526003634/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-009144",
+      "filed": "2026-11-25",
+      "form": "424B3",
+      "file_number": "333-300133",
+      "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826009144/0001683168-26-009144-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826009144/sunshine_424b3.htm",
+      "stage": "Prospectus filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "pharma Inc. is offering 31,087,198 shares of common stock. The shares are or may become issuable upon exercise of outstanding Series B Warrants which were issued in our public offering that closed on February 15, 2024, have a current exercise price of $2.7674, and expire February 15, 2029. There are currently 11,233,359 Series B Wa"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "shares of common stock. The shares are or may become issuable upon exercise of outstanding Series B Warrants which were issued in our public offering that closed on February 15, 2024, have a current exercise price of $2.7674, and expire February 15, 2029. There are currently 11,233,359 Series B Warrants outstanding. The number of shares"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "we will need to issue additional shares of common stock or securities convertible or exercisable for shares of common stock, including convertible preferred stock, convertible notes, stock options or warrants. In addition, as of the date of this prospectus, we have approximately 12,526,050 outstanding warrants, subject to adjustment. The issuan"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "n stock maintain a minimum bid price of at least $1.00 to maintain its listing on Nasdaq (the “Bid Price Rule”). Prior to our 20-for-1 reverse stock split that was effective on October 26, 2026, our common stock had recently traded at prices below the $1.00 Nasdaq required minimum bid price requirement. In addition, the Company is and will re"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-008932",
+      "filed": "2026-11-18",
+      "form": "S-1",
+      "file_number": "333-300133",
+      "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826008932/0001683168-26-008932-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826008932/sunshine_s1.htm",
+      "stage": "Registration filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "pharma Inc. is offering 31,087,198 shares of common stock. The shares are or may become issuable upon exercise of outstanding Series B Warrants which were issued in our public offering that closed on February 15, 2024, have a current exercise price of $2.7674, and expire February 15, 2029. There are currently 11,233,359 Series B Wa"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "shares of common stock. The shares are or may become issuable upon exercise of outstanding Series B Warrants which were issued in our public offering that closed on February 15, 2024, have a current exercise price of $2.7674, and expire February 15, 2029. There are currently 11,233,359 Series B Warrants outstanding. The number of shares"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "we will need to issue additional shares of common stock or securities convertible or exercisable for shares of common stock, including convertible preferred stock, convertible notes, stock options or warrants. In addition, as of the date of this prospectus, we have approximately 12,526,050 outstanding warrants, subject to adjustment. The issuan"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "n stock maintain a minimum bid price of at least $1.00 to maintain its listing on Nasdaq (the “Bid Price Rule”). Prior to our 20-for-1 reverse stock split that was effective on October 26, 2026, our common stock had recently traded at prices below the $1.00 Nasdaq required minimum bid price requirement. In addition, the Company is and will re"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-008624",
+      "filed": "2026-11-12",
+      "form": "10-Q",
+      "file_number": "001-41282",
+      "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826008624/0001683168-26-008624-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826008624/sunshine_i10q-093026.htm",
+      "stage": "Periodic report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "t and the applicable placement notice, sales of the Company’s common stock may be made by any method permitted by law deemed to be an “at-the-market offering” as defined in Rule 415(a)(4) under the Securities Act of 1933, as amended, including sales made directly on or through the Nasdaq Capital Market or any other existing trading market for th"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "tion 12(b) of the Act: Title of Each Class Trading Symbol Name of Each Exchange on Which Registered Common Stock Common Stock Purchase Warrants SBFM SBFMW The NASDAQ Stock Market LLC The NASDAQ Stock Market LLC Indicate by check mark whether the registrant (1) has filed all reports required to be filed by Section 13 or 15(d) of the"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "ting Activities ( 84,276 ) ( 786,097 ) Cash Flows From Financing Activities: Proceeds from public offering of common stock, net 7,316,895 1,828,596 Exercise of warrants 2,719,185 2,195,312 Net Cash Flows Provided by Financing Activities 10,036,080 4,023,908 Cash and Cash Equivalents at Beginning"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-007845",
+      "filed": "2026-10-14",
+      "form": "8-K",
+      "file_number": "001-41282",
+      "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826007845/0001683168-26-007845-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826007845/sunshine_8k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "Symbol Name of Each Exchange on Which Registered Common Stock, par value $0.001 SBFM The Nasdaq Stock Market LLC Common Stock Purchase Warrants SBFMW The Nasdaq Stock Market LLC Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the follo"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "ce (as defined in Nasdaq Listing Rule 5635(d)(1)(A)) immediately prior to execution of the Placement Agent Agreement for the Company’s public offering that closed on October 9, 2026 (the “Offering”). · to any adjustment to the exercise price or number of shares of common stock underlying the Series D Warrants issued in the Offering in the"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-007758",
+      "filed": "2026-10-09",
+      "form": "8-K",
+      "file_number": "001-41282",
+      "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826007758/0001683168-26-007758-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826007758/sunshine_8k.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.66",
+          "unit": "share",
+          "match": "exercise price of $0.66 per share",
+          "excerpt": "closing of the Offering. The Series D Warrants are exercisable immediately upon issuance at an initial exercise price of $0.66 per share (equal to 120% of the public offering price per Common Unit) and will expire five years from the date of issuance. If the Co"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "Symbol Name of Each Exchange on Which Registered Common Stock, par value $0.001 SBFM The Nasdaq Stock Market LLC Common Stock Purchase Warrants SBFMW The Nasdaq Stock Market LLC Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the follo"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "agent agreement (the “Placement Agent Agreement”) with Aegis Capital Corp. (the “Placement Agent”), in connection with a best efforts public offering (the “Offering”) of (A) 10,509,082 common units (the “Common Units”), each consisting of (i) one share of the Company’s common stock, par value $0.001 per share (“Common Stock”), and (ii) t"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-007757",
+      "filed": "2026-10-09",
+      "form": "424B4",
+      "file_number": "333-299274",
+      "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826007757/0001683168-26-007757-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826007757/sunshine_424b4.htm",
+      "stage": "Prospectus filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "i) our sale, from July 27, 2026 through the date of this prospectus, of an aggregate of 1,863,485 shares of our common stock under our at-the-market offering for receipt of $2,232,527 in net proceeds, (ii) our issuance of 58,300 shares of common stock to a director for services on August 7, 2026, valued at $71,709, and (iii) the assumed sale by"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "h we commenced in July 2026, for which it has received and may in the future receive compensation. Determination of Offering Price The public offering price of the securities we are offering was negotiated between us and the"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "tion No. 333-299274 $6,000,000 Up to 10,509,082 Common Units Each Common Unit Consisting of One Share of Common Stock and Two Series D Warrants Up to 400,000 Pre-Funded Units Each Pre-Funded Unit Consisting of One Pre-Funded Warrant to Purchase One Share of Common Stock and Two Series D Warrants Up to 10,509,082 Shares of Common St"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "we will need to issue additional shares of common stock or securities convertible or exercisable for shares of common stock, including convertible preferred stock, convertible notes, stock options or warrants. The issuance of additional securities in the future will dilute the percentage ownership of then current stockholders. If we are unable"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "writer within the meaning of Section 2(a)(11) of the Securities Act, and any commissions received by it and any profit realized on the resale of the securities sold by it while acting as principal might be deemed to be underwriting discounts or commissions under the Securities Act. As an underwriter, the placement agent would be req"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "le”). Our common stock has recently traded at prices below the $1.00 required minimum bid price requirement, and prior to our 10-for-1 reverse stock split that was effective on June 1, 2026, our common stock had also traded at prices below the $1.00 Nasdaq required minimum bid price requirement. In addition, the Company is and will remain, un"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-003179",
+      "filed": "2026-10-07",
+      "form": "EFFECT",
+      "file_number": "333-299274",
+      "url": "https://www.sec.gov/Archives/edgar/data/1402328/999999999526003179/9999999995-26-003179-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1402328/999999999526003179/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-007581",
+      "filed": "2026-10-02",
+      "form": "S-1",
+      "file_number": "333-299274",
+      "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826007581/0001683168-26-007581-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826007581/sunshine_s1.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-007193",
+      "filed": "2026-09-16",
+      "form": "8-K",
+      "file_number": "001-41282",
+      "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826007193/0001683168-26-007193-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826007193/sunshine_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-007090",
+      "filed": "2026-09-11",
+      "form": "8-K",
+      "file_number": "001-41282",
+      "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826007090/0001683168-26-007090-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826007090/sunshine_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-002914",
+      "filed": "2026-09-08",
+      "form": "EFFECT",
+      "file_number": "333-298626",
+      "url": "https://www.sec.gov/Archives/edgar/data/1402328/999999999526002914/9999999995-26-002914-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1402328/999999999526002914/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-007017",
+      "filed": "2026-09-08",
+      "form": "424B3",
+      "file_number": "333-298626",
+      "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826007017/0001683168-26-007017-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826007017/sunshine_424b3.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-006779",
+      "filed": "2026-08-28",
+      "form": "S-1",
+      "file_number": "333-298626",
+      "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826006779/0001683168-26-006779-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826006779/sunshine_s1.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-006777",
+      "filed": "2026-08-28",
+      "form": "8-K",
+      "file_number": "001-41282",
+      "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826006777/0001683168-26-006777-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826006777/sunshine_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-006340",
+      "filed": "2026-08-13",
+      "form": "10-Q",
+      "file_number": "001-41282",
+      "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826006340/0001683168-26-006340-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826006340/sunshine_i10q-063026.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-005899",
+      "filed": "2026-08-03",
+      "form": "8-K",
+      "file_number": "001-41282",
+      "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826005899/0001683168-26-005899-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826005899/sunshine_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-005657",
+      "filed": "2026-07-20",
+      "form": "424B5",
+      "file_number": "333-284142",
+      "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826005657/0001683168-26-005657-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826005657/sunshine_424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-005656",
+      "filed": "2026-07-20",
+      "form": "8-K",
+      "file_number": "001-41282",
+      "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826005656/0001683168-26-005656-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826005656/sunshine_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-005458",
+      "filed": "2026-07-10",
+      "form": "8-K",
+      "file_number": "001-41282",
+      "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826005458/0001683168-26-005458-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826005458/sunshine_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-004387",
+      "filed": "2026-05-29",
+      "form": "8-K",
+      "file_number": "001-41282",
+      "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826004387/0001683168-26-004387-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826004387/sunshine_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-004116",
+      "filed": "2026-05-19",
+      "form": "8-K",
+      "file_number": "001-41282",
+      "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826004116/0001683168-26-004116-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826004116/sunshine_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-004098",
+      "filed": "2026-05-19",
+      "form": "424B4",
+      "file_number": "333-295800",
+      "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826004098/0001683168-26-004098-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826004098/sunshine_424b4.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-001691",
+      "filed": "2026-05-18",
+      "form": "EFFECT",
+      "file_number": "333-295800",
+      "url": "https://www.sec.gov/Archives/edgar/data/1402328/999999999526001691/9999999995-26-001691-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1402328/999999999526001691/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001683168-26-003819",
+      "filed": "2026-05-13",
+      "form": "10-Q",
+      "file_number": "001-41282",
+      "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826003819/0001683168-26-003819-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826003819/sunshine_i10q-033126.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

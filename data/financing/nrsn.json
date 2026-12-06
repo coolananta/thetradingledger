@@ -1,0 +1,398 @@
+{
+  "version": 2,
+  "ticker": "NRSN",
+  "cik": 1875091,
+  "company": "NeuroSense Therapeutics Ltd.",
+  "snapshot_checked_at": "2026-12-04T20:53:59+00:00",
+  "counts": {
+    "primary": 0,
+    "excerpt": 7,
+    "metadata": 18
+  },
+  "term_count": 0,
+  "topics": [
+    "ATM",
+    "Convertible securities",
+    "Equity line",
+    "Offering",
+    "Resale",
+    "Reverse split",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-12-02",
+  "amount_count": 0,
+  "records": [
+    {
+      "accession": "0001213900-26-126051",
+      "filed": "2026-12-02",
+      "form": "POS AM",
+      "file_number": "333-273375",
+      "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126051/0001213900-26-126051-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126051/ea0314252-posam5_neuro.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-126046",
+      "filed": "2026-12-02",
+      "form": "F-1",
+      "file_number": "333-300379",
+      "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/0001213900-26-126046-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/ea0313828-f1_neuro.htm",
+      "stage": "Registration filing",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "sustain compliance. As of the date hereof, and since the Panel’s decision, we have raised $2.96 million in gross proceeds through our at-the-market offering program. In addition, as of the date hereof, we have reached the maximum aggregate offering price of securities permitted to be sold pursuant to General Instruction I.B.5 of Form F-3 and, a"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "fer and sale of the shares included in this prospectus by the Selling Shareholder. See “Plan of Distribution.” Our ordinary shares and warrants to purchase ordinary shares are listed on the Nasdaq Capital Market, or Nasdaq, under the symbol “NRSN” and “NRSNW.” On December 1, 2026, the last reported sale price of our ordinary shares"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "iscal year in which our annual gross revenues exceed $1.235 billion; (ii) the date on which we have issued more than $1 billion in non-convertible debt securities during the previous three years; (iii) the date on which we are deemed to be a “large accelerated filer” as defined in Rule 12b-2 under the Exchange Act; or (iv) the last day of"
+        },
+        {
+          "topic": "Equity line",
+          "excerpt": ". The ordinary shares represented by ordinary shares being offered by the Selling Shareholder are to be issued pursuant to the Standby Equity Purchase Agreement dated October 31, 2024 that we entered into with YA, or the Purchase Agreement. We are not selling any securities under this prospectus and will not receive any of the proceeds from the sal"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "ry 13, 2017 and were registered as a private company limited by shares under the laws of the State of Israel. We completed our initial public offering on the Nasdaq in December 2021. Our ordinary shares and warrants to purchase our ordinary shares are traded on the Nasdaq under the symbol “NRSN” and “NRSNW,” respectively. Our principal ex"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "rospectus, we have sold 12,304 Advance Shares to YA for aggregate gross proceeds of approximately $383,781. This prospectus covers the resale of up to 26,443,053 ordinary shares as Advance Shares that we have reserved for issuance and sale to YA under the Purchase Agreement from time to time during the Commitment Period, subject to"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "YA under a registration statement on Form F-1 (File No. 333-283338), or the Prior Registration Statement, as adjusted for our 1-for-20 reverse share split that was effective September 14, 2026. The Advance Shares covered by this prospectus were not registered under that prior registration statement. The Selling Shareholder may sell the ordina"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-125222",
+      "filed": "2026-12-01",
+      "form": "6-K",
+      "file_number": "001-41084",
+      "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026125222/0001213900-26-125222-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026125222/ea0313864-6k_neurosense.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "lanatory Note On November 30, 2026, NeuroSense Therapeutics Ltd. (the “Company”) entered into Amendment No. 1 (the “Amendment”) to the Warrant Agency Agreement, dated December 13, 2021, between the Company and Equiniti Trust Company, LLC (f/k/a American Stock Transfer & Trust Company, LLC), as warrant agent, to extend the expirati"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "mpany, LLC), as warrant agent, to extend the expiration date of the Company’s outstanding warrants issued in its December 2021 initial public offering (the “Warrants”), which are listed on The Nasdaq Capital Market under the symbol “NRSNW.” Pursuant to"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-124702",
+      "filed": "2026-11-30",
+      "form": "6-K",
+      "file_number": "001-41084",
+      "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026124702/0001213900-26-124702-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026124702/ea0313830-6k_neurosense.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "es and Exchange Commission (the “SEC”). Since the Panel’s decision, the Company has raised $2.96 million in gross proceeds through its at-the-market offering program with JonesTrading. March 30, 2027, represents the full extent of the Panel’s discretion to grant continued listing while the Company remains non-compliant with Nasdaq Listing Rule 5"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "ting Rule 5550(b)(1) (the “Equity Rule”). The Panel’s decision requires the Company to: (i) on or before December 31, 2026, complete a private placement or other equity financing resulting in gross proceeds of at least $3 million, and promptly inform the Panel upon its completion; and (ii) on or before March 30, 2027, demonstrate and sustai"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-121806",
+      "filed": "2026-11-18",
+      "form": "6-K",
+      "file_number": "001-41084",
+      "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026121806/0001213900-26-121806-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026121806/ea0312752-6k_neurosense.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-114732",
+      "filed": "2026-11-02",
+      "form": "6-K",
+      "file_number": "001-41084",
+      "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026114732/0001213900-26-114732-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026114732/ea0310480-6k_neurosense.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-112379",
+      "filed": "2026-10-26",
+      "form": "6-K",
+      "file_number": "001-41084",
+      "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026112379/0001213900-26-112379-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026112379/ea0309668-6k_neurosense.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-110516",
+      "filed": "2026-10-19",
+      "form": "6-K",
+      "file_number": "001-41084",
+      "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026110516/0001213900-26-110516-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026110516/ea0308988-6k_neurosense.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-108759",
+      "filed": "2026-10-13",
+      "form": "6-K",
+      "file_number": "001-41084",
+      "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026108759/0001213900-26-108759-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026108759/ea0308436-6k_neurosense.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-106388",
+      "filed": "2026-10-02",
+      "form": "6-K",
+      "file_number": "001-41084",
+      "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026106388/0001213900-26-106388-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026106388/ea0307501-6k_neurosense.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-103534",
+      "filed": "2026-09-25",
+      "form": "6-K",
+      "file_number": "001-41084",
+      "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026103534/0001213900-26-103534-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026103534/ea0306564-6k_neurosense.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-098414",
+      "filed": "2026-09-09",
+      "form": "6-K",
+      "file_number": "001-41084",
+      "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026098414/0001213900-26-098414-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026098414/ea0304823-6k_neurosense.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-094389",
+      "filed": "2026-08-27",
+      "form": "6-K",
+      "file_number": "001-41084",
+      "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026094389/0001213900-26-094389-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026094389/ea0303658-6k_neurosense.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-088851",
+      "filed": "2026-08-13",
+      "form": "6-K",
+      "file_number": "001-41084",
+      "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026088851/0001213900-26-088851-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026088851/ea0301974-6k_neuro.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-086007",
+      "filed": "2026-08-06",
+      "form": "6-K",
+      "file_number": "001-41084",
+      "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026086007/0001213900-26-086007-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026086007/ea0300915-6k_neuro.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-002505",
+      "filed": "2026-07-31",
+      "form": "EFFECT",
+      "file_number": "333-293060",
+      "url": "https://www.sec.gov/Archives/edgar/data/1875091/999999999526002505/9999999995-26-002505-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1875091/999999999526002505/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-083987",
+      "filed": "2026-07-31",
+      "form": "6-K",
+      "file_number": "001-41084",
+      "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026083987/0001213900-26-083987-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026083987/ea0299821-6k_neuro.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-083984",
+      "filed": "2026-07-31",
+      "form": "6-K",
+      "file_number": "001-41084",
+      "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026083984/0001213900-26-083984-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026083984/ea0300019-6k_neuro.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-083328",
+      "filed": "2026-07-30",
+      "form": "F-3/A",
+      "file_number": "333-293060",
+      "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026083328/0001213900-26-083328-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026083328/ea0299339-f3a1_neurosense.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-080203",
+      "filed": "2026-07-22",
+      "form": "6-K",
+      "file_number": "001-41084",
+      "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026080203/0001213900-26-080203-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026080203/ea0298841-6k_neuro.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-072907",
+      "filed": "2026-06-29",
+      "form": "6-K",
+      "file_number": "001-41084",
+      "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026072907/0001213900-26-072907-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026072907/ea0296232-6k_neurosense.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-071799",
+      "filed": "2026-06-25",
+      "form": "6-K",
+      "file_number": "001-41084",
+      "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026071799/0001213900-26-071799-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026071799/ea0295909-6k_neurosense.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-067577",
+      "filed": "2026-06-11",
+      "form": "6-K",
+      "file_number": "001-41084",
+      "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026067577/0001213900-26-067577-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026067577/ea0294275-6k_neurosense.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-066582",
+      "filed": "2026-06-09",
+      "form": "6-K",
+      "file_number": "001-41084",
+      "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026066582/0001213900-26-066582-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026066582/ea0294098-6k_neurosense.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-066077",
+      "filed": "2026-06-08",
+      "form": "6-K",
+      "file_number": "001-41084",
+      "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026066077/0001213900-26-066077-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026066077/ea0293928-6k_neurosense.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

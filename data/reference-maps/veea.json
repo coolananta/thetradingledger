@@ -1,0 +1,233 @@
+{
+  "ticker": "VEEA",
+  "cik": 1840317,
+  "snapshot": "2026-12-04T20:54:13+00:00",
+  "chain": [
+    {
+      "effective": "2026-08-28",
+      "old": 20,
+      "new": 1,
+      "source": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026118215/ea0311070-10q_veea.htm",
+      "proof": "The company states it implemented a 1-for-20 reverse stock split effective August 28, 2026."
+    }
+  ],
+  "mapped": [
+    {
+      "id": "veea-2025-investor-warrants",
+      "price": "22",
+      "kind": "investor warrants",
+      "status": "historical",
+      "status_label": "Historical term",
+      "asof": "2026-09-30",
+      "label": "August 2025 offering originally included warrants to purchase up to 459,455 common shares at $22.00 per share as described in November 2026 report; five-year expiry from issue, ownership limits and cashless conditions.",
+      "basis": "Original issuance quantity on reported split-adjusted basis, NOT outstanding quantity; exercise terms subject to adjustment.",
+      "unit": "common share",
+      "source": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026118215/ea0311070-10q_veea.htm",
+      "shares": 459455,
+      "display_price": "22",
+      "factor": "1",
+      "basis_date": "2026-08-28",
+      "adjustments": []
+    },
+    {
+      "id": "veea-assumed-warrants-20260930",
+      "price": "203.8",
+      "kind": "assumed warrants",
+      "status": "potentially_issuable",
+      "status_label": "Reported outstanding / potential at disclosed date",
+      "asof": "2026-09-30",
+      "label": "7,965 Assumed Warrants outstanding at September 30; $203.80 exercise price, exercisable until September 28, 2028.",
+      "basis": "November 10-Q states amounts retrospectively adjusted where applicable for August 28, 2026 one-for-20 split; outstanding at report date only.",
+      "unit": "common share",
+      "source": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026118215/ea0311070-10q_veea.htm",
+      "shares": 7965,
+      "display_price": "203.8",
+      "factor": "1",
+      "basis_date": "2026-08-28",
+      "adjustments": []
+    }
+  ],
+  "other": [],
+  "leads": [
+    {
+      "price": "0.2",
+      "unit": "share",
+      "kind": "conversion price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026118215/ea0311070-10q_veea.htm",
+          "filed": "2026-11-12",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "rants Upon the Closing of the Business Combination, the NLabs Legacy Warrants were exercised in whole, on a net basis, for 194,000 shares of common stock of Private Veea at a conversion price of $ 0.20 per share for an aggregate purchase price of $ 38,800 . A total of 1,090 shares of common stock were surrendered in payment of the pur",
+          "match": "conversion price of $ 0.20 per share"
+        }
+      ]
+    },
+    {
+      "price": "10.06",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026118215/ea0311070-10q_veea.htm",
+          "filed": "2026-11-12",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "amount of each such note to give effect to an additional discount of 13.04 % and (ii) provide for the issuance of warrants to purchase 1,677,574 shares of common stock at an exercise price of $ 10.06 per share. Further, on March 30, 2026, the Company entered into separate conversion agreements with each of NLabs and 83 rd Street pur",
+          "match": "exercise price of $ 10.06 per share"
+        }
+      ]
+    },
+    {
+      "price": "11.5",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026108466/ea0308208-8k_veea.htm",
+          "filed": "2026-10-09",
+          "form": "8-K",
+          "coverage": "excerpt",
+          "excerpt": "ge on which registered Common stock, par value $0.0001 per share VEEA The Nasdaq Stock Market LLC Warrants, each whole warrant exercisable for one share of common stock at an exercise price of $11.50 per share VEEAW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in",
+          "match": "exercise price of $11.50 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026107305/ea0307897-8k_veea.htm",
+          "filed": "2026-10-06",
+          "form": "8-K",
+          "coverage": "excerpt",
+          "excerpt": "ge on which registered Common stock, par value $0.0001 per share VEEA The Nasdaq Stock Market LLC Warrants, each whole warrant exercisable for one share of common stock at an exercise price of $11.50 per share VEEAW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in",
+          "match": "exercise price of $11.50 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026106421/ea0307544-8k_veea.htm",
+          "filed": "2026-10-02",
+          "form": "8-K",
+          "coverage": "excerpt",
+          "excerpt": "ge on which registered Common stock, par value $0.0001 per share VEEA The Nasdaq Stock Market LLC Warrants, each whole warrant exercisable for one share of common stock at an exercise price of $11.50 per share VEEAW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in",
+          "match": "exercise price of $11.50 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026100507/ea0305721-8k_veea.htm",
+          "filed": "2026-09-16",
+          "form": "8-K",
+          "coverage": "excerpt",
+          "excerpt": "ge on which registered Common stock, par value $0.0001 per share VEEA The Nasdaq Stock Market LLC Warrants, each whole warrant exercisable for one share of common stock at an exercise price of $11.50 per share VEEAW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in",
+          "match": "exercise price of $11.50 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026093996/ea0303433-8k_veea.htm",
+          "filed": "2026-08-26",
+          "form": "8-K",
+          "coverage": "excerpt",
+          "excerpt": "ge on which registered Common stock, par value $0.0001 per share VEEA The Nasdaq Stock Market LLC Warrants, each whole warrant exercisable for one share of common stock at an exercise price of $11.50 per share VEEAW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in",
+          "match": "exercise price of $11.50 per share"
+        }
+      ]
+    },
+    {
+      "price": "20",
+      "unit": "share",
+      "kind": "offering price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026118215/ea0311070-10q_veea.htm",
+          "filed": "2026-11-12",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "ggregate amount of $ 3,239,096 , with the issuance of 161,955 shares of common stock with accompanying common warrants issued in the August 2025 Public Offering, based on the offering price of $ 20.00 per share. From October 2025 through March 2026, NLabs made additional loans to the Company in the aggregate principal amount of $ 18,",
+          "match": "offering price of $ 20.00 per share"
+        }
+      ]
+    },
+    {
+      "price": "22",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026118215/ea0311070-10q_veea.htm",
+          "filed": "2026-11-12",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "y received aggregate cash gross proceeds of approximately $ 6.0 million, before deducting placement agent fees and other offering expenses. The 2025 Investor Warrants have an exercise price of $ 22.00 per share, are exercisable immediately, and will expire five years from the original issuance date. Included in the aggregate securiti",
+          "match": "exercise price of $ 22.00 per share"
+        }
+      ]
+    },
+    {
+      "price": "150",
+      "unit": "share",
+      "kind": "conversion price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026118215/ea0311070-10q_veea.htm",
+          "filed": "2026-11-12",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "for the Borrowers. The outstanding obligations under each September 2024 Note were convertible in whole or in part into shares of common stock (the “Conversion Shares”) at a conversion price of $ 150.00 per share (subject to equitable adjustment for stock splits, stock dividends and the like with respect to the common stock after the F",
+          "match": "conversion price of $ 150.00 per share"
+        }
+      ]
+    },
+    {
+      "price": "230",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026118215/ea0311070-10q_veea.htm",
+          "filed": "2026-11-12",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "ch exchange on which registered Common Stock, par value $0.0001 per share VEEA The Nasdaq Stock Market LLC Warrants, each whole warrant exercisable for one Common Stock at an exercise price of $230.00 per share VEEAW The Nasdaq Stock Market LLC Indicate by check mark whether the Registrant (1) has filed all reports required to be fil",
+          "match": "exercise price of $230.00 per share"
+        }
+      ]
+    }
+  ],
+  "scale": {
+    "low": "22",
+    "high": "203.8",
+    "points": [
+      {
+        "price": "22",
+        "cx": "25",
+        "count": 1,
+        "label": "Historical term"
+      },
+      {
+        "price": "203.8",
+        "cx": "975",
+        "count": 1,
+        "label": "Reported outstanding / potential at disclosed date"
+      }
+    ]
+  },
+  "split_leads": [
+    {
+      "filed": "2026-11-12",
+      "form": "10-Q",
+      "source": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026118215/ea0311070-10q_veea.htm",
+      "excerpt": "rants to the Nasdaq Capital Market, effective at the opening of business on April 9, 2026. Further, the Company implemented a 1-for-20 reverse stock split, effective August 28, 2026 (further discussed below). Based on these actions, Nasdaq determined that the Company had regained compliance with the applicable listing standards. On June 2, 20"
+    },
+    {
+      "filed": "2026-08-26",
+      "form": "8-K",
+      "source": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026093996/ea0303433-8k_veea.htm",
+      "excerpt": "o amend the Company’s Amended and Restated Certificate of Incorporation (as amended, the “ Certificate of Incorporation ”) to effect a reverse stock split of its issued and outstanding shares of common stock, par value $0.0001 per share, at a ratio not less than one-for-two and not more than one-for-twenty, to be determined in the sole discre"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "2026-08-28",
+  "reviewed_count": 2,
+  "lead_count": 7
+}

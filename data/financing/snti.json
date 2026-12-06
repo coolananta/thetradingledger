@@ -1,0 +1,420 @@
+{
+  "version": 2,
+  "ticker": "SNTI",
+  "cik": 1854270,
+  "company": "Senti Biosciences Holdings, Inc.",
+  "snapshot_checked_at": "2026-12-02T10:57:41+00:00",
+  "counts": {
+    "primary": 0,
+    "excerpt": 6,
+    "metadata": 19
+  },
+  "term_count": 1,
+  "topics": [
+    "ATM",
+    "Convertible securities",
+    "Offering",
+    "Resale",
+    "Reverse split",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-11-25",
+  "amount_count": 1,
+  "records": [
+    {
+      "accession": "0001140361-26-045721",
+      "filed": "2026-11-25",
+      "form": "S-3",
+      "file_number": "333-300279",
+      "url": "https://www.sec.gov/Archives/edgar/data/1854270/000114036126045721/0001140361-26-045721-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1854270/000114036126045721/ny20086453x1_s3.htm",
+      "stage": "Registration filing",
+      "coverage": "excerpt",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "75.90",
+          "unit": "share",
+          "match": "exercise price of $75.90 per share",
+          "excerpt": "rcise price of $420.10 per share; • 961,683 shares of Common Stock issuable upon the exercise of warrants to purchase shares of Common Stock outstanding at a weighted-average exercise price of $75.90 per share; • 19,532 shares of Common Stock issuable upon the vesting and settlement of outstanding restricted stock units under our eq"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "outstanding at a weighted-average exercise price of $420.10 per share; • 961,683 shares of Common Stock issuable upon the exercise of warrants to purchase shares of Common Stock outstanding at a weighted-average exercise price of $75.90 per share; • 19,532 shares of Common Stock issuable upon the vesting and settlement of outstand"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "pany”), consisting of (i) 643,292 shares of Common Stock issued to the Selling Securityholders upon the exchange of the Senior Secured Convertible Notes (the “Notes”) of Senti Holdings, Inc. (“Midco”), our former subsidiary, that have not been previously registered for resale and (ii) 221,513 shares of Common Stock issued and sold to one Se"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "spectus, the terms “we,” “us,” “our,” etc. refer to the Company. The Resale Shares were issued and sold to two accredited investors in private placement transactions. The Notes were issued on May 20, 2026, August 14, 2026 and September 3, 2026, and all outstanding Notes were exchanged for shares of Common Stock on October 28, 2026, includin"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "greement. Pursuant to the Notes Registration Rights Agreement, we agreed to file a registration statement with the SEC registering the resale of the Common Stock underlying the Notes sold to the Selling Securityholders under the Amended Purchase Agreement. The Notes were exchangeable for shares of our Common Stock at an initial exch"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "April 24, 2026 3.2 Certificate of Amendment to Amended and Restated Certificate of Incorporation of Senti Biosciences Holdings, Inc. (Reverse Stock Split Amendment) 8-K 001-40440 3.1 November 18, 2026 3.3 Amended and Restated Bylaws of Senti Biosciences Holdings, Inc. 8-K 001-40440 3.2 April 24, 2026 3.4 Certificate of Merger 8-K 001-40440 3"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-075306",
+      "filed": "2026-11-20",
+      "form": "8-K",
+      "file_number": "001-40440",
+      "url": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026075306/0001628280-26-075306-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026075306/snti-20261117.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-074812",
+      "filed": "2026-11-18",
+      "form": "8-K",
+      "file_number": "001-40440",
+      "url": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026074812/0001628280-26-074812-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026074812/snti-20261118.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Reverse split",
+          "excerpt": "of Amendment”) to its Amended and Restated Certificate of Incorporation, as amended and/or restated from time to time, to effectuate a reverse stock split of the Company’s issued and outstanding shares of common stock, par value $0.0001 per share (the “Common Stock”). As previously disclosed, at the Company’s 2026 Annual Meeting of Stockholde"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-074183",
+      "filed": "2026-11-16",
+      "form": "10-Q",
+      "file_number": "001-40440",
+      "url": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026074183/0001628280-26-074183-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026074183/snti-20260930.htm",
+      "stage": "Periodic report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "he Company entered into a Sales Agreement (the “2025 ATM Agreement”) with Leerink Partners LLC (“Leerink Partners”) with respect to an at-the-market offering program under which the Company may offer and sell, from time to time at its sole discretion, up to a maximum aggregate offering price of $ 17.5 million of its common stock through Leerink"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "ntingent Value Rights In connection with the Merger, the Company’s stockholders and certain holders of the Company’s equity awards and warrants will be entitled to receive contingent value rights (“CVRs”). No cash will be paid to the Company or the holders of the Company’s common stock at the closing of the Merger as consideration"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "ance Sheets 1 Condensed Consolidated Statements of Operations and Comprehensive Loss 2 Condensed Consolidated Statements of Redeemable Convertible Preferred Stock and Stockholders’ Equit y (Deficit) 3 Condensed Consolidated Statements of Cash Flows 5 Notes to Condensed Consolidated Financial Statements 7 Item 2. MANAGEMENT’S DISCUSSION AND ANAL"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "ng a transition period beginning on August 7, 2023 (the “Transition Services Agreement”). On December 10, 2024, in connection with the private placement described in further detail in Note 7 . Stockholders’ Equity , the Company and GeneFab entered into an amended and restated DMSA (the “2024 Amended and Restated DMSA”). On June 12, 2024, th"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "vember 20, 2026, and to use commercially reasonable efforts to cause to become effective, a registration statement on Form S-3 for the resale of the shares issued to CPIF under the Equity Commitment Letter, and we have agreed to register the resale of shares issued upon exchange of the Notes. Sales of a substantial number of shares"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "d. 33 Table of Contents SENTI BIOSCIENCES HOLDINGS, INC. Notes to Condensed Consolidated Financial Statements— (Continued) (Unaudited) Reverse Stock Split On October 15, 2026, the Company’s stockholders approved of an amendment to the Company’s Amended and Restated Certificate of Incorporation to effect a reverse stock split of the Company’s"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "net proceeds of $3.0 million",
+          "excerpt": "rchase Agreement for aggregate net proceeds of $3.0 million. On March 20, 2025, we entered into the 2025 ATM Agreement with Leerink Partners with respect to an at-the-market offering program under which we may"
+        }
+      ]
+    },
+    {
+      "accession": "0001628280-26-072793",
+      "filed": "2026-11-10",
+      "form": "8-K",
+      "file_number": "001-40440",
+      "url": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026072793/0001628280-26-072793-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026072793/snti-20261109.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Offering",
+          "excerpt": "he “Securities Act”), in reliance on the exemptions provided by Section 4(a)(2) of the Securities Act as a transaction not involving a public offering and Rule 506 promulgated under the Securities Act as a sale to one accredited investor, and in reliance on similar exemptions under applicable state laws. Item 9.01 Financial Statements and"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-067624",
+      "filed": "2026-10-27",
+      "form": "8-K",
+      "file_number": "001-40440",
+      "url": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026067624/0001628280-26-067624-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026067624/snti-20261026.htm",
+      "stage": "Current report",
+      "coverage": "excerpt",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001140361-26-040772",
+      "filed": "2026-10-26",
+      "form": "8-K",
+      "file_number": "001-40440",
+      "url": "https://www.sec.gov/Archives/edgar/data/1854270/000114036126040772/0001140361-26-040772-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1854270/000114036126040772/ef20084208_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-065992",
+      "filed": "2026-10-15",
+      "form": "8-K",
+      "file_number": "001-40440",
+      "url": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026065992/0001628280-26-065992-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026065992/snti-20261015.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-065685",
+      "filed": "2026-10-13",
+      "form": "8-K",
+      "file_number": "001-40440",
+      "url": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026065685/0001628280-26-065685-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026065685/snti-20261008.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-003050",
+      "filed": "2026-09-24",
+      "form": "EFFECT",
+      "file_number": "333-296917",
+      "url": "https://www.sec.gov/Archives/edgar/data/1854270/999999999526003050/9999999995-26-003050-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1854270/999999999526003050/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-063369",
+      "filed": "2026-09-24",
+      "form": "8-K",
+      "file_number": "001-40440",
+      "url": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026063369/0001628280-26-063369-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026063369/snti-20260923.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-401118",
+      "filed": "2026-09-24",
+      "form": "424B3",
+      "file_number": "333-296917",
+      "url": "https://www.sec.gov/Archives/edgar/data/1854270/000119312526401118/0001193125-26-401118-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1854270/000119312526401118/d87527d424b3.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-397190",
+      "filed": "2026-09-22",
+      "form": "S-3/A",
+      "file_number": "333-296917",
+      "url": "https://www.sec.gov/Archives/edgar/data/1854270/000119312526397190/0001193125-26-397190-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1854270/000119312526397190/d87527ds3a.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-388031",
+      "filed": "2026-09-10",
+      "form": "S-3/A",
+      "file_number": "333-296917",
+      "url": "https://www.sec.gov/Archives/edgar/data/1854270/000119312526388031/0001193125-26-388031-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1854270/000119312526388031/d87527ds3a.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-060600",
+      "filed": "2026-09-04",
+      "form": "8-K",
+      "file_number": "001-40440",
+      "url": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026060600/0001628280-26-060600-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026060600/snti-20260903.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-060124",
+      "filed": "2026-09-02",
+      "form": "8-K",
+      "file_number": "001-40440",
+      "url": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026060124/0001628280-26-060124-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026060124/snti-20260827.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-058258",
+      "filed": "2026-08-20",
+      "form": "8-K",
+      "file_number": "001-40440",
+      "url": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026058258/0001628280-26-058258-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026058258/snti-20260814.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-057110",
+      "filed": "2026-08-14",
+      "form": "10-Q",
+      "file_number": "001-40440",
+      "url": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026057110/0001628280-26-057110-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026057110/snti-20260630.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-305347",
+      "filed": "2026-07-16",
+      "form": "S-3/A",
+      "file_number": "333-296917",
+      "url": "https://www.sec.gov/Archives/edgar/data/1854270/000119312526305347/0001193125-26-305347-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1854270/000119312526305347/d87527ds3a.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-048248",
+      "filed": "2026-07-15",
+      "form": "8-K",
+      "file_number": "001-40440",
+      "url": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026048248/0001628280-26-048248-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026048248/snti-20260714.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-276079",
+      "filed": "2026-06-18",
+      "form": "S-3",
+      "file_number": "333-296917",
+      "url": "https://www.sec.gov/Archives/edgar/data/1854270/000119312526276079/0001193125-26-276079-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1854270/000119312526276079/d87527ds3.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-038058",
+      "filed": "2026-05-26",
+      "form": "8-K",
+      "file_number": "001-40440",
+      "url": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026038058/0001628280-26-038058-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026038058/snti-20260520.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-035126",
+      "filed": "2026-05-14",
+      "form": "10-Q",
+      "file_number": "001-40440",
+      "url": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026035126/0001628280-26-035126-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026035126/snti-20260331.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-034834",
+      "filed": "2026-05-14",
+      "form": "8-K",
+      "file_number": "001-40440",
+      "url": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026034834/0001628280-26-034834-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026034834/snti-20260514.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-029320",
+      "filed": "2026-05-01",
+      "form": "8-K",
+      "file_number": "001-40440",
+      "url": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026029320/0001628280-26-029320-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026029320/snti-20260427.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}
