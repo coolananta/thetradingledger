@@ -1,11 +1,60 @@
 {
   "ticker": "SEAT",
   "cik": 1856031,
-  "snapshot": "2026-12-04T20:54:03+00:00",
+  "snapshot": "2026-12-08T02:04:00+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
-  "leads": [],
+  "leads": [
+    {
+      "price": "200",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526452578/seat-20260930.htm",
+          "filed": "2026-11-09",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "y transferable. As of September 30, 2026 and December 31, 2025 , there were Exercise Warrants to purchase 1,700,000 shares of Class A common stock outstanding ( 850,000 at an exercise price of $ 200.00 per share and 850,000 at an exercise price of $ 300.00 per share). Mirror Warrants Hoya Intermediate issued certain warrants that enti",
+          "match": "exercise price of $ 200.00 per share"
+        }
+      ]
+    },
+    {
+      "price": "230",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526452578/seat-20260930.htm",
+          "filed": "2026-11-09",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "Warrants We issued certain warrants that entitled the holders thereof (including Horizon Sponsor, LLC (“ Horizon Sponsor ”)) to purchase shares of Class A common stock at an exercise price of $ 230.00 per share (the “ Public Warrants ”). The Public Warrants were traded on the Nasdaq Global Select Market under the symbol “SEATW.” As o",
+          "match": "exercise price of $ 230.00 per share"
+        }
+      ]
+    },
+    {
+      "price": "300",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526452578/seat-20260930.htm",
+          "filed": "2026-11-09",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "1, 2025 , there were Exercise Warrants to purchase 1,700,000 shares of Class A common stock outstanding ( 850,000 at an exercise price of $ 200.00 per share and 850,000 at an exercise price of $ 300.00 per share). Mirror Warrants Hoya Intermediate issued certain warrants that entitled us to purchase Intermediate Units at exercise pric",
+          "match": "exercise price of $ 300.00 per share"
+        }
+      ]
+    }
+  ],
   "scale": {},
   "split_leads": [
     {
@@ -24,5 +73,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 0
+  "lead_count": 3
 }

@@ -3,10 +3,10 @@
   "ticker": "LGHL",
   "cik": 1806524,
   "company": "Lion Group Holding Ltd",
-  "snapshot_checked_at": "2026-12-05T15:24:36+00:00",
+  "snapshot_checked_at": "2026-12-08T02:04:14+00:00",
   "counts": {
-    "primary": 1,
-    "excerpt": 6,
+    "primary": 4,
+    "excerpt": 4,
     "metadata": 18
   },
   "term_count": 1,
@@ -20,6 +20,19 @@
   "amount_count": 0,
   "records": [
     {
+      "accession": "0001213900-26-127075",
+      "filed": "2026-12-07",
+      "form": "6-K",
+      "file_number": "001-39301",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026127075/0001213900-26-127075-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026127075/ea0314674-6k_lion.htm",
+      "stage": "Current report",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
       "accession": "0001213900-26-104925",
       "filed": "2026-09-30",
       "form": "6-K",
@@ -27,7 +40,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026104925/0001213900-26-104925-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026104925/ea0307175-6k_lion.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []
@@ -40,7 +53,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026104356/0001213900-26-104356-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026104356/ea0306667-6k_liongroup.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
@@ -49,7 +62,7 @@
         },
         {
           "topic": "Offering",
-          "excerpt": "senior secured convertible note (the “Subsequent Offering Note”) to an institutional buyer (the “Buyer”) pursuant to the terms of the Securities Purchase Agreement (the “Purchase Agreement”) and related transaction documents dated June 17, 2025 and as amended o"
+          "excerpt": "senior secured convertible note (the “Subsequent Offering Note”) to an institutional buyer (the “Buyer”) pursuant to the terms of the Securities Purchase Agreement (the “Purchase Agreement”) and related transaction documents dated June 17, 2025 and as amended on December 5, 2025 entered by the Company and the Buyer as previously disclosed in the curre"
         }
       ],
       "amounts": []

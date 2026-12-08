@@ -2,23 +2,27 @@
   "attempts": {
     "TNFA": {
       "cik": null,
-      "retry_after": "2026-12-07",
+      "retry_after": "2026-12-15",
       "reason": "Unknown or ambiguous ticker"
     },
     "MLEC": {
       "cik": null,
-      "retry_after": "2026-12-07",
+      "retry_after": "2026-12-15",
       "reason": "Unknown or ambiguous ticker"
     },
     "HOTH": {
       "cik": null,
-      "retry_after": "2026-12-07",
+      "retry_after": "2026-12-15",
       "reason": "Unknown or ambiguous ticker"
     }
   },
-  "last_run": "2026-12-06",
+  "last_run": "2026-12-08",
   "new_issuers": 0,
   "refreshed": 24,
-  "failed": [],
+  "failed": [
+    "TNFA",
+    "MLEC",
+    "HOTH"
+  ],
   "discovery_error": "HTTP Error 403: Forbidden"
 }

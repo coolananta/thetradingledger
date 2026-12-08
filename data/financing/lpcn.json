@@ -3,10 +3,10 @@
   "ticker": "LPCN",
   "cik": 1535955,
   "company": "Lipocine Inc.",
-  "snapshot_checked_at": "2026-12-05T15:24:39+00:00",
+  "snapshot_checked_at": "2026-12-08T02:04:16+00:00",
   "counts": {
-    "primary": 1,
-    "excerpt": 5,
+    "primary": 4,
+    "excerpt": 2,
     "metadata": 19
   },
   "term_count": 0,
@@ -38,7 +38,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1535955/000149315226050098/0001493152-26-050098-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1535955/000149315226050098/form8-k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []
@@ -51,7 +51,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1535955/000149315226050097/0001493152-26-050097-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1535955/000149315226050097/form10-q.htm",
       "stage": "Periodic report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
@@ -73,7 +73,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1535955/000149315226047693/0001493152-26-047693-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1535955/000149315226047693/form8-k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

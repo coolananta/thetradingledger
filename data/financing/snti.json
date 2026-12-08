@@ -3,13 +3,13 @@
   "ticker": "SNTI",
   "cik": 1854270,
   "company": "Senti Biosciences Holdings, Inc.",
-  "snapshot_checked_at": "2026-12-05T15:24:52+00:00",
+  "snapshot_checked_at": "2026-12-08T02:04:28+00:00",
   "counts": {
-    "primary": 1,
-    "excerpt": 6,
+    "primary": 4,
+    "excerpt": 3,
     "metadata": 18
   },
-  "term_count": 3,
+  "term_count": 4,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -29,8 +29,15 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1854270/000114036126045721/0001140361-26-045721-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1854270/000114036126045721/ny20086453x1_s3.htm",
       "stage": "Registration filing",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [
+        {
+          "kind": "conversion price",
+          "price": "20.661",
+          "unit": "share",
+          "match": "conversion price of $20.661 per share",
+          "excerpt": "ere exchangeable for shares of our Common Stock at an initial exchange price of $20.661 per share and were also convertible into shares of common stock of Midco at an initial conversion price of $20.661 per share, in 5 TABLE OF CONTENTS each case subject to customary adjustments upon the occurrence of events specified in the Notes. In"
+        },
         {
           "kind": "exercise price",
           "price": "75.90",
@@ -71,7 +78,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026075306/0001628280-26-075306-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026075306/snti-20261117.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []
@@ -84,7 +91,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026074812/0001628280-26-074812-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026074812/snti-20261118.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {

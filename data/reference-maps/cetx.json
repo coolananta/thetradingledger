@@ -19,6 +19,14 @@
           "coverage": "primary",
           "excerpt": "orated by reference herein. The following summary is qualified in its entirety by reference to the full text of the form of Pre-Funded Warrant. Each Pre-Funded Warrant has an exercise price of $0.001 per share of common stock, is immediately exercisable upon issuance, and will remain exercisable until exercised in full. There is no",
           "match": "exercise price of $0.001 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225029649/form424b5.htm",
+          "filed": "2025-12-30",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "orated by reference herein. The following summary is qualified in its entirety by reference to the full text of the form of Pre-Funded Warrant. Each Pre-Funded Warrant has an exercise price of $0.001 per share of common stock, is immediately exercisable upon issuance, and will remain exercisable until exercised in full. There is no",
+          "match": "exercise price of $0.001 per share"
         }
       ]
     },
@@ -35,6 +43,30 @@
           "coverage": "primary",
           "excerpt": "of (i) 554,705 units (the “Common Units”), each consisting of one share of common stock of the Company (“Common Stock”), a warrant to purchase one share of common stock at an exercise price of $0.85 per share, which warrant will expire on the two-and-a-half year anniversary of the original issuance date (the “Series A Warrants”), a",
           "match": "exercise price of $0.85 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225029649/form424b5.htm",
+          "filed": "2025-12-30",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "of (i) 554,705 units (the “Common Units”), each consisting of one share of common stock of the Company (“Common Stock”), a warrant to purchase one share of common stock at an exercise price of $0.85 per share, which warrant will expire on the two-and-a-half year anniversary of the original issuance date (the “Series A Warrants”), a",
+          "match": "exercise price of $0.85 per share"
+        }
+      ]
+    },
+    {
+      "price": "2.25",
+      "unit": "share",
+      "kind": "public offering price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225029649/form424b5.htm",
+          "filed": "2025-12-30",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "book value per share” is net tangible book value divided by the total number of shares outstanding. After giving effect to our sale of 888,889 shares of our common stock at a public offering price of $2.25 per share, and after deducting offering expenses payable by us, our pro forma net tangible book value as of September 30, 2025 would h",
+          "match": "public offering price of $2.25 per share"
         }
       ]
     },
@@ -50,6 +82,14 @@
           "form": "424B5",
           "coverage": "primary",
           "excerpt": "ursuant to which the Company issued and sold, in a registered direct offering, shares of common stock and pre-funded warrants to purchase shares of common stock at a combined purchase price of $2.25 per share (or $2.249 per pre-funded warrant, representing a $0.001 exercise price per underlying share), for aggregate gross proceeds",
+          "match": "purchase price of $2.25 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225029649/form424b5.htm",
+          "filed": "2025-12-30",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "hares of our common stock, par value $0.001 per share (or, at the election of the purchaser, pre-funded warrants to purchase shares of our common stock in lieu thereof), at a purchase price of $2.25 per share of common stock or $2.249 per pre-funded warrant. Common stock to be outstanding after the offering Approximately 8,600,552",
           "match": "purchase price of $2.25 per share"
         }
       ]
@@ -118,10 +158,16 @@
       "form": "424B5",
       "source": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226001104/form424b5.htm",
       "excerpt": "fering, and $6 million through three subsequent registered direct offerings in December 2025, and (vi) effected a 60:1, 35:1, and 15:1 reverse stock split on our common stock to remain trading on the Nasdaq Capital Markets, and improve our ability to potentially raise capital through equity offerings that we may use to satisfy debt. In the ev"
+    },
+    {
+      "filed": "2025-12-30",
+      "form": "424B5",
+      "source": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225029649/form424b5.htm",
+      "excerpt": "May 2025 equity offering, and another $3,900,000 through a subsequent offer in December 2025, and (vi) effected a 60:1, 35:1, and 15:1 reverse stock split on our common stock to remain trading on the Nasdaq Capital Markets, and improve our ability to potentially raise capital through equity offerings that we may use to satisfy debt. In the ev"
     }
   ],
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 5
+  "lead_count": 6
 }

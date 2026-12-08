@@ -1,11 +1,27 @@
 {
   "ticker": "JWEL",
   "cik": 1805594,
-  "snapshot": "2026-12-05T15:24:54+00:00",
+  "snapshot": "2026-12-08T02:04:31+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
   "leads": [
+    {
+      "price": "1.2",
+      "unit": "share",
+      "kind": "purchase price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1805594/000121390026050429/ea0287826-20f_jowell.htm",
+          "filed": "2026-04-30",
+          "form": "20-F",
+          "coverage": "primary",
+          "excerpt": "eements with six investors (“Investors”), pursuant to which the Company agreed to sell to the Investors in private placements of 5,230,000 ordinary shares of the Company at a purchase price of $1.20 per share for an aggregate offering price of $6,276,000. On October 11, 2022, the Company entered into a securities purchase agreement",
+          "match": "purchase price of $1.20 per share"
+        }
+      ]
+    },
     {
       "price": "1.4",
       "unit": "share",
@@ -13,11 +29,19 @@
       "qualifier": "",
       "sources": [
         {
+          "source": "https://www.sec.gov/Archives/edgar/data/1805594/000121390026050429/ea0287826-20f_jowell.htm",
+          "filed": "2026-04-30",
+          "form": "20-F",
+          "coverage": "primary",
+          "excerpt": "rs of the Company in China. Pursuant to the agreement, the Company sold to them in a registered direct offering, an aggregate of 2,576,600 ordinary shares of the Company at a purchase price of $1.40 per share, for aggregate proceeds to the Company of $3,607,240. The shares were offered and sold by the Company pursuant to an effecti",
+          "match": "purchase price of $1.40 per share"
+        },
+        {
           "source": "https://www.sec.gov/Archives/edgar/data/1805594/000121390025111545/ea0265899-6k_jowell.htm",
           "filed": "2025-11-17",
           "form": "6-K",
-          "coverage": "excerpt",
-          "excerpt": "curities Purchase Agreement, the Company agreed to sell to the Purchaser in a private placement of 2,000,000 ordinary shares of the Company, par value $0.0016 per share, at a purchase price of $1.40 per share for an aggregate offering price of $2,800,000 (the “ Private Placement ”), as disclosed in the Form 6-K filed by the",
+          "coverage": "primary",
+          "excerpt": "curities Purchase Agreement, the Company agreed to sell to the Purchaser in a private placement of 2,000,000 ordinary shares of the Company, par value $0.0016 per share, at a purchase price of $1.40 per share for an aggregate offering price of $2,800,000 (the “ Private Placement ”), as disclosed in the Form 6-K filed by the Company",
           "match": "purchase price of $1.40 per share"
         },
         {
@@ -37,11 +61,11 @@
       "filed": "2026-04-30",
       "form": "20-F",
       "source": "https://www.sec.gov/Archives/edgar/data/1805594/000121390026050429/ea0287826-20f_jowell.htm",
-      "excerpt": "rdinary shares at an initial offering price of US$7.00 per share on March 19, 2021, which is prior to the 1 for 16 share consolidation/reverse stock split of the ordinary shares and preferred shares of the Company in Octo"
+      "excerpt": "rdinary shares at an initial offering price of US$7.00 per share on March 19, 2021, which is prior to the 1 for 16 share consolidation/reverse stock split of the ordinary shares and preferred shares of the Company in October 2023. Our ordinary shares, par value US$0.0016 per share currently, are traded on the Nasdaq Capital Market under the s"
     }
   ],
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 1
+  "lead_count": 2
 }

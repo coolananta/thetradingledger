@@ -1,11 +1,92 @@
 {
   "ticker": "BNGO",
   "cik": 1411690,
-  "snapshot": "2026-12-04T20:54:05+00:00",
+  "snapshot": "2026-12-08T02:04:01+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
-  "leads": [],
+  "leads": [
+    {
+      "price": "0.0001",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000062/bngo-20261201.htm",
+          "filed": "2026-12-03",
+          "form": "8-K",
+          "coverage": "primary",
+          "excerpt": "n December 3, 2026, The Company intends to use the net proceeds from the Private Placements for working capital and general corporate purposes. Each Pre-Funded Warrant has an exercise price of $0.0001 per share of Common Stock, is immediately exercisable and does not expire until it is exercised. The Pre-Funded Warrants may be exerci",
+          "match": "exercise price of $0.0001 per share"
+        }
+      ]
+    },
+    {
+      "price": "16.2",
+      "unit": "share",
+      "kind": "conversion price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000059/bngo-20260930.htm",
+          "filed": "2026-11-10",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "al balance, September 30, 2026 $ — On January 3, 2025, the Holders converted $ 0.4 million of principal into approximately 22,000 shares of the Company’s common stock, at the conversion price of $ 16.20 per share. Other Income (Expense), Net The following is a summary of the charges included within other income (expense), net on the un",
+          "match": "conversion price of $ 16.20 per share"
+        }
+      ]
+    },
+    {
+      "price": "18.234",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000052/bngo_424b3_prospectus_to.htm",
+          "filed": "2026-11-05",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "2025 (the “2025 Purchase Warrants”); • 164,684 shares of common stock issuable upon exercise of outstanding Series C warrants to purchase shares of common stock, each with an exercise price of $18.234 per share, that were originally issued pursuant to a prospectus dated May 10, 2023 and a related prospectus supplement dated October 3",
+          "match": "exercise price of $18.234 per share"
+        }
+      ]
+    },
+    {
+      "price": "61.2",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000052/bngo_424b3_prospectus_to.htm",
+          "filed": "2026-11-05",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "d October 30, 2024 (the “Series C Warrants”); • 145,560 shares of common stock issuable upon exercise of outstanding warrants to purchase shares of common stock, each with an exercise price of $61.20 per share, that were originally issued pursuant to a prospectus dated May 10, 2023 and a related prospectus supplement dated April 4,",
+          "match": "exercise price of $61.20 per share"
+        }
+      ]
+    },
+    {
+      "price": "191.13",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000052/bngo_424b3_prospectus_to.htm",
+          "filed": "2026-11-05",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "l 4, 2024 (the “2024 Purchase Warrants”); and • 361,011 shares of common stock issuable upon exercise of outstanding warrants to purchase shares of common stock, each with an exercise price of $191.13 per share, that were originally issued pursuant to a prospectus dated May 10, 2023 and a related prospectus supplement dated October 1",
+          "match": "exercise price of $191.13 per share"
+        }
+      ]
+    }
+  ],
   "scale": {},
   "split_leads": [
     {
@@ -24,5 +105,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 0
+  "lead_count": 5
 }

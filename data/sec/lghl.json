@@ -2,10 +2,18 @@
   "ticker": "LGHL",
   "cik": 1806524,
   "company": "Lion Group Holding Ltd",
-  "checked_at": "2026-12-05T15:24:36+00:00",
+  "checked_at": "2026-12-08T02:04:14+00:00",
   "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001806524.json",
   "shares_history": [],
   "filings": [
+    {
+      "form": "6-K",
+      "filed": "2026-12-07",
+      "accession": "0001213900-26-127075",
+      "file_number": "001-39301",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026127075/0001213900-26-127075-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026127075/ea0314674-6k_lion.htm"
+    },
     {
       "form": "6-K",
       "filed": "2026-09-30",
@@ -197,14 +205,6 @@
       "file_number": "001-39301",
       "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390025092312/0001213900-25-092312-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390025092312/ea0258915-6k_lion.htm"
-    },
-    {
-      "form": "6-K",
-      "filed": "2025-09-11",
-      "accession": "0001213900-25-086681",
-      "file_number": "001-39301",
-      "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390025086681/0001213900-25-086681-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390025086681/ea0256948-6k_liongroup.htm"
     }
   ],
   "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."

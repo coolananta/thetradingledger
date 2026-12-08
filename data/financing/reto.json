@@ -5,8 +5,8 @@
   "company": "ReTo Eco-Solutions, Inc.",
   "snapshot_checked_at": "2026-12-06T16:15:55+00:00",
   "counts": {
-    "primary": 3,
-    "excerpt": 3,
+    "primary": 4,
+    "excerpt": 2,
     "metadata": 19
   },
   "term_count": 3,
@@ -106,7 +106,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026103264/0001213900-26-103264-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026103264/ea0306662-424b5_retoeco.htm",
       "stage": "Prospectus filing",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [
         {
           "kind": "public offering price",
@@ -127,7 +127,7 @@
         },
         {
           "topic": "Offering",
-          "excerpt": "notes from January to April in 2026; (ii) the issuance of 3,125,000 Class A Shares at a per share price of $0.48 on May 12, 2026 in a private placement; (iii) the issuance of 2,968,747 Class A Shares and accompanying 5,937,494 warrants"
+          "excerpt": "this prospectus supplement and the accompanying prospectus (the “Over-Allotment Closing” or the “Offering”). Pursuant to that certain securities purchase agreement (the “Securities Purchase Agreement”) dated September 17, 2026 by and between us and the investors named therein, during the ten (10) calendar-day period immediately following the closing o"
         },
         {
           "topic": "Resale",

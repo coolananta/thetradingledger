@@ -3,14 +3,15 @@
   "ticker": "DARE",
   "cik": 1401914,
   "company": "Dare Bioscience, Inc.",
-  "snapshot_checked_at": "2026-12-04T20:54:07+00:00",
+  "snapshot_checked_at": "2026-12-08T02:04:03+00:00",
   "counts": {
-    "primary": 1,
-    "excerpt": 6,
-    "metadata": 18
+    "primary": 5,
+    "excerpt": 3,
+    "metadata": 17
   },
-  "term_count": 1,
+  "term_count": 10,
   "topics": [
+    "ATM",
     "Convertible securities",
     "Offering",
     "Resale",
@@ -18,7 +19,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-11-25",
-  "amount_count": 1,
+  "amount_count": 5,
   "records": [
     {
       "accession": "0001401914-26-000059",
@@ -28,7 +29,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000059/0001401914-26-000059-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000059/dare-20261120.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
@@ -46,7 +47,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226052334/0001493152-26-052334-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226052334/form8-k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []
@@ -59,8 +60,37 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000055/0001401914-26-000055-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000055/dare-20260930.htm",
       "stage": "Periodic report",
-      "coverage": "excerpt",
-      "terms": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.0001",
+          "unit": "share",
+          "match": "exercise price of $ 0.0001 per share",
+          "excerpt": "). The offering price was $ 1.37 per share of common stock and $ 1.3699 per pre-funded warrant. All of the pre-funded warrants were exercised immediately after issuance at an exercise price of $ 0.0001 per share. For each share of common stock or pre-funded warrant purchased by an investor, such investor received one Series A Warrant"
+        },
+        {
+          "kind": "conversion price",
+          "price": "2.50",
+          "unit": "share",
+          "match": "conversion price of $ 2.50 per share",
+          "excerpt": "dividends are declared by the Company's board of directors. The Series A Preferred Stock is convertible at the holder's option into shares of the Company’s common stock at a conversion price of $ 2.50 per share, subject to customary adjustments in the event of stock dividends, stock splits, reorganizations or similar events affecting"
+        },
+        {
+          "kind": "exercise price",
+          "price": "4.00",
+          "unit": "share",
+          "match": "exercise price of $ 4.00 per share",
+          "excerpt": "common stock (the \"Agent Common Warrants\"). The Investor Warrants are exercisable at any time after issuance through the 36-month anniversary of their date of issuance at an exercise price of $ 4.00 per share, subject to customary adjustments in the event of stock dividends, stock splits, reorganizations or similar events. Notwiths"
+        },
+        {
+          "kind": "exercise price",
+          "price": "1.37",
+          "unit": "share",
+          "match": "exercise price of $1.37 per share",
+          "excerpt": "n a private placement exempt from registration under Section 4(a)(2) of the Securities Act of 1933, as amended, and/or Rule 506(b) under that Act. The Common Warrants have an exercise price of $1.37 per share and could not be exercised until we obtained stockholder approval as required by Nasdaq Stock Market rules. Such approval wa"
+        }
+      ],
       "topics": [
         {
           "topic": "Warrants",
@@ -68,7 +98,7 @@
         },
         {
           "topic": "Convertible securities",
-          "excerpt": "1,951,711 $ ( 421,623 ) $ ( 188,688,904 ) $ 2,842,634 Stock-based compensation — — — — 455,064 — — 455,064 Issuance of Series A Convertible Preferred Stock and warrants in connection with Regulation A financing, net of issuance costs 65,640 656 — — 296,557 — — 297,213 Issuance of common stock, net of issuance costs — — 60,000 6 94,881 —"
+          "excerpt": "cies (Note 9) Stockholders' equity Preferred stock, $ 0.01 par value, 5,000,000 shares authorized; 4,999,620 and 0 designated Series A Convertible Preferred Stock at September 30, 2026 and December 31, 2025, respectively; 78,000 and 0 issued and outstanding at September 30, 2026 and December 31, 2025, respectively. Liquidation preference of $ 0"
         },
         {
           "topic": "Offering",
@@ -81,9 +111,29 @@
       ],
       "amounts": [
         {
+          "kind": "Reported sale wording",
+          "match": "sold 4,085,687 shares of our common stock",
+          "excerpt": "gistered direct offering and concurrent private placement with certain institutional investors, under a securities purchase agreement dated August 14, 2026. We sold 4,085,687 shares of our common stock at $1.37 per share and pre-funded warrants to purchase 293,894 shares of our common stock at $1.3699 per pre-funded warrant. The pre-funded warrants"
+        },
+        {
           "kind": "Reported proceeds wording",
           "match": "net proceeds of approximately $ 5.4 million",
-          "excerpt": "illion, and net proceeds of approximately $ 5.4 million. The exercise price of the Common Warrants is $ 1.37 per share, subject to adjustment for stock splits, reverse stock splits, stock dividends and sim"
+          "excerpt": "pre-funded warrant. The offering closed on August 17, 2026. The Company received aggregate gross proceeds from the offering of approximately $ 6.0 million, and net proceeds of approximately $ 5.4 million. The exercise price of the Common Warrants is $ 1.37 per share, subject to adjustment for stock splits, reverse stock splits, stock dividends and sim"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $ 1.7 million",
+          "excerpt": "vestor Units consisting of 338,000 shares of Series A Preferred Stock and Investor Warrants to purchase up to 676,000 shares of the Company’s common stock, for gross proceeds of approximately $ 1.7 million, and Agent Unit Warrants to purchase up to 10,138 Agent Units. The Company incurred total issuance costs of approximately $ 0.2 million including leg"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "net proceeds of approximately $ 1.5 million",
+          "excerpt": "approximately $ 0.2 million including legal fees and placement fees directly related to the issuance that are recognized as a reduction in equity, resulting in net proceeds of approximately $ 1.5 million. The Investor Warrants were recognized in additional paid-in-capital as they met the criteria for equity classification. During the nine months ended"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "Gross proceeds were approximately $6.0 million",
+          "excerpt": "ssued Series A warrants to purchase 4,379,581 shares of common stock and Series B warrants to purchase 4,379,581 shares of common stock or pre-funded warrants. Gross proceeds were approximately $6.0 million. Net proceeds were approximately $5.4 million after deducting placement agent fees and other offering expenses. The shares and the pre-funded warrant"
         }
       ]
     },
@@ -243,9 +293,62 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226038646/0001493152-26-038646-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226038646/form424b5.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "public offering price",
+          "price": "1.37",
+          "unit": "share",
+          "match": "public offering price of $1.37 per share",
+          "excerpt": "ing 4,085,687 shares of our common stock and, in lieu of shares of common stock to certain investors, 293,894 pre-funded warrants to purchase shares of our common stock, at a public offering price of $1.37 per share of common stock and $1.3699 per pre-funded warrant, which is equal to the public offering price per share of common stock, m"
+        },
+        {
+          "kind": "exercise price",
+          "price": "0.0001",
+          "unit": "share",
+          "match": "exercise price of $0.0001 per share",
+          "excerpt": "s B warrants will be the foregoing exercise price per share of common stock minus $0.0001, and each pre-funded warrant will be exercisable for one share of common stock at an exercise price of $0.0001 per share of common stock. The right of a holder to exercise the common warrants is subject to obtaining such approval from our stockh"
+        },
+        {
+          "kind": "exercise price",
+          "price": "4.00",
+          "unit": "share",
+          "match": "exercise price of $4.00 per share",
+          "excerpt": "d stock; and ● 20,150 shares of common stock issuable upon the conversion of preferred stock, and 20,150 shares of common stock issuable upon the exercise of warrants with an exercise price of $4.00 per share, in each case, issuable upon exercise outstanding unit warrants to purchase shares of preferred stock and warrants with an e"
+        },
+        {
+          "kind": "exercise price",
+          "price": "2.12",
+          "unit": "share",
+          "match": "exercise price of $2.12 per share",
+          "excerpt": "s to purchase 175,183 shares of common stock (which represents 4.0% of the aggregate number of shares of common stock and pre-funded warrants issued in this offering) with an exercise price of $2.12 per share (representing 155% of the per share offering price) and exercisable from time to time, in whole or in part, during a period"
+        },
+        {
+          "kind": "exercise price",
+          "price": "10.00",
+          "unit": "share",
+          "match": "exercise price of $10.00 per share",
+          "excerpt": "1, 2023, none of the warrants have been exercised. Aquilo Warrant On October 4, 2016, we issued Aquilo Partners, L.P. a warrant to purchase 6,500 shares of common stock at an exercise price of $10.00 per share over a 10 year period. 23 DESCRIPTION OF RIGHTS General We may issue rights to our stockholders to purchase shares of our co"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "our equity line arrangement. We have agreed not to sell any shares of our common stock under our equity line arrangement or under our at-the-market offering program for 120 days and 60 days, respectively, following the closing date of this offering. Except as otherwise indicated, all information in this prospectus supplement, including the numb"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "gistration No. 333-278380 PROSPECTUS SUPPLEMENT (To Prospectus dated May 10, 2024) 4,085,687 Shares of Common Stock 293,894 Pre-Funded Warrants to Purchase Shares of Common Stock We are offering 4,085,687 shares of our common stock and, in lieu of shares of common stock to certain investors, 293,894 pre-funded warrants to purchase"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "and, in lieu of shares of common stock to certain investors, 293,894 pre-funded warrants to purchase shares of our common stock, at a public offering price of $1.37 per share of common stock and $1.3699 per pre-funded warrant, which is equal to the public offering price per share of common stock, minus $0.0001, and the exercise price of"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "writer within the meaning of Section 2(a)(11) of the Securities Act, and any commissions received by it and any profit realized on the resale of the securities sold by it while acting as principal might be deemed to be underwriting discounts or commissions under the Securities Act. As an underwriter, the placement agent would be req"
+        }
+      ],
       "amounts": []
     },
     {

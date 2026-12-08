@@ -1,11 +1,27 @@
 {
   "ticker": "SBFM",
   "cik": 1402328,
-  "snapshot": "2026-12-04T20:53:57+00:00",
+  "snapshot": "2026-12-08T02:03:54+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
   "leads": [
+    {
+      "price": "0.00001",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826007757/sunshine_424b4.htm",
+          "filed": "2026-10-09",
+          "form": "424B4",
+          "coverage": "primary",
+          "excerpt": "at such nominal price at a later date. Duration . The Pre-Funded Warrants offered hereby will entitle the holders thereof to purchase our shares of common stock at a nominal exercise price of $0.00001 per share, commencing immediately on the date of issuance. There is no expiration date for the Pre-Funded Warrants. Exercise Limitatio",
+          "match": "exercise price of $0.00001 per share"
+        }
+      ]
+    },
     {
       "price": "0.66",
       "unit": "share",
@@ -32,6 +48,14 @@
           "source": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826009144/sunshine_424b3.htm",
           "filed": "2026-11-25",
           "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "by the Company pursuant to its public offering which closed on February 15, 2024. The Series B Warrants have a five-year term commencing on the date of issuance and a current exercise price of $2.7674 per share. The number of shares underlying the Series B Warrants and the exercise price are subject to further adjustment. Because the",
+          "match": "exercise price of $2.7674 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826008932/sunshine_s1.htm",
+          "filed": "2026-11-18",
+          "form": "S-1",
           "coverage": "primary",
           "excerpt": "by the Company pursuant to its public offering which closed on February 15, 2024. The Series B Warrants have a five-year term commencing on the date of issuance and a current exercise price of $2.7674 per share. The number of shares underlying the Series B Warrants and the exercise price are subject to further adjustment. Because the",
           "match": "exercise price of $2.7674 per share"
@@ -63,5 +87,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 2
+  "lead_count": 3
 }

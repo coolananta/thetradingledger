@@ -5,11 +5,11 @@
   "company": "LASE Corp.",
   "snapshot_checked_at": "2026-12-06T16:16:20+00:00",
   "counts": {
-    "primary": 3,
+    "primary": 4,
     "excerpt": 3,
-    "metadata": 19
+    "metadata": 18
   },
-  "term_count": 8,
+  "term_count": 12,
   "topics": [
     "Convertible securities",
     "Offering",
@@ -18,7 +18,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-11-12",
-  "amount_count": 5,
+  "amount_count": 10,
   "records": [
     {
       "accession": "0001493152-26-054074",
@@ -236,10 +236,82 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226042518/0001493152-26-042518-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226042518/form424b4.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
-      "amounts": []
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.75",
+          "unit": "share",
+          "match": "exercise price of $0.75 per share",
+          "excerpt": "st be purchased together in this offering. The public offering price for each Share and accompanying Common Warrants is $0.75. The Common Warrants offered hereby will have an exercise price of $0.75 per share and will be exercisable upon issuance (the “Initial Exercise Date”). The series B-1 warrants will expire five (5) years from"
+        },
+        {
+          "kind": "conversion price",
+          "price": "4.34",
+          "unit": "share",
+          "match": "conversion price of $4.34 per share",
+          "excerpt": "SPA”) with Hudson Global requiring that we (i) issue 418,000 shares of our Common Stock as commitment shares, (ii) issue a warrant for 157,258 shares of our Common Stock at a conversion price of $4.34 per share subject to customary adjustments for fundamental corporate actions such as mergers, reverse splits and stock dividends, that"
+        },
+        {
+          "kind": "exercise price",
+          "price": "3.40",
+          "unit": "share",
+          "match": "exercise price of $3.40 per share",
+          "excerpt": "p to 1,373,630 shares of Common Stock for total aggregate gross proceeds of approximately $4 million. The offering closed on September 30, 2025. The Series A Warrants have an exercise price of $3.40 per share, are exercisable upon issuance (the “Initial Exercise Date”), and expire five years following the effective date of the resa"
+        },
+        {
+          "kind": "exercise price",
+          "price": "4.34",
+          "unit": "share",
+          "match": "exercise price of $4.34 per share",
+          "excerpt": "of 1,500,000 units at a purchase price of $2.00 per unit, each unit consisting of (i) one share of Common Stock and (ii) one warrant to purchase shares of Common Stock at an exercise price of $4.34 per share that was exercisable on the earlier of six months after issuance or shareholder approval and that expire 5.5 years from issu"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "424B4 Filed Pursuant to Rule 424(b)(4) Registration No. 333-298783 Prospectus 10,500,000 Shares of Common Stock 10,500,000 Series B-1 Warrants to Purchase up to 10,500,000 Shares of Common Stock 10,500,000 Series B-2 Warrants to Purchase up to 10,500,000 Shares of Common Stock 21,000,000 Shares of Common Stock Underlying the Commo"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "and pharmaceuticals, provide us with new growth opportunities for our other laser technology products. On August 28, 2025, we closed a convertible note financing with Hudson Global Ventures, LLC (“Hudson Global”). In connection with this financing, we entered into a Securities Purchase Agreement (the “SPA”) with Hudson Global requiring tha"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "Warrants are immediately separable and will be issued separately in this offering but must be purchased together in this offering. The public offering price for each Share and accompanying Common Warrants is $0.75. The Common Warrants offered hereby will have an exercise price of $0.75 per share and will be exercisable upon issuance (the"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "se there is no effective registration statement registering, or the prospectus contained therein is not available for, the issuance or resale of the Shares of Common Stock to be issued upon exercise of the Common Warrants, then as an alternative to payment of the exercise price in immediately available funds, the holder may elect to"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $4 million",
+          "excerpt": "warrants to purchase up to 1,373,630 shares of Common Stock and (iii) Series B warrants to purchase up to 1,373,630 shares of Common Stock for total aggregate gross proceeds of approximately $4 million. The offering closed on September 30, 2025. The Series A Warrants have an exercise price of $3.40 per share, are exercisable upon issuance (the “Init"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $5,000,000.60",
+          "excerpt": "ctively with the Series A-1 Warrants, the “Warrants”) to purchase up to 7,142,857 shares of Common Stock at an exercise price of $0.70 per share, for aggregate gross proceeds of $5,000,000.60. In connection with the closing, the Company issued to Wainwright (or its designees) warrants to purchase up to an aggregate of 500,000 shares of Com"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $4,000,559.50",
+          "excerpt": "ountable expenses of up to $75,000 and clearing expenses of $15,950. Under the terms of the April 26, 2026, Warrant Inducement Agreement, we received aggregate gross proceeds of $4,000,559.50 and were required to file a registration statement within 30 days from the date of this agreement on Form S-1 to register the sale of the 11,430,170"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $2,465,357.70",
+          "excerpt": "ntable expenses of up to $75,000 and clearing expenses of $15,950. Under the terms of the July Warrant Inducement Agreement, the Company has received aggregate gross proceeds of $2,465,357.70, and must file a registration statement within 30 days from the date of the July Warrant Inducement Agreement on Form S-1 to register the sale of the"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $3.0 million",
+          "excerpt": "August 16, 2024, we entered into a private placement transaction pursuant to a Securities Purchase Agreement with certain institutional investors for aggregate gross proceeds of $3.0 million, before deducting fees to the placement agent and other expenses in connection with the private placement and under which we issued an aggregate of 1"
+        }
+      ]
     },
     {
       "accession": "9999999995-26-002943",

@@ -7,7 +7,7 @@
     "ticker": "DARE",
     "cik": 1401914,
     "company": "Dare Bioscience, Inc.",
-    "checked_at": "2026-12-04T20:54:07+00:00",
+    "checked_at": "2026-12-08T02:04:03+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001401914.json",
     "shares_history": [
       {
@@ -345,7 +345,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1401914,
-    "checked_at": "2026-12-04T20:54:07+00:00",
+    "checked_at": "2026-12-08T02:04:03+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

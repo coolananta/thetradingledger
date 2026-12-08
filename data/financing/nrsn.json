@@ -3,13 +3,13 @@
   "ticker": "NRSN",
   "cik": 1875091,
   "company": "NeuroSense Therapeutics Ltd.",
-  "snapshot_checked_at": "2026-12-04T20:53:59+00:00",
+  "snapshot_checked_at": "2026-12-08T02:03:56+00:00",
   "counts": {
-    "primary": 1,
-    "excerpt": 6,
-    "metadata": 18
+    "primary": 4,
+    "excerpt": 4,
+    "metadata": 17
   },
-  "term_count": 1,
+  "term_count": 10,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -20,7 +20,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-12-02",
-  "amount_count": 0,
+  "amount_count": 2,
   "records": [
     {
       "accession": "0001213900-26-126051",
@@ -30,10 +30,107 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126051/0001213900-26-126051-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126051/ea0314252-posam5_neuro.htm",
       "stage": "Registration filing",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
-      "amounts": []
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "30",
+          "unit": "share",
+          "match": "exercise price of $30 per Ordinary Share",
+          "excerpt": "hare (the “Ordinary Shares”) of NeuroSense Therapeutics Ltd. (“NeuroSense,” “we,” “us” or the “Company”), issuable upon exercise of warrants to purchase Ordinary Shares at an exercise price of $30 per Ordinary Share (the “June 2023 Ordinary Warrants”), acquired by the Selling Shareholder under that certain securities purchase agreement da"
+        },
+        {
+          "kind": "exercise price",
+          "price": "0.002",
+          "unit": "share",
+          "match": "exercise price of $0.002 per share",
+          "excerpt": "es at an offering price of $29.998 per pre-funded warrant, in a registered direct offering. Each pre-funded warrant represented the right to purchase one ordinary share at an exercise price of $0.002 per share. The pre-funded warrants were exercisable immediately and at any time until the pre-funded warrants were exercised in full ("
+        },
+        {
+          "kind": "exercise price",
+          "price": "30.00",
+          "unit": "share",
+          "match": "exercise price of $30.00 per share",
+          "excerpt": "g the right to acquire one ordinary share, at the same purchase price in the registered direct offering. The ordinary warrants are exercisable immediately upon issuance at an exercise price of $30.00 per share and will expire on October 12, 2029. Aggregate gross proceeds from the registered direct offering and concurrent private pla"
+        },
+        {
+          "kind": "purchase price",
+          "price": "15",
+          "unit": "share",
+          "match": "purchase price of $15 per share",
+          "excerpt": "rsuant to a registered direct offering at a price per share of $0.002. In August 2024, we issued 40,000 ordinary shares pursuant to a private placement offering at a combined purchase price of $15 per share and accompanying warrant. In October and November 2024 we issued 2,400 ordinary shares pursuant to vesting of RSUs that were"
+        },
+        {
+          "kind": "purchase price",
+          "price": "15.00",
+          "unit": "share",
+          "match": "purchase price of $15.00 per share",
+          "excerpt": "ants; and (iii) 3,549 of our Ordinary Shares to our placement agent. ● In August 2024, we issued 40,000 Ordinary Shares pursuant to a private placement offering at a combined purchase price of $15.00 per share and accompanying warrant. ● Following our entry into the Standby Equity Purchase Agreement with YA II PN, LTD., a Cayman Isl"
+        },
+        {
+          "kind": "offering price",
+          "price": "25.00",
+          "unit": "share",
+          "match": "offering price of $25.00 per Ordinary Share",
+          "excerpt": "to an aggregate of 82,814 Ordinary Shares and (iii) 400,000 ordinary warrants, each representing the right to acquire one Ordinary Share, in a private placement at a combined offering price of $25.00 per Ordinary Share and ordinary warrant and $24.998 per pre-funded warrant and ordinary warrant. ● On September 4, 2025, we entered into a secu"
+        },
+        {
+          "kind": "purchase price",
+          "price": "30.00",
+          "unit": "share",
+          "match": "purchase price of $30.00 per share",
+          "excerpt": "tered into a securities purchase agreement with single investor pursuant to which we issued and sold in a private placement an aggregate of 16,667 of our ordinary shares at a purchase price of $30.00 per share. Aggregate gross proceeds from the private placement were approximately $0.5 million, before deducting offering expenses. Th"
+        },
+        {
+          "kind": "purchase price",
+          "price": "16.00",
+          "unit": "share",
+          "match": "purchase price of $16.00 per share",
+          "excerpt": "6, we entered into definitive agreements with certain investors pursuant to which we issued and sold in a private placement an aggregate of 38,125 of our ordinary shares at a purchase price of $16.00 per share. Aggregate gross proceeds from the private placement were approximately $0.6 million, before deducting offering expenses. Th"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "sustain compliance. As of the date hereof, and since the Panel’s decision, we have raised $2.96 million in gross proceeds through our at-the-market offering program. In addition, as of the date hereof, we have reached the maximum aggregate offering price of securities permitted to be sold pursuant to General Instruction I.B.5 of Form F-3 and, a"
+        },
+        {
+          "topic": "Equity line",
+          "excerpt": "e placement offering at a combined purchase price of $15.00 per share and accompanying warrant. ● Following our entry into the Standby Equity Purchase Agreement with YA II PN, LTD., a Cayman Islands exempt limited partnership, or YA, in October 2024, we have issued, as of the date hereof, an aggregate of 23,539 Ordinary Shares to YA, consisting of:"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "r share (the “Ordinary Shares”) of NeuroSense Therapeutics Ltd. (“NeuroSense,” “we,” “us” or the “Company”), issuable upon exercise of warrants to purchase Ordinary Shares at an exercise price of $30 per Ordinary Share (the “June 2023 Ordinary Warrants”), acquired by the Selling Shareholder under that certain securities purchase ag"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "iscal year in which our annual gross revenues exceed $1.235 billion; (ii) the date on which we have issued more than $1 billion in non-convertible debt securities during the previous three years; (iii) the date on which we are deemed to be a “large accelerated filer” as defined in Rule 12b-2 under the Exchange Act; or (iv) the last day of"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "n exercise price of $30 per Ordinary Share (the “June 2023 Ordinary Warrants”), acquired by the Selling Shareholder under that certain securities purchase agreement dated June 22, 2023, by and between the Company and the Selling Shareholder and (ii) 150,000 June 2023 Ordinary Warrants. Second, this registration statement relates to, and shall act, upon"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "F-1 (File No. 333-279324) (the “May 2024 Registration Statement”), containing an updated prospectus with respect to the resale by the selling shareholders named therein of (i) 149,000 Ordinary Shares, issuable upon exercise of warrants to purchase Ordinary Shares at an exercise price of $30 per Ordinary Share (the “April 2024 Ordinary Warrant"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "id at the respective times of the original filings of the Prior Registration Statements. On September 14, 2026, we effected a 1-for-20 reverse share split of our issued and outstanding ordinary shares (the “Reverse Split”). Pursuant to Rule 416(b) under the Securities Act, the number of undistributed securities deemed to be covered by the Pri"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $9 million",
+          "excerpt": "s are exercised for cash, if at all, we will receive the exercise price of the Ordinary Warrants. If all the Ordinary Warrants were exercised, we would receive gross proceeds of approximately $9 million. The exercise price of the Ordinary Warrants may exceed the trading price of the Ordinary Shares. If the price of the Ordinary Shares is below $30, w"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "net proceeds of $8.95 million",
+          "excerpt": "d exercise for cash of all of the Ordinary Warrants at an exercise price of $30 per Ordinary Share after deducting the estimated offering expenses resulting in net proceeds of $8.95 million, as if such events had occurred on June 30, 2026. The following table should be read in conjunction with “Use of Proceeds,” our financial statements"
+        }
+      ]
     },
     {
       "accession": "0001213900-26-126046",
@@ -43,12 +140,24 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/0001213900-26-126046-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/ea0313828-f1_neuro.htm",
       "stage": "Registration filing",
-      "coverage": "excerpt",
-      "terms": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "purchase price",
+          "price": "15",
+          "unit": "share",
+          "match": "purchase price of $15 per share",
+          "excerpt": "rsuant to a registered direct offering at a price per share of $0.002. In August 2024, we issued 40,000 ordinary shares pursuant to a private placement offering at a combined purchase price of $15 per share and accompanying warrant. In October and November 2024 we issued 2,400 ordinary shares pursuant to vesting of RSUs that were"
+        }
+      ],
       "topics": [
         {
           "topic": "ATM",
           "excerpt": "sustain compliance. As of the date hereof, and since the Panel’s decision, we have raised $2.96 million in gross proceeds through our at-the-market offering program. In addition, as of the date hereof, we have reached the maximum aggregate offering price of securities permitted to be sold pursuant to General Instruction I.B.5 of Form F-3 and, a"
+        },
+        {
+          "topic": "Equity line",
+          "excerpt": ". The ordinary shares represented by ordinary shares being offered by the Selling Shareholder are to be issued pursuant to the Standby Equity Purchase Agreement dated October 31, 2024 that we entered into with YA, or the Purchase Agreement. We are not selling any securities under this prospectus and will not receive any of the proceeds from the sal"
         },
         {
           "topic": "Warrants",
@@ -57,10 +166,6 @@
         {
           "topic": "Convertible securities",
           "excerpt": "iscal year in which our annual gross revenues exceed $1.235 billion; (ii) the date on which we have issued more than $1 billion in non-convertible debt securities during the previous three years; (iii) the date on which we are deemed to be a “large accelerated filer” as defined in Rule 12b-2 under the Exchange Act; or (iv) the last day of"
-        },
-        {
-          "topic": "Equity line",
-          "excerpt": ". The ordinary shares represented by ordinary shares being offered by the Selling Shareholder are to be issued pursuant to the Standby Equity Purchase Agreement dated October 31, 2024 that we entered into with YA, or the Purchase Agreement. We are not selling any securities under this prospectus and will not receive any of the proceeds from the sal"
         },
         {
           "topic": "Offering",
@@ -115,7 +220,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026124702/0001213900-26-124702-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026124702/ea0313830-6k_neurosense.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {

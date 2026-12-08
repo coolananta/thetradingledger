@@ -16,8 +16,8 @@
           "source": "https://www.sec.gov/Archives/edgar/data/1698530/000119312526481733/xcur-20261130.htm",
           "filed": "2026-11-30",
           "form": "8-K",
-          "coverage": "excerpt",
-          "excerpt": "pany's common stock, par value $0.0001 per share (the \"Common Stock\"), at a purchase price of $1.00 per Share, for aggregate gross proceeds of $1,100,000 (the \"Private Placement\"). The Subscription Agreement contains customary represe",
+          "coverage": "primary",
+          "excerpt": ", the Company agreed to issue and sell to the Subscriber 1,100,000 shares (the \"Shares\") of the Company's common stock, par value $0.0001 per share (the \"Common Stock\"), at a purchase price of $1.00 per Share, for aggregate gross proceeds of $1,100,000 (the \"Private Placement\"). The Subscription Agreement contains customary represe",
           "match": "purchase price of $1.00 per Share"
         }
       ]

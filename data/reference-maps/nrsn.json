@@ -1,11 +1,115 @@
 {
   "ticker": "NRSN",
   "cik": 1875091,
-  "snapshot": "2026-12-04T20:53:59+00:00",
+  "snapshot": "2026-12-08T02:03:56+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
   "leads": [
+    {
+      "price": "0.002",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126051/ea0314252-posam5_neuro.htm",
+          "filed": "2026-12-02",
+          "form": "POS AM",
+          "coverage": "primary",
+          "excerpt": "es at an offering price of $29.998 per pre-funded warrant, in a registered direct offering. Each pre-funded warrant represented the right to purchase one ordinary share at an exercise price of $0.002 per share. The pre-funded warrants were exercisable immediately and at any time until the pre-funded warrants were exercised in full (",
+          "match": "exercise price of $0.002 per share"
+        }
+      ]
+    },
+    {
+      "price": "15",
+      "unit": "share",
+      "kind": "purchase price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126051/ea0314252-posam5_neuro.htm",
+          "filed": "2026-12-02",
+          "form": "POS AM",
+          "coverage": "primary",
+          "excerpt": "rsuant to a registered direct offering at a price per share of $0.002. In August 2024, we issued 40,000 ordinary shares pursuant to a private placement offering at a combined purchase price of $15 per share and accompanying warrant. In October and November 2024 we issued 2,400 ordinary shares pursuant to vesting of RSUs that were",
+          "match": "purchase price of $15 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/ea0313828-f1_neuro.htm",
+          "filed": "2026-12-02",
+          "form": "F-1",
+          "coverage": "primary",
+          "excerpt": "rsuant to a registered direct offering at a price per share of $0.002. In August 2024, we issued 40,000 ordinary shares pursuant to a private placement offering at a combined purchase price of $15 per share and accompanying warrant. In October and November 2024 we issued 2,400 ordinary shares pursuant to vesting of RSUs that were",
+          "match": "purchase price of $15 per share"
+        }
+      ]
+    },
+    {
+      "price": "16",
+      "unit": "share",
+      "kind": "purchase price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126051/ea0314252-posam5_neuro.htm",
+          "filed": "2026-12-02",
+          "form": "POS AM",
+          "coverage": "primary",
+          "excerpt": "6, we entered into definitive agreements with certain investors pursuant to which we issued and sold in a private placement an aggregate of 38,125 of our ordinary shares at a purchase price of $16.00 per share. Aggregate gross proceeds from the private placement were approximately $0.6 million, before deducting offering expenses. Th",
+          "match": "purchase price of $16.00 per share"
+        }
+      ]
+    },
+    {
+      "price": "25",
+      "unit": "share",
+      "kind": "offering price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126051/ea0314252-posam5_neuro.htm",
+          "filed": "2026-12-02",
+          "form": "POS AM",
+          "coverage": "primary",
+          "excerpt": "to an aggregate of 82,814 Ordinary Shares and (iii) 400,000 ordinary warrants, each representing the right to acquire one Ordinary Share, in a private placement at a combined offering price of $25.00 per Ordinary Share and ordinary warrant and $24.998 per pre-funded warrant and ordinary warrant. ● On September 4, 2025, we entered into a secu",
+          "match": "offering price of $25.00 per Ordinary Share"
+        }
+      ]
+    },
+    {
+      "price": "30",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126051/ea0314252-posam5_neuro.htm",
+          "filed": "2026-12-02",
+          "form": "POS AM",
+          "coverage": "primary",
+          "excerpt": "hare (the “Ordinary Shares”) of NeuroSense Therapeutics Ltd. (“NeuroSense,” “we,” “us” or the “Company”), issuable upon exercise of warrants to purchase Ordinary Shares at an exercise price of $30 per Ordinary Share (the “June 2023 Ordinary Warrants”), acquired by the Selling Shareholder under that certain securities purchase agreement da",
+          "match": "exercise price of $30 per Ordinary Share"
+        }
+      ]
+    },
+    {
+      "price": "30",
+      "unit": "share",
+      "kind": "purchase price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126051/ea0314252-posam5_neuro.htm",
+          "filed": "2026-12-02",
+          "form": "POS AM",
+          "coverage": "primary",
+          "excerpt": "tered into a securities purchase agreement with single investor pursuant to which we issued and sold in a private placement an aggregate of 16,667 of our ordinary shares at a purchase price of $30.00 per share. Aggregate gross proceeds from the private placement were approximately $0.5 million, before deducting offering expenses. Th",
+          "match": "purchase price of $30.00 per share"
+        }
+      ]
+    },
     {
       "price": "120",
       "unit": "share",
@@ -27,6 +131,12 @@
   "split_leads": [
     {
       "filed": "2026-12-02",
+      "form": "POS AM",
+      "source": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126051/ea0314252-posam5_neuro.htm",
+      "excerpt": "id at the respective times of the original filings of the Prior Registration Statements. On September 14, 2026, we effected a 1-for-20 reverse share split of our issued and outstanding ordinary shares (the “Reverse Split”). Pursuant to Rule 416(b) under the Securities Act, the number of undistributed securities deemed to be covered by the Pri"
+    },
+    {
+      "filed": "2026-12-02",
       "form": "F-1",
       "source": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/ea0313828-f1_neuro.htm",
       "excerpt": "YA under a registration statement on Form F-1 (File No. 333-283338), or the Prior Registration Statement, as adjusted for our 1-for-20 reverse share split that was effective September 14, 2026. The Advance Shares covered by this prospectus were not registered under that prior registration statement. The Selling Shareholder may sell the ordina"
@@ -35,5 +145,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 1
+  "lead_count": 7
 }

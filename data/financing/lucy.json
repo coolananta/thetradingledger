@@ -5,9 +5,9 @@
   "company": "Innovative Eyewear Inc",
   "snapshot_checked_at": "2026-12-06T16:16:16+00:00",
   "counts": {
-    "primary": 3,
+    "primary": 4,
     "excerpt": 5,
-    "metadata": 17
+    "metadata": 16
   },
   "term_count": 1,
   "topics": [
@@ -368,9 +368,14 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912625006384/0001829126-25-006384-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1808377/000182912625006384/innovativeeyewear_424b5.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "by us of our common stock, par value $0.00001 per share, or the Common Stock, from time to time that may be issued and sold under the at the market offering agreement, or the Sales Agreement, dated April 15, 2024, by and between us and H.C. Wainwright & Co., LLC, or Wainwright, as sales agent. This prospectus supplement should be read in conjun"
+        }
+      ],
       "amounts": []
     },
     {

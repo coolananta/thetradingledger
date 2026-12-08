@@ -3,13 +3,13 @@
   "ticker": "APVO",
   "cik": 1671584,
   "company": "Aptevo Therapeutics Inc.",
-  "snapshot_checked_at": "2026-12-04T20:53:52+00:00",
+  "snapshot_checked_at": "2026-12-08T02:03:50+00:00",
   "counts": {
-    "primary": 1,
-    "excerpt": 6,
-    "metadata": 18
+    "primary": 3,
+    "excerpt": 5,
+    "metadata": 17
   },
-  "term_count": 8,
+  "term_count": 16,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -20,7 +20,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-12-03",
-  "amount_count": 6,
+  "amount_count": 10,
   "records": [
     {
       "accession": "0001193125-26-486942",
@@ -150,35 +150,108 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526470268/0001193125-26-470268-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526470268/apvo-20261120.htm",
       "stage": "Registration filing",
-      "coverage": "excerpt",
-      "terms": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "1.08",
+          "unit": "share",
+          "match": "exercise price of $1.08 per share",
+          "excerpt": "ment Warrants were issued pursuant to those certain Warrant Inducement and Reload Letters, dated November 11, 2026 (the “Inducement Letters”). The Inducement Warrants have an exercise price of $1.08 per share and are not exercisable until we obtain the required stockholder approval. The Inducement Warrant Shares are referred to her"
+        },
+        {
+          "kind": "exercise price",
+          "price": "136555.20",
+          "unit": "share",
+          "match": "exercise price of $136,555.20 per share",
+          "excerpt": "mon warrants at an exercise price of $363,369.60 per share; • 2 aggregate shares of common stock issuable upon the exercise of Series A-1 and Series A-2 common warrants at an exercise price of $136,555.20 per share; • 56 shares of common stock issuable upon the exercise of common warrants at an exercise price of $3,096.00 per share; • 11"
+        },
+        {
+          "kind": "exercise price",
+          "price": "3096.00",
+          "unit": "share",
+          "match": "exercise price of $3,096.00 per share",
+          "excerpt": "se of Series A-1 and Series A-2 common warrants at an exercise price of $136,555.20 per share; • 56 shares of common stock issuable upon the exercise of common warrants at an exercise price of $3,096.00 per share; • 11 shares of common stock issuable upon the exercise of common warrants at an exercise price of $17,982.00 per share; • 7"
+        },
+        {
+          "kind": "exercise price",
+          "price": "17982.00",
+          "unit": "share",
+          "match": "exercise price of $17,982.00 per share",
+          "excerpt": "ock issuable upon the exercise of common warrants at an exercise price of $3,096.00 per share; • 11 shares of common stock issuable upon the exercise of common warrants at an exercise price of $17,982.00 per share; • 7,700 shares of common stock issuable upon the exercise of common warrants at an exercise price of $428.40 per share; • 4"
+        },
+        {
+          "kind": "exercise price",
+          "price": "428.40",
+          "unit": "share",
+          "match": "exercise price of $428.40 per share",
+          "excerpt": "issuable upon the exercise of common warrants at an exercise price of $17,982.00 per share; • 7,700 shares of common stock issuable upon the exercise of common warrants at an exercise price of $428.40 per share; • 414,276 shares of common stock issuable upon the exercise of common warrants at an exercise price of $11.70 per share; •"
+        },
+        {
+          "kind": "exercise price",
+          "price": "11.70",
+          "unit": "share",
+          "match": "exercise price of $11.70 per share",
+          "excerpt": "issuable upon the exercise of common warrants at an exercise price of $428.40 per share; • 414,276 shares of common stock issuable upon the exercise of common warrants at an exercise price of $11.70 per share; • 53,201 shares of common stock issuable upon the exercise of common warrants at an exercise price of $8.00 per share; • 2,"
+        },
+        {
+          "kind": "exercise price",
+          "price": "8.00",
+          "unit": "share",
+          "match": "exercise price of $8.00 per share",
+          "excerpt": "ck issuable upon the exercise of common warrants at an exercise price of $11.70 per share; • 53,201 shares of common stock issuable upon the exercise of common warrants at an exercise price of $8.00 per share; • 2,805,372 shares of common stock issuable upon the exercise of common warrants at an exercise price of $0.48 per share; 6"
+        },
+        {
+          "kind": "exercise price",
+          "price": "0.48",
+          "unit": "share",
+          "match": "exercise price of $0.48 per share",
+          "excerpt": "issuable upon the exercise of common warrants at an exercise price of $8.00 per share; • 2,805,372 shares of common stock issuable upon the exercise of common warrants at an exercise price of $0.48 per share; 6 • 13,888,890 shares of common stock issuable upon the exercise of common warrants at an exercise price of $1.08 per share"
+        }
+      ],
       "topics": [
         {
           "topic": "ATM",
           "excerpt": "re exercised, converted or exchanged, stockholders may experience further dilution. For example, on April 28, 2025, we entered into an At The Market Offering Agreement (the “Sales Agreement”) with Roth Capital Partners (“Roth”). The Sales Agreement provides that, upon the terms and subject to the conditions set forth therein, we may issue and se"
         },
         {
-          "topic": "Warrants",
-          "excerpt": "etion, Dated November 20, 2026 PRELIMINARY PROSPECTUS Up to 13,888,890 Shares of Common Stock Issuable Upon the Exercise of Inducement Warrants This prospectus relates to the resale from time to time by certain selling stockholders named herein (the “Selling Stockholders”) of up to 13,888,890 shares of Common Stock, par value $0.00"
-        },
-        {
-          "topic": "Resale",
-          "excerpt": "s of Common Stock Issuable Upon the Exercise of Inducement Warrants This prospectus relates to the resale from time to time by certain selling stockholders named herein (the “Selling Stockholders”) of up to 13,888,890 shares of Common Stock, par value $0.001 per share (“Common Stock”), of Aptevo"
-        },
-        {
           "topic": "Equity line",
           "excerpt": "the Securities Act afforded by Section 4(a)(2) and/or Regulation D of the Securities Act. On June 16, 2025, we entered into a standby equity purchase agreement with YA II PN, LTD., a Cayman Islands exempt limited company (“YA” and the standby equity purchase agreement, the “June 2025 Purchase Agreement”), pursuant to which we have the right to sel"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "etion, Dated November 20, 2026 PRELIMINARY PROSPECTUS Up to 13,888,890 Shares of Common Stock Issuable Upon the Exercise of Inducement Warrants This prospectus relates to the resale from time to time by certain selling stockholders named herein (the “Selling Stockholders”) of up to 13,888,890 shares of Common Stock, par value $0.00"
         },
         {
           "topic": "Offering",
           "excerpt": "exercise prices ranging from $428.40 to $17,982 per share. 2025 Equity Offerings and Common Warrants On April 4, 2025, we completed a registered direct offering and a concurrent private placement (the “April 4, 2025 Offering”), in which we issued 4,901 shares of common stock and accompanying common warrants to purchase up to an aggregate of 9,803 s"
         },
         {
+          "topic": "Resale",
+          "excerpt": "s of Common Stock Issuable Upon the Exercise of Inducement Warrants This prospectus relates to the resale from time to time by certain selling stockholders named herein (the “Selling Stockholders”) of up to 13,888,890 shares of Common Stock, par value $0.001 per share (“Common Stock”), of Aptevo Therapeutics Inc. (the “Company,” “us” or “we”),"
+        },
+        {
           "topic": "Reverse split",
           "excerpt": "r ended September 30, 2026 and we believe we are in compliance with the Stockholders’ Equity Rule. On December 29, 2025, we effected a reverse stock split of our Common Stock at the reverse split ratio of 1-for-18. Nasdaq requires that we maintain a minimum closing bid price of $1.00 per share, among other requirements. If the closing bid pri"
         }
       ],
-      "amounts": []
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $500,000",
+          "excerpt": "nd 53,201 accompanying warrants to purchase 53,201 shares of common stock in a private placement at a combined purchase price of $5.075 per share for aggregate gross proceeds of $500,000. Each warrant is immediately exercisable, with an exercise price of $8.00 per share of common stock. Niowave also received the right, but not the obl"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $3.0 million",
+          "excerpt": "y after giving effect to the exercise, as such percentage ownership is determined in accordance with the terms of the respective warrant. We received aggregate gross proceeds of approximately $3.0 million from the Warrant Exercise, before deducting placement agent fees and other offering expenses payable by us. If the Inducement Warrants are exercised"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $15.0 million",
+          "excerpt": "educting placement agent fees and other offering expenses payable by us. If the Inducement Warrants are exercised in full for cash, we would receive additional gross proceeds of approximately $15.0 million. Pursuant to the Inducement Letters, we agreed to file a registration statement providing for the resale of the Inducement Warrant Shares within 10 d"
+        }
+      ]
     },
     {
       "accession": "0001193125-26-462265",
@@ -324,10 +397,21 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526441770/0001193125-26-441770-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526441770/apvo-2026-atm_sticker.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
-      "amounts": []
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "common stock, $0.001 par value per share, having an aggregate offering price of up to $50,000,000 (“Shares”), pursuant to that certain At The Market Offering Agreement we previously entered into with Roth Capital Partners (\"Roth\") on April 28, 2025 (the “Sales Agreement”). This prospectus supplement should be read in conjunction with the Prior P"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Stated offering/program ceiling",
+          "match": "aggregate offering price of up to $50,000,000",
+          "excerpt": "y 22, 2025 Prospectus, the “Prior Prospectus”), relating to the offer and sale of a number of shares of our common stock, $0.001 par value per share, having an aggregate offering price of up to $50,000,000 (“Shares”), pursuant to that certain At The Market Offering Agreement we previously entered into with Roth Capital Partners (\"Roth\") on April 28, 202"
+        }
+      ]
     },
     {
       "accession": "0001193125-26-431079",

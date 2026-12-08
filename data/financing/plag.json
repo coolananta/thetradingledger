@@ -5,9 +5,9 @@
   "company": "Planet Green Holdings Corp.",
   "snapshot_checked_at": "2026-12-05T15:25:03+00:00",
   "counts": {
-    "primary": 1,
+    "primary": 2,
     "excerpt": 8,
-    "metadata": 16
+    "metadata": 15
   },
   "term_count": 0,
   "topics": [
@@ -246,9 +246,30 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026077727/0001213900-26-077727-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026077727/ea0294608-424b5_planet.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "selling shares of our common stock in open market transactions at our discretion. Unlike in underwritten public offerings, sales under at-the-market offerings are not marketed, are made at prevailing market prices, and generally are less dilutive to stockholders. This is because these types of at-the-market offerings typically are less expensive"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "38 USE OF PROCEEDS 38 DESCRIPTION OF CAPITAL STOCK 40 DESCRIPTION OF DEBT SECURITIES AND CONVERTIBLE DEBT SECURITIES 42 DESCRIPTION OF WARRANTS 48 DESCRIPTION OF RIGHTS 49 DESCRIPTION OF UNITS 50 GLOBAL SECURITIES 51 PLAN OF DISTRIBUTION 58 ENFORCEABILITY OF CIVIL LIABILITIES UNDER U.S. SECURITIES LAWS 61 LEGAL MATTERS 62 EXPERTS 6"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "OOKING STATEMENTS 37 INDUSTRY AND MARKET DATA 38 USE OF PROCEEDS 38 DESCRIPTION OF CAPITAL STOCK 40 DESCRIPTION OF DEBT SECURITIES AND CONVERTIBLE DEBT SECURITIES 42 DESCRIPTION OF WARRANTS 48 DESCRIPTION OF RIGHTS 49 DESCRIPTION OF UNITS 50 GLOBAL SECURITIES 51 PLAN OF DISTRIBUTION 58 ENFORCEABILITY OF CIVIL LIABILITIES UNDER U.S. SECURIT"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "dition, customer preferences are subject to change. No action is being taken in any jurisdiction outside the United States to permit a public offering of the securities or possession or distribution of this prospectus supplement or the accompanying prospectus in that jurisdiction. Persons who come into possession of this prospectus supple"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "aning of the Securities Act of 1933, as amended, and any discounts and commissions received by them and any profit realized by them on resale of the securities may be deemed to be underwriting discounts and commissions. We may enter into agreements to indemnify underwriters, dealers and agents against civil liabilities, including li"
+        }
+      ],
       "amounts": []
     },
     {

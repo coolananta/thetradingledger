@@ -1,7 +1,7 @@
 {
   "ticker": "SNTI",
   "cik": 1854270,
-  "snapshot": "2026-12-05T15:24:52+00:00",
+  "snapshot": "2026-12-08T02:04:28+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
@@ -39,6 +39,22 @@
       ]
     },
     {
+      "price": "20.661",
+      "unit": "share",
+      "kind": "conversion price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1854270/000114036126045721/ny20086453x1_s3.htm",
+          "filed": "2026-11-25",
+          "form": "S-3",
+          "coverage": "primary",
+          "excerpt": "ere exchangeable for shares of our Common Stock at an initial exchange price of $20.661 per share and were also convertible into shares of common stock of Midco at an initial conversion price of $20.661 per share, in 5 TABLE OF CONTENTS each case subject to customary adjustments upon the occurrence of events specified in the Notes. In",
+          "match": "conversion price of $20.661 per share"
+        }
+      ]
+    },
+    {
       "price": "75.9",
       "unit": "share",
       "kind": "exercise price",
@@ -48,7 +64,7 @@
           "source": "https://www.sec.gov/Archives/edgar/data/1854270/000114036126045721/ny20086453x1_s3.htm",
           "filed": "2026-11-25",
           "form": "S-3",
-          "coverage": "excerpt",
+          "coverage": "primary",
           "excerpt": "rcise price of $420.10 per share; • 961,683 shares of Common Stock issuable upon the exercise of warrants to purchase shares of Common Stock outstanding at a weighted-average exercise price of $75.90 per share; • 19,532 shares of Common Stock issuable upon the vesting and settlement of outstanding restricted stock units under our eq",
           "match": "exercise price of $75.90 per share"
         }
@@ -79,5 +95,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 3
+  "lead_count": 4
 }

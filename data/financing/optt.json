@@ -3,10 +3,10 @@
   "ticker": "OPTT",
   "cik": 1378140,
   "company": "Ocean Power Technologies, Inc.",
-  "snapshot_checked_at": "2026-12-04T20:54:01+00:00",
+  "snapshot_checked_at": "2026-12-08T02:03:57+00:00",
   "counts": {
-    "primary": 1,
-    "excerpt": 5,
+    "primary": 4,
+    "excerpt": 2,
     "metadata": 19
   },
   "term_count": 3,
@@ -28,7 +28,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226054056/0001493152-26-054056-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226054056/form8-k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
@@ -50,7 +50,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226053479/0001493152-26-053479-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226053479/form8-k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []
@@ -63,7 +63,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226051977/0001493152-26-051977-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226051977/form8-k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
@@ -72,7 +72,7 @@
         },
         {
           "topic": "Offering",
-          "excerpt": "Section 27A of the Securities Act of 1933 and Section 21E of the Securities Exchange Act of 1934, including statements related to the Registered Direct Offering. The words “may,” “will,” “could,” “would,” “should,” “expect,” “intend,” “plan,” “anticipate,” “believe,” “estimate,” “predict,” “project,” “potential,” “continue,” “ongoing” and similar e"
+          "excerpt": "m 1.01 Entry into a Material Definitive Agreement. On November 12, 2026, Ocean Power Technologies, Inc. (the “Company”) entered into a securities purchase agreement (the “Securities Purchase Agreement”) with those institutional accredited investors identified on the signature page thereto (the “Purchasers”) pursuant to which the Company offered for sal"
         }
       ],
       "amounts": []

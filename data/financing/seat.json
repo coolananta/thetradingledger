@@ -3,13 +3,13 @@
   "ticker": "SEAT",
   "cik": 1856031,
   "company": "Vivid Seats Inc.",
-  "snapshot_checked_at": "2026-12-04T20:54:03+00:00",
+  "snapshot_checked_at": "2026-12-08T02:04:00+00:00",
   "counts": {
-    "primary": 1,
-    "excerpt": 5,
+    "primary": 4,
+    "excerpt": 2,
     "metadata": 19
   },
-  "term_count": 0,
+  "term_count": 3,
   "topics": [
     "Convertible securities",
     "Resale",
@@ -45,7 +45,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526452579/0001193125-26-452579-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526452579/seat-20261109.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
@@ -63,8 +63,30 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526452578/0001193125-26-452578-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526452578/seat-20260930.htm",
       "stage": "Periodic report",
-      "coverage": "excerpt",
-      "terms": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "230.00",
+          "unit": "share",
+          "match": "exercise price of $ 230.00 per share",
+          "excerpt": "Warrants We issued certain warrants that entitled the holders thereof (including Horizon Sponsor, LLC (“ Horizon Sponsor ”)) to purchase shares of Class A common stock at an exercise price of $ 230.00 per share (the “ Public Warrants ”). The Public Warrants were traded on the Nasdaq Global Select Market under the symbol “SEATW.” As o"
+        },
+        {
+          "kind": "exercise price",
+          "price": "200.00",
+          "unit": "share",
+          "match": "exercise price of $ 200.00 per share",
+          "excerpt": "y transferable. As of September 30, 2026 and December 31, 2025 , there were Exercise Warrants to purchase 1,700,000 shares of Class A common stock outstanding ( 850,000 at an exercise price of $ 200.00 per share and 850,000 at an exercise price of $ 300.00 per share). Mirror Warrants Hoya Intermediate issued certain warrants that enti"
+        },
+        {
+          "kind": "exercise price",
+          "price": "300.00",
+          "unit": "share",
+          "match": "exercise price of $ 300.00 per share",
+          "excerpt": "1, 2025 , there were Exercise Warrants to purchase 1,700,000 shares of Class A common stock outstanding ( 850,000 at an exercise price of $ 200.00 per share and 850,000 at an exercise price of $ 300.00 per share). Mirror Warrants Hoya Intermediate issued certain warrants that entitled us to purchase Intermediate Units at exercise pric"
+        }
+      ],
       "topics": [
         {
           "topic": "Warrants",
@@ -93,7 +115,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526430446/0001193125-26-430446-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526430446/seat-20261020.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {

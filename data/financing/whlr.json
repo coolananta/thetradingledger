@@ -5,8 +5,8 @@
   "company": "Wheeler Real Estate Investment Trust, Inc.",
   "snapshot_checked_at": "2026-12-06T16:15:48+00:00",
   "counts": {
-    "primary": 3,
-    "excerpt": 3,
+    "primary": 4,
+    "excerpt": 2,
     "metadata": 19
   },
   "term_count": 0,
@@ -119,7 +119,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000467/0001527541-26-000467-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000467/a8-kmicnotesnovember202026.htm",
       "stage": "Prospectus filing",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {

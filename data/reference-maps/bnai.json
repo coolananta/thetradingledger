@@ -1,11 +1,91 @@
 {
   "ticker": "BNAI",
   "cik": 1838163,
-  "snapshot": "2026-12-05T15:24:56+00:00",
+  "snapshot": "2026-12-08T02:04:32+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
   "leads": [
+    {
+      "price": "8.5",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226053627/form10-q.htm",
+          "filed": "2026-11-23",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "ts to purchase a number of shares of Common Stock equal to the number of shares purchased in the applicable tranche (the “September Warrants”). The September Warrants have an exercise price of $ 8.50 per share and expire six months from their respective issuance dates. If the September 2026 Purchase Agreement is fully funded, the Co",
+          "match": "exercise price of $ 8.50 per share"
+        }
+      ]
+    },
+    {
+      "price": "8.5",
+      "unit": "share",
+      "kind": "purchase price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226053627/form10-q.htm",
+          "filed": "2026-11-23",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "n therewith, the Company will issue an aggregate of 45,364 shares of Common Stock, consisting of 19,552 shares at a purchase price of $ 17.82 per share and 25,812 shares at a purchase price of $ 8.50 per share. Pursuant to the terms of the September 2026 Purchase Agreement, the Company will issue warrants to purchase 25,812 shares o",
+          "match": "purchase price of $ 8.50 per share"
+        }
+      ]
+    },
+    {
+      "price": "12",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226053892/form8-k.htm",
+          "filed": "2026-11-24",
+          "form": "8-K",
+          "coverage": "primary",
+          "excerpt": "ompany agreed to issue to Cohen a two-year warrant (the “Warrant”) to purchase an aggregate of 63,334 shares of the Company’s common stock, par value $0.0001 per share, at an exercise price of $12.00 per share. The Warrant expires on November 23, 2028, and is issued in full satisfaction and discharge of all remaining amounts due to",
+          "match": "exercise price of $12.00 per share"
+        }
+      ]
+    },
+    {
+      "price": "17.82",
+      "unit": "share",
+      "kind": "purchase price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226053627/form10-q.htm",
+          "filed": "2026-11-23",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "on of Cataneo GmbH on June 30, 2026. On June 3, 2026, the Company entered into a Securities Purchase Agreement for the private placement of 56,150 shares of Common Stock at a purchase price of $ 17.82 per share, for aggregate gross proceeds of approximately $ 1.0 million. The investment is payable in installments through November 1,",
+          "match": "purchase price of $ 17.82 per share"
+        }
+      ]
+    },
+    {
+      "price": "50",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226053627/form10-q.htm",
+          "filed": "2026-11-23",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "ant holders”), pursuant to which the Company issued to the Warrant holders an aggregate of 96,000 warrants to purchase shares of Common Stock (the “August Warrants”), with an exercise price of $ 50.00 per share with an expiration period of five years from the date of issuance. NOTE H - EQUITY-BASED COMPENSATION Equity Compensation Pl",
+          "match": "exercise price of $ 50.00 per share"
+        }
+      ]
+    },
     {
       "price": "115",
       "unit": "share",
@@ -24,7 +104,7 @@
           "source": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226053892/form8-k.htm",
           "filed": "2026-11-24",
           "form": "8-K",
-          "coverage": "excerpt",
+          "coverage": "primary",
           "excerpt": "registered Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in",
           "match": "exercise price of $115.00 per share"
         },
@@ -32,7 +112,7 @@
           "source": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226053627/form10-q.htm",
           "filed": "2026-11-23",
           "form": "10-Q",
-          "coverage": "excerpt",
+          "coverage": "primary",
           "excerpt": "registered Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant (1) has filed all reports required to be fil",
           "match": "exercise price of $115.00 per share"
         },
@@ -48,7 +128,7 @@
           "source": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226052679/form8-k.htm",
           "filed": "2026-11-17",
           "form": "8-K",
-          "coverage": "excerpt",
+          "coverage": "primary",
           "excerpt": "registered Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in",
           "match": "exercise price of $115.00 per share"
         },
@@ -89,5 +169,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 1
+  "lead_count": 6
 }

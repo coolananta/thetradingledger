@@ -3,18 +3,19 @@
   "ticker": "OMH",
   "cik": 1944902,
   "company": "Ohmyswift Ltd",
-  "snapshot_checked_at": "2026-12-04T20:53:54+00:00",
+  "snapshot_checked_at": "2026-12-08T02:03:52+00:00",
   "counts": {
-    "primary": 1,
-    "excerpt": 6,
-    "metadata": 18
+    "primary": 4,
+    "excerpt": 4,
+    "metadata": 17
   },
-  "term_count": 0,
+  "term_count": 1,
   "topics": [
     "Convertible securities",
     "Equity line",
     "Offering",
     "Resale",
+    "Reverse split",
     "Warrants"
   ],
   "latest_evidence": "2026-12-01",
@@ -28,7 +29,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026126674/0001213900-26-126674-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026126674/ea0314284-6k_ohmyswift.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []
@@ -41,7 +42,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026125481/0001213900-26-125481-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026125481/ea0314042-6k_ohmyswift.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
@@ -206,9 +207,42 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026107501/0001213900-26-107501-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026107501/ea0307806-424b5_ohmyhome.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "public offering price",
+          "price": "1.35",
+          "unit": "share",
+          "match": "public offering price of $1.35 per ordinary share",
+          "excerpt": "s or expenses. On February 16, 2024, the Company completed its upsized public offering of Ordinary Shares. In this offering, the Company issued 3,555,555 Ordinary Shares at a public offering price of $1.35 per ordinary share. The Company received gross proceeds in the amount of US$4.8 million before deducting placement agent fees and other offerin"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Equity line",
+          "excerpt": "upplement and the accompanying prospectus directly to Magnus Capital Ventures Limited (the “ Investor ”), in connection with a Standby Equity Purchase Agreement that we entered into with the Investor on October 7, 2026 (the “ Purchase Agreement ”). Under the Purchase Agreement, the Investor has agreed to purchase from us up to an aggregate of $40,0"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "mary 1 Risk Factors 10 Use of Proceeds 13 Dilution 13 Description of Share Capital 13 Description of Debt Securities 22 Description of Warrants 26 Description of Rights 27 Description of Units 28 Plan of Distribution 29 Legal Matters 31 Experts 31 Financial Information 31 Information Incorporated by Reference 31 Where You Can Find"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "lass A Ordinary Shares or substantially similar securities. To the extent that we raise additional funds through the sale of equity or convertible debt securities, the issuance of such securities will result in dilution to our shareholders. We may be restricted from issuing certain types of securities without the Investor’s consent. During"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "of the reorganization, our Company became the holding company of our Group. S- 1 On March 23, 2023, the Company completed its initial public offering. The ordinary shares began trading on March 21, 2023 on the Nasdaq Capital Market under the ticker symbol “OMH.” On July 28, 2025, following shareholder approval, the Company re-designated"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "our issuance of Class A Ordinary Shares to the Investor pursuant to the Purchase Agreement, this prospectus supplement also covers the resale of those shares from time to time by the Investor to the public. Although we have been advised by the Investor, and the Investor has represented in the Purchase Agreement, that it is purchasin"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "(excluding this offering). The number of shares and per share price in this paragraph are stated without giving effect to the 1-for-50 reverse stock split which became effective on August 31, 2026. Our authorized share capital consists of Class A Ordinary Shares of par value US$0.000005 each, and Class B Ordinary Shares of par value US$0.0000"
+        }
+      ],
       "amounts": []
     },
     {

@@ -16,7 +16,7 @@
     "ticker": "VEEE",
     "cik": 1855509,
     "company": "Twin Vee PowerCats, Co.",
-    "checked_at": "2026-12-05T15:24:33+00:00",
+    "checked_at": "2026-12-08T02:04:12+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001855509.json",
     "shares_history": [
       {
@@ -406,7 +406,7 @@
   ],
   "profile": {
     "cik": 1855509,
-    "checked_at": "2026-12-05T15:24:33+00:00",
+    "checked_at": "2026-12-08T02:04:12+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

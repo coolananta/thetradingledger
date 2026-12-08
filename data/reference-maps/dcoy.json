@@ -7,6 +7,22 @@
   "other": [],
   "leads": [
     {
+      "price": "0.0001",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526307982/dcoy_424b3_finalprospect.htm",
+          "filed": "2026-07-17",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "e Warrants, which we intend to use, for working capital and general corporate purposes. See “Use of Proceeds.” Terms of the Pre-Funded Warrants Each Pre-Funded Warrant has an exercise price of $0.0001 per share, is immediately exercisable and may be exercised at any time until exercised in full, subject to the beneficial ownership li",
+          "match": "exercise price of $0.0001 per share"
+        }
+      ]
+    },
+    {
       "price": "3.25",
       "unit": "share",
       "kind": "exercise price",
@@ -33,6 +49,22 @@
     {
       "price": "5.91",
       "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526307982/dcoy_424b3_finalprospect.htm",
+          "filed": "2026-07-17",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "y $59 from the exercise of the Pre-Funded Warrants (at an exercise price of $0.0001 per share), approximately $17.5 million from the exercise of the Milestone Warrants (at an exercise price of $5.91 per share) and approximately $1.6 million from the exercise of the Placement Agent Warrants (at an exercise price of $7.3875 per share",
+          "match": "exercise price of $5.91 per share"
+        }
+      ]
+    },
+    {
+      "price": "5.91",
+      "unit": "share",
       "kind": "purchase price",
       "qualifier": "",
       "sources": [
@@ -43,6 +75,30 @@
           "coverage": "primary",
           "excerpt": "the Holder for a private placement (the \"Private Placement\") of the Company's securities. Pursuant to the Purchase Agreement, the Company issued and sold to the Holder, at a purchase price of $ 5.91 per share (the \"Per Share Purchase Price\"), (i) an aggregate of 592,217 shares of the Company's common stock, par value $ 0.0001 per s",
           "match": "purchase price of $ 5.91 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526307982/dcoy_424b3_finalprospect.htm",
+          "filed": "2026-07-17",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "Securities Purchase Agreement with the Purchaser for the Private Placement, which closed on June 29, 2026. At the closing, we agreed to issue and sell to the Purchaser, at a purchase price of $5.91 per share, an aggregate of 592,217 shares of common stock or, at the Purchaser’s election to the extent its purchase would otherwise c",
+          "match": "purchase price of $5.91 per share"
+        }
+      ]
+    },
+    {
+      "price": "7.3875",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526307982/dcoy_424b3_finalprospect.htm",
+          "filed": "2026-07-17",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "that any Milestone Warrant will become exercisable. See “The Private Placement” and “Risk Factors.” Terms of the Placement Agent Warrants The Placement Agent Warrants have an exercise price of $7.3875 per share, become exercisable six months after the date of issuance and expire on June 29, 2031, subject to the beneficial ownership l",
+          "match": "exercise price of $7.3875 per share"
         }
       ]
     }
@@ -60,10 +116,16 @@
       "form": "10-Q",
       "source": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526458490/dcoy-20260930.htm",
       "excerpt": "Company’s restated certificate of incorporation, as amended, with the Secretary of State of the State of Delaware to effect a 1-for-12 reverse stock split of the Company’s issued and outstanding shares of common stock, par value $ 0.0001 per share (the “2026 Reverse Stock Split”) which became effective as of March 6, 2026. On August 15, 2025,"
+    },
+    {
+      "filed": "2026-07-17",
+      "form": "424B3",
+      "source": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526307982/dcoy_424b3_finalprospect.htm",
+      "excerpt": ", 2025, we filed a certificate of amendment to our amended and restated certificate of incorporation, as amended, to effect a 1-for-15 reverse stock split of our issued and outstanding common stock, which became effective on August 15, 2025 (with our common stock trading on a split-adjusted basis beginning on August 18, 2025). On March 5, 202"
     }
   ],
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 2
+  "lead_count": 5
 }

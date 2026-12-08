@@ -5,11 +5,11 @@
   "company": "SELLAS Life Sciences Group, Inc.",
   "snapshot_checked_at": "2026-12-06T16:15:36+00:00",
   "counts": {
-    "primary": 3,
+    "primary": 4,
     "excerpt": 3,
-    "metadata": 19
+    "metadata": 18
   },
-  "term_count": 3,
+  "term_count": 7,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -18,7 +18,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-11-20",
-  "amount_count": 0,
+  "amount_count": 3,
   "records": [
     {
       "accession": "0001104659-26-130331",
@@ -388,10 +388,76 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1390478/000110465925102602/0001104659-25-102602-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1390478/000110465925102602/tm2529505d2_424b5.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
-      "amounts": []
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "1.20",
+          "unit": "share",
+          "match": "exercise price of $1.20 per share",
+          "excerpt": "t Agreement, we and the holder agreed that, subject to any applicable beneficial ownership limitations, the holder would cash exercise 19,685,040 shares of common stock at an exercise price of $1.20 per share, the original issuance exercise price of the September 2025 Existing Warrants. We received aggregate gross proceeds of appro"
+        },
+        {
+          "kind": "exercise price",
+          "price": "1.88",
+          "unit": "share",
+          "match": "exercise price of $1.88 per share",
+          "excerpt": "ement Warrant Shares by the holder. The registration statement on Form S-3 (File No. 333-290829) was filed on October 10, 2025. The September 2025 Inducement Warrants have an exercise price of $1.88 per share, which was the closing price of the common stock on Nasdaq on September 10, 2025, are exercisable immediately and expire on"
+        },
+        {
+          "kind": "exercise price",
+          "price": "1.17",
+          "unit": "share",
+          "match": "exercise price of $1.17 per share",
+          "excerpt": "“RSUs”) outstanding as of June 30, 2025; · 68,984,640 shares of our common stock issuable upon the exercise of warrants outstanding as of June 30, 2025, at a weighted-average exercise price of $1.17 per share; · 1,355,529 shares of our common stock reserved for future issuance under our 2023 Amended and Restated Equity Incentive Pl"
+        },
+        {
+          "kind": "exercise price",
+          "price": "2.00",
+          "unit": "share",
+          "match": "exercise price of $2.00 per share",
+          "excerpt": "at a fixed price. Specifically, commencing on the date of issuance, holders of the New Warrants may acquire the common stock issuable upon exercise of such New Warrants at an exercise price of $2.00 per share. Moreover, following this offering, the market value of the New Warrants is uncertain and there can be no assurance that the"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "Any such underwriters are not required to engage in these activities and may end any of these activities at any time. We may engage in at the market offerings into an existing trading market in accordance with Rule 415(a)(4) under the Securities Act. In addition, we may enter into derivative transactions with third parties, or sell securities no"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "2_424b5.htm 424B5 Filed Pursuant to Rule 424(b)(5) Registration No. 333-278334 Prospectus Supplement (To prospectus dated May 1, 2024) Warrants to Purchase up to 22,363,714 Shares of Common Stock Up to 22,363,714 Shares of Common Stock Underlying the Warrants We are offering to existing investors holding warrants (the “Investors”),"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "rchase, liquidation preferences, sinking fund terms and the number of shares constituting any series or the designation of any series. Convertible preferred stock may be convertible into our common stock or exchangeable for our other securities. Conversion may be mandatory or at the holder’s option and would be at prescribed conversion rates. W"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "rom the date of this prospectus supplement, without the prior written consent of the financial advisors and the purchaser party to the securities purchase agreement, with certain limited exceptions, not to offer, pledge, sell, contract to sell, or otherwise dispose of any shares of our common stock. The lock-up provisions apply to common stock and to s"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "ed in the September 2025 Inducement Agreement to file a registration statement within 30 days of September 10, 2025, providing for the resale of the September 2025 Inducement Warrant Shares by the holder. The registration statement on Form S-3 (File No. 333-290829) was filed on October 10, 2025. The September 2025 Inducement Warrant"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $23.6 million",
+          "excerpt": "es of common stock at an exercise price of $1.20 per share, the original issuance exercise price of the September 2025 Existing Warrants. We received aggregate gross proceeds of approximately $23.6 million from the exercise of the September 2025 Existing Warrants before deducting financial advisory fees and other expenses payable by us. In consideration"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $44.7 million",
+          "excerpt": "the New Warrants sold in this offering. If all of the New Warrants sold in the offering were to be exercised for cash at their exercise price, we would receive gross proceeds of approximately $44.7 million. The principal purpose of this offering is to obtain additional capital to support our operations. We expect to use the net proceeds of this offering"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $25.0 million",
+          "excerpt": "offering price of $1.27, and each pre-funded warrant and accompanying common warrant were sold together at a combined offering price of $1.2699, for aggregate gross proceeds of approximately $25.0 million before deducting the placement agents’ fees and related offering expenses. We agreed to pay A.G.P. and Maxim a fee in cash equal to 7.25% of the gros"
+        }
+      ]
     },
     {
       "accession": "0001104659-25-102345",

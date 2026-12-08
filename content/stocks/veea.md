@@ -16,7 +16,7 @@
     "ticker": "VEEA",
     "cik": 1840317,
     "company": "VEEA INC.",
-    "checked_at": "2026-12-04T20:54:13+00:00",
+    "checked_at": "2026-12-08T02:04:09+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001840317.json",
     "shares_history": [
       {
@@ -404,7 +404,7 @@
   ],
   "profile": {
     "cik": 1840317,
-    "checked_at": "2026-12-04T20:54:13+00:00",
+    "checked_at": "2026-12-08T02:04:09+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

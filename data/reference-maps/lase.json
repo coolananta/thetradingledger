@@ -35,6 +35,14 @@
           "coverage": "primary",
           "excerpt": "0,000 shares of common stock together with Series B-1 warrants to purchase 10,500,000 shares and Series B-2 warrants to purchase 10,500,000 shares of common stock, each at an exercise price of $ 0.75 per share, at a combined public offering price of $ 0.75 per share and accompanying warrants. The Series B-1 warrants have a 5 five-ye",
           "match": "exercise price of $ 0.75 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226042518/form424b4.htm",
+          "filed": "2026-09-14",
+          "form": "424B4",
+          "coverage": "primary",
+          "excerpt": "st be purchased together in this offering. The public offering price for each Share and accompanying Common Warrants is $0.75. The Common Warrants offered hereby will have an exercise price of $0.75 per share and will be exercisable upon issuance (the “Initial Exercise Date”). The series B-1 warrants will expire five (5) years from",
+          "match": "exercise price of $0.75 per share"
         }
       ]
     },
@@ -131,6 +139,46 @@
           "coverage": "primary",
           "excerpt": "ch Inducement Agreements On March 15, 2026, the Company entered into inducement agreements with certain holders of existing warrants originally issued in September 2025 at an exercise price of $ 3.40 per share (collectively, the “Existing Warrants”), pursuant to which such holders agreed to exercise an aggregate of 1,373,630 Existin",
           "match": "exercise price of $ 3.40 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226042518/form424b4.htm",
+          "filed": "2026-09-14",
+          "form": "424B4",
+          "coverage": "primary",
+          "excerpt": "p to 1,373,630 shares of Common Stock for total aggregate gross proceeds of approximately $4 million. The offering closed on September 30, 2025. The Series A Warrants have an exercise price of $3.40 per share, are exercisable upon issuance (the “Initial Exercise Date”), and expire five years following the effective date of the resa",
+          "match": "exercise price of $3.40 per share"
+        }
+      ]
+    },
+    {
+      "price": "4.34",
+      "unit": "share",
+      "kind": "conversion price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226042518/form424b4.htm",
+          "filed": "2026-09-14",
+          "form": "424B4",
+          "coverage": "primary",
+          "excerpt": "SPA”) with Hudson Global requiring that we (i) issue 418,000 shares of our Common Stock as commitment shares, (ii) issue a warrant for 157,258 shares of our Common Stock at a conversion price of $4.34 per share subject to customary adjustments for fundamental corporate actions such as mergers, reverse splits and stock dividends, that",
+          "match": "conversion price of $4.34 per share"
+        }
+      ]
+    },
+    {
+      "price": "4.34",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226042518/form424b4.htm",
+          "filed": "2026-09-14",
+          "form": "424B4",
+          "coverage": "primary",
+          "excerpt": "of 1,500,000 units at a purchase price of $2.00 per unit, each unit consisting of (i) one share of Common Stock and (ii) one warrant to purchase shares of Common Stock at an exercise price of $4.34 per share that was exercisable on the earlier of six months after issuance or shareholder approval and that expire 5.5 years from issu",
+          "match": "exercise price of $4.34 per share"
         }
       ]
     }
@@ -147,5 +195,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 8
+  "lead_count": 10
 }

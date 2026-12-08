@@ -40,7 +40,7 @@
           "source": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026103264/ea0306662-424b5_retoeco.htm",
           "filed": "2026-09-25",
           "form": "424B5",
-          "coverage": "excerpt",
+          "coverage": "primary",
           "excerpt": "na, including but not limited to Beijing REIT, REIT Ordos, and REIT Technology. In November 2017, ReTo completed its initial public offering (“IPO”) of 161 common shares at a public offering price of $11,000 per share. In connection with the IPO, the Company’s common shares began trading on the Nasdaq Capital Market beginning on November 29",
           "match": "public offering price of $11,000 per share"
         }

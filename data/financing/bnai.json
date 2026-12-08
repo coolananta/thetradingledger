@@ -3,13 +3,13 @@
   "ticker": "BNAI",
   "cik": 1838163,
   "company": "Brand Engagement Network Inc.",
-  "snapshot_checked_at": "2026-12-05T15:24:56+00:00",
+  "snapshot_checked_at": "2026-12-08T02:04:32+00:00",
   "counts": {
-    "primary": 1,
-    "excerpt": 6,
+    "primary": 4,
+    "excerpt": 3,
     "metadata": 18
   },
-  "term_count": 7,
+  "term_count": 12,
   "topics": [
     "Convertible securities",
     "Equity line",
@@ -19,7 +19,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-12-01",
-  "amount_count": 0,
+  "amount_count": 4,
   "records": [
     {
       "accession": "0001493152-26-054790",
@@ -55,7 +55,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226053892/0001493152-26-053892-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226053892/form8-k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [
         {
           "kind": "exercise price",
@@ -63,6 +63,13 @@
           "unit": "share",
           "match": "exercise price of $115.00 per share",
           "excerpt": "registered Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in"
+        },
+        {
+          "kind": "exercise price",
+          "price": "12.00",
+          "unit": "share",
+          "match": "exercise price of $12.00 per share",
+          "excerpt": "ompany agreed to issue to Cohen a two-year warrant (the “Warrant”) to purchase an aggregate of 63,334 shares of the Company’s common stock, par value $0.0001 per share, at an exercise price of $12.00 per share. The Warrant expires on November 23, 2028, and is issued in full satisfaction and discharge of all remaining amounts due to"
         }
       ],
       "topics": [
@@ -85,7 +92,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226053627/0001493152-26-053627-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226053627/form10-q.htm",
       "stage": "Periodic report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [
         {
           "kind": "exercise price",
@@ -93,9 +100,41 @@
           "unit": "share",
           "match": "exercise price of $115.00 per share",
           "excerpt": "registered Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant (1) has filed all reports required to be fil"
+        },
+        {
+          "kind": "purchase price",
+          "price": "17.82",
+          "unit": "share",
+          "match": "purchase price of $ 17.82 per share",
+          "excerpt": "on of Cataneo GmbH on June 30, 2026. On June 3, 2026, the Company entered into a Securities Purchase Agreement for the private placement of 56,150 shares of Common Stock at a purchase price of $ 17.82 per share, for aggregate gross proceeds of approximately $ 1.0 million. The investment is payable in installments through November 1,"
+        },
+        {
+          "kind": "exercise price",
+          "price": "8.50",
+          "unit": "share",
+          "match": "exercise price of $ 8.50 per share",
+          "excerpt": "ts to purchase a number of shares of Common Stock equal to the number of shares purchased in the applicable tranche (the “September Warrants”). The September Warrants have an exercise price of $ 8.50 per share and expire six months from their respective issuance dates. If the September 2026 Purchase Agreement is fully funded, the Co"
+        },
+        {
+          "kind": "exercise price",
+          "price": "50.00",
+          "unit": "share",
+          "match": "exercise price of $ 50.00 per share",
+          "excerpt": "ant holders”), pursuant to which the Company issued to the Warrant holders an aggregate of 96,000 warrants to purchase shares of Common Stock (the “August Warrants”), with an exercise price of $ 50.00 per share with an expiration period of five years from the date of issuance. NOTE H - EQUITY-BASED COMPENSATION Equity Compensation Pl"
+        },
+        {
+          "kind": "purchase price",
+          "price": "8.50",
+          "unit": "share",
+          "match": "purchase price of $ 8.50 per share",
+          "excerpt": "n therewith, the Company will issue an aggregate of 45,364 shares of Common Stock, consisting of 19,552 shares at a purchase price of $ 17.82 per share and 25,812 shares at a purchase price of $ 8.50 per share. Pursuant to the terms of the September 2026 Purchase Agreement, the Company will issue warrants to purchase 25,812 shares o"
         }
       ],
       "topics": [
+        {
+          "topic": "Equity line",
+          "excerpt": "12 1,325,530 - - 1,325,542 Stock issued upon conversion of convertible notes - - 31,667 3 379,997 - - 380,000 Stock issued for Standby Equity Purchase Agreement liability - - 64,357 6 432,476 - - 432,482 Warrant exercises - - 78,713 8 1,499,542 - - 1,499,550 Stock-based compensation, including vested restricted shares - - 22,359 2 374,924 - - 374,9"
+        },
         {
           "topic": "Warrants",
           "excerpt": "bol(s) Name of each exchange on which registered Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant (1) h"
@@ -103,10 +142,6 @@
         {
           "topic": "Convertible securities",
           "excerpt": "ses 2,260,458 3,666,784 Contract liabilities, current 1,960,427 - Lease liability, current 319,430 - Short-term debt 227,837 1,342,352 Convertible debt 760,000 760,000 Stock subscription liability 202,025 - Income tax payables 96,308 - Other current liabilities 287,225 - Total current liabilities 9,698,351 10,811,146 Contract liabilities,"
-        },
-        {
-          "topic": "Equity line",
-          "excerpt": "12 1,325,530 - - 1,325,542 Stock issued upon conversion of convertible notes - - 31,667 3 379,997 - - 380,000 Stock issued for Standby Equity Purchase Agreement liability - - 64,357 6 432,476 - - 432,482 Warrant exercises - - 78,713 8 1,499,542 - - 1,499,550 Stock-based compensation, including vested rest"
         },
         {
           "topic": "Offering",
@@ -121,7 +156,28 @@
           "excerpt": "lders’ equity 20,113,246 3,460,844 Total liabilities and stockholders’ equity $ 32,192,924 $ 15,303,500 (*) Adjusted retroactively for reverse stock split, see Note G (**) Derived from the audited information The accompanying notes are an integral part of these unaudited condensed consolidated financial statements. 4 Table of Contents BRAND E"
         }
       ],
-      "amounts": []
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $ 500,000",
+          "excerpt": "ommon Stock and warrants to purchase 40,000 shares of Common Stock (consisting of 20,000 May One-Year Warrants and 20,000 May Five-Year Warrants) for aggregate gross proceeds of $ 500,000 . The remaining shares were issued to an escrow account and such shares along with the May Warrants remain in escrow until the conditions in the May"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $ 1.0 million",
+          "excerpt": "entered into a Securities Purchase Agreement for the private placement of 56,150 shares of Common Stock at a purchase price of $ 17.82 per share, for aggregate gross proceeds of approximately $ 1.0 million. The investment is payable in installments through November 1, 2026 and includes 100 % warrant coverage. The proceeds are intended to fund the exerci"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $1.1 million",
+          "excerpt": "s Purchase Agreement with two investors for the private placement of up to 123,650 shares of Common Stock at a purchase price of $8.50 per share, for aggregate gross proceeds of $1.1 million, payable in installments, with a six-month warrant at an exercise price of $8.50 per share issued for each share purchased. As of September 30, 2026,"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $1,000,593",
+          "excerpt": "or a private placement of an aggregate of 56,150 shares of the Company’s common stock at a purchase price of $17.82 per share (the “Purchase Price”), for total gross proceeds of $1,000,593. The June 2026 Purchase Agreement also contained 100% warrant coverage. As of November 6, 2026, we have issued, and the June 2026 Purchasers have pur"
+        }
+      ]
     },
     {
       "accession": "0001493152-26-053306",
@@ -169,7 +225,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226052679/0001493152-26-052679-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226052679/form8-k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [
         {
           "kind": "exercise price",

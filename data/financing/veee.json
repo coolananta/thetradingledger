@@ -3,10 +3,10 @@
   "ticker": "VEEE",
   "cik": 1855509,
   "company": "Twin Vee PowerCats, Co.",
-  "snapshot_checked_at": "2026-12-05T15:24:33+00:00",
+  "snapshot_checked_at": "2026-12-08T02:04:12+00:00",
   "counts": {
-    "primary": 2,
-    "excerpt": 5,
+    "primary": 4,
+    "excerpt": 3,
     "metadata": 18
   },
   "term_count": 9,
@@ -84,7 +84,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001330/0001731122-26-001330-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001330/e7999_8-k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
@@ -102,7 +102,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001209/0001731122-26-001209-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001209/e7927_8k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {

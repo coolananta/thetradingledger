@@ -5,8 +5,8 @@
   "company": "Elmet Group Co.",
   "snapshot_checked_at": "2026-12-06T16:15:38+00:00",
   "counts": {
-    "primary": 3,
-    "excerpt": 5,
+    "primary": 4,
+    "excerpt": 4,
     "metadata": 17
   },
   "term_count": 6,
@@ -159,7 +159,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026118059/0001213900-26-118059-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026118059/ea0311601-8k_elmet.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

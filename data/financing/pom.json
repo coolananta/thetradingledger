@@ -5,8 +5,8 @@
   "company": "POMDOCTOR Ltd",
   "snapshot_checked_at": "2026-12-06T16:16:21+00:00",
   "counts": {
-    "primary": 3,
-    "excerpt": 3,
+    "primary": 4,
+    "excerpt": 2,
     "metadata": 19
   },
   "term_count": 0,
@@ -63,7 +63,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026110501/0001213900-26-110501-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026110501/ea0308609-6k_pomdoctor.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

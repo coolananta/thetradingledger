@@ -2,7 +2,7 @@
   {
     "ticker": "AEMD",
     "company": "AETHLON MEDICAL INC",
-    "checked_at": "2026-12-05T15:24:46+00:00",
+    "checked_at": "2026-12-08T02:04:23+00:00",
     "documents": 6,
     "reviewed": 0
   },
@@ -16,14 +16,14 @@
   {
     "ticker": "AMIX",
     "company": "Autonomix Medical, Inc.",
-    "checked_at": "2026-12-04T20:54:11+00:00",
+    "checked_at": "2026-12-08T02:04:07+00:00",
     "documents": 6,
     "reviewed": 0
   },
   {
     "ticker": "APVO",
     "company": "Aptevo Therapeutics Inc.",
-    "checked_at": "2026-12-04T20:53:52+00:00",
+    "checked_at": "2026-12-08T02:03:50+00:00",
     "documents": 7,
     "reviewed": 0
   },
@@ -37,7 +37,7 @@
   {
     "ticker": "BIAF",
     "company": "bioAffinity Technologies, Inc.",
-    "checked_at": "2026-12-04T20:54:09+00:00",
+    "checked_at": "2026-12-08T02:04:05+00:00",
     "documents": 7,
     "reviewed": 0
   },
@@ -51,14 +51,14 @@
   {
     "ticker": "BNAI",
     "company": "Brand Engagement Network Inc.",
-    "checked_at": "2026-12-05T15:24:56+00:00",
+    "checked_at": "2026-12-08T02:04:32+00:00",
     "documents": 7,
     "reviewed": 0
   },
   {
     "ticker": "BNGO",
     "company": "Bionano Genomics, Inc.",
-    "checked_at": "2026-12-04T20:54:05+00:00",
+    "checked_at": "2026-12-08T02:04:01+00:00",
     "documents": 7,
     "reviewed": 0
   },
@@ -86,14 +86,14 @@
   {
     "ticker": "DAIC",
     "company": "CID Holdco, Inc.",
-    "checked_at": "2026-12-05T15:24:45+00:00",
+    "checked_at": "2026-12-08T02:04:21+00:00",
     "documents": 7,
     "reviewed": 0
   },
   {
     "ticker": "DARE",
     "company": "Dare Bioscience, Inc.",
-    "checked_at": "2026-12-04T20:54:07+00:00",
+    "checked_at": "2026-12-08T02:04:03+00:00",
     "documents": 6,
     "reviewed": 0
   },
@@ -107,7 +107,7 @@
   {
     "ticker": "DKI",
     "company": "DarkIris Inc.",
-    "checked_at": "2026-12-05T15:24:50+00:00",
+    "checked_at": "2026-12-08T02:04:26+00:00",
     "documents": 6,
     "reviewed": 0
   },
@@ -149,7 +149,7 @@
   {
     "ticker": "GRML",
     "company": "Greenland Mines Ltd",
-    "checked_at": "2026-12-05T15:24:31+00:00",
+    "checked_at": "2026-12-08T02:04:11+00:00",
     "documents": 7,
     "reviewed": 0
   },
@@ -170,7 +170,7 @@
   {
     "ticker": "IMCC",
     "company": "IM Cannabis Corp.",
-    "checked_at": "2026-12-05T15:24:43+00:00",
+    "checked_at": "2026-12-08T02:04:19+00:00",
     "documents": 7,
     "reviewed": 0
   },
@@ -191,14 +191,14 @@
   {
     "ticker": "JWEL",
     "company": "Jowell Global Ltd.",
-    "checked_at": "2026-12-05T15:24:54+00:00",
+    "checked_at": "2026-12-08T02:04:31+00:00",
     "documents": 6,
     "reviewed": 0
   },
   {
     "ticker": "KXIN",
     "company": "Kaixin Holdings",
-    "checked_at": "2026-12-05T15:24:48+00:00",
+    "checked_at": "2026-12-08T02:04:25+00:00",
     "documents": 6,
     "reviewed": 0
   },
@@ -212,14 +212,14 @@
   {
     "ticker": "LGHL",
     "company": "Lion Group Holding Ltd",
-    "checked_at": "2026-12-05T15:24:36+00:00",
-    "documents": 6,
+    "checked_at": "2026-12-08T02:04:14+00:00",
+    "documents": 7,
     "reviewed": 0
   },
   {
     "ticker": "LPCN",
     "company": "Lipocine Inc.",
-    "checked_at": "2026-12-05T15:24:39+00:00",
+    "checked_at": "2026-12-08T02:04:16+00:00",
     "documents": 6,
     "reviewed": 0
   },
@@ -240,7 +240,7 @@
   {
     "ticker": "NRSN",
     "company": "NeuroSense Therapeutics Ltd.",
-    "checked_at": "2026-12-04T20:53:59+00:00",
+    "checked_at": "2026-12-08T02:03:56+00:00",
     "documents": 7,
     "reviewed": 0
   },
@@ -261,14 +261,14 @@
   {
     "ticker": "OMH",
     "company": "Ohmyswift Ltd",
-    "checked_at": "2026-12-04T20:53:54+00:00",
+    "checked_at": "2026-12-08T02:03:52+00:00",
     "documents": 7,
     "reviewed": 0
   },
   {
     "ticker": "OPTT",
     "company": "Ocean Power Technologies, Inc.",
-    "checked_at": "2026-12-04T20:54:01+00:00",
+    "checked_at": "2026-12-08T02:03:57+00:00",
     "documents": 6,
     "reviewed": 0
   },
@@ -282,7 +282,7 @@
   {
     "ticker": "PCLA",
     "company": "PicoCELA Inc.",
-    "checked_at": "2026-12-05T15:24:41+00:00",
+    "checked_at": "2026-12-08T02:04:18+00:00",
     "documents": 6,
     "reviewed": 0
   },
@@ -317,7 +317,7 @@
   {
     "ticker": "SBFM",
     "company": "Sunshine Biopharma Inc.",
-    "checked_at": "2026-12-04T20:53:57+00:00",
+    "checked_at": "2026-12-08T02:03:54+00:00",
     "documents": 6,
     "reviewed": 0
   },
@@ -331,7 +331,7 @@
   {
     "ticker": "SEAT",
     "company": "Vivid Seats Inc.",
-    "checked_at": "2026-12-04T20:54:03+00:00",
+    "checked_at": "2026-12-08T02:04:00+00:00",
     "documents": 6,
     "reviewed": 0
   },
@@ -345,7 +345,7 @@
   {
     "ticker": "SNTI",
     "company": "Senti Biosciences Holdings, Inc.",
-    "checked_at": "2026-12-05T15:24:52+00:00",
+    "checked_at": "2026-12-08T02:04:28+00:00",
     "documents": 6,
     "reviewed": 0
   },
@@ -359,14 +359,14 @@
   {
     "ticker": "VEEA",
     "company": "VEEA INC.",
-    "checked_at": "2026-12-04T20:54:13+00:00",
+    "checked_at": "2026-12-08T02:04:09+00:00",
     "documents": 6,
     "reviewed": 2
   },
   {
     "ticker": "VEEE",
     "company": "Twin Vee PowerCats, Co.",
-    "checked_at": "2026-12-05T15:24:33+00:00",
+    "checked_at": "2026-12-08T02:04:12+00:00",
     "documents": 6,
     "reviewed": 2
   },

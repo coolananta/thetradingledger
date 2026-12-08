@@ -5,8 +5,8 @@
   "company": "Theriva Biologics, Inc.",
   "snapshot_checked_at": "2026-12-06T16:16:12+00:00",
   "counts": {
-    "primary": 3,
-    "excerpt": 4,
+    "primary": 4,
+    "excerpt": 3,
     "metadata": 18
   },
   "term_count": 0,
@@ -86,7 +86,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465926129752/0001104659-26-129752-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/894158/000110465926129752/tm2630193d1_8k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
@@ -95,7 +95,7 @@
         },
         {
           "topic": "Offering",
-          "excerpt": "s of common stock upon the exercise of the Company’s common stock purchase warrants issued to institutional investors in the Company’s private placement offering, which closed on October 17, 2025, as described in the Definitive Proxy Statement. The results of the voting for this approved proposal are as follows:"
+          "excerpt": "s of common stock upon the exercise of the Company’s common stock purchase warrants issued to institutional investors in the Company’s private placement offering, which closed on October 17, 2025, as described in the Definitive Proxy Statement. The results of the voting for this approved proposal are as follows: Votes For Votes Against Abst"
         }
       ],
       "amounts": []

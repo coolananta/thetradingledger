@@ -3,13 +3,13 @@
   "ticker": "JWEL",
   "cik": 1805594,
   "company": "Jowell Global Ltd.",
-  "snapshot_checked_at": "2026-12-05T15:24:54+00:00",
+  "snapshot_checked_at": "2026-12-08T02:04:31+00:00",
   "counts": {
-    "primary": 1,
-    "excerpt": 5,
+    "primary": 4,
+    "excerpt": 2,
     "metadata": 19
   },
-  "term_count": 2,
+  "term_count": 4,
   "topics": [
     "Convertible securities",
     "Offering",
@@ -41,8 +41,23 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1805594/000121390026050429/0001213900-26-050429-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1805594/000121390026050429/ea0287826-20f_jowell.htm",
       "stage": "Periodic report",
-      "coverage": "excerpt",
-      "terms": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "purchase price",
+          "price": "1.20",
+          "unit": "share",
+          "match": "purchase price of $1.20 per share",
+          "excerpt": "eements with six investors (“Investors”), pursuant to which the Company agreed to sell to the Investors in private placements of 5,230,000 ordinary shares of the Company at a purchase price of $1.20 per share for an aggregate offering price of $6,276,000. On October 11, 2022, the Company entered into a securities purchase agreement"
+        },
+        {
+          "kind": "purchase price",
+          "price": "1.40",
+          "unit": "share",
+          "match": "purchase price of $1.40 per share",
+          "excerpt": "rs of the Company in China. Pursuant to the agreement, the Company sold to them in a registered direct offering, an aggregate of 2,576,600 ordinary shares of the Company at a purchase price of $1.40 per share, for aggregate proceeds to the Company of $3,607,240. The shares were offered and sold by the Company pursuant to an effecti"
+        }
+      ],
       "topics": [
         {
           "topic": "Warrants",
@@ -57,12 +72,12 @@
           "excerpt": "nge rate was RMB 1 to $0.1423 which is the intermediate exchange rate announced by the People’s Bank of China. We completed an initial public offering of our ordinary shares at an initial offering price of US$7.00 per share on March 19, 2021, which is prior to the 1 for 16 share consolidation/reverse stock split of the ordinary shares and"
         },
         {
-          "topic": "Reverse split",
-          "excerpt": "rdinary shares at an initial offering price of US$7.00 per share on March 19, 2021, which is prior to the 1 for 16 share consolidation/reverse stock split of the ordinary shares and preferred shares of the Company in Octo"
-        },
-        {
           "topic": "Resale",
           "excerpt": "ble. 9.C. Markets Our ordinary shares have been listed on the Nasdaq Capital Market since March 17, 2021 under the symbol “JWEL”. 9.D. Selling Shareholders Not Applicable. 9.E. Dilution Not Applicable. 9.F. Expenses of the Issuer Not Applicable. ITEM 10. ADDITIONAL INFORMATION 10.A. Share Capital Not Applicable. 10.B. Memorandum and Articles o"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "rdinary shares at an initial offering price of US$7.00 per share on March 19, 2021, which is prior to the 1 for 16 share consolidation/reverse stock split of the ordinary shares and preferred shares of the Company in October 2023. Our ordinary shares, par value US$0.0016 per share currently, are traded on the Nasdaq Capital Market under the s"
         }
       ],
       "amounts": []
@@ -75,7 +90,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1805594/000121390025126657/0001213900-25-126657-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1805594/000121390025126657/ea0271162-6k_jowell.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []
@@ -88,20 +103,20 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1805594/000121390025111545/0001213900-25-111545-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1805594/000121390025111545/ea0265899-6k_jowell.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [
         {
           "kind": "purchase price",
           "price": "1.40",
           "unit": "share",
           "match": "purchase price of $1.40 per share",
-          "excerpt": "curities Purchase Agreement, the Company agreed to sell to the Purchaser in a private placement of 2,000,000 ordinary shares of the Company, par value $0.0016 per share, at a purchase price of $1.40 per share for an aggregate offering price of $2,800,000 (the “ Private Placement ”), as disclosed in the Form 6-K filed by the"
+          "excerpt": "curities Purchase Agreement, the Company agreed to sell to the Purchaser in a private placement of 2,000,000 ordinary shares of the Company, par value $0.0016 per share, at a purchase price of $1.40 per share for an aggregate offering price of $2,800,000 (the “ Private Placement ”), as disclosed in the Form 6-K filed by the Company"
         }
       ],
       "topics": [
         {
           "topic": "Offering",
-          "excerpt": "and between the Company and the Purchaser on October 14, 2025. Pursuant to the Securities Purchase Agreement, the Company agreed to sell to the Purchaser in a private placement of 2,000,000 ordinary shares of the Company, par value $0.0016 per share, at a purchase price of $1.40 per share for an a"
+          "excerpt": "ompany (the “ Purchaser ”), effective on November 11, 2025. Pursuant to the Termination Agreement, the parties agreed to terminate the Securities Purchase Agreement, which was originally entered into by and between the Company and the Purchaser on October 14, 2025. Pursuant to the Securities Purchase Agreement, the Company agreed to sell to the Purchas"
         }
       ],
       "amounts": []

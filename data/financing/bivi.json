@@ -5,8 +5,8 @@
   "company": "BIOVIE INC.",
   "snapshot_checked_at": "2026-12-05T15:25:10+00:00",
   "counts": {
-    "primary": 1,
-    "excerpt": 5,
+    "primary": 2,
+    "excerpt": 4,
     "metadata": 19
   },
   "term_count": 4,
@@ -217,7 +217,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000454/0001520138-26-000454-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000454/bivi-424b5.htm",
       "stage": "Prospectus filing",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

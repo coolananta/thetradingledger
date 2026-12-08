@@ -7,7 +7,7 @@
     "ticker": "OPTT",
     "cik": 1378140,
     "company": "Ocean Power Technologies, Inc.",
-    "checked_at": "2026-12-04T20:54:01+00:00",
+    "checked_at": "2026-12-08T02:03:57+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001378140.json",
     "shares_history": [
       {
@@ -379,7 +379,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1378140,
-    "checked_at": "2026-12-04T20:54:01+00:00",
+    "checked_at": "2026-12-08T02:03:57+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

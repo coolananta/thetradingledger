@@ -3,13 +3,13 @@
   "ticker": "AEMD",
   "cik": 882291,
   "company": "AETHLON MEDICAL INC",
-  "snapshot_checked_at": "2026-12-05T15:24:46+00:00",
+  "snapshot_checked_at": "2026-12-08T02:04:23+00:00",
   "counts": {
-    "primary": 1,
-    "excerpt": 6,
-    "metadata": 18
+    "primary": 5,
+    "excerpt": 3,
+    "metadata": 17
   },
-  "term_count": 4,
+  "term_count": 7,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -19,7 +19,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-11-16",
-  "amount_count": 0,
+  "amount_count": 3,
   "records": [
     {
       "accession": "0001683168-26-008860",
@@ -29,7 +29,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008860/0001683168-26-008860-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008860/aethlon_8k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
@@ -47,12 +47,34 @@
       "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008623/0001683168-26-008623-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008623/aethlon_i10q-093026.htm",
       "stage": "Periodic report",
-      "coverage": "excerpt",
-      "terms": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "3.55",
+          "unit": "share",
+          "match": "exercise price of $3.55 per share",
+          "excerpt": "offering generated gross proceeds of approximately $ 4 .0 million, before deducting placement agent fees and other offering expenses. The accompanying common warrants have an exercise price of $3.55 per share, became exercisable following stockholder approval on October 1, 2026 and expire five years from the date of issuance. The p"
+        },
+        {
+          "kind": "exercise price",
+          "price": "0.005",
+          "unit": "share",
+          "match": "exercise price of $0.005 per share",
+          "excerpt": "rice of $3.55 per share, became exercisable following stockholder approval on October 1, 2026 and expire five years from the date of issuance. The pre-funded warrants have an exercise price of $0.005 per share (as adjusted post reverse split) and remain exercisable until exercised in full. As of the date of this report, all outstand"
+        },
+        {
+          "kind": "exercise price",
+          "price": "10.77",
+          "unit": "share",
+          "match": "exercise price of $ 10.77 per share",
+          "excerpt": "1,563,166 warrants outstanding, of which 391,500 were exercisable. The outstanding warrants had exercise prices ranging from $ 3.55 to $ 232 per share and a weighted-average exercise price of $ 10.77 per share. The warrants issued in connection with the July 2026 offering were not exercisable until after October 1, 2026, upon receip"
+        }
+      ],
       "topics": [
         {
           "topic": "ATM",
-          "excerpt": "e may have on its consolidated financial statements and disclosures. 5. EQUITY TRANSACTIONS IN THE SIX MONTHS ENDED SEPTEMBER 30, 2026 At-the-Market Sales During the six-months ended September 30, 2026, the Company sold shares of its common stock pursuant to its at-the-market (“ATM”) offering program, generating gross proceeds of approximatel"
+          "excerpt": "LANCE – MARCH 31, 2026 314,100 $ 314 $ 180,024,947 $ ( 32,703 ) $ ( 175,106,286 ) $ 4,886,272 Issuances of common stock for cash under at the market program, net 160,028 160 1,821,483 – – 1,821,643 Issuance of common shares upon vesting of restricted stock units and net stock option exercises 3,274 3 ( 4,491 ) – – ( 4,488 ) Stock-based compensa"
         },
         {
           "topic": "Warrants",
@@ -60,14 +82,30 @@
         },
         {
           "topic": "Offering",
-          "excerpt": "stered Public Offering On July 7, 2026, the Company completed a registered best-efforts public offering consisting of 52,600 shares of common stock, pre-funded warrants to purchase 1,074,002 shares of common stoc"
+          "excerpt": "– ( 5,244 ) BALANCE – JUNE 30, 2025 51,979 $ 52 $ 173,162,513 $ ( 22,377 ) $ ( 169,716,675 ) $ 3,423,513 Issuance of common stock for public offering, net 100,000 100 3,744,366 – – 3,744,466 Issuance of common shares upon vesting of restricted stock units and net stock option exercises 270 – ( 3,344 ) – – ( 3,344 ) Stock-based compensati"
         },
         {
           "topic": "Reverse split",
           "excerpt": "hanges to our significant accounting policies as described in our Annual Report on Form 10-K for the fiscal year ended March 31, 2026. Reverse Stock Split On July 31, 2026, the Company effected a 1-for-5 reverse stock split of its issued and outstanding shares of common stock. The Company’s common stock began trading on a split-adjusted basis"
         }
       ],
-      "amounts": []
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "net proceeds were approximately $ 1,821,000",
+          "excerpt": "its at-the-market (“ATM”) offering program, generating gross proceeds of approximately $ 1,904,000 . After deducting offering costs of approximately $ 83,000 , net proceeds were approximately $ 1,821,000 . The net proceeds were used for working capital and other general corporate purposes. Registered Public Offering On July 7, 2026, the Company comple"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $ 4",
+          "excerpt": "26,602 shares of common stock. In addition, the Company issued placement agent warrants to purchase up to 45,064 shares of common stock. The offering generated gross proceeds of approximately $ 4 .0 million, before deducting placement agent fees and other offering expenses. The accompanying common warrants have an exercise price of $3.55 per s"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $4.0 million",
+          "excerpt": "arrants to purchase shares of common stock. In addition, the Company issued placement agent warrants to purchase shares of common stock. The offering generated gross proceeds of approximately $4.0 million, before deducting placement agent fees and other offering expenses. All pre-funded warrants have subsequently been exercised. These financing proceed"
+        }
+      ]
     },
     {
       "accession": "0001683168-26-008622",
@@ -77,7 +115,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008622/0001683168-26-008622-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008622/aethlon_8k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []
@@ -383,9 +421,14 @@
       "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826004539/0001683168-26-004539-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826004539/aethlon_424b5.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "inwright & Co., LLC, or Wainwright, acting as sales agent or principal. These sales, if any, will be made pursuant to the terms of the at the market offering agreement, or the sales agreement, dated March 24, 2022 and amended on December 19, 2025, between us and Wainwright. This Amendment No. 1 should be read in conjunction with the Prospectus,"
+        }
+      ],
       "amounts": []
     },
     {

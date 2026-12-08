@@ -3,10 +3,10 @@
   "ticker": "VEEA",
   "cik": 1840317,
   "company": "VEEA INC.",
-  "snapshot_checked_at": "2026-12-04T20:54:13+00:00",
+  "snapshot_checked_at": "2026-12-08T02:04:09+00:00",
   "counts": {
-    "primary": 2,
-    "excerpt": 5,
+    "primary": 4,
+    "excerpt": 3,
     "metadata": 18
   },
   "term_count": 11,
@@ -126,7 +126,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026108466/0001213900-26-108466-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026108466/ea0308208-8k_veea.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [
         {
           "kind": "exercise price",
@@ -152,7 +152,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026107305/0001213900-26-107305-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026107305/ea0307897-8k_veea.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [
         {
           "kind": "exercise price",

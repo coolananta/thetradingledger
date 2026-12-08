@@ -1,7 +1,7 @@
 {
   "ticker": "AEMD",
   "cik": 882291,
-  "snapshot": "2026-12-05T15:24:46+00:00",
+  "snapshot": "2026-12-08T02:04:23+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
@@ -19,6 +19,22 @@
           "coverage": "primary",
           "excerpt": "al warrant agreements to the investors. Duration . The pre-funded warrants offered hereby will entitle the holders thereof to purchase shares of our common stock at a nominal exercise price of $0.001 per share, commencing immediately on the date of issuance. The pre-funded warrants do not expire. Exercise Limitation. A holder will n",
           "match": "exercise price of $0.001 per share"
+        }
+      ]
+    },
+    {
+      "price": "0.005",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008623/aethlon_i10q-093026.htm",
+          "filed": "2026-11-12",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "rice of $3.55 per share, became exercisable following stockholder approval on October 1, 2026 and expire five years from the date of issuance. The pre-funded warrants have an exercise price of $0.005 per share (as adjusted post reverse split) and remain exercisable until exercised in full. As of the date of this report, all outstand",
+          "match": "exercise price of $0.005 per share"
         }
       ]
     },
@@ -55,6 +71,22 @@
       ]
     },
     {
+      "price": "3.55",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008623/aethlon_i10q-093026.htm",
+          "filed": "2026-11-12",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "offering generated gross proceeds of approximately $ 4 .0 million, before deducting placement agent fees and other offering expenses. The accompanying common warrants have an exercise price of $3.55 per share, became exercisable following stockholder approval on October 1, 2026 and expire five years from the date of issuance. The p",
+          "match": "exercise price of $3.55 per share"
+        }
+      ]
+    },
+    {
       "price": "6.48",
       "unit": "share",
       "kind": "exercise price",
@@ -67,6 +99,22 @@
           "coverage": "primary",
           "excerpt": "future issuance under our equity incentive plan; and · 1,957,490 shares of common stock reserved for issuance upon the exercise of outstanding warrants at a weighted-average exercise price of $6.48 per share. 18 RISK FACTORS Investing in our securities involves a high degree of risk. You should consider carefully the risks describ",
           "match": "exercise price of $6.48 per share"
+        }
+      ]
+    },
+    {
+      "price": "10.77",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008623/aethlon_i10q-093026.htm",
+          "filed": "2026-11-12",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "1,563,166 warrants outstanding, of which 391,500 were exercisable. The outstanding warrants had exercise prices ranging from $ 3.55 to $ 232 per share and a weighted-average exercise price of $ 10.77 per share. The warrants issued in connection with the July 2026 offering were not exercisable until after October 1, 2026, upon receip",
+          "match": "exercise price of $ 10.77 per share"
         }
       ]
     }
@@ -89,5 +137,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 4
+  "lead_count": 7
 }

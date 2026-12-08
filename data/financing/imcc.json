@@ -3,10 +3,10 @@
   "ticker": "IMCC",
   "cik": 1792030,
   "company": "IM Cannabis Corp.",
-  "snapshot_checked_at": "2026-12-05T15:24:43+00:00",
+  "snapshot_checked_at": "2026-12-08T02:04:19+00:00",
   "counts": {
-    "primary": 1,
-    "excerpt": 7,
+    "primary": 4,
+    "excerpt": 4,
     "metadata": 18
   },
   "term_count": 0,
@@ -30,7 +30,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005464/0001178913-26-005464-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005464/zk2636528.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
@@ -52,7 +52,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005308/0001178913-26-005308-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005308/zk2636456.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []
@@ -78,7 +78,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005279/0001178913-26-005279-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005279/zk2636432.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

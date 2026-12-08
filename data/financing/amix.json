@@ -3,13 +3,13 @@
   "ticker": "AMIX",
   "cik": 1617867,
   "company": "Autonomix Medical, Inc.",
-  "snapshot_checked_at": "2026-12-04T20:54:11+00:00",
+  "snapshot_checked_at": "2026-12-08T02:04:07+00:00",
   "counts": {
-    "primary": 2,
-    "excerpt": 4,
+    "primary": 5,
+    "excerpt": 1,
     "metadata": 19
   },
-  "term_count": 0,
+  "term_count": 4,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -20,7 +20,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-11-10",
-  "amount_count": 2,
+  "amount_count": 7,
   "records": [
     {
       "accession": "0001437749-26-037802",
@@ -43,9 +43,28 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926036033/0001437749-26-036033-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926036033/amix20260930_10q.htm",
       "stage": "Periodic report",
-      "coverage": "excerpt",
-      "terms": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "420.00",
+          "unit": "share",
+          "match": "exercise price of $ 420.00 per share",
+          "excerpt": "). Each dollar in principal amount of Notes purchased was accompanied by a five -year Bridge Financing Warrant to purchase approximately 0.0006 shares of common stock with an exercise price of $ 420.00 per share. The Company recorded the Bridge Financing Warrants as a discount to the Notes. The Bridge Financing Warrants can be exercis"
+        },
+        {
+          "kind": "exercise price",
+          "price": "0.021",
+          "unit": "share",
+          "match": "exercise price of $ 0.021 per share",
+          "excerpt": "he terms of such July 2025 Inducement Warrants. Subsequent to the July 2025 Inducement Letter, 29,649 modified November 2024 Existing Warrants were exercised at the remaining exercise price of $ 0.021 per share. The Company will periodically grant warrants to holders in connection with equity financing or to third -party service prov"
+        }
+      ],
       "topics": [
+        {
+          "topic": "Equity line",
+          "excerpt": "warrants exercised, net of costs 73 - 2,254 - 2,254 Issuance of common stock, net of costs 18 - 473 - 473 Issuance of common stock for equity line of credit commitment fee 12 - 267 - 267 ​ ​ ​ ​ ​ Balance September 30, 2025 294 - 67,612 ( 61,167 ) 6,445 ​ ​ ​ ​ ​ Balance March 31, 2026 542 1 72,988 ( 67,094 ) 5,895 ​ ​ ​ ​ ​ Net loss - - - ( 2,"
+        },
         {
           "topic": "Warrants",
           "excerpt": "0 0 0 0 0 0 0 0 0 0 0 1 5 1 1 52 39 13 3,122 418 627 3.3 1 1 5.5 450 3.76 0 20 5 false false false false Amount includes 1,534 common warrants; 8,606 Representative's Warrants, 2,643 Series A Warrants, 70,366 Series B Warrants, 535,913 Series E -1 Warrants and 535,913 Series E-2 Warrants. 0001617867 2026-04-01 2026-09-30 xbrli:sha"
@@ -55,12 +74,8 @@
           "excerpt": "er share - basic and diluted $ ( 2.53 ) $ ( 53.35 ) Weighted average shares outstanding - basic and diluted 4,266,388 202,189 Note 2 – Convertible Notes Payable Warrants On September 9, 2023, the Company's Board authorized an offering of up to $ 2.0 million in unsecured, non-interest-bearing convertible promissory notes (the “Notes”) and ac"
         },
         {
-          "topic": "Equity line",
-          "excerpt": "warrants exercised, net of costs 73 - 2,254 - 2,254 Issuance of common stock, net of costs 18 - 473 - 473 Issuance of common stock for equity line of credit commitment fee 12 - 267 - 267 ​ ​ ​ ​ ​ Balance September 30, 2025 294 - 67,612 ( 61,167 ) 6,445 ​ ​ ​ ​ ​ Balance March 31, 2026 542 1 72,988 ( 67,094 ) 5,895 ​ ​ ​ ​ ​ Net loss - - - ( 2,"
-        },
-        {
           "topic": "Offering",
-          "excerpt": "2025, the Company entered into a Securities Purchase Agreement (the \"Agreement\") with an institutional investor, pursuant to which the investor purchased in a private placement: (i) pre-funded warrants to purchase 214,366 shares of the Company’s common"
+          "excerpt": "s C Warrants and reimbursed Maxim for its reasonable expenses in an amount not to exceed $ 15,000 . 19 Table of Contents November 2025 Securities Purchase Agreement On November 18, 2025, the Company entered into a Securities Purchase Agreement (the \"Agreement\") with an institutional investor, pursuant to which the investor purchased in a private placem"
         },
         {
           "topic": "Resale",
@@ -71,7 +86,23 @@
           "excerpt": "94 ) 5,895 ​ ​ ​ ​ ​ Net loss - - - ( 2,728 ) ( 2,728 ) Stock-based compensation - - 2 - 2 Fractional share buyback in connection with reverse stock split - - ( 7 ) - ( 7 ) ​ ​ ​ ​ ​ Balance June 30, 2026 542 1 72,983 ( 69,822 ) 3,162 ​ ​ ​ ​ ​ Net loss - - - ( 3,126 ) ( 3,126 ) Stock-based compensation - - 53 - 53 Issuance of common stock -"
         }
       ],
-      "amounts": []
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $ 4.9 million",
+          "excerpt": "g Warrants has been registered for resale pursuant to an effective registration statement on Form S- 3 (File No. 333 - 298774 ). The Company received aggregate gross proceeds of approximately $ 4.9 million from the exercise of the Existing Warrants, before deducting financial advisory fees and estimated offering expenses of approximately $ 0.4 million."
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $ 2.6 million",
+          "excerpt": "ption from registration provided by Section 4 (a)( 2 ) of the Securities Act , with an exercise term of 5.5 years from issuance. The Company received aggregate gross proceeds of approximately $ 2.6 million from the exercise of the Series C warrants, before deducting financial advisory fees and estimated offering expenses of approximately $ 0.2 million."
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $ 2.5 million",
+          "excerpt": "xercise date. In addition, the Company issued 4,223 placement agent warrants at $ 56.091 per share with an exercise term of 5 years. The Company received total gross proceeds of approximately $ 2.5 million, less cash expenses paid to the placement agent and advisors of approximately $ 0.3 million. Upon a change in control, the November 2024﻿ Holder of w"
+        }
+      ]
     },
     {
       "accession": "0001437749-26-034696",
@@ -81,7 +112,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926034696/0001437749-26-034696-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926034696/amix20261029_8k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
@@ -165,8 +196,23 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926030188/0001437749-26-030188-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926030188/amix20260820_424b5.htm",
       "stage": "Prospectus filing",
-      "coverage": "excerpt",
-      "terms": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "36.183",
+          "unit": "share",
+          "match": "exercise price of $36.183 per share",
+          "excerpt": "shares of Company common stock (the \"Inducement Warrants\" and the shares of Company common stock underlying the Inducement Warrants, the \"Inducement Warrant Shares\") with an exercise price of $36.183 per share and an exercise term of 5.5 years from the date of issuance. Ladenburg acted as placement agent in connection with the trans"
+        },
+        {
+          "kind": "exercise price",
+          "price": "0.02",
+          "unit": "share",
+          "match": "exercise price of $0.02 per share",
+          "excerpt": "age exercise price of $0.001 per share. License Termination Warrants As of December 31, 2024, we have outstanding warrants to purchase 80,000 shares of our common stock at an exercise price of $0.02 per share expiring January 2029. The shares underlying the warrant were subject to a lockup agreement for a period of six months after"
+        }
+      ],
       "topics": [
         {
           "topic": "ATM",
@@ -189,7 +235,17 @@
         {
           "kind": "Stated offering/program ceiling",
           "match": "aggregate offering price of up to $10.525 million",
-          "excerpt": "on Stock Offered Shares of our common stock having an aggregate offering price of up to $10.525 million﻿ pursuant to the ATM Agreement. Manner of the Offering “At the market offering” that may be made from time to time through or to Ladenburg as sales a"
+          "excerpt": "sion of our website address in this prospectus are inactive textual references only. S-3 THE OFFERING Common Stock Offered Shares of our common stock having an aggregate offering price of up to $10.525 million﻿ pursuant to the ATM Agreement. Manner of the Offering “At the market offering” that may be made from time to time through or to Ladenburg as sales a"
+        },
+        {
+          "kind": "Reported sale wording",
+          "match": "issued 2,989 shares of our common stock",
+          "excerpt": "any of its affiliates would beneficially own in excess of 4.99% of our common stock after such exercise. Selling Agent Warrants In connection with our IPO, we issued 2,989 shares of our common stock issuable upon exercise of warrants issued to the selling agent in our IPO (the “Selling Agent’s Warrants”). The Selling Agent’s Warrants are exercisa"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $2.5 million",
+          "excerpt": "acted as placement agent in connection with the transactions summarized above, and received a cash fee of 8.0%, or approximately $0.3 million, of the aggregate gross proceeds of approximately $2.5 million, a placement agent warrant to purchase 6.0%, or 4,223 representative warrants, of the shares underlying the Existing Warrants at an exercise price of"
         }
       ]
     },

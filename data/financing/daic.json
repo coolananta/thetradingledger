@@ -3,13 +3,13 @@
   "ticker": "DAIC",
   "cik": 2033770,
   "company": "CID Holdco, Inc.",
-  "snapshot_checked_at": "2026-12-05T15:24:45+00:00",
+  "snapshot_checked_at": "2026-12-08T02:04:21+00:00",
   "counts": {
-    "primary": 1,
-    "excerpt": 7,
+    "primary": 4,
+    "excerpt": 4,
     "metadata": 17
   },
-  "term_count": 11,
+  "term_count": 15,
   "topics": [
     "Convertible securities",
     "Equity line",
@@ -19,7 +19,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-11-30",
-  "amount_count": 1,
+  "amount_count": 2,
   "records": [
     {
       "accession": "0001213900-26-125029",
@@ -29,7 +29,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026125029/0001213900-26-125029-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026125029/ea0313812-8ka1_cidhold.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [
         {
           "kind": "exercise price",
@@ -37,6 +37,13 @@
           "unit": "share",
           "match": "exercise price of $287.50 per share",
           "excerpt": "of each exchange on which registered Common Stock, par value $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share DAICW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in"
+        },
+        {
+          "kind": "conversion price",
+          "price": "0.386",
+          "unit": "share",
+          "match": "conversion price of $0.386 per share",
+          "excerpt": "erted (the “Conversion”) $1,086,785.29 owing under the Senior Note into 2,815,506 shares of the Company’s common stock, par value $0.0001 per share (the “Common Stock”), at a conversion price of $0.386 per share (the “Conversion Shares”). That amount consisted of $924,615.88 of outstanding principal, $132,169.41 of default penalties a"
         }
       ],
       "topics": [
@@ -59,7 +66,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026123252/0001213900-26-123252-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026123252/ea0312526-10q_cidholdco.htm",
       "stage": "Periodic report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [
         {
           "kind": "exercise price",
@@ -67,9 +74,34 @@
           "unit": "share",
           "match": "exercise price of $287.50 per share",
           "excerpt": "each exchange on which registered Common Stock, par value of $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share DAICW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant (1) has filed all reports required to be fil"
+        },
+        {
+          "kind": "purchase price",
+          "price": "1.10",
+          "unit": "share",
+          "match": "purchase price is $1.10 per Share",
+          "excerpt": "per share (the “Common Stock”), and/or pre-funded warrants to purchase shares of Common Stock (the “Pre-Funded Warrants” and, together with the Shares, the “Securities”). The purchase price is $1.10 per Share and $1.0999 per Pre-Funded Warrant (which equals the per Share purchase price less the $0.0001 per share exercise price of t"
+        },
+        {
+          "kind": "exercise price",
+          "price": "0.0001",
+          "unit": "share",
+          "match": "exercise price of $0.0001 per share",
+          "excerpt": "and such information should be read in conjunction with the other information that the Company publicly files with the SEC. Pre-Funded Warrants Each Pre-Funded Warrant has an exercise price of $0.0001 per share of Common Stock, is exercisable immediately upon issuance and will not expire until exercised in full. The aggregate exercis"
+        },
+        {
+          "kind": "conversion price",
+          "price": "0.386",
+          "unit": "share",
+          "match": "conversion price of $0.386 per share",
+          "excerpt": "outstanding obligations under the Loan Agreement and the Senior Note. Under the Settlement Agreement, LHT I converted $1,086,785.29 into 2,815,506 shares of common stock at a conversion price of $0.386 per share. That amount consisted of $924,615.88 of outstanding principal, $132,169.41 of default penalties and interest, and $30,000.0"
         }
       ],
       "topics": [
+        {
+          "topic": "Equity line",
+          "excerpt": "vative Financial Instruments The Company evaluates its financial instruments and agreements, including warrants, convertible notes and equity purchase agreements, to determine whether they are, or contain features that qualify as, derivatives or embedded derivatives under ASC 815. Derivative financial instruments that are accounted for as liabiliti"
+        },
         {
           "topic": "Warrants",
           "excerpt": "ding Symbol(s) Name of each exchange on which registered Common Stock, par value of $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share DAICW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant (1) has filed all r"
@@ -79,12 +111,8 @@
           "excerpt": "terest expense ( 215,258 ) - ( 1,324,449 ) ( 328,763 ) Change in fair value of SAFE notes - - - ( 17,368,415 ) Change in fair value of convertible note payable and derivative liabilities ( 4,907,186 ) - ( 4,925,050 ) - Other income (expense), net - - - ( 2,726,183 ) Loss on extinguishment of debt ( 2,851,371 ) - ( 2,851,371 ) ( 5,728,295 )"
         },
         {
-          "topic": "Equity line",
-          "excerpt": "vative Financial Instruments The Company evaluates its financial instruments and agreements, including warrants, convertible notes and equity purchase agreements, to determine whether they are, or contain features that qualify as, derivatives or embedded derivatives under ASC 815. Derivative financial instruments that are accounted for as liabiliti"
-        },
-        {
           "topic": "Offering",
-          "excerpt": "te Lion Capital LLC (“White Lion”), an accredited investor, pursuant to which the Company agreed to issue and sell to White Lion, in a private placement (the “Private Placement”), an aggregate of $300,000 of shares (the “Shares”) of the Company’s common stock, par value $0.0001 per share (the “Common Stock”), and/or pre-funded warrants to p"
+          "excerpt": "or probable at this time; accordingly, no amounts have been accrued for a potential loss. On July 22, 2026, the Company entered into a Securities Purchase Agreement under which investors agreed to purchase 400,000 shares of Series AA Convertible Non-Redeemable Preferred Stock for $ 2.0 million and 800,000 shares of Series B Convertible Preferred Stock"
         },
         {
           "topic": "Resale",
@@ -95,7 +123,13 @@
           "excerpt": "684 (a) All share information, common stock balances, and additional paid-in capital balances have been adjusted to reflect a 1-for-25 reverse stock split effective May 29, 2026. The accompanying notes are an integral part of these condensed consolidated financial statements. 1 CID HOLDCO, INC. CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS"
         }
       ],
-      "amounts": []
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $300,000",
+          "excerpt": "and White Lion paid $50,000 of the aggregate purchase price; the remaining $250,000 is payable at the Second Closing. The Company expects to receive aggregate gross proceeds of approximately $300,000 from the Private Placement, excluding any proceeds from the exercise of the Pre-Funded Warrants at their nominal exercise price, before deducting est"
+        }
+      ]
     },
     {
       "accession": "0001213900-26-116211",
@@ -118,7 +152,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026113813/0001213900-26-113813-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026113813/ea0310124-8k_cidhold.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [
         {
           "kind": "exercise price",
@@ -132,6 +166,10 @@
         {
           "topic": "Warrants",
           "excerpt": "Trading Symbol(s) Name of each exchange on which registered Common Stock, par value $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share DAICW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging grow"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "“SEC”) on October 13, 2026, on October 9, 2026 (the “Closing Date”), the Company closed the transactions contemplated by that certain Securities Purchase Agreement, dated as of September 25, 2026 (the “Original Purchase Agreement”), with BladeRanger Ltd. (TASE: BLRN), a company organized under the laws of the State of Israel (“BladeRanger”), and Envoy"
         }
       ],
       "amounts": []

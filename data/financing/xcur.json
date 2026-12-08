@@ -5,8 +5,8 @@
   "company": "EXICURE, INC.",
   "snapshot_checked_at": "2026-12-05T15:25:17+00:00",
   "counts": {
-    "primary": 1,
-    "excerpt": 6,
+    "primary": 2,
+    "excerpt": 5,
     "metadata": 18
   },
   "term_count": 1,
@@ -39,14 +39,14 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1698530/000119312526481733/0001193125-26-481733-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1698530/000119312526481733/xcur-20261130.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [
         {
           "kind": "purchase price",
           "price": "1.00",
           "unit": "share",
           "match": "purchase price of $1.00 per Share",
-          "excerpt": "pany's common stock, par value $0.0001 per share (the \"Common Stock\"), at a purchase price of $1.00 per Share, for aggregate gross proceeds of $1,100,000 (the \"Private Placement\"). The Subscription Agreement contains customary represe"
+          "excerpt": ", the Company agreed to issue and sell to the Subscriber 1,100,000 shares (the \"Shares\") of the Company's common stock, par value $0.0001 per share (the \"Common Stock\"), at a purchase price of $1.00 per Share, for aggregate gross proceeds of $1,100,000 (the \"Private Placement\"). The Subscription Agreement contains customary represe"
         }
       ],
       "topics": [
@@ -59,7 +59,7 @@
         {
           "kind": "Reported proceeds wording",
           "match": "gross proceeds of $1,100,000",
-          "excerpt": "pany's common stock, par value $0.0001 per share (the \"Common Stock\"), at a purchase price of $1.00 per Share, for aggregate gross proceeds of $1,100,000 (the \"Private Placement\"). The Subscription Agreement contains customary representations, warranties and covenants of the Company and the Subscriber,"
+          "excerpt": "00 shares (the \"Shares\") of the Company's common stock, par value $0.0001 per share (the \"Common Stock\"), at a purchase price of $1.00 per Share, for aggregate gross proceeds of $1,100,000 (the \"Private Placement\"). The Subscription Agreement contains customary representations, warranties and covenants of the Company and the Subscriber,"
         }
       ]
     },

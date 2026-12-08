@@ -5,8 +5,8 @@
   "company": "Boxlight Corp",
   "snapshot_checked_at": "2026-12-05T15:25:13+00:00",
   "counts": {
-    "primary": 1,
-    "excerpt": 6,
+    "primary": 2,
+    "excerpt": 5,
     "metadata": 18
   },
   "term_count": 1,
@@ -30,16 +30,16 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926038618/0001437749-26-038618-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926038618/boxl20261202c_8k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
-          "topic": "Convertible securities",
-          "excerpt": "ion (the “Company”), issued a press release announcing that the Company closed the second tranche of its previously announced Series D Convertible Preferred Stock financing and received $2.0 million in gross proceeds. Following the closing of the second tranche, the Company has received aggregate gross proceeds of $7.5 million under the Series"
-        },
-        {
           "topic": "Equity line",
           "excerpt": "ies that could cause actual results to differ materially, including the Company's ability to satisfy the conditions to sales under the equity line of credit; the market price and trading volume of the Class A common stock, which may limit the proceeds available under the equity line of credit; dilution resulting from conversions of the Series D"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "ion (the “Company”), issued a press release announcing that the Company closed the second tranche of its previously announced Series D Convertible Preferred Stock financing and received $2.0 million in gross proceeds. Following the closing of the second tranche, the Company has received aggregate gross proceeds of $7.5 million under the Series"
         }
       ],
       "amounts": []

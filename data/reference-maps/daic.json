@@ -1,11 +1,67 @@
 {
   "ticker": "DAIC",
   "cik": 2033770,
-  "snapshot": "2026-12-05T15:24:45+00:00",
+  "snapshot": "2026-12-08T02:04:21+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
   "leads": [
+    {
+      "price": "0.0001",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026123252/ea0312526-10q_cidholdco.htm",
+          "filed": "2026-11-23",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "and such information should be read in conjunction with the other information that the Company publicly files with the SEC. Pre-Funded Warrants Each Pre-Funded Warrant has an exercise price of $0.0001 per share of Common Stock, is exercisable immediately upon issuance and will not expire until exercised in full. The aggregate exercis",
+          "match": "exercise price of $0.0001 per share"
+        }
+      ]
+    },
+    {
+      "price": "0.386",
+      "unit": "share",
+      "kind": "conversion price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026125029/ea0313812-8ka1_cidhold.htm",
+          "filed": "2026-11-30",
+          "form": "8-K/A",
+          "coverage": "primary",
+          "excerpt": "erted (the “Conversion”) $1,086,785.29 owing under the Senior Note into 2,815,506 shares of the Company’s common stock, par value $0.0001 per share (the “Common Stock”), at a conversion price of $0.386 per share (the “Conversion Shares”). That amount consisted of $924,615.88 of outstanding principal, $132,169.41 of default penalties a",
+          "match": "conversion price of $0.386 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026123252/ea0312526-10q_cidholdco.htm",
+          "filed": "2026-11-23",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "outstanding obligations under the Loan Agreement and the Senior Note. Under the Settlement Agreement, LHT I converted $1,086,785.29 into 2,815,506 shares of common stock at a conversion price of $0.386 per share. That amount consisted of $924,615.88 of outstanding principal, $132,169.41 of default penalties and interest, and $30,000.0",
+          "match": "conversion price of $0.386 per share"
+        }
+      ]
+    },
+    {
+      "price": "1.1",
+      "unit": "share",
+      "kind": "purchase price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026123252/ea0312526-10q_cidholdco.htm",
+          "filed": "2026-11-23",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "per share (the “Common Stock”), and/or pre-funded warrants to purchase shares of Common Stock (the “Pre-Funded Warrants” and, together with the Shares, the “Securities”). The purchase price is $1.10 per Share and $1.0999 per Pre-Funded Warrant (which equals the per Share purchase price less the $0.0001 per share exercise price of t",
+          "match": "purchase price is $1.10 per Share"
+        }
+      ]
+    },
     {
       "price": "1.69",
       "unit": "share",
@@ -80,7 +136,7 @@
           "source": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026125029/ea0313812-8ka1_cidhold.htm",
           "filed": "2026-11-30",
           "form": "8-K/A",
-          "coverage": "excerpt",
+          "coverage": "primary",
           "excerpt": "of each exchange on which registered Common Stock, par value $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share DAICW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in",
           "match": "exercise price of $287.50 per share"
         },
@@ -88,7 +144,7 @@
           "source": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026123252/ea0312526-10q_cidholdco.htm",
           "filed": "2026-11-23",
           "form": "10-Q",
-          "coverage": "excerpt",
+          "coverage": "primary",
           "excerpt": "each exchange on which registered Common Stock, par value of $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share DAICW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant (1) has filed all reports required to be fil",
           "match": "exercise price of $287.50 per share"
         },
@@ -96,7 +152,7 @@
           "source": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026113813/ea0310124-8k_cidhold.htm",
           "filed": "2026-10-29",
           "form": "8-K",
-          "coverage": "excerpt",
+          "coverage": "primary",
           "excerpt": "of each exchange on which registered Common Stock, par value $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share DAICW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in",
           "match": "exercise price of $287.50 per share"
         },
@@ -159,5 +215,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 5
+  "lead_count": 8
 }

@@ -5,11 +5,11 @@
   "company": "Paranovus Entertainment Technology Ltd.",
   "snapshot_checked_at": "2026-12-06T16:15:56+00:00",
   "counts": {
-    "primary": 3,
-    "excerpt": 4,
+    "primary": 4,
+    "excerpt": 3,
     "metadata": 18
   },
-  "term_count": 2,
+  "term_count": 3,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -19,7 +19,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-12-03",
-  "amount_count": 5,
+  "amount_count": 7,
   "records": [
     {
       "accession": "0001929980-26-000616",
@@ -163,14 +163,21 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000266/0001929980-26-000266-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000266/pavs_424b5.htm",
       "stage": "Prospectus filing",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [
         {
           "kind": "public offering price",
           "price": "0.20",
           "unit": "share",
           "match": "public offering price of $0.20 per share",
-          "excerpt": "t” or “Warrant”, and, collectively, the “Pre-Funded Warrants” or “Warrants”; the Class A Ordinary Shares underlying the Warrants, the “Warrant Shares”), at the public offering price of $0.20 per share (the “Offering”). The purchase price of each pre-funded warrant equals the price per share at which Class A ordinary shares"
+          "excerpt": "e-Funded Warrant” or “Warrant”, and, collectively, the “Pre-Funded Warrants” or “Warrants”; the Class A Ordinary Shares underlying the Warrants, the “Warrant Shares”), at the public offering price of $0.20 per share (the “Offering”). The purchase price of each pre-funded warrant equals the price per share at which Class A ordinary shares"
+        },
+        {
+          "kind": "exercise price",
+          "price": "0.0001",
+          "unit": "share",
+          "match": "exercise price of $0.0001 per share",
+          "excerpt": "ce. Specifically, commencing on the date of issuance, holders of the pre-funded warrants may acquire the Class A Ordinary Shares issuable upon exercise of such warrants at an exercise price of $0.0001 per share. Moreover, following this offering, the market value of the pre-funded warrants will be uncertain, and there can be no assur"
         }
       ],
       "topics": [
@@ -195,7 +202,18 @@
           "excerpt": "writer within the meaning of Section 2(a)(11) of the Securities Act, and any commissions received by it and any profit realized on the resale of the shares sold by it while acting as principal might be deemed to be underwriting discounts or commissions under the Securities Act. As an underwriter, the Financial Advisor would be requi"
         }
       ],
-      "amounts": []
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "net proceeds of $14.8 million",
+          "excerpt": "s A Ordinary Share. Upon (i) the issuance and sale of 5,880,052 Class A Ordinary Shares pursuant to the sales agreement with A.G.P. dated October 28, 2025, for net proceeds of $14.8 million; (ii) the issuance of 1,190,477 Class A Ordinary Shares pursuant to a certain securities purchase agreement dated March 24, 2025 and warrant agreemen"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "net proceeds of $4,540,000",
+          "excerpt": "of 1,190,477 Class A Ordinary Shares pursuant to a certain securities purchase agreement dated March 24, 2025 and warrant agreements dated March 25, 2026, for net proceeds of $4,540,000, (iii) the issuance of 39,248,940 Class A Ordinary Shares pursuant to a certain sales agreement dated June 4, 2026, for net proceeds of $29.5 million"
+        }
+      ]
     },
     {
       "accession": "0001929980-26-000260",

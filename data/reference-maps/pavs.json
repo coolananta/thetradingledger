@@ -7,6 +7,22 @@
   "other": [],
   "leads": [
     {
+      "price": "0.0001",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000266/pavs_424b5.htm",
+          "filed": "2026-06-16",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "ce. Specifically, commencing on the date of issuance, holders of the pre-funded warrants may acquire the Class A Ordinary Shares issuable upon exercise of such warrants at an exercise price of $0.0001 per share. Moreover, following this offering, the market value of the pre-funded warrants will be uncertain, and there can be no assur",
+          "match": "exercise price of $0.0001 per share"
+        }
+      ]
+    },
+    {
       "price": "0.2",
       "unit": "share",
       "kind": "public offering price",
@@ -16,8 +32,8 @@
           "source": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000266/pavs_424b5.htm",
           "filed": "2026-06-16",
           "form": "424B5",
-          "coverage": "excerpt",
-          "excerpt": "t” or “Warrant”, and, collectively, the “Pre-Funded Warrants” or “Warrants”; the Class A Ordinary Shares underlying the Warrants, the “Warrant Shares”), at the public offering price of $0.20 per share (the “Offering”). The purchase price of each pre-funded warrant equals the price per share at which Class A ordinary shares",
+          "coverage": "primary",
+          "excerpt": "e-Funded Warrant” or “Warrant”, and, collectively, the “Pre-Funded Warrants” or “Warrants”; the Class A Ordinary Shares underlying the Warrants, the “Warrant Shares”), at the public offering price of $0.20 per share (the “Offering”). The purchase price of each pre-funded warrant equals the price per share at which Class A ordinary shares",
           "match": "public offering price of $0.20 per share"
         }
       ]
@@ -51,5 +67,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 2
+  "lead_count": 3
 }

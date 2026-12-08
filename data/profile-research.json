@@ -1,7 +1,7 @@
 {
   "AEMD": {
     "cik": 882291,
-    "checked_at": "2026-12-05T15:24:46+00:00",
+    "checked_at": "2026-12-08T02:04:23+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -2232,7 +2232,7 @@
   },
   "AMIX": {
     "cik": 1617867,
-    "checked_at": "2026-12-04T20:54:11+00:00",
+    "checked_at": "2026-12-08T02:04:07+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -3317,7 +3317,7 @@
   },
   "APVO": {
     "cik": 1671584,
-    "checked_at": "2026-12-04T20:53:52+00:00",
+    "checked_at": "2026-12-08T02:03:50+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -6146,7 +6146,7 @@
   },
   "BIAF": {
     "cik": 1712762,
-    "checked_at": "2026-12-04T20:54:09+00:00",
+    "checked_at": "2026-12-08T02:04:05+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -8694,7 +8694,7 @@
   },
   "BNAI": {
     "cik": 1838163,
-    "checked_at": "2026-12-05T15:24:56+00:00",
+    "checked_at": "2026-12-08T02:04:32+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -10005,7 +10005,7 @@
   },
   "BNGO": {
     "cik": 1411690,
-    "checked_at": "2026-12-04T20:54:05+00:00",
+    "checked_at": "2026-12-08T02:04:01+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -15402,7 +15402,7 @@
   },
   "DAIC": {
     "cik": 2033770,
-    "checked_at": "2026-12-05T15:24:45+00:00",
+    "checked_at": "2026-12-08T02:04:21+00:00",
     "financial": {
       "assets": {
         "label": "Current assets",
@@ -16612,7 +16612,7 @@
   },
   "DARE": {
     "cik": 1401914,
-    "checked_at": "2026-12-04T20:54:07+00:00",
+    "checked_at": "2026-12-08T02:04:03+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -19069,7 +19069,7 @@
   },
   "DKI": {
     "cik": 2058584,
-    "checked_at": "2026-12-05T15:24:50+00:00",
+    "checked_at": "2026-12-08T02:04:26+00:00",
     "financial": {
       "assets": {
         "label": "Current assets",
@@ -24526,7 +24526,7 @@
   },
   "GRML": {
     "cik": 1907223,
-    "checked_at": "2026-12-05T15:24:31+00:00",
+    "checked_at": "2026-12-08T02:04:11+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -27763,7 +27763,7 @@
   },
   "IMCC": {
     "cik": 1792030,
-    "checked_at": "2026-12-05T15:24:43+00:00",
+    "checked_at": "2026-12-08T02:04:19+00:00",
     "financial": {},
     "metrics": {},
     "events": [
@@ -30073,7 +30073,7 @@
   },
   "JWEL": {
     "cik": 1805594,
-    "checked_at": "2026-12-05T15:24:54+00:00",
+    "checked_at": "2026-12-08T02:04:31+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -30922,7 +30922,7 @@
   },
   "KXIN": {
     "cik": 1713539,
-    "checked_at": "2026-12-05T15:24:48+00:00",
+    "checked_at": "2026-12-08T02:04:25+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -32753,7 +32753,7 @@
   },
   "LGHL": {
     "cik": 1806524,
-    "checked_at": "2026-12-05T15:24:36+00:00",
+    "checked_at": "2026-12-08T02:04:14+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -33200,6 +33200,13 @@
     },
     "events": [
       {
+        "filed": "2026-12-07",
+        "form": "6-K",
+        "accession": "0001213900-26-127075",
+        "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026127075/ea0314674-6k_lion.htm",
+        "items": []
+      },
+      {
         "filed": "2026-09-30",
         "form": "6-K",
         "accession": "0001213900-26-104925",
@@ -33338,13 +33345,6 @@
         "accession": "0001213900-25-092312",
         "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390025092312/ea0258915-6k_lion.htm",
         "items": []
-      },
-      {
-        "filed": "2025-09-11",
-        "form": "6-K",
-        "accession": "0001213900-25-086681",
-        "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390025086681/ea0256948-6k_liongroup.htm",
-        "items": []
       }
     ],
     "evidence": [
@@ -33383,11 +33383,11 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "LPCN": {
     "cik": 1535955,
-    "checked_at": "2026-12-05T15:24:39+00:00",
+    "checked_at": "2026-12-08T02:04:16+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -36457,7 +36457,7 @@
   },
   "NRSN": {
     "cik": 1875091,
-    "checked_at": "2026-12-04T20:53:59+00:00",
+    "checked_at": "2026-12-08T02:03:56+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -39331,7 +39331,7 @@
   },
   "OMH": {
     "cik": 1944902,
-    "checked_at": "2026-12-04T20:53:54+00:00",
+    "checked_at": "2026-12-08T02:03:52+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -39997,7 +39997,7 @@
   },
   "OPTT": {
     "cik": 1378140,
-    "checked_at": "2026-12-04T20:54:01+00:00",
+    "checked_at": "2026-12-08T02:03:57+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -42269,7 +42269,7 @@
   },
   "PCLA": {
     "cik": 2018462,
-    "checked_at": "2026-12-05T15:24:41+00:00",
+    "checked_at": "2026-12-08T02:04:18+00:00",
     "financial": {},
     "metrics": {},
     "events": [
@@ -45620,7 +45620,7 @@
   },
   "SBFM": {
     "cik": 1402328,
-    "checked_at": "2026-12-04T20:53:57+00:00",
+    "checked_at": "2026-12-08T02:03:54+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -47982,7 +47982,7 @@
   },
   "SEAT": {
     "cik": 1856031,
-    "checked_at": "2026-12-04T20:54:03+00:00",
+    "checked_at": "2026-12-08T02:04:00+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -50286,7 +50286,7 @@
   },
   "SNTI": {
     "cik": 1854270,
-    "checked_at": "2026-12-05T15:24:52+00:00",
+    "checked_at": "2026-12-08T02:04:28+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -52642,7 +52642,7 @@
   },
   "VEEA": {
     "cik": 1840317,
-    "checked_at": "2026-12-04T20:54:13+00:00",
+    "checked_at": "2026-12-08T02:04:09+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -53586,7 +53586,7 @@
   },
   "VEEE": {
     "cik": 1855509,
-    "checked_at": "2026-12-05T15:24:33+00:00",
+    "checked_at": "2026-12-08T02:04:12+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

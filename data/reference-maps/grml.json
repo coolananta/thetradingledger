@@ -1,11 +1,76 @@
 {
   "ticker": "GRML",
   "cik": 1907223,
-  "snapshot": "2026-12-05T15:24:31+00:00",
+  "snapshot": "2026-12-08T02:04:11+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
-  "leads": [],
+  "leads": [
+    {
+      "price": "0.0001",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1907223/000162828026074054/grml-20260930.htm",
+          "filed": "2026-11-16",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "tockholders’ equity include $ 237 received on the exercise of the pre-funded warrants. Each pre-funded warrant was immediately exercisable for one share of common stock at an exercise price of $ 0.0001 per share, has no expiration date, and is subject to a beneficial ownership limitation of 4.99 % ( 9.99 % at the holder’s election). T",
+          "match": "exercise price of $ 0.0001 per share"
+        }
+      ]
+    },
+    {
+      "price": "4",
+      "unit": "share",
+      "kind": "purchase price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1907223/000162828026074054/grml-20260930.htm",
+          "filed": "2026-11-16",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "ited investor pursuant to Regulation D of the Securities Act of 1933, as amended. Under the terms of the agreement, the Company issued 125,000 shares of its common stock at a purchase price of $ 4.00 per share, for total gross proceeds of $ 500,000 . The proceeds were allocated to common stock based upon their par value of the commo",
+          "match": "purchase price of $ 4.00 per share"
+        }
+      ]
+    },
+    {
+      "price": "5",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1907223/000162828026074054/grml-20260930.htm",
+          "filed": "2026-11-16",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "9,999,763. In September 2026, we raised gross proceeds of $55.56 million in two registered direct offerings and received $3.7 million on the exercise of warrants at a reduced exercise price of $5.00 per share. See Notes 10 and 13. On September 25, 2026, our common stock began trading on the Frankfurt Stock Exchange under the symbol",
+          "match": "exercise price of $5.00 per share"
+        }
+      ]
+    },
+    {
+      "price": "174.5",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1907223/000162828026074054/grml-20260930.htm",
+          "filed": "2026-11-16",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "ant Exercises During the nine months ended September 30, 2026, other than the exercises described below, holders of common stock purchase warrants exercised 10 warrants at an exercise price of $ 174.50 per share, and the Company issued 10 shares of common stock for aggregate proceeds of $ 1,745 . The exercised warrants were equity-cla",
+          "match": "exercise price of $ 174.50 per share"
+        }
+      ]
+    }
+  ],
   "scale": {},
   "split_leads": [
     {
@@ -24,5 +89,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 0
+  "lead_count": 4
 }

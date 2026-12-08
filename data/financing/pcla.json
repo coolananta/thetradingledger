@@ -3,10 +3,10 @@
   "ticker": "PCLA",
   "cik": 2018462,
   "company": "PicoCELA Inc.",
-  "snapshot_checked_at": "2026-12-05T15:24:41+00:00",
+  "snapshot_checked_at": "2026-12-08T02:04:18+00:00",
   "counts": {
-    "primary": 1,
-    "excerpt": 6,
+    "primary": 4,
+    "excerpt": 3,
     "metadata": 18
   },
   "term_count": 2,
@@ -26,7 +26,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2018462/000149315226050245/0001493152-26-050245-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/2018462/000149315226050245/form6-k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []
@@ -39,7 +39,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2018462/000149315226045648/0001493152-26-045648-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/2018462/000149315226045648/form6-k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []
@@ -52,7 +52,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2018462/000149315226043338/0001493152-26-043338-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/2018462/000149315226043338/form6-k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

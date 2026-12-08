@@ -35,6 +35,14 @@
           "coverage": "excerpt",
           "excerpt": "h a par value of $0.00025 per share (each, an “Ordinary Share”) or in lieu thereof, one pre-funded warrant (each, a “Pre-Funded Warrant”) to purchase one Ordinary Share at an exercise price of $0.001 per share, and (ii) one warrant (each, a “Warrant” and, collectively with the Ordinary Shares, the Pre-Funded Warrants and the Ordinar",
           "match": "exercise price of $0.001 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026109619/ea0308716-424b5_wfholding.htm",
+          "filed": "2026-10-15",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "he Ordinary Shares underlying the Pre-Funded Warrants has been substantially prepaid. The purchase price of each Pre-Funded Warrant equals the offering price less the nominal exercise price of $0.001 per Ordinary Share. The Pre-Funded Warrants are intended to provide investors with an alternative means of investing in this offering while lim",
+          "match": "exercise price of $0.001 per Ordinary Share"
         }
       ]
     },

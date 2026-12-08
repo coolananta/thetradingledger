@@ -1,11 +1,76 @@
 {
   "ticker": "AMIX",
   "cik": 1617867,
-  "snapshot": "2026-12-04T20:54:11+00:00",
+  "snapshot": "2026-12-08T02:04:07+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
-  "leads": [],
+  "leads": [
+    {
+      "price": "0.02",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926030188/amix20260820_424b5.htm",
+          "filed": "2026-09-11",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "age exercise price of $0.001 per share. License Termination Warrants As of December 31, 2024, we have outstanding warrants to purchase 80,000 shares of our common stock at an exercise price of $0.02 per share expiring January 2029. The shares underlying the warrant were subject to a lockup agreement for a period of six months after",
+          "match": "exercise price of $0.02 per share"
+        }
+      ]
+    },
+    {
+      "price": "0.021",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926036033/amix20260930_10q.htm",
+          "filed": "2026-11-10",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "he terms of such July 2025 Inducement Warrants. Subsequent to the July 2025 Inducement Letter, 29,649 modified November 2024 Existing Warrants were exercised at the remaining exercise price of $ 0.021 per share. The Company will periodically grant warrants to holders in connection with equity financing or to third -party service prov",
+          "match": "exercise price of $ 0.021 per share"
+        }
+      ]
+    },
+    {
+      "price": "36.183",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926030188/amix20260820_424b5.htm",
+          "filed": "2026-09-11",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "shares of Company common stock (the \"Inducement Warrants\" and the shares of Company common stock underlying the Inducement Warrants, the \"Inducement Warrant Shares\") with an exercise price of $36.183 per share and an exercise term of 5.5 years from the date of issuance. Ladenburg acted as placement agent in connection with the trans",
+          "match": "exercise price of $36.183 per share"
+        }
+      ]
+    },
+    {
+      "price": "420",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926036033/amix20260930_10q.htm",
+          "filed": "2026-11-10",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "). Each dollar in principal amount of Notes purchased was accompanied by a five -year Bridge Financing Warrant to purchase approximately 0.0006 shares of common stock with an exercise price of $ 420.00 per share. The Company recorded the Bridge Financing Warrants as a discount to the Notes. The Bridge Financing Warrants can be exercis",
+          "match": "exercise price of $ 420.00 per share"
+        }
+      ]
+    }
+  ],
   "scale": {},
   "split_leads": [
     {
@@ -30,5 +95,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 0
+  "lead_count": 4
 }

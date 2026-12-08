@@ -5,11 +5,11 @@
   "company": "WF Holding Ltd",
   "snapshot_checked_at": "2026-12-06T16:16:14+00:00",
   "counts": {
-    "primary": 3,
-    "excerpt": 3,
+    "primary": 4,
+    "excerpt": 2,
     "metadata": 19
   },
-  "term_count": 4,
+  "term_count": 5,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -179,9 +179,21 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026109619/0001213900-26-109619-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026109619/ea0308716-424b5_wfholding.htm",
       "stage": "Prospectus filing",
-      "coverage": "excerpt",
-      "terms": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.001",
+          "unit": "share",
+          "match": "exercise price of $0.001 per Ordinary Share",
+          "excerpt": "he Ordinary Shares underlying the Pre-Funded Warrants has been substantially prepaid. The purchase price of each Pre-Funded Warrant equals the offering price less the nominal exercise price of $0.001 per Ordinary Share. The Pre-Funded Warrants are intended to provide investors with an alternative means of investing in this offering while lim"
+        }
+      ],
       "topics": [
+        {
+          "topic": "Equity line",
+          "excerpt": "n actual basis; and ● on a pro forma basis, to give effect to the issuance of 5,509,336 Ordinary Shares in connection with the Standby Equity Purchase Agreement dated July 20, 2027. ● on a pro forma as adjusted basis, to give effect to the issuance of 12,000,000 Ordinary Shares and 108,000,000 Warrant Shares (assuming the zero price exercise of all"
+        },
         {
           "topic": "Warrants",
           "excerpt": "00,000 Units and 12,000,000 additional Units (for the Additional Allocation), each consisting of one Ordinary Share, or one Pre-Funded Warrant to purchase one Ordinary Share in lieu thereof, and one Warrant to purchase one Ordinary Share 12,000,000 Ordinary Shares, or Pre-Funded Warrants to purchase Ordinary Shares in lieu thereof"
@@ -191,12 +203,8 @@
           "excerpt": "e applicable prospectus supplement, as trustee. Debt securities, whether senior, senior subordinated or subordinated, may be issued as convertible debt securities or exchangeable debt securities. We have summarized the general features of the debt securities to be governed by the indenture in this prospectus and the form of indenture has b"
         },
         {
-          "topic": "Equity line",
-          "excerpt": "n actual basis; and ● on a pro forma basis, to give effect to the issuance of 5,509,336 Ordinary Shares in connection with the Standby Equity Purchase Agreement dated July 20, 2027. ● on a pro forma as adjusted basis, to give effect to the issuance of 12,000,000 Ordinary Shares and 108,000,000 Warrant Shares (assuming the zero price exercise of all"
-        },
-        {
           "topic": "Offering",
-          "excerpt": "agreed to pay the Placement Agent the Placement Agent fees set forth in the table below. Per Share and Accompanying Warrant Total (2) Public offering price $ 1.50 $ 18,000,000 Placement agent fees (7.0%) (1) $ 0.105 $ 1,260,000 Proceeds, before expenses, to us (2) $ 1.395 $ 16,740,000 (1) Represents a cash fee equal to 7.0% of the aggreg"
+          "excerpt": "to certain investors pursuant to this prospectus supplement and the accompanying prospectus (the “Offering”). Pursuant to that certain securities purchase agreement (the “Securities Purchase Agreement”) dated October 14, 2026 by and between us and the investors named therein, the purchase price for each Unit is $1.50. Pursuant to the Securities Purchas"
         },
         {
           "topic": "Resale",

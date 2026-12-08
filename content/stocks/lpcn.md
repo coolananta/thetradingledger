@@ -7,7 +7,7 @@
     "ticker": "LPCN",
     "cik": 1535955,
     "company": "Lipocine Inc.",
-    "checked_at": "2026-12-05T15:24:39+00:00",
+    "checked_at": "2026-12-08T02:04:16+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001535955.json",
     "shares_history": [
       {
@@ -305,7 +305,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1535955,
-    "checked_at": "2026-12-05T15:24:39+00:00",
+    "checked_at": "2026-12-08T02:04:16+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

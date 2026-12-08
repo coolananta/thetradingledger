@@ -3,10 +3,10 @@
   "ticker": "KXIN",
   "cik": 1713539,
   "company": "Kaixin Holdings",
-  "snapshot_checked_at": "2026-12-05T15:24:48+00:00",
+  "snapshot_checked_at": "2026-12-08T02:04:25+00:00",
   "counts": {
-    "primary": 1,
-    "excerpt": 6,
+    "primary": 4,
+    "excerpt": 3,
     "metadata": 18
   },
   "term_count": 0,
@@ -18,7 +18,7 @@
     "Reverse split",
     "Warrants"
   ],
-  "latest_evidence": "2026-06-17",
+  "latest_evidence": "2026-09-04",
   "amount_count": 0,
   "records": [
     {
@@ -29,7 +29,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465926108260/0001104659-26-108260-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1713539/000110465926108260/tm2625541d1_6k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []
@@ -42,9 +42,14 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465926105296/0001104659-26-105296-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1713539/000110465926105296/tm2624825d1_6k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "Offering",
+          "excerpt": "ted (the “ Purchaser ”), a wholly owned subsidiary of the Company, Hsiao-Ching Chiu (the “ Seller ”), and AUTOA2A. LTD. entered into a securities purchase agreement (the “ Purchase Agreement ”). Pursuant to the Purchase Agreement, the Purchaser agreed to acquire the entire equity interest in Hongkong Taohaoche Limited (the “ Target Company ”). The Comp"
+        }
+      ],
       "amounts": []
     },
     {
@@ -55,9 +60,14 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465926102451/0001104659-26-102451-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1713539/000110465926102451/tm2624193d1_6k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "Offering",
+          "excerpt": ", a wholly owned subsidiary of the Company, Hsiao-Ching Chiu (the “ Seller ”), and AUTOA2A, LTD. (the “ Escrow Agent ”) entered into a securities purchase agreement (the “ Purchase Agreement ”). Pursuant to the Purchase Agreement, the Purchaser agreed to acquire the entire equity interest (the “S ale Shares ”) in Hongkong Taohaoche Limited (the “ Targe"
+        }
+      ],
       "amounts": []
     },
     {

@@ -1,11 +1,83 @@
 {
   "ticker": "DARE",
   "cik": 1401914,
-  "snapshot": "2026-12-04T20:54:07+00:00",
+  "snapshot": "2026-12-08T02:04:03+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
   "leads": [
+    {
+      "price": "0.0001",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000055/dare-20260930.htm",
+          "filed": "2026-11-16",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "). The offering price was $ 1.37 per share of common stock and $ 1.3699 per pre-funded warrant. All of the pre-funded warrants were exercised immediately after issuance at an exercise price of $ 0.0001 per share. For each share of common stock or pre-funded warrant purchased by an investor, such investor received one Series A Warrant",
+          "match": "exercise price of $ 0.0001 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226038646/form424b5.htm",
+          "filed": "2026-08-17",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "s B warrants will be the foregoing exercise price per share of common stock minus $0.0001, and each pre-funded warrant will be exercisable for one share of common stock at an exercise price of $0.0001 per share of common stock. The right of a holder to exercise the common warrants is subject to obtaining such approval from our stockh",
+          "match": "exercise price of $0.0001 per share"
+        }
+      ]
+    },
+    {
+      "price": "1.37",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000055/dare-20260930.htm",
+          "filed": "2026-11-16",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "n a private placement exempt from registration under Section 4(a)(2) of the Securities Act of 1933, as amended, and/or Rule 506(b) under that Act. The Common Warrants have an exercise price of $1.37 per share and could not be exercised until we obtained stockholder approval as required by Nasdaq Stock Market rules. Such approval wa",
+          "match": "exercise price of $1.37 per share"
+        }
+      ]
+    },
+    {
+      "price": "1.37",
+      "unit": "share",
+      "kind": "public offering price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226038646/form424b5.htm",
+          "filed": "2026-08-17",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "ing 4,085,687 shares of our common stock and, in lieu of shares of common stock to certain investors, 293,894 pre-funded warrants to purchase shares of our common stock, at a public offering price of $1.37 per share of common stock and $1.3699 per pre-funded warrant, which is equal to the public offering price per share of common stock, m",
+          "match": "public offering price of $1.37 per share"
+        }
+      ]
+    },
+    {
+      "price": "2.12",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226038646/form424b5.htm",
+          "filed": "2026-08-17",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "s to purchase 175,183 shares of common stock (which represents 4.0% of the aggregate number of shares of common stock and pre-funded warrants issued in this offering) with an exercise price of $2.12 per share (representing 155% of the per share offering price) and exercisable from time to time, in whole or in part, during a period",
+          "match": "exercise price of $2.12 per share"
+        }
+      ]
+    },
     {
       "price": "2.1235",
       "unit": "share",
@@ -19,6 +91,62 @@
           "coverage": "primary",
           "excerpt": "on warrants for cash in the amount of the Black-Scholes value of the unexercised portion of the common warrants. Placement Agent Warrants The placement agent warrants have an exercise price of $2.1235 per share (155% of the public offering price per share of common stock in the related registered direct offering), are exercisable fro",
           "match": "exercise price of $2.1235 per share"
+        }
+      ]
+    },
+    {
+      "price": "2.5",
+      "unit": "share",
+      "kind": "conversion price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000055/dare-20260930.htm",
+          "filed": "2026-11-16",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "dividends are declared by the Company's board of directors. The Series A Preferred Stock is convertible at the holder's option into shares of the Company’s common stock at a conversion price of $ 2.50 per share, subject to customary adjustments in the event of stock dividends, stock splits, reorganizations or similar events affecting",
+          "match": "conversion price of $ 2.50 per share"
+        }
+      ]
+    },
+    {
+      "price": "4",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000055/dare-20260930.htm",
+          "filed": "2026-11-16",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "common stock (the \"Agent Common Warrants\"). The Investor Warrants are exercisable at any time after issuance through the 36-month anniversary of their date of issuance at an exercise price of $ 4.00 per share, subject to customary adjustments in the event of stock dividends, stock splits, reorganizations or similar events. Notwiths",
+          "match": "exercise price of $ 4.00 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226038646/form424b5.htm",
+          "filed": "2026-08-17",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "d stock; and ● 20,150 shares of common stock issuable upon the conversion of preferred stock, and 20,150 shares of common stock issuable upon the exercise of warrants with an exercise price of $4.00 per share, in each case, issuable upon exercise outstanding unit warrants to purchase shares of preferred stock and warrants with an e",
+          "match": "exercise price of $4.00 per share"
+        }
+      ]
+    },
+    {
+      "price": "10",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226038646/form424b5.htm",
+          "filed": "2026-08-17",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "1, 2023, none of the warrants have been exercised. Aquilo Warrant On October 4, 2016, we issued Aquilo Partners, L.P. a warrant to purchase 6,500 shares of common stock at an exercise price of $10.00 per share over a 10 year period. 23 DESCRIPTION OF RIGHTS General We may issue rights to our stockholders to purchase shares of our co",
+          "match": "exercise price of $10.00 per share"
         }
       ]
     }
@@ -47,5 +175,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 1
+  "lead_count": 8
 }

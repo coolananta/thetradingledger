@@ -7,7 +7,7 @@
     "ticker": "BNAI",
     "cik": 1838163,
     "company": "Brand Engagement Network Inc.",
-    "checked_at": "2026-12-05T15:24:56+00:00",
+    "checked_at": "2026-12-08T02:04:32+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001838163.json",
     "shares_history": [
       {
@@ -305,7 +305,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1838163,
-    "checked_at": "2026-12-05T15:24:56+00:00",
+    "checked_at": "2026-12-08T02:04:32+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

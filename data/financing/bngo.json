@@ -3,13 +3,13 @@
   "ticker": "BNGO",
   "cik": 1411690,
   "company": "Bionano Genomics, Inc.",
-  "snapshot_checked_at": "2026-12-04T20:54:05+00:00",
+  "snapshot_checked_at": "2026-12-08T02:04:01+00:00",
   "counts": {
-    "primary": 1,
-    "excerpt": 6,
+    "primary": 5,
+    "excerpt": 2,
     "metadata": 18
   },
-  "term_count": 0,
+  "term_count": 5,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -19,7 +19,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-12-03",
-  "amount_count": 0,
+  "amount_count": 1,
   "records": [
     {
       "accession": "0001411690-26-000062",
@@ -29,8 +29,16 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000062/0001411690-26-000062-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000062/bngo-20261201.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
-      "terms": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.0001",
+          "unit": "share",
+          "match": "exercise price of $0.0001 per share",
+          "excerpt": "n December 3, 2026, The Company intends to use the net proceeds from the Private Placements for working capital and general corporate purposes. Each Pre-Funded Warrant has an exercise price of $0.0001 per share of Common Stock, is immediately exercisable and does not expire until it is exercised. The Pre-Funded Warrants may be exerci"
+        }
+      ],
       "topics": [
         {
           "topic": "ATM",
@@ -42,7 +50,7 @@
         },
         {
           "topic": "Offering",
-          "excerpt": "in institutional accredited investors (the “Investors”), pursuant to which the Company agreed to issue and sell to the Investors, in a private placement (the “Investor Private Placement”), (i) an aggregate of 3,085,185 shares (the “Investor Shares”) of the Company’s common stock, par value $0.0001 per share (“Common Stock”), at a purchase p"
+          "excerpt": "ct. ☐ Item 1.01 Entry into a Material Definitive Agreement. On December 1, 2026, Bionano Genomics, Inc. (the “Company”) entered into a securities purchase agreement (the “Investor Purchase Agreement”) with certain institutional accredited investors (the “Investors”), pursuant to which the Company agreed to issue and sell to the Investors, in a private"
         },
         {
           "topic": "Resale",
@@ -59,8 +67,16 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000059/0001411690-26-000059-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000059/bngo-20260930.htm",
       "stage": "Periodic report",
-      "coverage": "excerpt",
-      "terms": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "conversion price",
+          "price": "16.20",
+          "unit": "share",
+          "match": "conversion price of $ 16.20 per share",
+          "excerpt": "al balance, September 30, 2026 $ — On January 3, 2025, the Holders converted $ 0.4 million of principal into approximately 22,000 shares of the Company’s common stock, at the conversion price of $ 16.20 per share. Other Income (Expense), Net The following is a summary of the charges included within other income (expense), net on the un"
+        }
+      ],
       "topics": [
         {
           "topic": "ATM",
@@ -72,18 +88,24 @@
         },
         {
           "topic": "Convertible securities",
-          "excerpt": "ts, net of issuance costs 934,000 — 13,982 — — 13,982 Issue stock for warrant exercises 280,000 — 9 — — 9 Issuance of common stock for convertible debentures payable 22,000 350 — — 350 Net loss — — — ( 3,102 ) — ( 3,102 ) Other comp"
+          "excerpt": "$ 5,590 Accrued expenses 4,782 5,460 Contract liabilities 1,123 967 Operating lease liability 621 697 Finance lease liability 240 249 Convertible debentures payable (at fair value) — 9,979 Total current liabilities 12,307 22,942 Operating lease liability, net of current portion 2,257 2,489 Finance lease liability, net of current portion 3,425 3"
         },
         {
           "topic": "Offering",
-          "excerpt": "ain accredited investors (the “Holders”) and JGB Collateral LLC, as collateral agent for the Holders, for the sale by the Company in a private placement (the “JGB Debentures Offering”) of: • 38,000 shares (the “Shares”) of the Company’s common stock, and • Senior Secured Convertible Debentures in the aggregate principal amount of $ 20.0 mil"
+          "excerpt": "25, respectively . Refer to Note 7 (Commitments and Contingencies). 5. Debt JGB Debentures On May 24, 2024, the Company entered into a securities purchase agreement with certain accredited investors (the “Holders”) and JGB Collateral LLC, as collateral agent for the Holders, for the sale by the Company in a private placement (the “JGB Debentures Offeri"
         },
         {
           "topic": "Reverse split",
           "excerpt": "d subsidiary, Lineagen Inc. (doing business as Bionano Laboratories), the Company also provides OGM-based diagnostic testing services. Reverse Stock Split On January 24, 2025, the Company filed a Certificate of Amendment to its Amended and Restated Certificate of Incorporation with the Secretary of State of the State of Delaware to effect a r"
         }
       ],
-      "amounts": []
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $ 0.7 million",
+          "excerpt": "er, 2026, the Company sold approximately 0.5 million shares of common stock under the ATM Agreement at an average share price of $ 1.42 per share, and received gross proceeds of approximately $ 0.7 million before deducting offering costs of $ 0.03 million . Stock Warrants A summary of the Company’s warrant activity during the nine months ended September"
+        }
+      ]
     },
     {
       "accession": "0001411690-26-000058",
@@ -93,7 +115,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000058/0001411690-26-000058-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000058/bngo-20261110.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []
@@ -162,8 +184,30 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000052/0001411690-26-000052-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000052/bngo_424b3_prospectus_to.htm",
       "stage": "Prospectus filing",
-      "coverage": "excerpt",
-      "terms": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "18.234",
+          "unit": "share",
+          "match": "exercise price of $18.234 per share",
+          "excerpt": "2025 (the “2025 Purchase Warrants”); • 164,684 shares of common stock issuable upon exercise of outstanding Series C warrants to purchase shares of common stock, each with an exercise price of $18.234 per share, that were originally issued pursuant to a prospectus dated May 10, 2023 and a related prospectus supplement dated October 3"
+        },
+        {
+          "kind": "exercise price",
+          "price": "61.20",
+          "unit": "share",
+          "match": "exercise price of $61.20 per share",
+          "excerpt": "d October 30, 2024 (the “Series C Warrants”); • 145,560 shares of common stock issuable upon exercise of outstanding warrants to purchase shares of common stock, each with an exercise price of $61.20 per share, that were originally issued pursuant to a prospectus dated May 10, 2023 and a related prospectus supplement dated April 4,"
+        },
+        {
+          "kind": "exercise price",
+          "price": "191.13",
+          "unit": "share",
+          "match": "exercise price of $191.13 per share",
+          "excerpt": "l 4, 2024 (the “2024 Purchase Warrants”); and • 361,011 shares of common stock issuable upon exercise of outstanding warrants to purchase shares of common stock, each with an exercise price of $191.13 per share, that were originally issued pursuant to a prospectus dated May 10, 2023 and a related prospectus supplement dated October 1"
+        }
+      ],
       "topics": [
         {
           "topic": "Warrants",

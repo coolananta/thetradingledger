@@ -1,15 +1,39 @@
 {
   "ticker": "OMH",
   "cik": 1944902,
-  "snapshot": "2026-12-04T20:53:54+00:00",
+  "snapshot": "2026-12-08T02:03:52+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
-  "leads": [],
+  "leads": [
+    {
+      "price": "1.35",
+      "unit": "share",
+      "kind": "public offering price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026107501/ea0307806-424b5_ohmyhome.htm",
+          "filed": "2026-10-07",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "s or expenses. On February 16, 2024, the Company completed its upsized public offering of Ordinary Shares. In this offering, the Company issued 3,555,555 Ordinary Shares at a public offering price of $1.35 per ordinary share. The Company received gross proceeds in the amount of US$4.8 million before deducting placement agent fees and other offerin",
+          "match": "public offering price of $1.35 per ordinary share"
+        }
+      ]
+    }
+  ],
   "scale": {},
-  "split_leads": [],
+  "split_leads": [
+    {
+      "filed": "2026-10-07",
+      "form": "424B5",
+      "source": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026107501/ea0307806-424b5_ohmyhome.htm",
+      "excerpt": "(excluding this offering). The number of shares and per share price in this paragraph are stated without giving effect to the 1-for-50 reverse stock split which became effective on August 31, 2026. Our authorized share capital consists of Class A Ordinary Shares of par value US$0.000005 each, and Class B Ordinary Shares of par value US$0.0000"
+    }
+  ],
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 0
+  "lead_count": 1
 }

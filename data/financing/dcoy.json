@@ -5,11 +5,11 @@
   "company": "Decoy Therapeutics Inc.",
   "snapshot_checked_at": "2026-12-06T16:16:10+00:00",
   "counts": {
-    "primary": 3,
+    "primary": 4,
     "excerpt": 3,
-    "metadata": 19
+    "metadata": 18
   },
-  "term_count": 3,
+  "term_count": 7,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -20,7 +20,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-11-13",
-  "amount_count": 7,
+  "amount_count": 9,
   "records": [
     {
       "accession": "9999999995-26-003599",
@@ -330,10 +330,71 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526307982/0001193125-26-307982-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526307982/dcoy_424b3_finalprospect.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
-      "amounts": []
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.0001",
+          "unit": "share",
+          "match": "exercise price of $0.0001 per share",
+          "excerpt": "e Warrants, which we intend to use, for working capital and general corporate purposes. See “Use of Proceeds.” Terms of the Pre-Funded Warrants Each Pre-Funded Warrant has an exercise price of $0.0001 per share, is immediately exercisable and may be exercised at any time until exercised in full, subject to the beneficial ownership li"
+        },
+        {
+          "kind": "exercise price",
+          "price": "7.3875",
+          "unit": "share",
+          "match": "exercise price of $7.3875 per share",
+          "excerpt": "that any Milestone Warrant will become exercisable. See “The Private Placement” and “Risk Factors.” Terms of the Placement Agent Warrants The Placement Agent Warrants have an exercise price of $7.3875 per share, become exercisable six months after the date of issuance and expire on June 29, 2031, subject to the beneficial ownership l"
+        },
+        {
+          "kind": "exercise price",
+          "price": "5.91",
+          "unit": "share",
+          "match": "exercise price of $5.91 per share",
+          "excerpt": "y $59 from the exercise of the Pre-Funded Warrants (at an exercise price of $0.0001 per share), approximately $17.5 million from the exercise of the Milestone Warrants (at an exercise price of $5.91 per share) and approximately $1.6 million from the exercise of the Placement Agent Warrants (at an exercise price of $7.3875 per share"
+        },
+        {
+          "kind": "purchase price",
+          "price": "5.91",
+          "unit": "share",
+          "match": "purchase price of $5.91 per share",
+          "excerpt": "Securities Purchase Agreement with the Purchaser for the Private Placement, which closed on June 29, 2026. At the closing, we agreed to issue and sell to the Purchaser, at a purchase price of $5.91 per share, an aggregate of 592,217 shares of common stock or, at the Purchaser’s election to the extent its purchase would otherwise c"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "r value $0.0001 per share (“common stock”), consisting of: (i) 592,217 shares of common stock issuable upon the exercise of pre-funded warrants (the “Pre-Funded Warrants”); (ii) 2,961,085 shares of common stock issuable upon the exercise of milestone-based Series A warrants in an amount of 592,217 shares, and Series B warrants in a"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "wholly owned subsidiary of the Company (the “Merger”). In connection with the Merger, we issued 877.709 shares of Series A Non-Voting Convertible Preferred Stock (the “Series A Preferred Stock”) and 796.306 shares of Series B Non-Voting Convertible Preferred Stock (the “Series B Preferred Stock”) to former Legacy Decoy stockholders and debthol"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "nt Agent Warrants” and, together with the Pre-Funded Warrants and the Milestone Warrants, the “Warrants”). We issued the Warrants in a private placement that closed on June 29, 2026, as described under “The Private Placement.” We are not selling any securities under this prospectus and will not receive any of the proceeds from the resale of"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "OSPECTUS DECOY THERAPEUTICS INC. Up to 3,766,500 Shares of Common Stock This prospectus relates to the resale from time to time by the selling stockholders identified in this prospectus (the “selling stockholders”) of up to 3,766,500 shares of our common stock, par value $0.0001 per share (“common stock”), consisting of: (i) 592,217 shares of"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": ", 2025, we filed a certificate of amendment to our amended and restated certificate of incorporation, as amended, to effect a 1-for-15 reverse stock split of our issued and outstanding common stock, which became effective on August 15, 2025 (with our common stock trading on a split-adjusted basis beginning on August 18, 2025). On March 5, 202"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $19.1 million",
+          "excerpt": "olders. We will receive proceeds from any exercise of the Warrants for cash. If all of the Warrants were exercised for cash in full, we would receive aggregate gross proceeds of approximately $19.1 million, consisting of approximately $59 from the exercise of the Pre-Funded Warrants (at an exercise price of $0.0001 per share), approximately $17.5 millio"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $17.5 million",
+          "excerpt": "ment that the Phase 2a human challenge trial met its primary endpoint. If fully exercised for cash, the Milestone Warrants would result in additional aggregate gross proceeds of approximately $17.5 million. Placement Agent Warrants Curvature Securities, LLC acted as the sole placement agent for the Private Placement (the “Placement Agent”) pursuant to a"
+        }
+      ]
     },
     {
       "accession": "0001193125-26-304949",

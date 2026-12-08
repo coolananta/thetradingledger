@@ -5,11 +5,11 @@
   "company": "DataMeds AI, Inc.",
   "snapshot_checked_at": "2026-12-06T16:15:51+00:00",
   "counts": {
-    "primary": 3,
+    "primary": 4,
     "excerpt": 4,
-    "metadata": 18
+    "metadata": 17
   },
-  "term_count": 1,
+  "term_count": 2,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -19,7 +19,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-11-30",
-  "amount_count": 1,
+  "amount_count": 2,
   "records": [
     {
       "accession": "0001493152-26-055021",
@@ -190,10 +190,49 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226051966/0001493152-26-051966-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226051966/form424b5.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
-      "amounts": []
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "conversion price",
+          "price": "0.4057",
+          "unit": "share",
+          "match": "conversion price of $0.4057 per share",
+          "excerpt": "), mature on the earlier of six months from issuance or the closing of a qualified financing, and are convertible at the option of the holder into shares of Common Stock at a conversion price of $0.4057 per share. The Notes are guaranteed by a subsidiary. We issued common stock purchase warrants (the “Original PA Warrants”) to the Plac"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "ubject to the terms and conditions of the Sales Agreement, the Sales Agent may sell shares of common stock by methods deemed to be an “at the market offering” as defined in Rule 415(a)(4) promulgated under the Securities Act of 1933, as amended (the “Securities Act”). The Sales Agent will use its commercially reasonable efforts consistent with i"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "ION OF THE SECURITIES 6 DESCRIPTION OF COMMON STOCK 7 DESCRIPTION OF PREFERRED STOCK 8 DESCRIPTION OF DEBT SECURITIES 9 DESCRIPTION OF WARRANTS 10 DESCRIPTION OF RIGHTS 11 DESCRIPTION OF UNITS 11 FORMS OF SECURITIES 13 PLAN OF DISTRIBUTION 15 CERTAIN PROVISIONS OF DELAWARE LAW AND OUR CERTIFICATE OF INCORPORATION AND BYLAWS 18 INFO"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "that we have sufficient funds for our current or future operating plans. If we raise additional capital through the sale of equity or convertible debt securities, the issuance of these securities could result in further dilution to our stockholders. S- 9 DESCRIPTION OF SECURITIES WE ARE OFFERING The following description is a summary of s"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "es. S- 8 DILUTION If you invest in our securities, your ownership interest will be diluted to the extent of the difference between the public offering price per share of our common stock and the pro forma as adjusted net tangible book value per share of our common stock immediately after this offering. As of September 30, 2026, we had a h"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "may be deemed to be underwriters under the Securities Act and any discounts or commissions they receive from us and any profit on the resale of securities they realize may be deemed to be underwriting discounts and commissions under the Securities Act. The applicable prospectus supplement will, where applicable: ● identify any such"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "f 1-to-1,677,000, resulting in 191,458,151 shares of issued and outstanding shares of Common Stock. On December 5, 2024, we effected a reverse stock split of all issued and outstanding shares of Common Stock at a ratio of 1-for-3.75, resulting in 51,055,508 shares of issued and outstanding shares of Common Stock. On February 24, 2025, we clos"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Reported sale wording",
+          "match": "issued an aggregate of 7,142,862 shares of its common stock",
+          "excerpt": "o Rule 424(b)(5) under the Securities Act of 1933, as amended, in connection with a registered public offering of its securities. Pursuant to that offering, we issued an aggregate of 7,142,862 shares of its common stock, together with warrants to purchase up to 7,142,862 shares of common stock. The Warrants are exercisable immediately upon issuance at an exercise pri"
+        }
+      ]
     },
     {
       "accession": "0001493152-26-051924",

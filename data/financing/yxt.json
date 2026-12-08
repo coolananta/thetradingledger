@@ -5,8 +5,8 @@
   "company": "YXT.COM GROUP HOLDING Ltd",
   "snapshot_checked_at": "2026-12-06T16:16:02+00:00",
   "counts": {
-    "primary": 3,
-    "excerpt": 3,
+    "primary": 4,
+    "excerpt": 2,
     "metadata": 19
   },
   "term_count": 2,
@@ -124,7 +124,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926092557/0001104659-26-092557-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926092557/tm2622425d1_424b5.htm",
       "stage": "Prospectus filing",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [
         {
           "kind": "public offering price",
@@ -136,24 +136,24 @@
       ],
       "topics": [
         {
-          "topic": "Warrants",
-          "excerpt": "OCEEDS 5 DESCRIPTION OF SHARE CAPITAL 6 DESCRIPTION OF AMERICAN DEPOSITARY SHARES 16 DESCRIPTION OF PREFERRED SHARES 25 DESCRIPTION OF WARRANTS 27 DESCRIPTION OF SUBSCRIPTION RIGHTS 28 DESCRIPTION OF UNITS 29 ENFORCEABILITY OF CIVIL LIABILITIES 30 TAXATION 32 SELLING SHAREHOLDERS 33 PLAN OF DISTRIBUTION 34 LEGAL MATTERS 36 EXPERTS"
+          "topic": "Equity line",
+          "excerpt": "usiness or the market for the ADSs or (ii) enter into, or effect a transaction under, any agreement, including, but not limited to, an equity line of credit or other variable-priced arrangement, whereby we may issue securities at a future determined price, subject to certain exemptions. Furthermore, each of our directors and officers has agreed"
         },
         {
-          "topic": "Resale",
-          "excerpt": "IPTION OF WARRANTS 27 DESCRIPTION OF SUBSCRIPTION RIGHTS 28 DESCRIPTION OF UNITS 29 ENFORCEABILITY OF CIVIL LIABILITIES 30 TAXATION 32 SELLING SHAREHOLDERS 33 PLAN OF DISTRIBUTION 34 LEGAL MATTERS 36 EXPERTS 37 WHERE YOU CAN FIND MORE INFORMATION A"
+          "topic": "Warrants",
+          "excerpt": "OCEEDS 5 DESCRIPTION OF SHARE CAPITAL 6 DESCRIPTION OF AMERICAN DEPOSITARY SHARES 16 DESCRIPTION OF PREFERRED SHARES 25 DESCRIPTION OF WARRANTS 27 DESCRIPTION OF SUBSCRIPTION RIGHTS 28 DESCRIPTION OF UNITS 29 ENFORCEABILITY OF CIVIL LIABILITIES 30 TAXATION 32 SELLING SHAREHOLDERS 33 PLAN OF DISTRIBUTION 34 LEGAL MATTERS 36 EXPERTS"
         },
         {
           "topic": "Convertible securities",
           "excerpt": "that we have sufficient funds for our current or future operating plans. If we raise additional capital through the sale of equity or convertible debt securities, the issuance of such securities could result in further dilution to our stockholders. S- 10 DESCRIPTION OF OUR SECURITIES WE ARE OFFERING American Depositary Shares The material"
         },
         {
-          "topic": "Equity line",
-          "excerpt": "usiness or the market for the ADSs or (ii) enter into, or effect a transaction under, any agreement, including, but not limited to, an equity line of credit or other variable-priced arrangement, whereby we may issue securities at a future determined price, subject to certain exemptions. Furthermore, each of our directors and officers has agreed"
-        },
-        {
           "topic": "Offering",
           "excerpt": "accurate as of any date other than its filing date. No action is being taken in any jurisdiction outside the United States to permit a public offering of the Units or possession or distribution of this prospectus supplement or the accompanying prospectus in that jurisdiction. Persons who come into possession of this prospectus supplement"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "IPTION OF WARRANTS 27 DESCRIPTION OF SUBSCRIPTION RIGHTS 28 DESCRIPTION OF UNITS 29 ENFORCEABILITY OF CIVIL LIABILITIES 30 TAXATION 32 SELLING SHAREHOLDERS 33 PLAN OF DISTRIBUTION 34 LEGAL MATTERS 36 EXPERTS 37 WHERE YOU CAN FIND MORE INFORMATION ABOUT US 38 INCORPORATION OF DOCUMENTS BY REFERENCE 39 You should rely only on the information con"
         },
         {
           "topic": "Reverse split",
