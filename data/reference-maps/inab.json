@@ -35,6 +35,14 @@
           "coverage": "primary",
           "excerpt": "price of $26.56 per share; • 9,620,002 shares of our common stock issuable upon the exercise of outstanding pre-funded warrants as of March 31, 2026, with a weighted-average exercise price of $0.0001 per share; • 995,827 shares of our common stock issuable upon the exercise of outstanding Series B warrants and Series C warrants as o",
           "match": "exercise price of $0.0001 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526031886/d23459d424b3.htm",
+          "filed": "2026-01-30",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "stock in lieu of common stock, at the same price per share or pre-funded warrant, respectively, as at the Initial Closing. Pre-Funded Warrants Each Pre-Funded Warrant has an exercise price of $0.0001 per share, is exercisable immediately and is exercisable until the Pre-Funded Warrant is exercised in full. In lieu of making the cash",
+          "match": "exercise price of $0.0001 per share"
         }
       ]
     },

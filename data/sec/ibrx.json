@@ -2,7 +2,7 @@
   "ticker": "IBRX",
   "cik": 1326110,
   "company": "ImmunityBio, Inc.",
-  "checked_at": "2026-12-06T16:15:43+00:00",
+  "checked_at": "2026-12-08T14:17:35+00:00",
   "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326110.json",
   "shares_history": [
     {
@@ -105,7 +105,7 @@
       "accession": "0001193125-26-471020",
       "file_number": "333-278770",
       "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526471020/0001193125-26-471020-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526471020/d206985d424b5.htm"
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526471020/d206985dexfilingfees.htm"
     },
     {
       "form": "8-K",
@@ -289,7 +289,7 @@
       "accession": "0001193125-25-331242",
       "file_number": "333-278770",
       "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312525331242/0001193125-25-331242-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000119312525331242/d19212d424b5.htm"
+      "document": "https://www.sec.gov/Archives/edgar/data/1326110/000119312525331242/d19212dexfilingfees.htm"
     }
   ],
   "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."

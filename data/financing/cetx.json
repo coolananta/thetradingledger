@@ -3,13 +3,13 @@
   "ticker": "CETX",
   "cik": 1435064,
   "company": "CEMTREX INC",
-  "snapshot_checked_at": "2026-12-05T15:25:08+00:00",
+  "snapshot_checked_at": "2026-12-08T14:17:11+00:00",
   "counts": {
-    "primary": 2,
-    "excerpt": 7,
+    "primary": 5,
+    "excerpt": 4,
     "metadata": 16
   },
-  "term_count": 9,
+  "term_count": 10,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -29,8 +29,16 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1435064/000143774926038564/0001437749-26-038564-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1435064/000143774926038564/cetx20261201_8k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
-      "terms": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.5933",
+          "unit": "share",
+          "match": "exercise price of $0.5933 per share",
+          "excerpt": "er our 2020 Equity Compensation Plan would be subject to proportionate adjustments. We have outstanding Adjustable Warrants to purchase 3,821,427 shares of common stock at an exercise price of $0.5933 per share (the “Adjustable Warrants”) that provide that upon the completion of the Reverse Split the exercise price of warrants will b"
+        }
+      ],
       "topics": [
         {
           "topic": "Warrants",
@@ -51,7 +59,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1435064/000143774926032398/0001437749-26-032398-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1435064/000143774926032398/cetx20261007_8k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
@@ -69,7 +77,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226043330/0001493152-26-043330-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226043330/form8-k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

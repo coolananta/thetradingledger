@@ -7,7 +7,7 @@
     "ticker": "BIVI",
     "cik": 1580149,
     "company": "BIOVIE INC.",
-    "checked_at": "2026-12-05T15:25:10+00:00",
+    "checked_at": "2026-12-08T14:17:13+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001580149.json",
     "shares_history": [
       {
@@ -420,7 +420,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1580149,
-    "checked_at": "2026-12-05T15:25:10+00:00",
+    "checked_at": "2026-12-08T14:17:13+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

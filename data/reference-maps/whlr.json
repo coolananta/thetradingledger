@@ -1,13 +1,37 @@
 {
   "ticker": "WHLR",
   "cik": 1527541,
-  "snapshot": "2026-12-06T16:15:48+00:00",
+  "snapshot": "2026-12-08T14:17:41+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
   "leads": [],
   "scale": {},
   "split_leads": [
+    {
+      "filed": "2026-12-07",
+      "form": "424B3",
+      "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000483/a8-k2026annualmeeting.htm",
+      "excerpt": "es For Votes Against Abstentions Broker Non-Votes 733,449 8,142 5,525 186,856 Proposal 4: Authorize the Board of Directors to Effect a Reverse Stock Split of the Company's Common Stock from January 1, 2027 through January 31, 2027 The Company’s stockholders authorized the Board of Directors to effect, in its sole discretion, a reverse stock s"
+    },
+    {
+      "filed": "2026-12-07",
+      "form": "424B3",
+      "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000481/a8-k2026annualmeeting.htm",
+      "excerpt": "es For Votes Against Abstentions Broker Non-Votes 733,449 8,142 5,525 186,856 Proposal 4: Authorize the Board of Directors to Effect a Reverse Stock Split of the Company's Common Stock from January 1, 2027 through January 31, 2027 The Company’s stockholders authorized the Board of Directors to effect, in its sole discretion, a reverse stock s"
+    },
+    {
+      "filed": "2026-12-07",
+      "form": "424B3",
+      "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000479/a8-k2026annualmeeting.htm",
+      "excerpt": "es For Votes Against Abstentions Broker Non-Votes 733,449 8,142 5,525 186,856 Proposal 4: Authorize the Board of Directors to Effect a Reverse Stock Split of the Company's Common Stock from January 1, 2027 through January 31, 2027 The Company’s stockholders authorized the Board of Directors to effect, in its sole discretion, a reverse stock s"
+    },
+    {
+      "filed": "2026-12-07",
+      "form": "8-K",
+      "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000477/whlr-20261204.htm",
+      "excerpt": "es For Votes Against Abstentions Broker Non-Votes 733,449 8,142 5,525 186,856 Proposal 4: Authorize the Board of Directors to Effect a Reverse Stock Split of the Company's Common Stock from January 1, 2027 through January 31, 2027 The Company’s stockholders authorized the Board of Directors to effect, in its sole discretion, a reverse stock s"
+    },
     {
       "filed": "2026-11-24",
       "form": "424B3",

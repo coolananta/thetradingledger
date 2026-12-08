@@ -3,13 +3,13 @@
   "ticker": "HCTI",
   "cik": 1839285,
   "company": "Healthcare Triangle, Inc.",
-  "snapshot_checked_at": "2026-12-05T15:25:02+00:00",
+  "snapshot_checked_at": "2026-12-08T14:17:05+00:00",
   "counts": {
-    "primary": 2,
-    "excerpt": 6,
+    "primary": 5,
+    "excerpt": 3,
     "metadata": 17
   },
-  "term_count": 2,
+  "term_count": 3,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -20,7 +20,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-11-13",
-  "amount_count": 2,
+  "amount_count": 4,
   "records": [
     {
       "accession": "0001213900-26-123975",
@@ -30,7 +30,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026123975/0001213900-26-123975-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026123975/ea0313550-8k_healthcare.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []
@@ -43,20 +43,28 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026119847/0001213900-26-119847-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026119847/ea0310042-10q_healthcare.htm",
       "stage": "Periodic report",
-      "coverage": "excerpt",
-      "terms": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.00001",
+          "unit": "share",
+          "match": "exercise price of $ 0.00001 per share",
+          "excerpt": "investors whose purchase of common stock would otherwise have resulted in such investors exceeding applicable beneficial ownership limitations. Each pre-funded warrant had an exercise price of $ 0.00001 per share, was immediately exercisable, and remained exercisable until exercised in full, subject to the beneficial ownership limitati"
+        }
+      ],
       "topics": [
         {
           "topic": "ATM",
           "excerpt": "e shares of its common stock up to a value of $ 50,000 (see note 13(D)[iii]). In addition, the Company continues to have access to its At-the-Market Sales Agreement dated November 18, 2025, pursuant to which the Company can issue its common stock at market prices. Accordingly, management has concluded that the Company has sufficient resources"
         },
         {
-          "topic": "Warrants",
-          "excerpt": "additional paid-in capital ( 11 ) 11 - Effects of exchange translation reserve (OCI) - - - - - - - - 197 197 Common stock, pre-funded warrants and preferred stock issued for acquisition (1) - - - - 488,703 - 30,000 - - 30,000 Common stock issued for cash (ATM placements)- gross proceeds received - - - - 172,615 - 10,135 - - 10,135"
+          "topic": "Equity line",
+          "excerpt": "532 ) Transfer to additional paid-in capital ( 11 ) 11 - - - Effects of exchange translation reserve (OCI) - - - - - - - - - - 124 124 Equity line of credit – Hudson shares - - - - - - 2,500 - - - - - Common stock issued for cash (ELOC)- gross proceeds - - - - - - 17,500 - 338 - - 338 Less: ELOC issuance expenses ( 25 ) ( 25 ) Common stock issu"
         },
         {
-          "topic": "Equity line",
-          "excerpt": ") for details on common stock and pre-funded warrants issued in connection with the acquisition. (2) See note 13(A)(ii) for details on equity line of credit – prefunded warrants. (3) During September 2026, pursuant to its previously announced share repurchase program, the Company ex"
+          "topic": "Warrants",
+          "excerpt": "additional paid-in capital ( 11 ) 11 - Effects of exchange translation reserve (OCI) - - - - - - - - 197 197 Common stock, pre-funded warrants and preferred stock issued for acquisition (1) - - - - 488,703 - 30,000 - - 30,000 Common stock issued for cash (ATM placements)- gross proceeds received - - - - 172,615 - 10,135 - - 10,135"
         },
         {
           "topic": "Convertible securities",
@@ -71,7 +79,18 @@
           "excerpt": "le transaction to repurchase 127,248 shares of its common stock (equivalent to approximately 6,362 shares following the one-for-twenty reverse stock split effective October 26, 2026, before fractional-share adjustments). As of September 30, 2026, the transfer of these shares to the Company remained pending. Upon completion of the transfer, th"
         }
       ],
-      "amounts": []
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "net proceeds of approximately $ 3,563",
+          "excerpt": "forth in the warrant agreement. All warrants were exercised in full during the period ended September 30, 2026. See below (D) for details. The Company received net proceeds of approximately $ 3,563 after deducting commissions and other offering expenses of approximately $ 397 . Consistent with U.S. GAAP, the Company recorded the net amount withi"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $ 338",
+          "excerpt": "der the Equity Purchase Agreement, issuing 350,000 shares of common stock ( 17,500 shares after the October 26, 2026 reverse stock split). The Company received gross proceeds of $ 338 and incurred offering costs of $ 25 , resulting in net cash proceeds of $ 313 . The share issuances were recorded within stockholders’ equity, net of"
+        }
+      ]
     },
     {
       "accession": "0001213900-26-112972",
@@ -81,7 +100,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026112972/0001213900-26-112972-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026112972/ea0309716-8k_healthcare.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
@@ -90,7 +109,7 @@
         },
         {
           "topic": "Reverse split",
-          "excerpt": "the Company’s outstanding warrants, stock options, and convertible securities, in each case, in accordance with the terms thereof. The Reverse Stock Split reduced the number of shares of Common Stock issued and outstanding from 17,730,008 to 886,587 shares of Comm"
+          "excerpt": "by reference. Item 8.01. Other Events On October 26, 2026, Healthcare Triangle, Inc. (the “Company”) effected a one-for-twenty (1:20) reverse stock split of all issued and outstanding shares of the Company’s common stock, par value $0.00001 per share (the “Common Stock”) effective as of 12:01 a.m. Eastern Time on October 26, 2026 (the “Rever"
         }
       ],
       "amounts": []

@@ -7,7 +7,7 @@
     "ticker": "MEDS",
     "cik": 2030763,
     "company": "DataMeds AI, Inc.",
-    "checked_at": "2026-12-06T16:15:51+00:00",
+    "checked_at": "2026-12-08T14:17:43+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002030763.json",
     "shares_history": [
       {
@@ -338,7 +338,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 2030763,
-    "checked_at": "2026-12-06T16:15:51+00:00",
+    "checked_at": "2026-12-08T14:17:43+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

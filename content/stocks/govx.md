@@ -7,7 +7,7 @@
     "ticker": "GOVX",
     "cik": 832489,
     "company": "GeoVax Labs, Inc.",
-    "checked_at": "2026-12-06T16:15:58+00:00",
+    "checked_at": "2026-12-08T14:17:50+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000832489.json",
     "shares_history": [
       {
@@ -97,12 +97,29 @@
     ],
     "filings": [
       {
+        "form": "424B4",
+        "filed": "2026-12-07",
+        "accession": "0001185185-26-005817",
+        "file_number": "333-299807",
+        "url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005817/0001185185-26-005817-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005817/govx424b4120726.htm"
+      },
+      {
+        "form": "EFFECT",
+        "filed": "2026-12-04",
+        "accession": "9999999995-26-003714",
+        "file_number": "333-299807",
+        "url": "https://www.sec.gov/Archives/edgar/data/832489/999999999526003714/9999999995-26-003714-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/832489/999999999526003714/xslEFFECTX01/primary_doc.xml"
+      },
+      {
         "form": "S-1/A",
         "filed": "2026-11-30",
         "accession": "0001185185-26-005677",
         "file_number": "333-299807",
         "url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005677/0001185185-26-005677-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005677/govxs1a1112226.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005677/govxs1a1112226.htm",
+        "effect_notice": "https://www.sec.gov/Archives/edgar/data/832489/999999999526003714/9999999995-26-003714-index.html"
       },
       {
         "form": "8-K",
@@ -158,7 +175,8 @@
         "accession": "0001437749-26-034729",
         "file_number": "333-299807",
         "url": "https://www.sec.gov/Archives/edgar/data/832489/000143774926034729/0001437749-26-034729-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/832489/000143774926034729/govx20261102_s1.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/832489/000143774926034729/govx20261102_s1.htm",
+        "effect_notice": "https://www.sec.gov/Archives/edgar/data/832489/999999999526003714/9999999995-26-003714-index.html"
       },
       {
         "form": "8-K",
@@ -281,22 +299,6 @@
         "file_number": "001-39563",
         "url": "https://www.sec.gov/Archives/edgar/data/832489/000143774926017070/0001437749-26-017070-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/832489/000143774926017070/govx20260513_8k.htm"
-      },
-      {
-        "form": "10-Q",
-        "filed": "2026-05-14",
-        "accession": "0001437749-26-017048",
-        "file_number": "001-39563",
-        "url": "https://www.sec.gov/Archives/edgar/data/832489/000143774926017048/0001437749-26-017048-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/832489/000143774926017048/govx20260331_10q.htm"
-      },
-      {
-        "form": "8-K",
-        "filed": "2026-05-07",
-        "accession": "0001437749-26-015613",
-        "file_number": "001-39563",
-        "url": "https://www.sec.gov/Archives/edgar/data/832489/000143774926015613/0001437749-26-015613-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/832489/000143774926015613/govx20260507_8k.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -306,8 +308,8 @@
   "registration_timelines": [
     {
       "file_number": "333-299807",
-      "status": "Registration filing observed; effectiveness not established",
-      "latest_date": "2026-11-30",
+      "status": "Effectiveness notice observed; current applicability unverified",
+      "latest_date": "2026-12-07",
       "events": [
         {
           "form": "S-1",
@@ -320,6 +322,18 @@
           "filed": "2026-11-30",
           "accession": "0001185185-26-005677",
           "url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005677/0001185185-26-005677-index.html"
+        },
+        {
+          "form": "EFFECT",
+          "filed": "2026-12-04",
+          "accession": "9999999995-26-003714",
+          "url": "https://www.sec.gov/Archives/edgar/data/832489/999999999526003714/9999999995-26-003714-index.html"
+        },
+        {
+          "form": "424B4",
+          "filed": "2026-12-07",
+          "accession": "0001185185-26-005817",
+          "url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005817/0001185185-26-005817-index.html"
         }
       ]
     },
@@ -365,7 +379,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 832489,
-    "checked_at": "2026-12-06T16:15:58+00:00",
+    "checked_at": "2026-12-08T14:17:50+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -1209,29 +1223,153 @@
             "label": "Financial statements and exhibits"
           }
         ]
-      },
-      {
-        "filed": "2026-05-07",
-        "form": "8-K",
-        "accession": "0001437749-26-015613",
-        "url": "https://www.sec.gov/Archives/edgar/data/832489/000143774926015613/govx20260507_8k.htm",
-        "items": [
-          {
-            "code": "1.01",
-            "label": "Entry into a material definitive agreement"
-          },
-          {
-            "code": "3.02",
-            "label": "Unregistered sales of equity securities"
-          },
-          {
-            "code": "9.01",
-            "label": "Financial statements and exhibits"
-          }
-        ]
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-12-07",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005817/govx424b4120726.htm",
+        "accession": "0001185185-26-005817",
+        "file_number": "333-299807",
+        "hits": [
+          {
+            "excerpt": "4 Filed Pursuant to Rule 424(b)(4) Registration Nos. 333-299807 and 333-300445 PROSPECTUS GEOVAX LABS, INC. 287,552 Shares of Common Stock 1,448,653 Pre-Funded Warrants to Purchase up to 1,448,653 Shares of Common Stock 1,448,653 Shares of Common Stock Underlying the Pre-Funded Warrants We are offering 287,552 shares (the “Shares”) of common stock, par value $0.001 per share (the “Common Stock”)",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "res of Common Stock 1,448,653 Pre-Funded Warrants to Purchase up to 1,448,653 Shares of Common Stock 1,448,653 Shares of Common Stock Underlying the Pre-Funded Warrants We are offering 287,552 shares (the “Shares”) of common stock, par value $0.001 per share (the “Common Stock”), of GeoVax Labs, Inc. (“GeoVax,” “us,” “we” or the “Company”) in a firm commitment underwritten public offering at a p",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-12-07",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005817/govx424b4120726.htm",
+        "accession": "0001185185-26-005817",
+        "file_number": "333-299807",
+        "hits": [
+          {
+            "excerpt": ", such funding may be revoked if the agreements underlying the funding are terminated. We may also plan additional offerings of our equity securities, debt, or convertible debt instruments. To the extent that we raise additional funds by issuance of equity securities, our stockholders would experience dilution, and debt financing, if available, may involve restrictive covenants and substantial fixed pay",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "in additional dilution to our stockholders. In order to meet our operating cash flow needs, we may plan additional offerings of our equity securities, debt, or convertible debt instruments. The sale of additional equity securities, or the issuance of additional equity securities under our stock incentive plans, could result in significant additional dilution to our stockholders. The incurrence of indebt",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-12-07",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005817/govx424b4120726.htm",
+        "accession": "0001185185-26-005817",
+        "file_number": "333-299807",
+        "hits": [
+          {
+            "excerpt": "f common stock, par value $0.001 per share (the “Common Stock”), of GeoVax Labs, Inc. (“GeoVax,” “us,” “we” or the “Company”) in a firm commitment underwritten public offering at a public offering price of $3.408 per Share. We are also offering pre-funded warrants to purchase up to 1,448,653 shares of Common Stock (the “Pre-Funded Warrants”) to purchasers who elected to purchase Pre-Funded Warrants in",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "alue $0.001 per share (the “Common Stock”), of GeoVax Labs, Inc. (“GeoVax,” “us,” “we” or the “Company”) in a firm commitment underwritten public offering at a public offering price of $3.408 per Share. We are also offering pre-funded warrants to purchase up to 1,448,653 shares of Common Stock (the “Pre-Funded Warrants”) to purchasers who elected to purchase Pre-Funded Warrants in lieu of Shares, as de",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-12-07",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005817/govx424b4120726.htm",
+        "accession": "0001185185-26-005817",
+        "file_number": "333-299807",
+        "hits": [
+          {
+            "excerpt": "shares of Common Stock underlying the Pre-Funded Warrants under the Securities Act is not then effective or available (or a prospectus is not available for the resale of shares of Common Stock underlying the Pre-Funded Warrants), then in lieu of making the cash payment otherwise contemplated to be made to us upon such exercise in payment of the aggregate exercise price, the holder shall instead r",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "istering the issuance of the underlying shares of Common Stock under the Securities Act is not effective or available (or a prospectus is not available for the resale of those shares). The U.S. federal income tax treatment of a cashless exercise of a Pre-Funded Warrant is not clear. Consistent with the treatment of the Pre-Funded Warrants as shares of our Common Stock, we believe a cashless exerc",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-12-07",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005817/govx424b4120726.htm",
+        "accession": "0001185185-26-005817",
+        "file_number": "333-299807",
+        "hits": [
+          {
+            "excerpt": "N FIND MORE INFORMATION 41 INCORPORATION OF CERTAIN INFORMATION BY REFERENCE 42 SUPPLEMENTAL SHARE AND PER-SHARE INFORMATION GIVING EFFECT TO THE NOVEMBER 2026 REVERSE STOCK SPLIT 43 i Table of Contents ABOUT THIS PROSPECTUS The registration statement on Form S-1 of which this prospectus forms a part and that we have filed with the SEC, includes exhibits that provide more detail of the matters discussed in",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "e important business and financial information about us that is not included in or delivered with this prospectus. On November 11, 2026, we effected a 1-for-24 reverse stock split of our Common Stock (the “Reverse Stock Split”). Unless otherwise indicated, all share and per share information in this prospectus has been adjusted to give effect to the Reverse Stock Split. The financial statements and other i",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-12-07",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005817/govx424b4120726.htm",
+        "accession": "0001185185-26-005817",
+        "file_number": "333-299807",
+        "hits": [
+          {
+            "excerpt": "ceived a going concern opinion from our auditors. We have received a “going concern” opinion from our independent registered public accounting firm, reflecting substantial doubt about our ability to continue as a going concern. Our consolidated financial statements contemplate that we will continue as a going concern and do not contain any adjustments that might result if we were unable to continue as a going concern. Our ability to continue as a going",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "to achieve or sustain profitability or to secure additional financing on acceptable terms, we may not be able to meet our obligations as they come due, raising substantial doubts as to our ability to continue as a going concern. Any such inability to continue as a going concern may result in our stockholders losing their entire investment. There is no guarantee that we will become profitable or secure additional financing on acceptable terms. Our business will require continued funding. If we do not rec",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Regulatory / clinical",
+        "filed": "2026-12-07",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005817/govx424b4120726.htm",
+        "accession": "0001185185-26-005817",
+        "file_number": "333-299807",
+        "hits": [
+          {
+            "excerpt": "greater product development capabilities and financial, scientific, marketing and human resources than we do. Competitors may develop products earlier, obtain FDA approvals for products more rapidly, or develop products that are more effective than those under development by us. We will seek to expand our technological capabilities to remain competitive; however, research and development by others",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-12-07",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005817/govx424b4120726.htm",
+        "accession": "0001185185-26-005817",
+        "file_number": "333-299807",
+        "hits": [
+          {
+            "excerpt": "N FIND MORE INFORMATION 41 INCORPORATION OF CERTAIN INFORMATION BY REFERENCE 42 SUPPLEMENTAL SHARE AND PER-SHARE INFORMATION GIVING EFFECT TO THE NOVEMBER 2026 REVERSE STOCK SPLIT 43 i Table of Contents ABOUT THIS PROSPECTUS The registration statement on Form S-1 of which this prospectus forms a part and that we have filed with the SEC, includes exhibits that provide more detail of the matters discussed in",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "Warrants",
@@ -1602,7 +1740,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "reviewed_context": [],
   "seo_noindex": true

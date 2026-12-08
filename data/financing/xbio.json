@@ -5,9 +5,9 @@
   "company": "Xenetic Biosciences, Inc.",
   "snapshot_checked_at": "2026-12-06T16:16:04+00:00",
   "counts": {
-    "primary": 4,
+    "primary": 5,
     "excerpt": 3,
-    "metadata": 18
+    "metadata": 17
   },
   "term_count": 2,
   "topics": [
@@ -360,9 +360,26 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1534525/000168316825007488/0001683168-25-007488-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1534525/000168316825007488/xenetic_424b5.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "nd describe their commissions, fees or discounts in the applicable prospectus supplement or pricing supplement, as the case may be. 25 At-the-Market Offerings If we reach an agreement with an underwriter on a placement, including the number of shares of stock to be offered in the placement and any minimum price below which sales may not be made,"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "RDING FORWARD-LOOKING STATEMENTS 1 PROSPECTUS SUMMARY 3 RISK FACTORS 4 USE OF PROCEEDS 4 DESCRIPTION OF CAPITAL STOCK 5 DESCRIPTION OF WARRANTS 11 DESCRIPTION OF UNITS 11 DESCRIPTION OF RIGHTS 11 DESCRIPTION OF DEPOSITARY SHARES 12 DESCRIPTION OF DEBT SECURITIES 15 PLAN OF DISTRIBUTION 24 LEGAL MATTERS 28 EXPERTS 28 WHERE YOU CAN F"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "Canada is being made only in the provinces of Ontario, Quebec, Alberta, British Columbia, Manitoba, New Brunswick and Nova Scotia on a private placement basis exempt from the requirement that we prepare and file a prospectus with the securities regulatory authorities in each province where trades of these securities are made. Any resale of"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "epare and file a prospectus with the securities regulatory authorities in each province where trades of these securities are made. Any resale of the securities in Canada must be made under applicable securities laws which may vary depending on the relevant jurisdiction, and which may require resales to be made under available statut"
+        }
+      ],
       "amounts": []
     },
     {

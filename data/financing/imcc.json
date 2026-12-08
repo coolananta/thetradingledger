@@ -5,8 +5,8 @@
   "company": "IM Cannabis Corp.",
   "snapshot_checked_at": "2026-12-08T02:04:19+00:00",
   "counts": {
-    "primary": 4,
-    "excerpt": 4,
+    "primary": 5,
+    "excerpt": 3,
     "metadata": 18
   },
   "term_count": 0,
@@ -91,7 +91,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005212/0001178913-26-005212-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005212/zk2636388.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

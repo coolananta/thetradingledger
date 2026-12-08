@@ -19,6 +19,14 @@
           "coverage": "primary",
           "excerpt": "age exercise price of $0.001 per share. License Termination Warrants As of December 31, 2024, we have outstanding warrants to purchase 80,000 shares of our common stock at an exercise price of $0.02 per share expiring January 2029. The shares underlying the warrant were subject to a lockup agreement for a period of six months after",
           "match": "exercise price of $0.02 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926025250/amix20260729_424b5.htm",
+          "filed": "2026-07-31",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "age exercise price of $0.001 per share. License Termination Warrants As of December 31, 2024, we have outstanding warrants to purchase 80,000 shares of our common stock at an exercise price of $0.02 per share expiring January 2029. The shares underlying the warrant were subject to a lockup agreement for a period of six months after",
+          "match": "exercise price of $0.02 per share"
         }
       ]
     },
@@ -47,6 +55,14 @@
         {
           "source": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926030188/amix20260820_424b5.htm",
           "filed": "2026-09-11",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "shares of Company common stock (the \"Inducement Warrants\" and the shares of Company common stock underlying the Inducement Warrants, the \"Inducement Warrant Shares\") with an exercise price of $36.183 per share and an exercise term of 5.5 years from the date of issuance. Ladenburg acted as placement agent in connection with the trans",
+          "match": "exercise price of $36.183 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926025250/amix20260729_424b5.htm",
+          "filed": "2026-07-31",
           "form": "424B5",
           "coverage": "primary",
           "excerpt": "shares of Company common stock (the \"Inducement Warrants\" and the shares of Company common stock underlying the Inducement Warrants, the \"Inducement Warrant Shares\") with an exercise price of $36.183 per share and an exercise term of 5.5 years from the date of issuance. Ladenburg acted as placement agent in connection with the trans",

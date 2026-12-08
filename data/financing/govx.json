@@ -3,13 +3,13 @@
   "ticker": "GOVX",
   "cik": 832489,
   "company": "GeoVax Labs, Inc.",
-  "snapshot_checked_at": "2026-12-06T16:15:58+00:00",
+  "snapshot_checked_at": "2026-12-08T14:17:50+00:00",
   "counts": {
-    "primary": 5,
+    "primary": 6,
     "excerpt": 1,
-    "metadata": 19
+    "metadata": 20
   },
-  "term_count": 2,
+  "term_count": 5,
   "topics": [
     "Convertible securities",
     "Offering",
@@ -17,9 +17,89 @@
     "Reverse split",
     "Warrants"
   ],
-  "latest_evidence": "2026-11-30",
-  "amount_count": 0,
+  "latest_evidence": "2026-12-07",
+  "amount_count": 2,
   "records": [
+    {
+      "accession": "0001185185-26-005817",
+      "filed": "2026-12-07",
+      "form": "424B4",
+      "file_number": "333-299807",
+      "url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005817/0001185185-26-005817-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005817/govx424b4120726.htm",
+      "stage": "Prospectus filing",
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.001",
+          "unit": "share",
+          "match": "exercise price of $0.001 per share",
+          "excerpt": "rtunity to purchase, if any such purchaser so chooses, Pre-Funded Warrants in lieu of Shares. Each Pre-Funded Warrant is exercisable for one share of our Common Stock, has an exercise price of $0.001 per share, is immediately exercisable and may be exercised at any time until exercised in full. There is no established trading market"
+        },
+        {
+          "kind": "public offering price",
+          "price": "3.408",
+          "unit": "share",
+          "match": "public offering price is $3.408 per Share",
+          "excerpt": "tus. You should also read the form of Pre-Funded Warrant, which is filed as an exhibit to the registration statement of which this prospectus forms a part. Offering Price The public offering price is $3.408 per Share and $3.407 per Pre-Funded Warrant. Common Stock Outstanding Prior to This Offering 545,483 shares as of November 20, 2026 Co"
+        },
+        {
+          "kind": "exercise price",
+          "price": "15.36",
+          "unit": "share",
+          "match": "exercise price of $15.36 per share",
+          "excerpt": "rcise of the Pre-Funded Warrants and the issuance of the Pre-Funded Warrant Shares. In addition, the exercise of outstanding warrants, including the August 2026 Warrant at an exercise price of $15.36 per share, which was approved by our stockholders at the Special Meeting, and options would result in further dilution. See “Dilution”"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "424(b)(4) Registration Nos. 333-299807 and 333-300445 PROSPECTUS GEOVAX LABS, INC. 287,552 Shares of Common Stock 1,448,653 Pre-Funded Warrants to Purchase up to 1,448,653 Shares of Common Stock 1,448,653 Shares of Common Stock Underlying the Pre-Funded Warrants We are offering 287,552 shares (the “Shares”) of common stock, par val"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "oked if the agreements underlying the funding are terminated. We may also plan additional offerings of our equity securities, debt, or convertible debt instruments. To the extent that we raise additional funds by issuance of equity securities, our stockholders would experience dilution, and debt financing, if available, may involve restric"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "$0.001 per share (the “Common Stock”), of GeoVax Labs, Inc. (“GeoVax,” “us,” “we” or the “Company”) in a firm commitment underwritten public offering at a public offering price of $3.408 per Share. We are also offering pre-funded warrants to purchase up to 1,448,653 shares of Common Stock (the “Pre-Funded Warrants”) to purchasers who ele"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "derlying the Pre-Funded Warrants under the Securities Act is not then effective or available (or a prospectus is not available for the resale of shares of Common Stock underlying the Pre-Funded Warrants), then in lieu of making the cash payment otherwise contemplated to be made to us upon such exercise in payment of the aggregate ex"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "1 INCORPORATION OF CERTAIN INFORMATION BY REFERENCE 42 SUPPLEMENTAL SHARE AND PER-SHARE INFORMATION GIVING EFFECT TO THE NOVEMBER 2026 REVERSE STOCK SPLIT 43 i Table of Contents ABOUT THIS PROSPECTUS The registration statement on Form S-1 of which this prospectus forms a part and that we have filed with the SEC, includes exhibits that provide"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $5,915,538",
+          "excerpt": "btain stockholder approval, delay future financings or contribute to the delisting of our Common Stock. 22 Table of Contents USE OF PROCEEDS Based on aggregate gross proceeds of approximately $5,915,538 from the sale of 287,552 Shares at the public offering price of $3.408 per Share and 1,448,653 Pre-Funded Warrants at the public offering price of $3"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "net proceeds of $5,417,840",
+          "excerpt": "res at the public offering price of $3.408 per Share and 1,448,653 Pre-Funded Warrants at the public offering price of $3.407 per Pre-Funded Warrant, estimated net proceeds of $5,417,840 and the exercise in full of the Pre-Funded Warrants. The historical analysis is based on September 30, 2026 and reflects the reverse stock splits eff"
+        }
+      ]
+    },
+    {
+      "accession": "9999999995-26-003714",
+      "filed": "2026-12-04",
+      "form": "EFFECT",
+      "file_number": "333-299807",
+      "url": "https://www.sec.gov/Archives/edgar/data/832489/999999999526003714/9999999995-26-003714-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/832489/999999999526003714/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
     {
       "accession": "0001185185-26-005677",
       "filed": "2026-11-30",

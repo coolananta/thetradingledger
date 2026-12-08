@@ -1,7 +1,7 @@
 {
   "ticker": "CETX",
   "cik": 1435064,
-  "snapshot": "2026-12-05T15:25:08+00:00",
+  "snapshot": "2026-12-08T14:17:11+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
@@ -27,6 +27,22 @@
           "coverage": "primary",
           "excerpt": "orated by reference herein. The following summary is qualified in its entirety by reference to the full text of the form of Pre-Funded Warrant. Each Pre-Funded Warrant has an exercise price of $0.001 per share of common stock, is immediately exercisable upon issuance, and will remain exercisable until exercised in full. There is no",
           "match": "exercise price of $0.001 per share"
+        }
+      ]
+    },
+    {
+      "price": "0.5933",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1435064/000143774926038564/cetx20261201_8k.htm",
+          "filed": "2026-12-01",
+          "form": "8-K",
+          "coverage": "primary",
+          "excerpt": "er our 2020 Equity Compensation Plan would be subject to proportionate adjustments. We have outstanding Adjustable Warrants to purchase 3,821,427 shares of common stock at an exercise price of $0.5933 per share (the “Adjustable Warrants”) that provide that upon the completion of the Reverse Split the exercise price of warrants will b",
+          "match": "exercise price of $0.5933 per share"
         }
       ]
     },
@@ -169,5 +185,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 6
+  "lead_count": 7
 }

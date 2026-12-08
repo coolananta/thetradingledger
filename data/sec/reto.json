@@ -2,7 +2,7 @@
   "ticker": "RETO",
   "cik": 1687277,
   "company": "ReTo Eco-Solutions, Inc.",
-  "checked_at": "2026-12-06T16:15:55+00:00",
+  "checked_at": "2026-12-08T14:17:47+00:00",
   "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001687277.json",
   "shares_history": [
     {
@@ -49,6 +49,22 @@
     }
   ],
   "filings": [
+    {
+      "form": "6-K",
+      "filed": "2026-12-07",
+      "accession": "0001213900-26-127279",
+      "file_number": "001-38307",
+      "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026127279/0001213900-26-127279-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026127279/ea0314671-6k_reto.htm"
+    },
+    {
+      "form": "424B5",
+      "filed": "2026-12-07",
+      "accession": "0001213900-26-127079",
+      "file_number": "333-297016",
+      "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026127079/0001213900-26-127079-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026127079/ea0314647-424b5_reto.htm"
+    },
     {
       "form": "6-K",
       "filed": "2026-11-18",
@@ -144,7 +160,7 @@
       "accession": "0001213900-26-071764",
       "file_number": "333-297016",
       "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026071764/0001213900-26-071764-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026071764/ea0292924-f3_reto.htm",
+      "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026071764/ea029292401ex-fee.htm",
       "effect_notice": "https://www.sec.gov/Archives/edgar/data/1687277/999999999526002226/9999999995-26-002226-index.html"
     },
     {
@@ -234,22 +250,6 @@
       "file_number": "001-38307",
       "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026053332/0001213900-26-053332-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026053332/ea0289545-6k_retoeco.htm"
-    },
-    {
-      "form": "20-F",
-      "filed": "2026-05-01",
-      "accession": "0001213900-26-050658",
-      "file_number": "001-38307",
-      "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026050658/0001213900-26-050658-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026050658/ea0287277-20f_retoeco.htm"
-    },
-    {
-      "form": "6-K",
-      "filed": "2026-03-04",
-      "accession": "0001213900-26-023443",
-      "file_number": "001-38307",
-      "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026023443/0001213900-26-023443-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026023443/ea0279380-6k_retoeco.htm"
     }
   ],
   "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."

@@ -1,7 +1,7 @@
 {
   "ticker": "BIVI",
   "cik": 1580149,
-  "snapshot": "2026-12-05T15:25:10+00:00",
+  "snapshot": "2026-12-08T14:17:13+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
@@ -58,6 +58,22 @@
       "price": "1.7",
       "unit": "share",
       "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000524/bivi_s1.htm",
+          "filed": "2026-11-24",
+          "form": "S-1",
+          "coverage": "primary",
+          "excerpt": "ed warrants pursuant to a securities purchase agreement, dated November 3, 2026 (the “Purchase Agreement”), between us and the Selling Stockholder. Each Common Warrant has an exercise price of $1.70 per share, will become exercisable on May 5, 2027, the six-month anniversary of its issuance date (the “Initial Exercise Date”), and w",
+          "match": "exercise price of $1.70 per share"
+        }
+      ]
+    },
+    {
+      "price": "1.7",
+      "unit": "share",
+      "kind": "exercise price",
       "qualifier": "Prefunded residual may be included",
       "sources": [
         {
@@ -69,6 +85,118 @@
           "match": "exercise price of $1.70 per share"
         }
       ]
+    },
+    {
+      "price": "13.7",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000524/bivi_s1.htm",
+          "filed": "2026-11-24",
+          "form": "S-1",
+          "coverage": "primary",
+          "excerpt": "ement, the Company issued to the investors unregistered warrants to purchase 444,300 shares of Common Stock, with each warrant exercisable for one share of Common Stock at an exercise price of $13.70 per share. The warrants are exercisable from six months from the date of issuance and will expire five years following the initial exe",
+          "match": "exercise price of $13.70 per share"
+        }
+      ]
+    },
+    {
+      "price": "18.75",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000524/bivi_s1.htm",
+          "filed": "2026-11-24",
+          "form": "S-1",
+          "coverage": "primary",
+          "excerpt": "chase 22,215 shares of Common Stock, representing 5% of the shares of Common Stock purchased at the closing of the offering, for an aggregate purchase price of $100.00, at an exercise price of $18.75 per share, which is equal to 125% of the public offering price. The holders of the warrants may exercise the warrants by making a cash",
+          "match": "exercise price of $18.75 per share"
+        }
+      ]
+    },
+    {
+      "price": "19.125",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000524/bivi_s1.htm",
+          "filed": "2026-11-24",
+          "form": "S-1",
+          "coverage": "primary",
+          "excerpt": "isable to purchase 9,804 shares of Common Stock, representing 5% of the securities purchased at the closing of the offering, for an aggregate purchase price of $100.00, at an exercise price of $19.125 per share, which is equal to 125% of the public offering price. The warrants are exercisable from 180 days following the date of issua",
+          "match": "exercise price of $19.125 per share"
+        }
+      ]
+    },
+    {
+      "price": "21.2",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000524/bivi_s1.htm",
+          "filed": "2026-11-24",
+          "form": "S-1",
+          "coverage": "primary",
+          "excerpt": "ement, the Company issued to the investors unregistered warrants to purchase 266,700 shares of Common Stock, with each warrant exercisable for one share of Common Stock at an exercise price of $21.20 per share. The warrants are exercisable from six months from the date of issuance and will expire five years following the initial exe",
+          "match": "exercise price of $21.20 per share"
+        }
+      ]
+    },
+    {
+      "price": "28.125",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000524/bivi_s1.htm",
+          "filed": "2026-11-24",
+          "form": "S-1",
+          "coverage": "primary",
+          "excerpt": "chase 13,335 shares of Common Stock, representing 5% of the shares of Common Stock purchased at the closing of the offering, for an aggregate purchase price of $100.00, at an exercise price of $28.125 per share, which is equal to 125% of the public offering price. The holders of the warrants may exercise the warrants by making a cash",
+          "match": "exercise price of $28.125 per share"
+        }
+      ]
+    },
+    {
+      "price": "35.375",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000524/bivi_s1.htm",
+          "filed": "2026-11-24",
+          "form": "S-1",
+          "coverage": "primary",
+          "excerpt": "rchase 5,730 shares of Common Stock, representing 5% of the shares of Common Stock purchased at the closing of the offering, for an aggregate purchase price of $100.00, at an exercise price of $35.375 per share, which is equal to 125% of the public offering price. The holders of the warrants may exercise the warrants by making a cash",
+          "match": "exercise price of $35.375 per share"
+        }
+      ]
+    },
+    {
+      "price": "125",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000524/bivi_s1.htm",
+          "filed": "2026-11-24",
+          "form": "S-1",
+          "coverage": "primary",
+          "excerpt": "sable to purchase 10,500 shares of Common Stock, representing 5% of the securities purchased at the closing of the offering, for an aggregate purchase price of $100.00, at an exercise price of $125.00 per share, which is equal to 125% of the public offering price. The warrants are exercisable from 180 days following the date of issua",
+          "match": "exercise price of $125.00 per share"
+        }
+      ]
     }
   ],
   "scale": {},
@@ -76,5 +204,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 4
+  "lead_count": 12
 }

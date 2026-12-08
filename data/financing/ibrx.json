@@ -3,10 +3,10 @@
   "ticker": "IBRX",
   "cik": 1326110,
   "company": "ImmunityBio, Inc.",
-  "snapshot_checked_at": "2026-12-06T16:15:43+00:00",
+  "snapshot_checked_at": "2026-12-08T14:17:35+00:00",
   "counts": {
-    "primary": 4,
-    "excerpt": 4,
+    "primary": 5,
+    "excerpt": 3,
     "metadata": 17
   },
   "term_count": 5,
@@ -123,7 +123,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000097/0001326110-26-000097-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000097/ibrx-20261109.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

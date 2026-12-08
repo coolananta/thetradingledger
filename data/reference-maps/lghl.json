@@ -19,6 +19,94 @@
           "coverage": "primary",
           "excerpt": "II LP, consisting of (i) 2,771,925,000 Class A ordinary shares underlying the Debenture, dated January 23, 2025, held by ATW Opportunities Master Fund II LP, convertible at a conversion price of $2.4348 per ADS or $0.0009739 per share, none of which shares are being registered for resale under this prospectus; (ii) 32,895,000 Class A",
           "match": "conversion price of $2.4348 per ADS"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1806524/000121390025119891/ea0268741-424b3_liongroup.htm",
+          "filed": "2025-12-10",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "II LP, consisting of (i) 2,771,925,000 Class A ordinary shares underlying the Debenture, dated January 23, 2025, held by ATW Opportunities Master Fund II LP, convertible at a conversion price of $2.4348 per ADS or $0.0009739 per share, none of which shares are being registered for resale under this prospectus; (ii) 32,895,000 Class A",
+          "match": "conversion price of $2.4348 per ADS"
+        }
+      ]
+    },
+    {
+      "price": "4",
+      "unit": "ADS",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1806524/000121390025119891/ea0268741-424b3_liongroup.htm",
+          "filed": "2025-12-10",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "es and Exchange Commission. “Series D Warrant” means a warrant until on or prior to 5:00 p.m. (New York City time) on February 18, 2030, exercisable into 1,750,000 ADSs at an exercise price of $4.00 per ADS pursuant to the Series D American Depositary Shares Purchase Warrant dated February 18, 2021 and its amendments. “Series E W",
+          "match": "exercise price of $4.00 per ADS"
+        }
+      ]
+    },
+    {
+      "price": "8",
+      "unit": "ADS",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1806524/000121390025119891/ea0268741-424b3_liongroup.htm",
+          "filed": "2025-12-10",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "older of the Series J Warrant. “Series K Warrant” means a warrant until on or prior to 5:00 p.m. (New York City time) on January 23, 2032, exercisable into 200,156 ADSs at an exercise price of $8.00 per ADS pursuant to the Series H American Depositary Shares Purchase Warrant dated January 23, 2025, but the exercisability of which",
+          "match": "exercise price of $8.00 per ADS"
+        }
+      ]
+    },
+    {
+      "price": "14",
+      "unit": "ADS",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1806524/000121390025119891/ea0268741-424b3_liongroup.htm",
+          "filed": "2025-12-10",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "e holder of the Series I Warrant. “Series J Warrant” means a warrant until on or prior to 5:00 p.m. (New York City time) on August 9, 2031, exercisable into 80,357 ADSs at an exercise price of $14.00 per ADS pursuant to the Series H American Depositary Shares Purchase Warrant dated August 9, 2024, but the exercisability of which s",
+          "match": "exercise price of $14.00 per ADS"
+        }
+      ]
+    },
+    {
+      "price": "56.5",
+      "unit": "ADS",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1806524/000121390025119891/ea0268741-424b3_liongroup.htm",
+          "filed": "2025-12-10",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "he holder of the Series H Warrant. “Series I Warrant” means a warrant until on or prior to 5:00 p.m. (New York City time) on January 23, 2029, exercisable into 177 ADSs at an exercise price of $56.50 per ADS pursuant to the Series H American Depositary Shares Purchase Warrant dated January 23, 2024, but the exercisability of which",
+          "match": "exercise price of $56.50 per ADS"
+        }
+      ]
+    },
+    {
+      "price": "95",
+      "unit": "ADS",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1806524/000121390025119891/ea0268741-424b3_liongroup.htm",
+          "filed": "2025-12-10",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "e holder of the Series G Warrant. “Series H Warrant” means a warrant until on or prior to 5:00 p.m. (New York City time) on September 2, 2028, exercisable into 263 ADSs at an exercise price of $95.00 per ADS pursuant to the Series H American Depositary Shares Purchase Warrant dated September 2, 2023, but the exercisability of whic",
+          "match": "exercise price of $95.00 per ADS"
         }
       ]
     }
@@ -28,5 +116,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 1
+  "lead_count": 6
 }

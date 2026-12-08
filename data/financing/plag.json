@@ -3,13 +3,13 @@
   "ticker": "PLAG",
   "cik": 1117057,
   "company": "Planet Green Holdings Corp.",
-  "snapshot_checked_at": "2026-12-05T15:25:03+00:00",
+  "snapshot_checked_at": "2026-12-08T14:17:07+00:00",
   "counts": {
-    "primary": 2,
-    "excerpt": 8,
+    "primary": 6,
+    "excerpt": 5,
     "metadata": 15
   },
-  "term_count": 0,
+  "term_count": 1,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -21,6 +21,19 @@
   "amount_count": 0,
   "records": [
     {
+      "accession": "0001213900-26-127423",
+      "filed": "2026-12-08",
+      "form": "8-K",
+      "file_number": "001-34449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026127423/0001213900-26-127423-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026127423/ea0314752-8k_planet.htm",
+      "stage": "Current report",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
       "accession": "0001213900-26-126226",
       "filed": "2026-12-03",
       "form": "8-K",
@@ -28,7 +41,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026126226/0001213900-26-126226-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026126226/ea0314402-8k_planet.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []
@@ -41,7 +54,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026125142/0001213900-26-125142-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026125142/ea0313887-8k_planet.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []
@@ -54,8 +67,16 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026123863/0001213900-26-123863-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026123863/ea0313365-8k_planet.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
-      "terms": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "conversion price",
+          "price": "0.3524",
+          "unit": "share",
+          "match": "conversion price is $0.3524 per share",
+          "excerpt": "approved by the Company’s stockholders at the Company’s 2026 Annual Meeting of Stockholders held on November 5, 2026. Based on the applicable Bloomberg VWAP calculation, the conversion price is $0.3524 per share. Accordingly, the aggregate principal amount of indebtedness to be discharged in exchange for the Conversion Shares is $1,05"
+        }
+      ],
       "topics": [
         {
           "topic": "Offering",

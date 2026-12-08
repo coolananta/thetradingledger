@@ -3,10 +3,10 @@
   "ticker": "SLS",
   "cik": 1390478,
   "company": "SELLAS Life Sciences Group, Inc.",
-  "snapshot_checked_at": "2026-12-06T16:15:36+00:00",
+  "snapshot_checked_at": "2026-12-08T14:17:28+00:00",
   "counts": {
-    "primary": 4,
-    "excerpt": 3,
+    "primary": 5,
+    "excerpt": 2,
     "metadata": 18
   },
   "term_count": 7,
@@ -137,7 +137,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926128825/0001104659-26-128825-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926128825/tm2629947d1_8k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

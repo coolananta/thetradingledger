@@ -3,22 +3,95 @@
   "ticker": "RETO",
   "cik": 1687277,
   "company": "ReTo Eco-Solutions, Inc.",
-  "snapshot_checked_at": "2026-12-06T16:15:55+00:00",
+  "snapshot_checked_at": "2026-12-08T14:17:47+00:00",
   "counts": {
-    "primary": 4,
+    "primary": 6,
     "excerpt": 2,
     "metadata": 19
   },
-  "term_count": 3,
+  "term_count": 5,
   "topics": [
     "Convertible securities",
     "Offering",
     "Resale",
     "Warrants"
   ],
-  "latest_evidence": "2026-11-13",
-  "amount_count": 0,
+  "latest_evidence": "2026-12-07",
+  "amount_count": 1,
   "records": [
+    {
+      "accession": "0001213900-26-127279",
+      "filed": "2026-12-07",
+      "form": "6-K",
+      "file_number": "001-38307",
+      "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026127279/0001213900-26-127279-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026127279/ea0314671-6k_reto.htm",
+      "stage": "Current report",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "50,000 Class A share of the Company, no par value per share (the “Class A Share”) and (ii) 4,650,000 pre-funded Class A share purchase warrants (the “Pre-Funded Warrants”) in lieu of Class A Shares, at a purchase price of $2.00 per share, and (iii) 5,000,000 Class A share purchase warrant (“Warrants”), at an exercise price of $11.5"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "NED IN THIS FORM 6-K REPORT Entry into Material Agreement On December 4, 2026, ReTo Eco-Solutions, Inc. (the “Company”) entered into a securities purchase agreement (the “Securities Purchase Agreement”) with certain investors in connection with a registered direct offering for the offer and sale of (i) 350,000 Class A share of the Company, no par value"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-127079",
+      "filed": "2026-12-07",
+      "form": "424B5",
+      "file_number": "333-297016",
+      "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026127079/0001213900-26-127079-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026127079/ea0314647-424b5_reto.htm",
+      "stage": "Prospectus filing",
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.001",
+          "unit": "share",
+          "match": "exercise price of $0.001 per share",
+          "excerpt": "justment for reverse and forward share splits, recapitalizations and similar transactions. Each Pre-Funded Warrant will be immediately exercisable for one Class A Share at an exercise price of $0.001 per share and will remain exercisable until exercised in full. This prospectus supplement and the accompanying prospectus also cover t"
+        },
+        {
+          "kind": "public offering price",
+          "price": "11000",
+          "unit": "share",
+          "match": "public offering price of $11,000 per share",
+          "excerpt": "na, including but not limited to Beijing REIT, REIT Ordos, and REIT Technology. In November 2017, ReTo completed its initial public offering (“IPO”) of 161 common shares at a public offering price of $11,000 per share. In connection with the IPO, the Company’s common shares began trading on the Nasdaq Capital Market beginning on November 29"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "016 PROSPECTUS SUPPLEMENT (To Prospectus Dated June 25, 2026) ReTo Eco-Solutions, Inc. 350,000 Class A Shares and 4,650,000 Pre-Funded Warrants to Purchase 4,650,000 Class A Shares in lieu thereof, and additional 5,000,000 Class A Shares, or Pre-Funded Warrants to Purchase Class A Shares in lieu thereof (for the Additional Allocati"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "ficient funds for our current or future operating plans. To the extent that additional capital is raised through the sale of equity or convertible debt securities, the issuance of these securities may result in further dilution to our shareholders. S- 10 Description of Securities The securities offered in this Offering will be issued pursu"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "to certain investors pursuant to this prospectus supplement and the accompanying prospectus (the “Offering”). Pursuant to that certain securities purchase agreement (the “Securities Purchase Agreement”) dated December 4, 2026 by and between us and the investors named therein, the purchase price for each Class A Share and accompanying Common Warrant is"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "writer within the meaning of Section 2(a)(11) of the Securities Act, and any commissions received by it and any profit realized on the resale of the securities sold by it while acting as principal might be deemed to be underwriting discounts or commissions under the Securities Act. As an underwriter, the Placement Agent would be req"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Stated offering/program ceiling",
+          "match": "aggregate purchase price of up to $10,000,000",
+          "excerpt": "may purchase up to an additional 5,000,000 Class A Shares, or Pre-Funded Warrants in lieu thereof, and 5,000,000 accompanying Common Warrants for an additional aggregate purchase price of up to $10,000,000, and up to an additional 45,000,000 Class A Shares could be issued upon zero price exercise of such Common Warrants. This prospectus supplement and t"
+        }
+      ]
+    },
     {
       "accession": "0001213900-26-121874",
       "filed": "2026-11-18",

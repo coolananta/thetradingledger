@@ -2,7 +2,7 @@
   "ticker": "AKAN",
   "cik": 1888014,
   "company": "AKANDA CORP.",
-  "checked_at": "2026-12-06T16:15:42+00:00",
+  "checked_at": "2026-12-08T14:17:34+00:00",
   "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001888014.json",
   "shares_history": [
     {
@@ -42,6 +42,14 @@
     }
   ],
   "filings": [
+    {
+      "form": "424B4",
+      "filed": "2026-12-08",
+      "accession": "0001213900-26-127410",
+      "file_number": "333-299253",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026127410/0001213900-26-127410-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026127410/ea0314639-424b4_akanda.htm"
+    },
     {
       "form": "6-K",
       "filed": "2026-12-04",
@@ -237,14 +245,6 @@
       "file_number": "001-41324",
       "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026037156/0001213900-26-037156-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026037156/ea0284265-6k_akanda.htm"
-    },
-    {
-      "form": "F-1/A",
-      "filed": "2026-03-20",
-      "accession": "0001213900-26-032446",
-      "file_number": "333-292964",
-      "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026032446/0001213900-26-032446-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026032446/ea0281971-f1a3_akanda.htm"
     }
   ],
   "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."

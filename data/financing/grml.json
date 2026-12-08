@@ -5,11 +5,11 @@
   "company": "Greenland Mines Ltd",
   "snapshot_checked_at": "2026-12-08T02:04:11+00:00",
   "counts": {
-    "primary": 4,
+    "primary": 5,
     "excerpt": 3,
-    "metadata": 18
+    "metadata": 17
   },
-  "term_count": 4,
+  "term_count": 5,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -276,9 +276,38 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026102710/0001213900-26-102710-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026102710/ea0306362-424b5_green.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.0001",
+          "unit": "share",
+          "match": "exercise price of $0.0001 per share",
+          "excerpt": "the share of common stock received. Similarly, the tax basis of the Pre-Funded Warrant should carry over to the share of common stock received upon exercise, increased by the exercise price of $0.0001 per share. Our characterization is not binding on the IRS, and the IRS may treat our Pre-Funded Warrants as warrants to acquire shares"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "ile No. 333-288533 PROSPECTUS SUPPLEMENT (To Prospectus dated July 28, 2025) 1,765,420 Shares of Common Stock and 1,434,580 Pre-Funded Warrants to Purchase up to 1,434,580 Shares of Common Stock (and the Shares of Common Stock underlying such Pre-Funded Warrants) GREENLAND MINES LTD We are offering to certain investors (the “Invest"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "ficient funds for our current or future operating plans. To the extent that additional capital is raised through the sale of equity or convertible debt securities, the issuance of these securities could result in further dilution to our stockholders. Unless otherwise indicated, all information contained in this prospectus supplement assume"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "s of Common Stock underlying such Pre-Funded Warrants) GREENLAND MINES LTD We are offering to certain investors (the “Investors”) in a registered direct offering, (i)1,765,426 shares of our common stock, par value $0.0001 per share (“Common Stock”) and (ii) in lieu of Common Stock to certain of the Investors that so choose, pre-funded warrants to pu"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "unded Warrants there is no effective registration statement registering, or the prospectus contained therein is not available for, the resale of the shares of common stock issuable upon exercise of the Pre-Funded Warrants, then in lieu of making the cash payment otherwise contemplated to be made to us upon such exercise in payment o"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "well as diseases in larger patient populations. The following table describes our α-Klotho product pipeline. S- 1 Recent Developments Reverse Stock Split On August 24, 2026, we filed an amendment to our amended and restated certificate of incorporation, as amended, with the Secretary of State of the State of Delaware to effect a reverse stoc"
+        }
+      ],
       "amounts": []
     },
     {

@@ -7,7 +7,7 @@
     "ticker": "AKAN",
     "cik": 1888014,
     "company": "AKANDA CORP.",
-    "checked_at": "2026-12-06T16:15:42+00:00",
+    "checked_at": "2026-12-08T14:17:34+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001888014.json",
     "shares_history": [
       {
@@ -47,6 +47,14 @@
       }
     ],
     "filings": [
+      {
+        "form": "424B4",
+        "filed": "2026-12-08",
+        "accession": "0001213900-26-127410",
+        "file_number": "333-299253",
+        "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026127410/0001213900-26-127410-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026127410/ea0314639-424b4_akanda.htm"
+      },
       {
         "form": "6-K",
         "filed": "2026-12-04",
@@ -242,14 +250,6 @@
         "file_number": "001-41324",
         "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026037156/0001213900-26-037156-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026037156/ea0284265-6k_akanda.htm"
-      },
-      {
-        "form": "F-1/A",
-        "filed": "2026-03-20",
-        "accession": "0001213900-26-032446",
-        "file_number": "333-292964",
-        "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026032446/0001213900-26-032446-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026032446/ea0281971-f1a3_akanda.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -273,7 +273,7 @@
     {
       "file_number": "333-299253",
       "status": "Effectiveness notice observed; current applicability unverified",
-      "latest_date": "2026-12-01",
+      "latest_date": "2026-12-08",
       "events": [
         {
           "form": "F-1",
@@ -304,6 +304,12 @@
           "filed": "2026-12-01",
           "accession": "9999999995-26-003669",
           "url": "https://www.sec.gov/Archives/edgar/data/1888014/999999999526003669/9999999995-26-003669-index.html"
+        },
+        {
+          "form": "424B4",
+          "filed": "2026-12-08",
+          "accession": "0001213900-26-127410",
+          "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026127410/0001213900-26-127410-index.html"
         }
       ]
     },
@@ -312,12 +318,6 @@
       "status": "Withdrawal request observed; outcome unverified",
       "latest_date": "2026-10-22",
       "events": [
-        {
-          "form": "F-1/A",
-          "filed": "2026-03-20",
-          "accession": "0001213900-26-032446",
-          "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026032446/0001213900-26-032446-index.html"
-        },
         {
           "form": "RW",
           "filed": "2026-10-22",
@@ -335,7 +335,7 @@
   ],
   "profile": {
     "cik": 1888014,
-    "checked_at": "2026-12-06T16:15:42+00:00",
+    "checked_at": "2026-12-08T14:17:34+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -765,6 +765,167 @@
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-12-08",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026127410/ea0314639-424b4_akanda.htm",
+        "accession": "0001213900-26-127410",
+        "file_number": "333-299253",
+        "hits": [
+          {
+            "excerpt": "Common Shares, typically as a result of the sale into the market of registered Common Shares upon the conversion of outstanding convertible promissory notes or warrants. Nasdaq Stockholders Equity & Periodic Filing Requirement On May 20, 2026, the Company received a notification of non-compliance from the Listing Qualifications Department of Nasdaq, notifying the Company that it was not in compl",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "024, the Company announced closing of registered direct offering with the issuance of 49 common shares at a purchase price of $2,283.75 per share and prefunded warrants to purchase 260 common shares at a price of $2,283.19 per share for gross proceeds of $708,000. The prefunded warrants were immediately exercisable for $0.56 per share and may be exercised at any time until all of the prefunded w",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-12-08",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026127410/ea0314639-424b4_akanda.htm",
+        "accession": "0001213900-26-127410",
+        "file_number": "333-299253",
+        "hits": [
+          {
+            "excerpt": "e ”), which resulted in Halo owning 49.6% of our issued and outstanding Common Shares (the “ Halo Transfer ”) at the time. On March 14, 2024, and pursuant to a convertible debenture agreement between Akanda and Halo, Akanda issued 29 Common Shares to Halo to settle the principal amount and accrued interest (at the time of conversion) of $6,582,980 owing to Halo as per the terms of the convertible debenture a",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ed 29 Common Shares to Halo to settle the principal amount and accrued interest (at the time of conversion) of $6,582,980 owing to Halo as per the terms of the convertible debenture agreement. On April 20, 2024, Akanda, Cannahealth, The Flowr Corporation (“ Flowr ”) and Holigen Limited (“ Holigen ”), a wholly-owned subsidiary of Flowr entered into a share purchase agreement (the “ Holigen Agreement ”) whereb",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-12-08",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026127410/ea0314639-424b4_akanda.htm",
+        "accession": "0001213900-26-127410",
+        "file_number": "333-299253",
+        "hits": [
+          {
+            "excerpt": "2,000 of our Series A Convertible Voting Preferred Shares, no par value, each with a stated value of $1,000 per share (the “ Series A Preferred Shares ”), at a public offering price of $1,000 per Series A Preferred Share, for gross proceeds of $12,000,000, and (b) up to 6,888,634 of our Common Shares, no par value (the “ Common Shares ”), issuable from time to time upon conversion of the Series A Prefe",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "curities or determined if this prospectus is truthful or complete. Any representation to the contrary is a criminal offense. Per Series A Preferred Share Total Public offering price $ 1,000.00 $ 12,000,000.00 Underwriter discounts and commissions (1) $ 5.00 $ 60,000.00 Proceeds to us (before expenses) $ 995.00 $ 11,940,000 (1) Represents an underwriting discount equal to 0.5% of the gross proceeds from",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-12-08",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026127410/ea0314639-424b4_akanda.htm",
+        "accession": "0001213900-26-127410",
+        "file_number": "333-299253",
+        "hits": [
+          {
+            "excerpt": "he anticipation of such sales, could make it more difficult for us to sell equity or equity-related securities in the future at a desirable time and price. The resale of Common Shares by stockholders in the public market or otherwise or the perception that such sales could occur, could also harm the prevailing market price of our Common Shares. 31 We may not be able to maintain a listing of our C",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-12-08",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026127410/ea0314639-424b4_akanda.htm",
+        "accession": "0001213900-26-127410",
+        "file_number": "333-299253",
+        "hits": [
+          {
+            "excerpt": "nd reporting currency is the U.S. dollar, the legal currency of the United States (“USD”, “US$” or “$”). On August 26, 2025, the Company effected a 3.125-for-1 reverse stock split on its common shares, on January 12, 2026, the Company effected a 5-for-1 reverse stock split on its common shares and, on April 13, 2026, the Company effected a 4.5-for-1 reverse stock split on its common shares. Except as speci",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "” or “$”). On August 26, 2025, the Company effected a 3.125-for-1 reverse stock split on its common shares, on January 12, 2026, the Company effected a 5-for-1 reverse stock split on its common shares and, on April 13, 2026, the Company effected a 4.5-for-1 reverse stock split on its common shares. Except as specifically provided to the contrary or as provided in the historical financial statements include",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Liquidity warning",
+        "filed": "2026-12-08",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026127410/ea0314639-424b4_akanda.htm",
+        "accession": "0001213900-26-127410",
+        "file_number": "333-299253",
+        "hits": [
+          {
+            "excerpt": "n be given that our revenues will increase or that additional financing will be available, or if available, will be on acceptable terms. These conditions raise substantial doubt about our ability to continue as a going concern. If adequate working capital is not available, we may be forced to discontinue operations, which would cause investors to lose their entire investment. 11 We are currently not in compliance with Nasdaq’s minimum stockholders’ equ",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "n be given that our revenues will increase or that additional financing will be available, or if available, will be on acceptable terms. These conditions raise substantial doubt about our ability to continue as a going concern. If adequate working capital is not available, we may be forced to discontinue operations, which would cause investors to lose their entire investment. Cash Flows - Year Ended December 31, 2025 Compared to the Year Ended December",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Commercial agreement",
+        "filed": "2026-12-08",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026127410/ea0314639-424b4_akanda.htm",
+        "accession": "0001213900-26-127410",
+        "file_number": "333-299253",
+        "hits": [
+          {
+            "excerpt": "ny, and its executive officers. In 2025, Christopher Cooper received $100,000 as compensation for his service as President of First Towers. The Company has not entered into an agreement with Mr. Cooper for compensation in connection with his service as Chief Executive Officer of the Company. Stock Option Plan The Company has a 2021 Equity Incentive Plan (the “ Stock Option Plan ” or the “ Plan ”) whereby it may",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-12-08",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026127410/ea0314639-424b4_akanda.htm",
+        "accession": "0001213900-26-127410",
+        "file_number": "333-299253",
+        "hits": [
+          {
+            "excerpt": "subject to all corporate governance requirements. Recent Developments January 2026 Convertible Note Transaction On January 21, 2026, the Company entered into a Securities Purchase Agreement dated January 20, 2026 (the “ January Purchase Agreement ”) with certain institutional investors (the “ January Investors ”) to issue and sell to each of the January Investors a convertible promissory note (each, individually, a",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-12-08",
+        "form": "424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026127410/ea0314639-424b4_akanda.htm",
+        "accession": "0001213900-26-127410",
+        "file_number": "333-299253",
+        "hits": [
+          {
+            "excerpt": "nd reporting currency is the U.S. dollar, the legal currency of the United States (“USD”, “US$” or “$”). On August 26, 2025, the Company effected a 3.125-for-1 reverse stock split on its common shares, on January 12, 2026, the Company effected a 5-for-1 reverse stock split on its common shares and, on April 13, 2026, the Company effected a 4.5-for-1 reverse stock split on its common shares. Except as speci",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "Offering",
@@ -1523,7 +1684,7 @@
         ]
       }
     ],
-    "document_count": 7
+    "document_count": 8
   },
   "reviewed_context": [],
   "seo_noindex": false

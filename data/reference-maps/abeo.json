@@ -1,0 +1,120 @@
+{
+  "ticker": "ABEO",
+  "cik": 318306,
+  "snapshot": "2026-12-08T14:17:00+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [
+    {
+      "price": "0.0001",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/318306/000149315226053066/forms-3.htm",
+          "filed": "2026-11-18",
+          "form": "S-3",
+          "coverage": "primary",
+          "excerpt": "s covered hereby. The net proceeds from the sale of the Resale Shares offered by this prospectus will be received by the Selling Stockholders. The Pre-Funded Warrants have an exercise price of $0.0001 per share and permit cashless exercise. Under their terms, if a registration statement registering the issuance of the underlying shar",
+          "match": "exercise price of $0.0001 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/318306/000149315226050738/form10-q.htm",
+          "filed": "2026-11-09",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "or the Company’s common stock less a $ 0.0001 per share exercise price for each 2024 Pre-Funded Warrant. The 2024 Pre-Funded Warrants are immediately exercisable at a nominal exercise price of $ 0.0001 per share and may be exercised at any time until the pre-funded warrants are exercised in full. On June 4, 2026, 179,832 of the 2024 P",
+          "match": "exercise price of $ 0.0001 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/318306/000149315226050606/form8-k.htm",
+          "filed": "2026-11-09",
+          "form": "8-K",
+          "coverage": "primary",
+          "excerpt": "together with the Private Placement Shares, the “Private Placement Securities”), for an aggregate purchase price of approximately $30 million. Each Pre-Funded Warrant has an exercise price of $0.0001 per share of Common Stock. The closing of the Private Placement is expected to occur on November 10, 2026 (the “Private Placement Clos",
+          "match": "exercise price of $0.0001 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/318306/000149315226037576/form10-q.htm",
+          "filed": "2026-08-13",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "or the Company’s common stock less a $ 0.0001 per share exercise price for each 2024 Pre-Funded Warrant. The 2024 Pre-Funded Warrants are immediately exercisable at a nominal exercise price of $ 0.0001 per share and may be exercised at any time until the pre-funded warrants are exercised in full. On June 4, 2026, 179,832 of the 2024 P",
+          "match": "exercise price of $ 0.0001 per share"
+        }
+      ]
+    },
+    {
+      "price": "4.75",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/318306/000149315226050738/form10-q.htm",
+          "filed": "2026-11-09",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "less the $ 0.01 per share exercise price of each pre-funded warrant. Each accompanying warrant represents the right to purchase one share of the Company’s common stock at an exercise price of $ 4.75 per share of common stock. The pre-funded warrants were exercised in December 2022 and converted to 543,933 shares of common stock. To",
+          "match": "exercise price of $ 4.75 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/318306/000149315226037576/form10-q.htm",
+          "filed": "2026-08-13",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "less the $ 0.01 per share exercise price of each pre-funded warrant. Each accompanying warrant represents the right to purchase one share of the Company’s common stock at an exercise price of $ 4.75 per share of common stock. The pre-funded warrants were exercised in December 2022 and converted to 543,933 shares of common stock. To",
+          "match": "exercise price of $ 4.75 per share"
+        }
+      ]
+    },
+    {
+      "price": "9.75",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/318306/000149315226037576/form10-q.htm",
+          "filed": "2026-08-13",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "s liabilities: SCHEDULE OF OUTSTANDING WARRANT LIABILITIES June 30, 2026 December 31, 2025 Warrants issued as part of the 2021 public offering, expiration date December 2026, exercise price of $ 9.75 per share 1,788,000 1,788,000 Warrants issued as part of the 2022 Private Placement Offering, expiration date November 2027, exercise",
+          "match": "exercise price of $ 9.75 per share"
+        }
+      ]
+    },
+    {
+      "price": "9.75",
+      "unit": "share",
+      "kind": "public offering price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/318306/000149315226050738/form10-q.htm",
+          "filed": "2026-11-09",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "ecember 31, 2025. Common Stock and Warrants Public Offerings On December 21, 2021, the Company closed an underwritten public offering of 1,788,000 shares of common stock at a public offering price of $ 9.75 per share and stock purchase warrants to purchase 1,788,000 shares of common stock at an exercise price of $ 9.75 . The net proceeds t",
+          "match": "public offering price of $ 9.75 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/318306/000149315226037576/form10-q.htm",
+          "filed": "2026-08-13",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "ecember 31, 2025. Common Stock and Warrants Public Offerings On December 21, 2021, the Company closed an underwritten public offering of 1,788,000 shares of common stock at a public offering price of $ 9.75 per share and stock purchase warrants to purchase 1,788,000 shares of common stock at an exercise price of $ 9.75 . The net proceeds t",
+          "match": "public offering price of $ 9.75 per share"
+        }
+      ]
+    }
+  ],
+  "scale": {},
+  "split_leads": [],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 4
+}

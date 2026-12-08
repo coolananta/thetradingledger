@@ -1,11 +1,27 @@
 {
   "ticker": "FTFT",
   "cik": 1066923,
-  "snapshot": "2026-12-06T16:15:45+00:00",
+  "snapshot": "2026-12-08T14:17:37+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
   "leads": [
+    {
+      "price": "1",
+      "unit": "share",
+      "kind": "purchase price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026085281/ea0300532-8k_future.htm",
+          "filed": "2026-08-04",
+          "form": "8-K",
+          "coverage": "primary",
+          "excerpt": "agreed to purchase from the Company, an aggregate of 30,000,000 shares (the “ Shares ”) of the Company's common stock, par value $0.001 per share (the “ Common Stock ”), at a purchase price of $1.00 per share, for aggregate gross proceeds to the Company of $30,000,000 (the “ Offering ”). Wealth Index Capital Limited (“WICL”), which",
+          "match": "purchase price of $1.00 per share"
+        }
+      ]
+    },
     {
       "price": "1.2",
       "unit": "share",
@@ -47,5 +63,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 1
+  "lead_count": 2
 }

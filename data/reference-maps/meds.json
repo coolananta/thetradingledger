@@ -1,7 +1,7 @@
 {
   "ticker": "MEDS",
   "cik": 2030763,
-  "snapshot": "2026-12-06T16:15:51+00:00",
+  "snapshot": "2026-12-08T14:17:43+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
@@ -29,6 +29,22 @@
           "match": "conversion price of $0.4057 per share"
         }
       ]
+    },
+    {
+      "price": "1.55",
+      "unit": "share",
+      "kind": "purchase price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226054450/form8-k.htm",
+          "filed": "2026-11-27",
+          "form": "8-K",
+          "coverage": "primary",
+          "excerpt": "Gerald Commissiong, the Co-Chief Executive Officer of DataMEDS AI, Inc. (the “Company”) purchased 5,000 shares of the Company’s common stock on the Nasdaq Capital Market at a purchase price of $1.55 per share. - 2 - SIGNATURES Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this r",
+          "match": "purchase price of $1.55 per share"
+        }
+      ]
     }
   ],
   "scale": {},
@@ -49,5 +65,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 1
+  "lead_count": 2
 }

@@ -2,10 +2,10 @@
   "offerings": {
     "title": "Equity offering tracker",
     "description": "Reviewed equity offering terms and prospectus or registration filing records; a filing is not proof of completed issuance.",
-    "count": 415,
-    "issuers": 55,
-    "verified": 260,
-    "recent": 55,
+    "count": 426,
+    "issuers": 56,
+    "verified": 263,
+    "recent": 61,
     "indexable": true
   },
   "atm": {
@@ -20,8 +20,8 @@
   "warrants": {
     "title": "Warrant reference prices",
     "description": "Source-reviewed warrant terms and stated exercise prices; amounts are not necessarily outstanding today.",
-    "count": 193,
-    "issuers": 53,
+    "count": 201,
+    "issuers": 54,
     "verified": 4,
     "recent": 0,
     "indexable": false
@@ -29,17 +29,17 @@
   "effect": {
     "title": "SEC EFFECT tracker",
     "description": "SEC notices of effectiveness by exact filing number, not evidence that shares were sold.",
-    "count": 81,
-    "issuers": 48,
-    "verified": 81,
-    "recent": 17,
+    "count": 83,
+    "issuers": 49,
+    "verified": 83,
+    "recent": 19,
     "indexable": true
   },
   "reverse-splits": {
     "title": "Reverse split tracker",
     "description": "Source-reviewed split announcements and completed events, plus unreviewed document matches.",
-    "count": 118,
-    "issuers": 46,
+    "count": 126,
+    "issuers": 47,
     "verified": 3,
     "recent": 1,
     "indexable": false
@@ -47,16 +47,16 @@
   "share-expansion": {
     "title": "Reported share-count changes",
     "description": "Compare the two latest dated outstanding-share observations; raw reporting bases may differ because of splits or restatements. Not float or actual issuance.",
-    "count": 55,
-    "issuers": 55,
-    "verified": 55,
+    "count": 56,
+    "issuers": 56,
+    "verified": 56,
     "recent": 24,
     "indexable": true
   },
   "convertibles": {
     "title": "Convertible financing tracker",
     "description": "Reviewed conversion terms and unreviewed disclosure leads; proposed terms are not commitments.",
-    "count": 111,
+    "count": 119,
     "issuers": 49,
     "verified": 1,
     "recent": 1,

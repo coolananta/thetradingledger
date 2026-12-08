@@ -3,13 +3,13 @@
   "ticker": "AKAN",
   "cik": 1888014,
   "company": "AKANDA CORP.",
-  "snapshot_checked_at": "2026-12-06T16:15:42+00:00",
+  "snapshot_checked_at": "2026-12-08T14:17:34+00:00",
   "counts": {
-    "primary": 5,
+    "primary": 6,
     "excerpt": 2,
     "metadata": 19
   },
-  "term_count": 12,
+  "term_count": 18,
   "topics": [
     "Convertible securities",
     "Offering",
@@ -17,9 +17,112 @@
     "Reverse split",
     "Warrants"
   ],
-  "latest_evidence": "2026-12-04",
-  "amount_count": 10,
+  "latest_evidence": "2026-12-08",
+  "amount_count": 15,
   "records": [
+    {
+      "accession": "0001213900-26-127410",
+      "filed": "2026-12-08",
+      "form": "424B4",
+      "file_number": "333-299253",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026127410/0001213900-26-127410-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026127410/ea0314639-424b4_akanda.htm",
+      "stage": "Prospectus filing",
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "purchase price",
+          "price": "2283.75",
+          "unit": "share",
+          "match": "purchase price of $2,283.75 per share",
+          "excerpt": "purchase agreement entered with Corbo Capital Inc. on February 1, 2024, the Company announced closing of registered direct offering with the issuance of 49 common shares at a purchase price of $2,283.75 per share and prefunded warrants to purchase 260 common shares at a price of $2,283.19 per share for gross proceeds of $708,000. The p"
+        },
+        {
+          "kind": "purchase price",
+          "price": "1155.60",
+          "unit": "share",
+          "match": "purchase price of $1,155.60 per share",
+          "excerpt": "es purchase agreement entered with Corbo Capital Inc. on March 1, 2024, the Company announced closing of registered direct offering with the issuance of 65 common shares at a purchase price of $1,155.60 per share and prefunded warrants to purchase 64 common shares at a price of $1,155.04 per share for gross proceeds of $150,000. The pr"
+        },
+        {
+          "kind": "purchase price",
+          "price": "949.05",
+          "unit": "share",
+          "match": "purchase price of $949.05 per share",
+          "excerpt": "es purchase agreement entered with Corbo Capital Inc. on March 4, 2024, the Company announced closing of registered direct offering with the issuance of 65 common shares at a purchase price of $949.05 per share and prefunded warrants to purchase 66 common shares at a price of $948.49 per share for gross proceeds of $125,000. The pref"
+        },
+        {
+          "kind": "purchase price",
+          "price": "684.56",
+          "unit": "share",
+          "match": "purchase price of $684.56 per share",
+          "excerpt": "Securities, LLC (“ Univest ”) as the underwriter on March 25, 2024, the Company announced closing of underwritten public offering with the issuance of 548 common shares at a purchase price of $684.56 per share and prefunded warrants to purchase 8,866 common shares at a price of $684.00 per share for gross proceeds of $5,000,000. The"
+        },
+        {
+          "kind": "purchase price",
+          "price": "579.94",
+          "unit": "share",
+          "match": "purchase price of $579.94 per share",
+          "excerpt": "greement entered with DRNK Beverage Corp. on the same day, the Company announced the first closing of a registered direct offering with the issuance of 442 common shares at a purchase price of $579.94 per share and prefunded warrants to purchase 3,867 common shares at a price of $579.38 per share for gross proceeds of $2,500,000. The"
+        },
+        {
+          "kind": "purchase price",
+          "price": "140.625",
+          "unit": "share",
+          "match": "purchase price of $140.625 per share",
+          "excerpt": "eement entered with Univest as the underwriter on October 2, 2024, the Company announced closing of underwritten public offering with the issuance of 1,841 common shares at a purchase price of $140.625 per share, and prefunded warrants to purchase 8,825 common shares at a price of $140.611 per share for gross proceeds of $1,500,000. T"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "as a result of the sale into the market of registered Common Shares upon the conversion of outstanding convertible promissory notes or warrants. Nasdaq Stockholders Equity & Periodic Filing Requirement On May 20, 2026, the Company received a notification of non-compliance from the Listing Qualifications Department of Nasdaq, notify"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "alo owning 49.6% of our issued and outstanding Common Shares (the “ Halo Transfer ”) at the time. On March 14, 2024, and pursuant to a convertible debenture agreement between Akanda and Halo, Akanda issued 29 Common Shares to Halo to settle the principal amount and accrued interest (at the time of conversion) of $6,582,980 owing to Halo as per"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "vertible Voting Preferred Shares, no par value, each with a stated value of $1,000 per share (the “ Series A Preferred Shares ”), at a public offering price of $1,000 per Series A Preferred Share, for gross proceeds of $12,000,000, and (b) up to 6,888,634 of our Common Shares, no par value (the “ Common Shares ”), issuable from time to ti"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "ales, could make it more difficult for us to sell equity or equity-related securities in the future at a desirable time and price. The resale of Common Shares by stockholders in the public market or otherwise or the perception that such sales could occur, could also harm the prevailing market price of our Common Shares. 31 We may no"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "the U.S. dollar, the legal currency of the United States (“USD”, “US$” or “$”). On August 26, 2025, the Company effected a 3.125-for-1 reverse stock split on its common shares, on January 12, 2026, the Company effected a 5-for-1 reverse stock split on its common shares and, on April 13, 2026, the Company effected a 4.5-for-1 reverse stock spl"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $12,000,000",
+          "excerpt": "value, each with a stated value of $1,000 per share (the “ Series A Preferred Shares ”), at a public offering price of $1,000 per Series A Preferred Share, for gross proceeds of $12,000,000, and (b) up to 6,888,634 of our Common Shares, no par value (the “ Common Shares ”), issuable from time to time upon conversion of the Series A Prefe"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $320,000",
+          "excerpt": "on March 21 and 24, 2025, Akanda Group completed its private offering with the issuance of 3,250 common shares at a subscription price of $98.44 per share for gross proceeds of $320,000. (ii) On September 12, 2025, the Company closed the Securities Purchase Agreement entered on September 11, 2025 with certain institutional investors"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $708,000",
+          "excerpt": "uance of 49 common shares at a purchase price of $2,283.75 per share and prefunded warrants to purchase 260 common shares at a price of $2,283.19 per share for gross proceeds of $708,000. The prefunded warrants were immediately exercisable for $0.56 per share and may be exercised at any time until all of the prefunded warrants are exe"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $150,000",
+          "excerpt": "suance of 65 common shares at a purchase price of $1,155.60 per share and prefunded warrants to purchase 64 common shares at a price of $1,155.04 per share for gross proceeds of $150,000. The prefunded warrants were immediately exercisable for $0.56 per share and may be exercised at any time until all of the prefunded warrants are exe"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $125,000",
+          "excerpt": "e issuance of 65 common shares at a purchase price of $949.05 per share and prefunded warrants to purchase 66 common shares at a price of $948.49 per share for gross proceeds of $125,000. The prefunded warrants were immediately exercisable for $0.56 per share and may be exercised at any time until all of the prefunded warrants are exe"
+        }
+      ]
+    },
     {
       "accession": "0001213900-26-126899",
       "filed": "2026-12-04",

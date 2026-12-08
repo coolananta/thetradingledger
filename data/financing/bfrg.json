@@ -3,11 +3,11 @@
   "ticker": "BFRG",
   "cik": 1829247,
   "company": "BullFrog AI Holdings, Inc.",
-  "snapshot_checked_at": "2026-12-06T16:15:47+00:00",
+  "snapshot_checked_at": "2026-12-08T14:17:39+00:00",
   "counts": {
-    "primary": 5,
+    "primary": 6,
     "excerpt": 4,
-    "metadata": 17
+    "metadata": 16
   },
   "term_count": 0,
   "topics": [
@@ -420,9 +420,38 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315225025570/0001493152-25-025570-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1829247/000149315225025570/form424b3.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "aided by the receipt of the IPO proceeds in addition to the proceeds from our February 2024 and October 2024 offerings and our ongoing At-The-Market Sales Agreement with BTIG, LLC (the “ATM Agreement”), we have implemented several initiatives including: investor relations and marketing to raise awareness for the Company in the financial and b"
+        },
+        {
+          "topic": "Equity line",
+          "excerpt": "ted (with certain specified exceptions set forth in the Purchase Agreement) from effecting or entering into an agreement to effect an “equity line of credit” or other substantially similar offering whereby an investor is irrevocably bound to purchase securities over a period of time from the Company at a price based on the market price of the c"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "ments. In consideration of the rights granted to the Company under the original License Agreement, the Company granted JHU-APL 178,571 warrants exercisable to purchase shares of common stock at $2.10 per share. We entered into a new license agreement with JHU-APL in July 2022 that provides the Company with new intellectual property"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "s of the last business day of our prior second fiscal quarter, and (ii) the date on which we have issued more than $1.0 billion in non-convertible debt during the prior three-year period. 4 In addition, Section 107 of the JOBS Act also provides that an emerging growth company can take advantage of the exemption from complying with new or r"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "ich has already been successfully applied in multiple sectors. 2 We operate and have staffed our business using funds from our initial public offering and subsequent financings, have entered into partnerships and relationships, completed our first commercial service contract with a leading rare disease non-profit organization for AI/ML an"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "this prospectus by the selling stockholder. We will pay the expenses incurred in registering, under the Securities Act, the offer and resale of such shares of common stock by the selling stockholder, including legal and accounting fees. See “Plan of Distribution”. Our common stock is listed on the Nasdaq Capital Market LLC (“Nasdaq"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "2025 at 10:00 a.m. Eastern Time (the “Special Meeting”). At the Special Meeting, the stockholders will vote on a proposal to approve a reverse stock split of the Company’s common stock at a ratio of not less than 1-to-2 and not more than 1-to-15. If the reverse stock split is approved at the Special Meeting, the final ratio will be determined"
+        }
+      ],
       "amounts": []
     },
     {

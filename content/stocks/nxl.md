@@ -33,7 +33,7 @@
     "ticker": "NXL",
     "cik": 1527352,
     "company": "Nexalin Technology, Inc.",
-    "checked_at": "2026-12-05T15:25:15+00:00",
+    "checked_at": "2026-12-08T14:17:19+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001527352.json",
     "shares_history": [
       {
@@ -426,7 +426,7 @@
   ],
   "profile": {
     "cik": 1527352,
-    "checked_at": "2026-12-05T15:25:15+00:00",
+    "checked_at": "2026-12-08T14:17:19+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

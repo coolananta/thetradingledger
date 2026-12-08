@@ -5,11 +5,11 @@
   "company": "Twin Vee PowerCats, Co.",
   "snapshot_checked_at": "2026-12-08T02:04:12+00:00",
   "counts": {
-    "primary": 4,
+    "primary": 5,
     "excerpt": 3,
-    "metadata": 18
+    "metadata": 17
   },
-  "term_count": 9,
+  "term_count": 12,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -19,7 +19,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-11-05",
-  "amount_count": 3,
+  "amount_count": 5,
   "records": [
     {
       "accession": "0001731122-26-001404",
@@ -385,10 +385,68 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000410/0001731122-26-000410-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000410/e7449_424b5.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
-      "amounts": []
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "public offering price",
+          "price": "4.00",
+          "unit": "share",
+          "match": "public offering price of $4.00 per share",
+          "excerpt": "ell to the Representative in a firm commitment underwritten public offering (the “May 2025 Offering”) an aggregate of 750,000 shares (the “Shares”) of our common stock at the public offering price of $4.00 per share, resulting in gross proceeds of $3.0 million, before deducting underwriting discounts, commissions and offering expenses. Th"
+        },
+        {
+          "kind": "public offering price",
+          "price": "0.47",
+          "unit": "share",
+          "match": "public offering price of $0.47 per share",
+          "excerpt": "d sold directly to various investors in a best efforts public offering (the “February 2026 Offering”) an aggregate of 6,383,000 shares (the “Shares”) of our common stock at a public offering price of $0.47 per share. The Shares were sold pursuant to a registration statement on Form S-1 (File No. 333-292661) relating to the securities file"
+        },
+        {
+          "kind": "public offering price",
+          "price": "0.38",
+          "unit": "share",
+          "match": "public offering price of $0.38 per share",
+          "excerpt": "tangible book value of the shares of our common stock that you purchase in this offering. After giving effect to the sale of shares of our common stock in this offering at a public offering price of $0.38 per share, and based on the pro forma as adjusted net tangible book value of our shares of common stock as of December 31, 2025, if yo"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "securities exchange or quotation or trading service on which such securities may be listed, quoted or traded at the time of sale. Such at the market offerings, if any, may be conducted by underwriters acting as principal or agent. A prospectus supplement or supplements (and any related free writing prospectus that we may authorize to be provided"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "ding Forward-Looking Statements 12 Use of Proceeds 13 Description of Capital Stock 14 Description of Debt Securities 18 Description of Warrants 23 Legal Ownership of Securities 26 Plan of Distribution 29 Legal Matters 31 Experts 31 Where You Can Find More Information 31 Incorporation of Certain Information by Reference 31 ABOUT THI"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "affiliates exceeded $700.0 million as of the prior June 30 th , and (2) the date on which we have issued more than $1.0 billion in non-convertible debt during the prior three-year period. References herein to “emerging growth company” have the meaning associated with that term in the JOBS Act. S- 7 SUMMARY OF THE OFFERING The following sum"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "hereof, we have not offered or sold any shares of our common stock pursuant to General Instruction I.B.6 to Form S-3. Per Share Total Public offering price $ 0.3800 $ 1,699,740 Placement agent fees (1) $ 0.0266 $ 118,982 Proceeds to us, before expenses (2) $ 0.3534 $ 1,580,758 (1) In addition to the placement agent fees, we have agreed t"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "mitted clients, as defined in National Instrument 31-103 Registration Requirements, Exemptions and Ongoing Registrant Obligations. Any resale of the securities must be made in accordance with an exemption from, or in a transaction not subject to, the prospectus requirements of applicable securities laws. Securities legislation in ce"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "an amendment (the “Amendment”) to our Certificate of Incorporation with the Secretary of State of the State of Delaware to effect the Reverse Stock Split at a ratio of 1-for-10, effective as of 11:59 p.m. Eastern Time, on April 7, 2025 (the “Effective Time”), in order to regain compliance with the Minimum Bid Price Requirement. Our common st"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $3.0 million",
+          "excerpt": "ering (the “May 2025 Offering”) an aggregate of 750,000 shares (the “Shares”) of our common stock at the public offering price of $4.00 per share, resulting in gross proceeds of $3.0 million, before deducting underwriting discounts, commissions and offering expenses. The Shares were sold pursuant to an effective shelf registration stateme"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "net proceeds of approximately $2.5 million",
+          "excerpt": "above reflects the sale and issuance of 6,383,000 shares of common stock by us in the February 2026 Offering at a public offering price of $0.47 per share, for net proceeds of approximately $2.5 million. (2) The as adjusted balance sheet data in the table above reflects the sale and issuance by us of shares of our common stock in this offering, based"
+        }
+      ]
     },
     {
       "accession": "0001731122-26-000404",

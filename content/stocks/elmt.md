@@ -7,7 +7,7 @@
     "ticker": "ELMT",
     "cik": 2101698,
     "company": "Elmet Group Co.",
-    "checked_at": "2026-12-06T16:15:38+00:00",
+    "checked_at": "2026-12-08T14:17:31+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002101698.json",
     "shares_history": [
       {
@@ -302,7 +302,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 2101698,
-    "checked_at": "2026-12-06T16:15:38+00:00",
+    "checked_at": "2026-12-08T14:17:31+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

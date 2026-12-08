@@ -2,7 +2,7 @@
   "ticker": "GOVX",
   "cik": 832489,
   "company": "GeoVax Labs, Inc.",
-  "checked_at": "2026-12-06T16:15:58+00:00",
+  "checked_at": "2026-12-08T14:17:50+00:00",
   "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000832489.json",
   "shares_history": [
     {
@@ -92,12 +92,29 @@
   ],
   "filings": [
     {
+      "form": "424B4",
+      "filed": "2026-12-07",
+      "accession": "0001185185-26-005817",
+      "file_number": "333-299807",
+      "url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005817/0001185185-26-005817-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005817/govx424b4120726.htm"
+    },
+    {
+      "form": "EFFECT",
+      "filed": "2026-12-04",
+      "accession": "9999999995-26-003714",
+      "file_number": "333-299807",
+      "url": "https://www.sec.gov/Archives/edgar/data/832489/999999999526003714/9999999995-26-003714-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/832489/999999999526003714/xslEFFECTX01/primary_doc.xml"
+    },
+    {
       "form": "S-1/A",
       "filed": "2026-11-30",
       "accession": "0001185185-26-005677",
       "file_number": "333-299807",
       "url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005677/0001185185-26-005677-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005677/govxs1a1112226.htm"
+      "document": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005677/govxs1a1112226.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/832489/999999999526003714/9999999995-26-003714-index.html"
     },
     {
       "form": "8-K",
@@ -153,7 +170,8 @@
       "accession": "0001437749-26-034729",
       "file_number": "333-299807",
       "url": "https://www.sec.gov/Archives/edgar/data/832489/000143774926034729/0001437749-26-034729-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/832489/000143774926034729/govx20261102_s1.htm"
+      "document": "https://www.sec.gov/Archives/edgar/data/832489/000143774926034729/govx20261102_s1.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/832489/999999999526003714/9999999995-26-003714-index.html"
     },
     {
       "form": "8-K",
@@ -276,22 +294,6 @@
       "file_number": "001-39563",
       "url": "https://www.sec.gov/Archives/edgar/data/832489/000143774926017070/0001437749-26-017070-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/832489/000143774926017070/govx20260513_8k.htm"
-    },
-    {
-      "form": "10-Q",
-      "filed": "2026-05-14",
-      "accession": "0001437749-26-017048",
-      "file_number": "001-39563",
-      "url": "https://www.sec.gov/Archives/edgar/data/832489/000143774926017048/0001437749-26-017048-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/832489/000143774926017048/govx20260331_10q.htm"
-    },
-    {
-      "form": "8-K",
-      "filed": "2026-05-07",
-      "accession": "0001437749-26-015613",
-      "file_number": "001-39563",
-      "url": "https://www.sec.gov/Archives/edgar/data/832489/000143774926015613/0001437749-26-015613-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/832489/000143774926015613/govx20260507_8k.htm"
     }
   ],
   "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."

@@ -3,13 +3,13 @@
   "ticker": "QNRX",
   "cik": 1671502,
   "company": "Quoin Pharmaceuticals Ltd.",
-  "snapshot_checked_at": "2026-12-05T15:24:58+00:00",
+  "snapshot_checked_at": "2026-12-08T14:17:02+00:00",
   "counts": {
-    "primary": 2,
-    "excerpt": 4,
+    "primary": 5,
+    "excerpt": 1,
     "metadata": 19
   },
-  "term_count": 2,
+  "term_count": 4,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -18,7 +18,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-11-12",
-  "amount_count": 0,
+  "amount_count": 1,
   "records": [
     {
       "accession": "0001104659-26-126328",
@@ -28,7 +28,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926126328/0001104659-26-126328-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926126328/tm2629687d1_8k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
@@ -46,7 +46,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926123960/0001104659-26-123960-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926123960/tm2629259d1_8k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []
@@ -59,8 +59,23 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926123342/0001104659-26-123342-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926123342/qnrx-20260930x10q.htm",
       "stage": "Periodic report",
-      "coverage": "excerpt",
-      "terms": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.0001",
+          "unit": "ADS",
+          "match": "exercise price of $ 0.0001 per ADS",
+          "excerpt": "y such increase will not be effective until after obtaining shareholder approval described under “-Shareholder Approval.” Pre-Funded Warrants. The Pre-Funded Warrants have an exercise price of $ 0.0001 per ADS. The Pre-Funded Warrants are exercisable at any time after their original issuance, subject to the Beneficial Ownership Limi"
+        },
+        {
+          "kind": "exercise price",
+          "price": "6.10",
+          "unit": "ADS",
+          "match": "exercise price of $ 6.10 per ADS",
+          "excerpt": "nary Warrants . The Ordinary Warrants are exercisable at any time after their original issuance, subject to the Beneficial Ownership Limitation. The Ordinary Warrants have an exercise price of $ 6.10 per ADS and may be exercised until the earlier of (i) five years from the Closing Date or (ii) 30 days after the public announcement"
+        }
+      ],
       "topics": [
         {
           "topic": "ATM",
@@ -79,7 +94,13 @@
           "excerpt": "s: Short-term portion ​ ( 600,000 ) ​ ( 600,000 ) Long-term portion ​ $ 1,273,733 ​ $ 1,723,733 ​ Insider Participation in August 2026 Private Placement See Note 13. Interest Payable: See Note 4 for interest payable on and conversion of the 2020 Notes. ​ NOTE 12 – RESEARCH AGREEMENTS AND COMMITMENTS In November 2020, the Company, through it"
         }
       ],
-      "amounts": []
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "net proceeds of approximately $28 million",
+          "excerpt": "inimum Price” requirement as defined in the Nasdaq rules. The August 2026 Private Placement closed on August 31, 2026 (the “Closing Date”). We received upfront net proceeds of approximately $28 million after deducting offering expenses payable by us, including placement agents fees and expenses. We may also receive up to an aggregate of $19.2 millio"
+        }
+      ]
     },
     {
       "accession": "9999999995-26-003443",

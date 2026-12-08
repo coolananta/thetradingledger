@@ -7,6 +7,14 @@
   "supply_slug": "effect",
   "preview": [
     {
+      "ticker": "GOVX",
+      "date": "2026-12-04",
+      "kind": "EFFECT",
+      "detail": "Notice of effectiveness; file 333-299807",
+      "source": "https://www.sec.gov/Archives/edgar/data/832489/999999999526003714/9999999995-26-003714-index.html",
+      "evidence": "Filing metadata"
+    },
+    {
       "ticker": "FTFT",
       "date": "2026-12-03",
       "kind": "EFFECT",
@@ -79,6 +87,14 @@
       "evidence": "Filing metadata"
     },
     {
+      "ticker": "ABEO",
+      "date": "2026-11-27",
+      "kind": "EFFECT",
+      "detail": "Notice of effectiveness; file 333-300134",
+      "source": "https://www.sec.gov/Archives/edgar/data/318306/999999999526003644/9999999995-26-003644-index.html",
+      "evidence": "Filing metadata"
+    },
+    {
       "ticker": "SBFM",
       "date": "2026-11-25",
       "kind": "EFFECT",
@@ -108,22 +124,6 @@
       "kind": "EFFECT",
       "detail": "Notice of effectiveness; file 333-299965",
       "source": "https://www.sec.gov/Archives/edgar/data/1527541/999999999526003577/9999999995-26-003577-index.html",
-      "evidence": "Filing metadata"
-    },
-    {
-      "ticker": "IMCC",
-      "date": "2026-11-18",
-      "kind": "EFFECT",
-      "detail": "Notice of effectiveness; file 333-299963",
-      "source": "https://www.sec.gov/Archives/edgar/data/1792030/999999999526003576/9999999995-26-003576-index.html",
-      "evidence": "Filing metadata"
-    },
-    {
-      "ticker": "BOXL",
-      "date": "2026-11-18",
-      "kind": "EFFECT",
-      "detail": "Notice of effectiveness; file 333-299084",
-      "source": "https://www.sec.gov/Archives/edgar/data/1624512/999999999526003570/9999999995-26-003570-index.html",
       "evidence": "Filing metadata"
     }
   ]

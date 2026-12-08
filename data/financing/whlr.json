@@ -3,9 +3,9 @@
   "ticker": "WHLR",
   "cik": 1527541,
   "company": "Wheeler Real Estate Investment Trust, Inc.",
-  "snapshot_checked_at": "2026-12-06T16:15:48+00:00",
+  "snapshot_checked_at": "2026-12-08T14:17:41+00:00",
   "counts": {
-    "primary": 4,
+    "primary": 9,
     "excerpt": 2,
     "metadata": 19
   },
@@ -16,9 +16,119 @@
     "Resale",
     "Reverse split"
   ],
-  "latest_evidence": "2026-11-24",
+  "latest_evidence": "2026-12-08",
   "amount_count": 0,
   "records": [
+    {
+      "accession": "0001527541-26-000485",
+      "filed": "2026-12-08",
+      "form": "8-K",
+      "file_number": "001-35713",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000485/0001527541-26-000485-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000485/whlr-20261202.htm",
+      "stage": "Current report",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Convertible securities",
+          "excerpt": "n Stock, $0.01 par value per share WHLR Nasdaq Capital Market Series B Preferred Stock WHLRP Nasdaq Capital Market Series D Cumulative Convertible Preferred Stock WHLRD Nasdaq Capital Market 7.00% Subordinated Convertible Notes due 2031 WHLRL Nasdaq Capital Market Item 3.02 Unregistered Sales of Equity Securities On December 2, 2026, Wheeler Re"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001527541-26-000483",
+      "filed": "2026-12-07",
+      "form": "424B3",
+      "file_number": "333-298634",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000483/0001527541-26-000483-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000483/a8-k2026annualmeeting.htm",
+      "stage": "Prospectus filing",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Convertible securities",
+          "excerpt": "n Stock, $0.01 par value per share WHLR Nasdaq Capital Market Series B Preferred Stock WHLRP Nasdaq Capital Market Series D Cumulative Convertible Preferred Stock WHLRD Nasdaq Capital Market 7.00% Subordinated Convertible Notes due 2031 WHLRL Nasdaq Capital Market Item 5.07. Submission of Matters to a Vote of Security Holders The 2026 Annual Me"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "f Series B Preferred Stock, without par value (the “ Series B Preferred Stock ”), of Wheeler Real Estate Investment Trust, Inc. by the selling stockholders identified in the Prospectus. Terms used but not defined in this Prospectus Supplement have the meanings ascribed to them in the Prospectus. We have attached to this Prospectus Supplement o"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "es For Votes Against Abstentions Broker Non-Votes 733,449 8,142 5,525 186,856 Proposal 4: Authorize the Board of Directors to Effect a Reverse Stock Split of the Company's Common Stock from January 1, 2027 through January 31, 2027 The Company’s stockholders authorized the Board of Directors to effect, in its sole discretion, a reverse stock s"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001527541-26-000481",
+      "filed": "2026-12-07",
+      "form": "424B3",
+      "file_number": "333-299965",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000481/0001527541-26-000481-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000481/a8-k2026annualmeeting.htm",
+      "stage": "Prospectus filing",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Convertible securities",
+          "excerpt": "n Stock, $0.01 par value per share WHLR Nasdaq Capital Market Series B Preferred Stock WHLRP Nasdaq Capital Market Series D Cumulative Convertible Preferred Stock WHLRD Nasdaq Capital Market 7.00% Subordinated Convertible Notes due 2031 WHLRL Nasdaq Capital Market Item 5.07. Submission of Matters to a Vote of Security Holders The 2026 Annual Me"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "es For Votes Against Abstentions Broker Non-Votes 733,449 8,142 5,525 186,856 Proposal 4: Authorize the Board of Directors to Effect a Reverse Stock Split of the Company's Common Stock from January 1, 2027 through January 31, 2027 The Company’s stockholders authorized the Board of Directors to effect, in its sole discretion, a reverse stock s"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001527541-26-000479",
+      "filed": "2026-12-07",
+      "form": "424B3",
+      "file_number": "333-256699",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000479/0001527541-26-000479-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000479/a8-k2026annualmeeting.htm",
+      "stage": "Prospectus filing",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Convertible securities",
+          "excerpt": "e issuance from time to time by Wheeler Real Estate Investment Trust, Inc. of our Series B Preferred Stock and our Series D Cumulative Convertible Preferred Stock as interest payment on our 7.00% Subordinated Convertible Notes due 2031. Terms used but not defined in this Prospectus Supplement have the meanings ascribed to them in the Prospectus"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "es For Votes Against Abstentions Broker Non-Votes 733,449 8,142 5,525 186,856 Proposal 4: Authorize the Board of Directors to Effect a Reverse Stock Split of the Company's Common Stock from January 1, 2027 through January 31, 2027 The Company’s stockholders authorized the Board of Directors to effect, in its sole discretion, a reverse stock s"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001527541-26-000477",
+      "filed": "2026-12-07",
+      "form": "8-K",
+      "file_number": "001-35713",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000477/0001527541-26-000477-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000477/whlr-20261204.htm",
+      "stage": "Current report",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Convertible securities",
+          "excerpt": "n Stock, $0.01 par value per share WHLR Nasdaq Capital Market Series B Preferred Stock WHLRP Nasdaq Capital Market Series D Cumulative Convertible Preferred Stock WHLRD Nasdaq Capital Market 7.00% Subordinated Convertible Notes due 2031 WHLRL Nasdaq Capital Market Item 5.07. Submission of Matters to a Vote of Security Holders The 2026 Annual Me"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "es For Votes Against Abstentions Broker Non-Votes 733,449 8,142 5,525 186,856 Proposal 4: Authorize the Board of Directors to Effect a Reverse Stock Split of the Company's Common Stock from January 1, 2027 through January 31, 2027 The Company’s stockholders authorized the Board of Directors to effect, in its sole discretion, a reverse stock s"
+        }
+      ],
+      "amounts": []
+    },
     {
       "accession": "0001527541-26-000475",
       "filed": "2026-11-24",

@@ -5,8 +5,8 @@
   "company": "Jowell Global Ltd.",
   "snapshot_checked_at": "2026-12-08T02:04:31+00:00",
   "counts": {
-    "primary": 4,
-    "excerpt": 2,
+    "primary": 5,
+    "excerpt": 1,
     "metadata": 19
   },
   "term_count": 4,
@@ -129,20 +129,20 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1805594/000121390025100385/0001213900-25-100385-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1805594/000121390025100385/ea0261416-6k_jowell.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [
         {
           "kind": "purchase price",
           "price": "1.40",
           "unit": "share",
           "match": "purchase price of $1.40 per share",
-          "excerpt": "Agreement, the Company agreed to sell to the Purchaser in a private placement of 2,000,000 ordinary shares (the “ Shares ”) of the Company, par value $0.0016 per share, at a purchase price of $1.40 per share for an aggregate offering price of $2,800,000 (the “ Private Placement ”). The Private Placement wi"
+          "excerpt": "Agreement, the Company agreed to sell to the Purchaser in a private placement of 2,000,000 ordinary shares (the “ Shares ”) of the Company, par value $0.0016 per share, at a purchase price of $1.40 per share for an aggregate offering price of $2,800,000 (the “ Private Placement ”). The Private Placement will be completed pursuant"
         }
       ],
       "topics": [
         {
           "topic": "Offering",
-          "excerpt": "ish Virgin Islands and a major shareholder of the Company. Pursuant to the Agreement, the Company agreed to sell to the Purchaser in a private placement of 2,000,000 ordinary shares (the “ Shares ”) of the Company, par value $0.0016 per share, at a purchase price of $1.40 per share for an aggregate offering price of $2,800,000 (the “ Privat"
+          "excerpt": "CONTAINED IN THIS FORM 6-K REPORT On October 14, 2025, Jowell Global Ltd., a Cayman Islands company (the “ Company ”), entered into a Securities Purchase Agreement (“ Agreement ”) with Jowell Holdings Ltd. (the “ Purchaser ”), a company incorporated in British Virgin Islands and a major shareholder of the Company. Pursuant to the Agreement, the Compan"
         }
       ],
       "amounts": []

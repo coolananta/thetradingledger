@@ -5,11 +5,11 @@
   "company": "Autonomix Medical, Inc.",
   "snapshot_checked_at": "2026-12-08T02:04:07+00:00",
   "counts": {
-    "primary": 5,
+    "primary": 6,
     "excerpt": 1,
-    "metadata": 19
+    "metadata": 18
   },
-  "term_count": 4,
+  "term_count": 6,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -20,7 +20,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-11-10",
-  "amount_count": 7,
+  "amount_count": 10,
   "records": [
     {
       "accession": "0001437749-26-037802",
@@ -309,10 +309,58 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926025250/0001437749-26-025250-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926025250/amix20260729_424b5.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
-      "amounts": []
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "36.183",
+          "unit": "share",
+          "match": "exercise price of $36.183 per share",
+          "excerpt": "shares of Company common stock (the \"Inducement Warrants\" and the shares of Company common stock underlying the Inducement Warrants, the \"Inducement Warrant Shares\") with an exercise price of $36.183 per share and an exercise term of 5.5 years from the date of issuance. Ladenburg acted as placement agent in connection with the trans"
+        },
+        {
+          "kind": "exercise price",
+          "price": "0.02",
+          "unit": "share",
+          "match": "exercise price of $0.02 per share",
+          "excerpt": "age exercise price of $0.001 per share. License Termination Warrants As of December 31, 2024, we have outstanding warrants to purchase 80,000 shares of our common stock at an exercise price of $0.02 per share expiring January 2029. The shares underlying the warrant were subject to a lockup agreement for a period of six months after"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "NASDAQ was $3.59 per share. Sales of our common stock, if any, under this prospectus supplement may be made in sales deemed to be an “at the market offering” as defined in Rule 415(a)(4) promulgated under the Securities Act of 1933, as amended (the “Securities Act”). If authorized by us in writing, Ladenburg may also sell shares of our common s"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "3 USE OF PROCEEDS 3 DESCRIPTION OF COMMON STOCK 3 DESCRIPTION OF PREFERRED STOCK 5 DESCRIPTION OF DEBT SECURITIES 5 DESCRIPTION OF THE WARRANTS 12 DESCRIPTION OF THE PURCHASE CONTRACTS DESCRIPTION OF UNITS 13 PLAN OF DISTRIBUTION 14 LEGAL MATTERS 16 EXPERTS 16 ABOUT THIS PROSPECTUS SUPPLEMENT This prospectus supplement and the acco"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "ctus supplement and in the accompanying prospectus. No action is being taken in any jurisdiction outside the United States to permit a public offering of these securities or possession or distribution of this prospectus supplement or the accompanying prospectus in that jurisdiction. Persons who come into possession of this prospectus supp"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "5% of the shares issued and twelve months after the closing of our IPO for the remainder of the shares. We have agreed to register the resale of the shares of common stock underlying the warrant upon a notice of 20 business days by the warrant holder. Pre-IPO Warrants As of December 31, 2024, we have outstanding warrants to purchase"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Stated offering/program ceiling",
+          "match": "aggregate offering price of up to $1.35 million",
+          "excerpt": "ions of our website address in this prospectus are inactive textual references only. S-3 THE OFFERING Common Stock Offered Shares of our common stock having an aggregate offering price of up to $1.35 million﻿ pursuant to the ATM Agreement. Manner of the Offering “At the market offering” that may be made from time to time through or to Ladenburg as sales a"
+        },
+        {
+          "kind": "Reported sale wording",
+          "match": "issued 2,989 shares of our common stock",
+          "excerpt": "any of its affiliates would beneficially own in excess of 4.99% of our common stock after such exercise. Selling Agent Warrants In connection with our IPO, we issued 2,989 shares of our common stock issuable upon exercise of warrants issued to the selling agent in our IPO (the “Selling Agent’s Warrants”). The Selling Agent’s Warrants are exercisa"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $2.6 million",
+          "excerpt": "acted as placement agent in connection with the transactions summarized above, and received a cash fee of 8.0%, or approximately $0.3 million, of the aggregate gross proceeds of approximately $2.6 million, a placement agent warrant to purchase 6.0%, or approximately 4,223 representative warrants, of the shares underlying the Existing Warrants at an exe"
+        }
+      ]
     },
     {
       "accession": "0001437749-26-024697",

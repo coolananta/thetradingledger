@@ -1,15 +1,32 @@
 {
   "ticker": "PLAG",
   "cik": 1117057,
-  "snapshot": "2026-12-05T15:25:03+00:00",
+  "snapshot": "2026-12-08T14:17:07+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
-  "leads": [],
+  "leads": [
+    {
+      "price": "0.3524",
+      "unit": "share",
+      "kind": "conversion price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026123863/ea0313365-8k_planet.htm",
+          "filed": "2026-11-25",
+          "form": "8-K",
+          "coverage": "primary",
+          "excerpt": "approved by the Company’s stockholders at the Company’s 2026 Annual Meeting of Stockholders held on November 5, 2026. Based on the applicable Bloomberg VWAP calculation, the conversion price is $0.3524 per share. Accordingly, the aggregate principal amount of indebtedness to be discharged in exchange for the Conversion Shares is $1,05",
+          "match": "conversion price is $0.3524 per share"
+        }
+      ]
+    }
+  ],
   "scale": {},
   "split_leads": [],
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 0
+  "lead_count": 1
 }

@@ -1,7 +1,7 @@
 {
   "ticker": "QNRX",
   "cik": 1671502,
-  "snapshot": "2026-12-05T15:24:58+00:00",
+  "snapshot": "2026-12-08T14:17:02+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
@@ -13,12 +13,36 @@
       "qualifier": "Prefunded residual may be included",
       "sources": [
         {
+          "source": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926123342/qnrx-20260930x10q.htm",
+          "filed": "2026-11-05",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "y such increase will not be effective until after obtaining shareholder approval described under “-Shareholder Approval.” Pre-Funded Warrants. The Pre-Funded Warrants have an exercise price of $ 0.0001 per ADS. The Pre-Funded Warrants are exercisable at any time after their original issuance, subject to the Beneficial Ownership Limi",
+          "match": "exercise price of $ 0.0001 per ADS"
+        },
+        {
           "source": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926122776/tm2628246d2_424b5.htm",
           "filed": "2026-11-04",
           "form": "424B5",
           "coverage": "primary",
           "excerpt": "verage exercise price $14.78 per ADS; · 159,481,980 Ordinary Shares represented by 4,556,628 ADSs issuable upon the exercise of outstanding pre-funded warrants, which have an exercise price of $0.0001 per ADS; · 421,294,125 Ordinary Shares represented by 12,036,975 ADSs issuable upon the exercise of outstanding warrants, which have",
           "match": "exercise price of $0.0001 per ADS"
+        }
+      ]
+    },
+    {
+      "price": "6.1",
+      "unit": "ADS",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926123342/qnrx-20260930x10q.htm",
+          "filed": "2026-11-05",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "nary Warrants . The Ordinary Warrants are exercisable at any time after their original issuance, subject to the Beneficial Ownership Limitation. The Ordinary Warrants have an exercise price of $ 6.10 per ADS and may be exercised until the earlier of (i) five years from the Closing Date or (ii) 30 days after the public announcement",
+          "match": "exercise price of $ 6.10 per ADS"
         }
       ]
     },
@@ -44,5 +68,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 2
+  "lead_count": 3
 }

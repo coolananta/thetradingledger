@@ -7,7 +7,7 @@
     "ticker": "BFRG",
     "cik": 1829247,
     "company": "BullFrog AI Holdings, Inc.",
-    "checked_at": "2026-12-06T16:15:47+00:00",
+    "checked_at": "2026-12-08T14:17:39+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001829247.json",
     "shares_history": [
       {
@@ -370,7 +370,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1829247,
-    "checked_at": "2026-12-06T16:15:47+00:00",
+    "checked_at": "2026-12-08T14:17:39+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

@@ -5,8 +5,8 @@
   "company": "VEEA INC.",
   "snapshot_checked_at": "2026-12-08T02:04:09+00:00",
   "counts": {
-    "primary": 4,
-    "excerpt": 3,
+    "primary": 5,
+    "excerpt": 2,
     "metadata": 18
   },
   "term_count": 11,
@@ -178,7 +178,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026106421/0001213900-26-106421-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026106421/ea0307544-8k_veea.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [
         {
           "kind": "exercise price",

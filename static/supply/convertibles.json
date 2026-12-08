@@ -1,5 +1,69 @@
 [
   {
+    "ticker": "WHLR",
+    "date": "2026-12-08",
+    "kind": "Convertible securities",
+    "detail": "on which registered Common Stock, $0.01 par value per share WHLR Nasdaq Capital Market Series B Preferred Stock WHLRP Nasdaq Capital Market Series D Cumulative Convertible Preferred Stock WHLRD Nasdaq Capital Market 7.00% Subordinated Convertible Notes due 2031 WHLRL Nasdaq Capital Market Item 3.02 Unregistered Sales of Equity Securities On December 2, 2026, Wheeler Real Estate Investment Trust, Inc. (the “C",
+    "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000485/whlr-20261202.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "AKAN",
+    "date": "2026-12-08",
+    "kind": "Convertible securities",
+    "detail": "e ”), which resulted in Halo owning 49.6% of our issued and outstanding Common Shares (the “ Halo Transfer ”) at the time. On March 14, 2024, and pursuant to a convertible debenture agreement between Akanda and Halo, Akanda issued 29 Common Shares to Halo to settle the principal amount and accrued interest (at the time of conversion) of $6,582,980 owing to Halo as per the terms of the convertible debenture a",
+    "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026127410/ea0314639-424b4_akanda.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "WHLR",
+    "date": "2026-12-07",
+    "kind": "Convertible securities",
+    "detail": "on which registered Common Stock, $0.01 par value per share WHLR Nasdaq Capital Market Series B Preferred Stock WHLRP Nasdaq Capital Market Series D Cumulative Convertible Preferred Stock WHLRD Nasdaq Capital Market 7.00% Subordinated Convertible Notes due 2031 WHLRL Nasdaq Capital Market Item 5.07. Submission of Matters to a Vote of Security Holders The 2026 Annual Meeting of Stockholders (the “Annual Meeti",
+    "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000483/a8-k2026annualmeeting.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "WHLR",
+    "date": "2026-12-07",
+    "kind": "Convertible securities",
+    "detail": "on which registered Common Stock, $0.01 par value per share WHLR Nasdaq Capital Market Series B Preferred Stock WHLRP Nasdaq Capital Market Series D Cumulative Convertible Preferred Stock WHLRD Nasdaq Capital Market 7.00% Subordinated Convertible Notes due 2031 WHLRL Nasdaq Capital Market Item 5.07. Submission of Matters to a Vote of Security Holders The 2026 Annual Meeting of Stockholders (the “Annual Meeti",
+    "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000481/a8-k2026annualmeeting.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "WHLR",
+    "date": "2026-12-07",
+    "kind": "Convertible securities",
+    "detail": "pectus ”), relating to the issuance from time to time by Wheeler Real Estate Investment Trust, Inc. of our Series B Preferred Stock and our Series D Cumulative Convertible Preferred Stock as interest payment on our 7.00% Subordinated Convertible Notes due 2031. Terms used but not defined in this Prospectus Supplement have the meanings ascribed to them in the Prospectus. We have attached to this Prospectus Su",
+    "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000479/a8-k2026annualmeeting.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "WHLR",
+    "date": "2026-12-07",
+    "kind": "Convertible securities",
+    "detail": "on which registered Common Stock, $0.01 par value per share WHLR Nasdaq Capital Market Series B Preferred Stock WHLRP Nasdaq Capital Market Series D Cumulative Convertible Preferred Stock WHLRD Nasdaq Capital Market 7.00% Subordinated Convertible Notes due 2031 WHLRL Nasdaq Capital Market Item 5.07. Submission of Matters to a Vote of Security Holders The 2026 Annual Meeting of Stockholders (the “Annual Meeti",
+    "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000477/whlr-20261204.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "RETO",
+    "date": "2026-12-07",
+    "kind": "Convertible securities",
+    "detail": "if we believe we have sufficient funds for our current or future operating plans. To the extent that additional capital is raised through the sale of equity or convertible debt securities, the issuance of these securities may result in further dilution to our shareholders. S- 10 Description of Securities The securities offered in this Offering will be issued pursuant to the Securities Purchase Agreement",
+    "source": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026127079/ea0314647-424b5_reto.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "GOVX",
+    "date": "2026-12-07",
+    "kind": "Convertible securities",
+    "detail": ", such funding may be revoked if the agreements underlying the funding are terminated. We may also plan additional offerings of our equity securities, debt, or convertible debt instruments. To the extent that we raise additional funds by issuance of equity securities, our stockholders would experience dilution, and debt financing, if available, may involve restrictive covenants and substantial fixed pay",
+    "source": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005817/govx424b4120726.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
     "ticker": "BIAF",
     "date": "2026-12-03",
     "kind": "Convertible securities",

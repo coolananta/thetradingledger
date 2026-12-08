@@ -1,0 +1,501 @@
+{
+  "version": 2,
+  "ticker": "ABEO",
+  "cik": 318306,
+  "company": "ABEONA THERAPEUTICS INC.",
+  "snapshot_checked_at": "2026-12-08T14:17:00+00:00",
+  "counts": {
+    "primary": 6,
+    "excerpt": 0,
+    "metadata": 19
+  },
+  "term_count": 9,
+  "topics": [
+    "Offering",
+    "Resale",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-11-18",
+  "amount_count": 8,
+  "records": [
+    {
+      "accession": "9999999995-26-003644",
+      "filed": "2026-11-27",
+      "form": "EFFECT",
+      "file_number": "333-300134",
+      "url": "https://www.sec.gov/Archives/edgar/data/318306/999999999526003644/9999999995-26-003644-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/318306/999999999526003644/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-053066",
+      "filed": "2026-11-18",
+      "form": "S-3",
+      "file_number": "333-300134",
+      "url": "https://www.sec.gov/Archives/edgar/data/318306/000149315226053066/0001493152-26-053066-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/318306/000149315226053066/forms-3.htm",
+      "stage": "Registration filing",
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.0001",
+          "unit": "share",
+          "match": "exercise price of $0.0001 per share",
+          "excerpt": "s covered hereby. The net proceeds from the sale of the Resale Shares offered by this prospectus will be received by the Selling Stockholders. The Pre-Funded Warrants have an exercise price of $0.0001 per share and permit cashless exercise. Under their terms, if a registration statement registering the issuance of the underlying shar"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "(the “Securities Purchase Agreement”), and (iii) 1,600,043 shares of Common Stock issuable upon the exercise of outstanding pre-funded warrants to purchase shares of Common Stock (the “Pre-Funded Warrants”) issued to the applicable Selling Stockholders in connection with the closing of the Private Placement, as defined below (the “"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "with the Company’s acquisition of certain assets relating to APT-1011 (the “Acquisition”), (ii) 6,400,000 shares of Common Stock (the “Private Placement Shares”) issued to the purchasers pursuant to the Securities Purchase Agreement dated November 6, 2026, by and among the Company and the purchasers signatory thereto (the “Securities Purcha"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "ssion, acting pursuant to said Section 8(a), may determine. The information in this prospectus is not complete and may be changed. The selling stockholders named in this prospectus may not sell these securities until the registration statement filed with the Securities and Exchange Commission is effective. This prospectus is not an offer to se"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $30 million",
+          "excerpt": "at a price of $3.75 per share and Pre-Funded Warrants to purchase 1,600,043 shares of Common Stock at a price of $3.7499 per Pre-Funded Warrant, for aggregate gross proceeds of approximately $30 million. On November 6, 2026, we entered into a registration rights agreement with Ellodi Pharmaceuticals (the “Ellodi Registration Rights Agreement”), and o"
+        }
+      ]
+    },
+    {
+      "accession": "0001493152-26-050738",
+      "filed": "2026-11-09",
+      "form": "10-Q",
+      "file_number": "001-15771",
+      "url": "https://www.sec.gov/Archives/edgar/data/318306/000149315226050738/0001493152-26-050738-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/318306/000149315226050738/form10-q.htm",
+      "stage": "Periodic report",
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "public offering price",
+          "price": "9.75",
+          "unit": "share",
+          "match": "public offering price of $ 9.75 per share",
+          "excerpt": "ecember 31, 2025. Common Stock and Warrants Public Offerings On December 21, 2021, the Company closed an underwritten public offering of 1,788,000 shares of common stock at a public offering price of $ 9.75 per share and stock purchase warrants to purchase 1,788,000 shares of common stock at an exercise price of $ 9.75 . The net proceeds t"
+        },
+        {
+          "kind": "exercise price",
+          "price": "0.0001",
+          "unit": "share",
+          "match": "exercise price of $ 0.0001 per share",
+          "excerpt": "or the Company’s common stock less a $ 0.0001 per share exercise price for each 2024 Pre-Funded Warrant. The 2024 Pre-Funded Warrants are immediately exercisable at a nominal exercise price of $ 0.0001 per share and may be exercised at any time until the pre-funded warrants are exercised in full. On June 4, 2026, 179,832 of the 2024 P"
+        },
+        {
+          "kind": "exercise price",
+          "price": "4.75",
+          "unit": "share",
+          "match": "exercise price of $ 4.75 per share",
+          "excerpt": "less the $ 0.01 per share exercise price of each pre-funded warrant. Each accompanying warrant represents the right to purchase one share of the Company’s common stock at an exercise price of $ 4.75 per share of common stock. The pre-funded warrants were exercised in December 2022 and converted to 543,933 shares of common stock. To"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "otal current liabilities 27,707 29,570 Long-term operating lease liabilities 3,464 4,069 Long-term debt — 7,813 Deferred revenue 677 — Warrant liabilities 14,200 18,902 Total liabilities 46,048 60,354 Commitments and contingencies - - Stockholders’ equity: Preferred stock - $ 0.01 par value; authorized 2,000,000 shares; No shares"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "against any third-party challenges to the validity, scope, or enforcement of such intellectual property; our ability to consummate the private placement transaction announced on November 9, 2026 or realize the anticipated benefits from the transaction; the risk that commercial demand for FAYUVI may be less than anticipated and we thus may n"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Reported sale wording",
+          "match": "sold 12,285,056 shares of its common stock",
+          "excerpt": "026, other than the change in fair value of the warrants for the stock purchase warrants issued as part of this public offering. 22 On May 7, 2024, the Company sold 12,285,056 shares of its common stock and in lieu of common stock, pre-funded warrants to purchase 6,142,656 shares of its common stock (the “2024 Pre-Funded Warrants”), for an aggregate"
+        },
+        {
+          "kind": "Reported sale wording",
+          "match": "sold 7,065,946 shares of its common stock",
+          "excerpt": "of common stock under the ATM Agreement during the three and nine months ended September 30, 2026. Private Placement Offerings On November 3, 2022, the Company sold 7,065,946 shares of its common stock, and in lieu of shares of common stock, pre-funded warrants exercisable for 543,933 shares of common stock and accompanying warrants to purchase 7,60"
+        },
+        {
+          "kind": "Reported sale wording",
+          "match": "sold 3,284,407 shares of its common stock",
+          "excerpt": "in fair value of the warrants related to warrants issued as part of this private placement offering. 23 Direct Placement Offering On July 6, 2023, the Company sold 3,284,407 shares of its common stock, and in lieu of shares of common stock, pre-funded warrants exercisable for 2,919,140 shares of common stock (the “2023 Pre-Funded Warrants”) , to a"
+        }
+      ]
+    },
+    {
+      "accession": "0001493152-26-050609",
+      "filed": "2026-11-09",
+      "form": "8-K",
+      "file_number": "001-15771",
+      "url": "https://www.sec.gov/Archives/edgar/data/318306/000149315226050609/0001493152-26-050609-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/318306/000149315226050609/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-050606",
+      "filed": "2026-11-09",
+      "form": "8-K",
+      "file_number": "001-15771",
+      "url": "https://www.sec.gov/Archives/edgar/data/318306/000149315226050606/0001493152-26-050606-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/318306/000149315226050606/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.0001",
+          "unit": "share",
+          "match": "exercise price of $0.0001 per share",
+          "excerpt": "together with the Private Placement Shares, the “Private Placement Securities”), for an aggregate purchase price of approximately $30 million. Each Pre-Funded Warrant has an exercise price of $0.0001 per share of Common Stock. The closing of the Private Placement is expected to occur on November 10, 2026 (the “Private Placement Clos"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "e “Private Placement”) to the Purchasers of (i) 6,400,000 shares of Common Stock (the “Private Placement Shares”), and (ii) pre-funded warrants to purchase 1,600,043 shares of Common Stock (the “Pre-Funded Warrants”, and together with the Private Placement Shares, the “Private Placement Securities”), for an aggregate purchase price"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "y has determined that the Transaction does not constitute the acquisition of a business as defined in Rule 11-01(d) of Regulation S-X. Private Placement On November 6, 2026, the Company entered into a Securities Purchase Agreement (the “Securities Purchase Agreement”) with a group of investors (the “Purchasers”) providing for the private pl"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "the Securities and Exchange Commission no later than the 15 days following the execution of the Private Placement RRA to register the resale of the shares of Common Stock and the shares of Common Stock issuable upon exercise of the Pre-Funded Warrants. The foregoing summaries of the terms of the Securities Purchase Agreement, the P"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-042702",
+      "filed": "2026-09-15",
+      "form": "8-K",
+      "file_number": "001-15771",
+      "url": "https://www.sec.gov/Archives/edgar/data/318306/000149315226042702/0001493152-26-042702-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/318306/000149315226042702/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-037576",
+      "filed": "2026-08-13",
+      "form": "10-Q",
+      "file_number": "001-15771",
+      "url": "https://www.sec.gov/Archives/edgar/data/318306/000149315226037576/0001493152-26-037576-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/318306/000149315226037576/form10-q.htm",
+      "stage": "Periodic report",
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "9.75",
+          "unit": "share",
+          "match": "exercise price of $ 9.75 per share",
+          "excerpt": "s liabilities: SCHEDULE OF OUTSTANDING WARRANT LIABILITIES June 30, 2026 December 31, 2025 Warrants issued as part of the 2021 public offering, expiration date December 2026, exercise price of $ 9.75 per share 1,788,000 1,788,000 Warrants issued as part of the 2022 Private Placement Offering, expiration date November 2027, exercise"
+        },
+        {
+          "kind": "public offering price",
+          "price": "9.75",
+          "unit": "share",
+          "match": "public offering price of $ 9.75 per share",
+          "excerpt": "ecember 31, 2025. Common Stock and Warrants Public Offerings On December 21, 2021, the Company closed an underwritten public offering of 1,788,000 shares of common stock at a public offering price of $ 9.75 per share and stock purchase warrants to purchase 1,788,000 shares of common stock at an exercise price of $ 9.75 . The net proceeds t"
+        },
+        {
+          "kind": "exercise price",
+          "price": "0.0001",
+          "unit": "share",
+          "match": "exercise price of $ 0.0001 per share",
+          "excerpt": "or the Company’s common stock less a $ 0.0001 per share exercise price for each 2024 Pre-Funded Warrant. The 2024 Pre-Funded Warrants are immediately exercisable at a nominal exercise price of $ 0.0001 per share and may be exercised at any time until the pre-funded warrants are exercised in full. On June 4, 2026, 179,832 of the 2024 P"
+        },
+        {
+          "kind": "exercise price",
+          "price": "4.75",
+          "unit": "share",
+          "match": "exercise price of $ 4.75 per share",
+          "excerpt": "less the $ 0.01 per share exercise price of each pre-funded warrant. Each accompanying warrant represents the right to purchase one share of the Company’s common stock at an exercise price of $ 4.75 per share of common stock. The pre-funded warrants were exercised in December 2022 and converted to 543,933 shares of common stock. To"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "current liabilities 24,806 29,570 Long-term operating lease liabilities 3,604 4,069 Long-term debt 1,655 7,813 Deferred revenue 677 — Warrant liabilities 20,707 18,902 Total liabilities 51,449 60,354 Commitments and contingencies - - Stockholders’ equity: Preferred stock - $ 0.01 par value; authorized 2,000,000 shares; No shares"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "sified as liabilities: SCHEDULE OF OUTSTANDING WARRANT LIABILITIES June 30, 2026 December 31, 2025 Warrants issued as part of the 2021 public offering, expiration date December 2026, exercise price of $ 9.75 per share 1,788,000 1,788,000 Warrants issued as part of the 2022 Private Placement Offering, expiration date November 2027, exercis"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Reported sale wording",
+          "match": "sold 12,285,056 shares of its common stock",
+          "excerpt": "026, other than the change in fair value of the warrants for the stock purchase warrants issued as part of this public offering. 21 On May 7, 2024, the Company sold 12,285,056 shares of its common stock and in lieu of common stock, pre-funded warrants to purchase 6,142,656 shares of its common stock (the “2024 Pre-Funded Warrants”), for an aggregate"
+        },
+        {
+          "kind": "Reported sale wording",
+          "match": "sold 7,065,946 shares of its common stock",
+          "excerpt": "sales of common stock under the ATM Agreement during the three and six months ended June 30, 2026. Private Placement Offerings On November 3, 2022, the Company sold 7,065,946 shares of its common stock, and in lieu of shares of common stock, pre-funded warrants exercisable for 543,933 shares of common stock and accompanying warrants to purchase 7,60"
+        },
+        {
+          "kind": "Reported sale wording",
+          "match": "sold 3,284,407 shares of its common stock",
+          "excerpt": "nge in fair value of the warrants related to warrants issued as part of this private placement offering. Direct Placement Offering On July 6, 2023, the Company sold 3,284,407 shares of its common stock, and in lieu of shares of common stock, pre-funded warrants exercisable for 2,919,140 shares of common stock (the “2023 Pre-Funded Warrants”) , to a"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $155.0 million",
+          "excerpt": "anding warrants. Gain from sale of priority review voucher, net In May 2025, we sold our PRV awarded to us following the FDA approval of ZEVASKYN™. We received gross proceeds of $155.0 million during the three months ended June 30, 2025 and recognized a gain from the PRV sale of $152.4 million, net of transaction costs of $2.6 million, as i"
+        }
+      ]
+    },
+    {
+      "accession": "0001493152-26-037575",
+      "filed": "2026-08-13",
+      "form": "8-K",
+      "file_number": "001-15771",
+      "url": "https://www.sec.gov/Archives/edgar/data/318306/000149315226037575/0001493152-26-037575-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/318306/000149315226037575/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-032852",
+      "filed": "2026-07-10",
+      "form": "424B3",
+      "file_number": "333-268619",
+      "url": "https://www.sec.gov/Archives/edgar/data/318306/000149315226032852/0001493152-26-032852-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/318306/000149315226032852/form424b3.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-028458",
+      "filed": "2026-06-12",
+      "form": "8-K",
+      "file_number": "001-15771",
+      "url": "https://www.sec.gov/Archives/edgar/data/318306/000149315226028458/0001493152-26-028458-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/318306/000149315226028458/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-028369",
+      "filed": "2026-06-12",
+      "form": "8-K",
+      "file_number": "001-15771",
+      "url": "https://www.sec.gov/Archives/edgar/data/318306/000149315226028369/0001493152-26-028369-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/318306/000149315226028369/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-028106",
+      "filed": "2026-06-10",
+      "form": "8-K",
+      "file_number": "001-15771",
+      "url": "https://www.sec.gov/Archives/edgar/data/318306/000149315226028106/0001493152-26-028106-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/318306/000149315226028106/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-027197",
+      "filed": "2026-06-04",
+      "form": "8-K",
+      "file_number": "001-15771",
+      "url": "https://www.sec.gov/Archives/edgar/data/318306/000149315226027197/0001493152-26-027197-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/318306/000149315226027197/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-022614",
+      "filed": "2026-05-13",
+      "form": "10-Q",
+      "file_number": "001-15771",
+      "url": "https://www.sec.gov/Archives/edgar/data/318306/000149315226022614/0001493152-26-022614-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/318306/000149315226022614/form10-q.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-022610",
+      "filed": "2026-05-13",
+      "form": "8-K",
+      "file_number": "001-15771",
+      "url": "https://www.sec.gov/Archives/edgar/data/318306/000149315226022610/0001493152-26-022610-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/318306/000149315226022610/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-015451",
+      "filed": "2026-04-07",
+      "form": "8-K",
+      "file_number": "001-15771",
+      "url": "https://www.sec.gov/Archives/edgar/data/318306/000149315226015451/0001493152-26-015451-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/318306/000149315226015451/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-011863",
+      "filed": "2026-03-20",
+      "form": "8-K",
+      "file_number": "001-15771",
+      "url": "https://www.sec.gov/Archives/edgar/data/318306/000149315226011863/0001493152-26-011863-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/318306/000149315226011863/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-010413",
+      "filed": "2026-03-17",
+      "form": "10-K",
+      "file_number": "001-15771",
+      "url": "https://www.sec.gov/Archives/edgar/data/318306/000149315226010413/0001493152-26-010413-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/318306/000149315226010413/form10-k.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-010408",
+      "filed": "2026-03-17",
+      "form": "8-K",
+      "file_number": "001-15771",
+      "url": "https://www.sec.gov/Archives/edgar/data/318306/000149315226010408/0001493152-26-010408-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/318306/000149315226010408/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-26-009299",
+      "filed": "2026-03-09",
+      "form": "8-K",
+      "file_number": "001-15771",
+      "url": "https://www.sec.gov/Archives/edgar/data/318306/000149315226009299/0001493152-26-009299-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/318306/000149315226009299/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-25-021723",
+      "filed": "2025-11-12",
+      "form": "10-Q",
+      "file_number": "001-15771",
+      "url": "https://www.sec.gov/Archives/edgar/data/318306/000149315225021723/0001493152-25-021723-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/318306/000149315225021723/form10-q.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001493152-25-021721",
+      "filed": "2025-11-12",
+      "form": "8-K",
+      "file_number": "001-15771",
+      "url": "https://www.sec.gov/Archives/edgar/data/318306/000149315225021721/0001493152-25-021721-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/318306/000149315225021721/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001641172-25-023716",
+      "filed": "2025-08-14",
+      "form": "10-Q",
+      "file_number": "001-15771",
+      "url": "https://www.sec.gov/Archives/edgar/data/318306/000164117225023716/0001641172-25-023716-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/318306/000164117225023716/form10-q.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001641172-25-023715",
+      "filed": "2025-08-14",
+      "form": "8-K",
+      "file_number": "001-15771",
+      "url": "https://www.sec.gov/Archives/edgar/data/318306/000164117225023715/0001641172-25-023715-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/318306/000164117225023715/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001641172-25-020227",
+      "filed": "2025-07-18",
+      "form": "8-K",
+      "file_number": "001-15771",
+      "url": "https://www.sec.gov/Archives/edgar/data/318306/000164117225020227/0001641172-25-020227-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/318306/000164117225020227/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

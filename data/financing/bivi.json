@@ -3,13 +3,13 @@
   "ticker": "BIVI",
   "cik": 1580149,
   "company": "BIOVIE INC.",
-  "snapshot_checked_at": "2026-12-05T15:25:10+00:00",
+  "snapshot_checked_at": "2026-12-08T14:17:13+00:00",
   "counts": {
-    "primary": 2,
-    "excerpt": 4,
-    "metadata": 19
+    "primary": 5,
+    "excerpt": 2,
+    "metadata": 18
   },
-  "term_count": 4,
+  "term_count": 12,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -18,7 +18,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-11-24",
-  "amount_count": 2,
+  "amount_count": 4,
   "records": [
     {
       "accession": "9999999995-26-003682",
@@ -41,27 +41,95 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000524/0001520138-26-000524-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000524/bivi_s1.htm",
       "stage": "Registration filing",
-      "coverage": "excerpt",
-      "terms": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "1.70",
+          "unit": "share",
+          "match": "exercise price of $1.70 per share",
+          "excerpt": "ed warrants pursuant to a securities purchase agreement, dated November 3, 2026 (the “Purchase Agreement”), between us and the Selling Stockholder. Each Common Warrant has an exercise price of $1.70 per share, will become exercisable on May 5, 2027, the six-month anniversary of its issuance date (the “Initial Exercise Date”), and w"
+        },
+        {
+          "kind": "exercise price",
+          "price": "125.00",
+          "unit": "share",
+          "match": "exercise price of $125.00 per share",
+          "excerpt": "sable to purchase 10,500 shares of Common Stock, representing 5% of the securities purchased at the closing of the offering, for an aggregate purchase price of $100.00, at an exercise price of $125.00 per share, which is equal to 125% of the public offering price. The warrants are exercisable from 180 days following the date of issua"
+        },
+        {
+          "kind": "exercise price",
+          "price": "19.125",
+          "unit": "share",
+          "match": "exercise price of $19.125 per share",
+          "excerpt": "isable to purchase 9,804 shares of Common Stock, representing 5% of the securities purchased at the closing of the offering, for an aggregate purchase price of $100.00, at an exercise price of $19.125 per share, which is equal to 125% of the public offering price. The warrants are exercisable from 180 days following the date of issua"
+        },
+        {
+          "kind": "exercise price",
+          "price": "13.70",
+          "unit": "share",
+          "match": "exercise price of $13.70 per share",
+          "excerpt": "ement, the Company issued to the investors unregistered warrants to purchase 444,300 shares of Common Stock, with each warrant exercisable for one share of Common Stock at an exercise price of $13.70 per share. The warrants are exercisable from six months from the date of issuance and will expire five years following the initial exe"
+        },
+        {
+          "kind": "exercise price",
+          "price": "18.75",
+          "unit": "share",
+          "match": "exercise price of $18.75 per share",
+          "excerpt": "chase 22,215 shares of Common Stock, representing 5% of the shares of Common Stock purchased at the closing of the offering, for an aggregate purchase price of $100.00, at an exercise price of $18.75 per share, which is equal to 125% of the public offering price. The holders of the warrants may exercise the warrants by making a cash"
+        },
+        {
+          "kind": "exercise price",
+          "price": "21.20",
+          "unit": "share",
+          "match": "exercise price of $21.20 per share",
+          "excerpt": "ement, the Company issued to the investors unregistered warrants to purchase 266,700 shares of Common Stock, with each warrant exercisable for one share of Common Stock at an exercise price of $21.20 per share. The warrants are exercisable from six months from the date of issuance and will expire five years following the initial exe"
+        },
+        {
+          "kind": "exercise price",
+          "price": "28.125",
+          "unit": "share",
+          "match": "exercise price of $28.125 per share",
+          "excerpt": "chase 13,335 shares of Common Stock, representing 5% of the shares of Common Stock purchased at the closing of the offering, for an aggregate purchase price of $100.00, at an exercise price of $28.125 per share, which is equal to 125% of the public offering price. The holders of the warrants may exercise the warrants by making a cash"
+        },
+        {
+          "kind": "exercise price",
+          "price": "35.375",
+          "unit": "share",
+          "match": "exercise price of $35.375 per share",
+          "excerpt": "rchase 5,730 shares of Common Stock, representing 5% of the shares of Common Stock purchased at the closing of the offering, for an aggregate purchase price of $100.00, at an exercise price of $35.375 per share, which is equal to 125% of the public offering price. The holders of the warrants may exercise the warrants by making a cash"
+        }
+      ],
       "topics": [
         {
           "topic": "Warrants",
           "excerpt": ", par value $0.0001 per share (the “Common Stock”), of BioVie Inc. (the “Company”) issuable upon the exercise of common stock purchase warrants (the “Common Warrants”) issued to the Selling Stockholder in a private placement that closed on November 5, 2026 (the “Private Placement”), concurrently with our registered direct offering"
         },
         {
-          "topic": "Offering",
-          "excerpt": "“Company”) issuable upon the exercise of common stock purchase warrants (the “Common Warrants”) issued to the Selling Stockholder in a private placement that closed on November 5, 2026 (the “Private Placement”), concurrently with our registered direct offering of shares of Common Stock and pre-funded"
-        },
-        {
           "topic": "Convertible securities",
           "excerpt": "tion Schedule 14C 000-55292 July 13, 2018 Appendix A 3.4 Certificate of Designation of Preferences, Rights and Limitations of Series A Convertible Preferred Stock 8-K 000-55292 July 3, 2018 3.1 3.5 Certificate of Amendment to Articles of Incorporation S-1 333-231136 November 22, 2019 3.6 3.6 Certificate of Change 8-K 001-39015 August 1, 2024 3."
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "“Company”) issuable upon the exercise of common stock purchase warrants (the “Common Warrants”) issued to the Selling Stockholder in a private placement that closed on November 5, 2026 (the “Private Placement”), concurrently with our registered direct offering of shares of Common Stock and pre-funded warrants pursuant to a securities purcha"
         },
         {
           "topic": "Resale",
           "excerpt": "“Initial Exercise Date”), and will expire on the five-year anniversary of the Initial Exercise Date. We are registering the offer and resale of the Shares to satisfy the registration rights we granted to the Selling Stockholder under the Purchase Agreement. We will not receive any proceeds from the sale of the Shares by the Selling"
         }
       ],
-      "amounts": []
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $4.74 million",
+          "excerpt": "es Act”), and/or Rule 506(b) promulgated thereunder. The Registered Direct Offering and the Private Placement closed on November 5, 2026. We received aggregate gross proceeds of approximately $4.74 million, before deducting placement agent fees and other offering expenses payable by us, and excluding any proceeds from the exercise of the Pre-Funded Warr"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $5.04 million",
+          "excerpt": "of the Common Warrants for cash, we will receive the exercise price paid by the holder. If all of the Common Warrants were exercised for cash, we would receive gross proceeds of approximately $5.04 million. We cannot assure you that any of the Common Warrants will be exercised or, if exercised, the quantity that will be exercised or the period in which"
+        }
+      ]
     },
     {
       "accession": "0001520138-26-000471",
@@ -71,7 +139,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000471/0001520138-26-000471-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000471/bivi-20261110_8k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
@@ -230,7 +298,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000450/0001520138-26-000450-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000450/bivi-424b5.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

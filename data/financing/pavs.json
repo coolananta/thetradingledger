@@ -3,11 +3,11 @@
   "ticker": "PAVS",
   "cik": 1751876,
   "company": "Paranovus Entertainment Technology Ltd.",
-  "snapshot_checked_at": "2026-12-06T16:15:56+00:00",
+  "snapshot_checked_at": "2026-12-08T14:17:48+00:00",
   "counts": {
-    "primary": 4,
+    "primary": 5,
     "excerpt": 3,
-    "metadata": 18
+    "metadata": 17
   },
   "term_count": 3,
   "topics": [
@@ -19,7 +19,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-12-03",
-  "amount_count": 7,
+  "amount_count": 10,
   "records": [
     {
       "accession": "0001929980-26-000616",
@@ -254,10 +254,47 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000246/0001929980-26-000246-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000246/pavs_424b5.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
-      "amounts": []
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "agent or principal. Sales of our Class A Ordinary Shares, if any, under this prospectus supplement may be made in sales deemed to be “at the market offerings” as defined in Rule 415 promulgated under the Securities Act of 1933, as amended (the “Securities Act”). AC Sunshine is not required to sell any specific number or dollar amount of securit"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "ness 3 Risk Factors 11 Use of Proceeds 11 Dilution 11 Description of Share Capital 11 Description of Debt Securities 18 Description of Warrants 23 Description of Rights 24 Description of Units 25 Plan of Distribution 26 Legal Matters 29 Experts 29 Financial Information 29 Information Incorporated by Reference 29 Where You Can Find"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "icient funds for our current and future operating plans. To the extent that additional capital is raised through the sale of equity or convertible debt securities, the issuance of those securities could result in further dilution to the holders of our Ordinary Shares. S-8 Table of Contents PLAN OF DISTRIBUTION We have entered into the Sale"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "our business, financial condition, operating results and cash flow. Investors in this offering will incur immediate dilution from the public offering price. Because the offering price of the Class A Ordinary Shares being offered is higher than the book value per Class A Ordinary Share, you will suffer immediate dilution in the net tangib"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "September 13, 2024, the Company filed a Form F-3 registration statement, which became effective on September 27, 2024, to register the resale of up to an aggregate of 60,000,000 Class A ordinary shares, par value $0.01 per share, by the investors from the offering that closed on August 7, 2024. On September 30, 2024 and January 13,"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Stated offering/program ceiling",
+          "match": "aggregate sales price of up to $194,999,999.75",
+          "excerpt": "uture events or otherwise, after the date of this prospectus. S-6 Table of Contents USE OF PROCEEDS We may issue and sell our Class A Ordinary Shares having an aggregate sales price of up to $194,999,999.75 from time to time. Because there is no minimum offering amount required as a condition to close this offering, the actual total public offering amoun"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "net proceeds of $14.8 million",
+          "excerpt": ". After giving effect to (i) the issuance and sale of 5,880,052 Class A Ordinary Shares pursuant to the sales agreement with A.G.P. dated October 28, 2025, for net proceeds of $14.8 million; and (ii) the issuance of 1,190,477 Class A Ordinary Shares pursuant to a certain securities purchase agreement dated March 24, 2025 and warrant agre"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "net proceeds of $4,540,000",
+          "excerpt": "of 1,190,477 Class A Ordinary Shares pursuant to a certain securities purchase agreement dated March 24, 2025 and warrant agreements dated March 25, 2026, for net proceeds of $4,540,000, our adjusted net tangible book value on September 30, 2025 was approximately $20.6 million, or $0.99 per Class A Ordinary Share. After giving effect"
+        }
+      ]
     },
     {
       "accession": "0001929980-26-000207",

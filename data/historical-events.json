@@ -1551,6 +1551,17 @@
     "accession": "0001213900-26-077268"
   },
   {
+    "id": "318306:0001493152-26-032852:prospectus",
+    "cik": 318306,
+    "ticker": "ABEO",
+    "date": "2026-07-10",
+    "group": "prospectus",
+    "form": "424B3",
+    "detail": "Prospectus filing; not proof of a completed offering.",
+    "source": "https://www.sec.gov/Archives/edgar/data/318306/000149315226032852/0001493152-26-032852-index.html",
+    "accession": "0001493152-26-032852"
+  },
+  {
     "id": "1117057:0001213900-26-077727:prospectus",
     "cik": 1117057,
     "ticker": "PLAG",
@@ -3432,6 +3443,17 @@
     "accession": "9999999995-26-003576"
   },
   {
+    "id": "318306:0001493152-26-053066:registration",
+    "cik": 318306,
+    "ticker": "ABEO",
+    "date": "2026-11-18",
+    "group": "registration",
+    "form": "S-3",
+    "detail": "Registration filing or amendment.",
+    "source": "https://www.sec.gov/Archives/edgar/data/318306/000149315226053066/0001493152-26-053066-index.html",
+    "accession": "0001493152-26-053066"
+  },
+  {
     "id": "1390478:0001104659-26-130132:prospectus",
     "cik": 1390478,
     "ticker": "SLS",
@@ -3795,6 +3817,17 @@
     "accession": "0001493152-26-054462"
   },
   {
+    "id": "318306:9999999995-26-003644:effect",
+    "cik": 318306,
+    "ticker": "ABEO",
+    "date": "2026-11-27",
+    "group": "effect",
+    "form": "EFFECT",
+    "detail": "Notice of effectiveness; not proof of issuance.",
+    "source": "https://www.sec.gov/Archives/edgar/data/318306/999999999526003644/9999999995-26-003644-index.html",
+    "accession": "9999999995-26-003644"
+  },
+  {
     "id": "1944902:9999999995-26-003649:effect",
     "cik": 1944902,
     "ticker": "OMH",
@@ -3958,5 +3991,82 @@
     "detail": "Notice of effectiveness; not proof of issuance.",
     "source": "https://www.sec.gov/Archives/edgar/data/1712762/999999999526003696/9999999995-26-003696-index.html",
     "accession": "9999999995-26-003696"
+  },
+  {
+    "id": "832489:9999999995-26-003714:effect",
+    "cik": 832489,
+    "ticker": "GOVX",
+    "date": "2026-12-04",
+    "group": "effect",
+    "form": "EFFECT",
+    "detail": "Notice of effectiveness; not proof of issuance.",
+    "source": "https://www.sec.gov/Archives/edgar/data/832489/999999999526003714/9999999995-26-003714-index.html",
+    "accession": "9999999995-26-003714"
+  },
+  {
+    "id": "1527541:0001527541-26-000479:prospectus",
+    "cik": 1527541,
+    "ticker": "WHLR",
+    "date": "2026-12-07",
+    "group": "prospectus",
+    "form": "424B3",
+    "detail": "Prospectus filing; not proof of a completed offering.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000479/0001527541-26-000479-index.html",
+    "accession": "0001527541-26-000479"
+  },
+  {
+    "id": "1527541:0001527541-26-000481:prospectus",
+    "cik": 1527541,
+    "ticker": "WHLR",
+    "date": "2026-12-07",
+    "group": "prospectus",
+    "form": "424B3",
+    "detail": "Prospectus filing; not proof of a completed offering.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000481/0001527541-26-000481-index.html",
+    "accession": "0001527541-26-000481"
+  },
+  {
+    "id": "1527541:0001527541-26-000483:prospectus",
+    "cik": 1527541,
+    "ticker": "WHLR",
+    "date": "2026-12-07",
+    "group": "prospectus",
+    "form": "424B3",
+    "detail": "Prospectus filing; not proof of a completed offering.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000483/0001527541-26-000483-index.html",
+    "accession": "0001527541-26-000483"
+  },
+  {
+    "id": "1687277:0001213900-26-127079:prospectus",
+    "cik": 1687277,
+    "ticker": "RETO",
+    "date": "2026-12-07",
+    "group": "prospectus",
+    "form": "424B5",
+    "detail": "Prospectus filing; not proof of a completed offering.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026127079/0001213900-26-127079-index.html",
+    "accession": "0001213900-26-127079"
+  },
+  {
+    "id": "832489:0001185185-26-005817:prospectus",
+    "cik": 832489,
+    "ticker": "GOVX",
+    "date": "2026-12-07",
+    "group": "prospectus",
+    "form": "424B4",
+    "detail": "Prospectus filing; not proof of a completed offering.",
+    "source": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005817/0001185185-26-005817-index.html",
+    "accession": "0001185185-26-005817"
+  },
+  {
+    "id": "1888014:0001213900-26-127410:prospectus",
+    "cik": 1888014,
+    "ticker": "AKAN",
+    "date": "2026-12-08",
+    "group": "prospectus",
+    "form": "424B4",
+    "detail": "Prospectus filing; not proof of a completed offering.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026127410/0001213900-26-127410-index.html",
+    "accession": "0001213900-26-127410"
   }
 ]

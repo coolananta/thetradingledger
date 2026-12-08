@@ -1,5 +1,37 @@
 [
   {
+    "ticker": "AKAN",
+    "date": "2026-12-08",
+    "kind": "Warrants",
+    "detail": "Common Shares, typically as a result of the sale into the market of registered Common Shares upon the conversion of outstanding convertible promissory notes or warrants. Nasdaq Stockholders Equity & Periodic Filing Requirement On May 20, 2026, the Company received a notification of non-compliance from the Listing Qualifications Department of Nasdaq, notifying the Company that it was not in compl",
+    "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026127410/ea0314639-424b4_akanda.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "RETO",
+    "date": "2026-12-07",
+    "kind": "Warrants",
+    "detail": "e offer and sale of (i) 350,000 Class A share of the Company, no par value per share (the “Class A Share”) and (ii) 4,650,000 pre-funded Class A share purchase warrants (the “Pre-Funded Warrants”) in lieu of Class A Shares, at a purchase price of $2.00 per share, and (iii) 5,000,000 Class A share purchase warrant (“Warrants”), at an exercise price of $11.55, in a registered direct offering (such",
+    "source": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026127279/ea0314671-6k_reto.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "RETO",
+    "date": "2026-12-07",
+    "kind": "Warrants",
+    "detail": "Registration No. 333-297016 PROSPECTUS SUPPLEMENT (To Prospectus Dated June 25, 2026) ReTo Eco-Solutions, Inc. 350,000 Class A Shares and 4,650,000 Pre-Funded Warrants to Purchase 4,650,000 Class A Shares in lieu thereof, and additional 5,000,000 Class A Shares, or Pre-Funded Warrants to Purchase Class A Shares in lieu thereof (for the Additional Allocation) Up to 5,000,000 Common Warrants and",
+    "source": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026127079/ea0314647-424b5_reto.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "GOVX",
+    "date": "2026-12-07",
+    "kind": "Warrants",
+    "detail": "4 Filed Pursuant to Rule 424(b)(4) Registration Nos. 333-299807 and 333-300445 PROSPECTUS GEOVAX LABS, INC. 287,552 Shares of Common Stock 1,448,653 Pre-Funded Warrants to Purchase up to 1,448,653 Shares of Common Stock 1,448,653 Shares of Common Stock Underlying the Pre-Funded Warrants We are offering 287,552 shares (the “Shares”) of common stock, par value $0.001 per share (the “Common Stock”)",
+    "source": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005817/govx424b4120726.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
     "ticker": "BFRG",
     "date": "2026-12-04",
     "kind": "Warrants",
@@ -400,6 +432,14 @@
     "evidence": "Unreviewed text match"
   },
   {
+    "ticker": "ABEO",
+    "date": "2026-11-18",
+    "kind": "Warrants",
+    "detail": "hasers signatory thereto (the “Securities Purchase Agreement”), and (iii) 1,600,043 shares of Common Stock issuable upon the exercise of outstanding pre-funded warrants to purchase shares of Common Stock (the “Pre-Funded Warrants”) issued to the applicable Selling Stockholders in connection with the closing of the Private Placement, as defined below (the “Pre-Funded Warrant Shares”). The shares",
+    "source": "https://www.sec.gov/Archives/edgar/data/318306/000149315226053066/forms-3.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
     "ticker": "SLS",
     "date": "2026-11-17",
     "kind": "Warrants",
@@ -741,6 +781,22 @@
     "kind": "Warrants",
     "detail": "— — 8,291 — 8,291 Stock-based compensation — — — — — — — — 2,074 — — 2,074 Currency translation adjustment — — — — — — — — — — ( 282 ) ( 282 ) Issuance of TEG Warrants (Note 15) — — — — — — — — 9,259 — — 9,259 Issuance of Class A Redeemable Preferred Stock, net of issuance costs (Note 14) 200,000 119,744 — — — — — — — — — — Accrued dividends on Class A Redeemable Preferred Stock — 551 — — — — —",
     "source": "https://www.sec.gov/Archives/edgar/data/2101698/000162828026072286/elmt-20261002.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "ABEO",
+    "date": "2026-11-09",
+    "kind": "Warrants",
+    "detail": "rent liabilities 27 128 Total current liabilities 27,707 29,570 Long-term operating lease liabilities 3,464 4,069 Long-term debt — 7,813 Deferred revenue 677 — Warrant liabilities 14,200 18,902 Total liabilities 46,048 60,354 Commitments and contingencies - - Stockholders’ equity: Preferred stock - $ 0.01 par value; authorized 2,000,000 shares; No shares issued and outstanding as of September 3",
+    "source": "https://www.sec.gov/Archives/edgar/data/318306/000149315226050738/form10-q.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "ABEO",
+    "date": "2026-11-09",
+    "kind": "Warrants",
+    "detail": "the private placement (the “Private Placement”) to the Purchasers of (i) 6,400,000 shares of Common Stock (the “Private Placement Shares”), and (ii) pre-funded warrants to purchase 1,600,043 shares of Common Stock (the “Pre-Funded Warrants”, and together with the Private Placement Shares, the “Private Placement Securities”), for an aggregate purchase price of approximately $30 million. Each Pre-",
+    "source": "https://www.sec.gov/Archives/edgar/data/318306/000149315226050606/form8-k.htm",
     "evidence": "Unreviewed text match"
   },
   {
@@ -1421,6 +1477,14 @@
     "kind": "Warrants",
     "detail": "mbol Name of each exchange on which registered Common Stock $0.00001 par value per share BFRG The Nasdaq Stock Market LLC (The Nasdaq Capital Market) Tradeable Warrants BFRGW The Nasdaq Stock Market LLC (The Nasdaq Capital Market) The number of shares of the registrant’s common stock issued and outstanding as of August 13, 2026 was 18,541,651 . Table of Contents BULLFROG AI HOLDINGS, INC. TABLE",
     "source": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026057121/bfrg-20260630.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "ABEO",
+    "date": "2026-08-13",
+    "kind": "Warrants",
+    "detail": "t liabilities 2 128 Total current liabilities 24,806 29,570 Long-term operating lease liabilities 3,604 4,069 Long-term debt 1,655 7,813 Deferred revenue 677 — Warrant liabilities 20,707 18,902 Total liabilities 51,449 60,354 Commitments and contingencies - - Stockholders’ equity: Preferred stock - $ 0.01 par value; authorized 2,000,000 shares; No shares issued and outstanding as of June 30, 20",
+    "source": "https://www.sec.gov/Archives/edgar/data/318306/000149315226037576/form10-q.htm",
     "evidence": "Unreviewed text match"
   },
   {

@@ -5,11 +5,11 @@
   "company": "IN8BIO, INC.",
   "snapshot_checked_at": "2026-12-06T16:16:08+00:00",
   "counts": {
-    "primary": 4,
+    "primary": 5,
     "excerpt": 2,
-    "metadata": 19
+    "metadata": 18
   },
-  "term_count": 14,
+  "term_count": 15,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -392,9 +392,30 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526031886/0001193125-26-031886-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526031886/d23459d424b3.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.0001",
+          "unit": "share",
+          "match": "exercise price of $0.0001 per share",
+          "excerpt": "stock in lieu of common stock, at the same price per share or pre-funded warrant, respectively, as at the Initial Closing. Pre-Funded Warrants Each Pre-Funded Warrant has an exercise price of $0.0001 per share, is exercisable immediately and is exercisable until the Pre-Funded Warrant is exercised in full. In lieu of making the cash"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "sisting of (i) 4,931,375 shares of our common stock (the “PIPE Shares”) and (ii) 9,452,677 shares of our common stock (the “Pre-Funded Warrant Shares”) issuable upon the exercise of outstanding pre-funded warrants to purchase shares of our common stock (the “Pre-Funded Warrants”) held by certain selling stockholders. We are not se"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "“selling stockholders”) of up to an aggregate of 14,384,052 shares of our common stock, par value $0.0001 per share, issued by us in a private placement on December 22, 2025, consisting of (i) 4,931,375 shares of our common stock (the “PIPE Shares”) and (ii) 9,452,677 shares of our common stock (the “Pre-Funded Warrant Shares”) issuable upo"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "ation No. 333-292830 PROSPECTUS 14,384,052 Shares of Common Stock This prospectus covers the offer and resale from time to time by the selling stockholders identified in this prospectus or their donees, pledgees, assignees, transferees, distributees or other successors-in-interest (the “selling stockholders”) of up to an aggregate of 14,384,05"
+        }
+      ],
       "amounts": []
     },
     {

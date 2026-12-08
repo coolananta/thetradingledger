@@ -3,20 +3,20 @@
   "ticker": "OFAL",
   "cik": 2036307,
   "company": "OFA Group",
-  "snapshot_checked_at": "2026-12-05T15:25:06+00:00",
+  "snapshot_checked_at": "2026-12-08T14:17:09+00:00",
   "counts": {
-    "primary": 2,
-    "excerpt": 4,
+    "primary": 4,
+    "excerpt": 2,
     "metadata": 19
   },
-  "term_count": 0,
+  "term_count": 1,
   "topics": [
     "Convertible securities",
     "Equity line",
     "Offering"
   ],
   "latest_evidence": "2026-11-23",
-  "amount_count": 0,
+  "amount_count": 2,
   "records": [
     {
       "accession": "0001493152-26-053817",
@@ -26,23 +26,42 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2036307/000149315226053817/0001493152-26-053817-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/2036307/000149315226053817/form10-q.htm",
       "stage": "Periodic report",
-      "coverage": "excerpt",
-      "terms": [],
-      "topics": [
+      "coverage": "primary",
+      "terms": [
         {
-          "topic": "Convertible securities",
-          "excerpt": "ivities: Purchases of property and equipment ( 141,908 ) ( 997,608 ) Capitalized internal-use software - ( 15,043,691 ) Advances under convertible note receivable ( 10,000 ) - Loan to seller of land purchase ( 31,384 ) - Payments for capitalized software development costs ( 8,793 ) - Net cash used in investing activities ( 192,085 ) ( 16,0"
-        },
+          "kind": "conversion price",
+          "price": "0.0963",
+          "unit": "share",
+          "match": "conversion price of $ 0.0963 per share",
+          "excerpt": "ng effect to the share consolidations), pursuant to the conversion, at a conversion price of $ 9.63 ($ 0.0963 per share before giving effect to the share consolidations). The conversion price of $ 0.0963 per share (before giving effect to the share consolidations) was deemed to be below the Floor Price of $ 0.20 per share, which was not"
+        }
+      ],
+      "topics": [
         {
           "topic": "Equity line",
           "excerpt": "2,108 ) - - 2,108 - - - - Adjustment to redemption value - - - - ( 47,258 ) - - - ( 47,258 ) Issuance of Class A Ordinary Shares under equity line of credit 160,000 16,000 - - 2,118,363 - - - 2,134,363 Issuance of Class A Ordinary Shares in settlement of commitment fee (Default Shares) and waiver of remaining commitment fee 30,000 3,000 - - 419"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "ivities: Purchases of property and equipment ( 141,908 ) ( 997,608 ) Capitalized internal-use software - ( 15,043,691 ) Advances under convertible note receivable ( 10,000 ) - Loan to seller of land purchase ( 31,384 ) - Payments for capitalized software development costs ( 8,793 ) - Net cash used in investing activities ( 192,085 ) ( 16,0"
         },
         {
           "topic": "Offering",
           "excerpt": "- 83,571 Shares to be issued for professional services - - - - - 800,000 - - 800,000 Issuance of Class A Ordinary Shares upon initial public offering, net of underwriting discounts and commissions and other issuance costs 43,125 4,313 - - 15,303,687 - - - 15,308,000 Deferred IPO costs reclassified to APIC - - - - ( 266,028 ) - - - ( 266,"
         }
       ],
-      "amounts": []
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $ 15 million",
+          "excerpt": "s, par value $ 0.10 per share, at a public offering price of $ 400.00 ($ 4.00 per share before giving effect to the share consolidations) per share, generating gross proceeds of $ 15 million, before deducting underwriting discounts and offering expenses. In connection with the IPO, the underwriters exercised their over-allotment option in"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $ 15.0 million",
+          "excerpt": "share consolidations) Ordinary Shares, at a public offering price of $ 400.00 ($ 4.00 per share before giving effect to the share consolidations), resulting in gross proceeds of approximately $ 15.0 million, before underwriting discounts and offering expenses. In connection with the IPO, the underwriters exercised their over-allotment option in full to p"
+        }
+      ]
     },
     {
       "accession": "0001493152-26-053600",
@@ -78,12 +97,16 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2036307/000149315226049292/0001493152-26-049292-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/2036307/000149315226049292/form8-k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
           "topic": "Convertible securities",
           "excerpt": ", LLC (“TriCore”), and a related Registration Rights Agreement, providing for the sale, at multiple closings, of up to 50,000 Series A Convertible Preferred Shares (the “Series A Preferred Shares”), with an aggregate stated value of up to $50,000,000, at a purchase price of $900 per share. The terms of the Series A Preferred Shares are set fort"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "01. Entry into a Material Definitive Agreement. As previously disclosed, on October 29, 2025, OFA Group (the “Company”) entered into a Securities Purchase Agreement (as amended, the “Purchase Agreement”) with Greentree Financial Group, Inc. (“Greentree”) and TriCore Foundation, LLC (“TriCore”), and a related Registration Rights Agreement, providing for"
         }
       ],
       "amounts": []

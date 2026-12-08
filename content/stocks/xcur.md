@@ -7,7 +7,7 @@
     "ticker": "XCUR",
     "cik": 1698530,
     "company": "EXICURE, INC.",
-    "checked_at": "2026-12-05T15:25:17+00:00",
+    "checked_at": "2026-12-08T14:17:24+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001698530.json",
     "shares_history": [
       {
@@ -305,7 +305,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1698530,
-    "checked_at": "2026-12-05T15:25:17+00:00",
+    "checked_at": "2026-12-08T14:17:24+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

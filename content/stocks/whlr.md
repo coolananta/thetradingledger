@@ -7,7 +7,7 @@
     "ticker": "WHLR",
     "cik": 1527541,
     "company": "Wheeler Real Estate Investment Trust, Inc.",
-    "checked_at": "2026-12-06T16:15:48+00:00",
+    "checked_at": "2026-12-08T14:17:41+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001527541.json",
     "shares_history": [
       {
@@ -96,6 +96,46 @@
       }
     ],
     "filings": [
+      {
+        "form": "8-K",
+        "filed": "2026-12-08",
+        "accession": "0001527541-26-000485",
+        "file_number": "001-35713",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000485/0001527541-26-000485-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000485/whlr-20261202.htm"
+      },
+      {
+        "form": "424B3",
+        "filed": "2026-12-07",
+        "accession": "0001527541-26-000483",
+        "file_number": "333-298634",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000483/0001527541-26-000483-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000483/a8-k2026annualmeeting.htm"
+      },
+      {
+        "form": "424B3",
+        "filed": "2026-12-07",
+        "accession": "0001527541-26-000481",
+        "file_number": "333-299965",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000481/0001527541-26-000481-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000481/a8-k2026annualmeeting.htm"
+      },
+      {
+        "form": "424B3",
+        "filed": "2026-12-07",
+        "accession": "0001527541-26-000479",
+        "file_number": "333-256699",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000479/0001527541-26-000479-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000479/a8-k2026annualmeeting.htm"
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-12-07",
+        "accession": "0001527541-26-000477",
+        "file_number": "001-35713",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000477/0001527541-26-000477-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000477/whlr-20261204.htm"
+      },
       {
         "form": "424B3",
         "filed": "2026-11-24",
@@ -255,46 +295,6 @@
         "file_number": "333-296944",
         "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000439/0001527541-26-000439-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000439/a8-kexchangenovember32026.htm"
-      },
-      {
-        "form": "424B3",
-        "filed": "2026-11-09",
-        "accession": "0001527541-26-000437",
-        "file_number": "333-256699",
-        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000437/0001527541-26-000437-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000437/a8-kexchangenovember32026.htm"
-      },
-      {
-        "form": "8-K",
-        "filed": "2026-11-09",
-        "accession": "0001527541-26-000435",
-        "file_number": "001-35713",
-        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000435/0001527541-26-000435-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000435/whlr-20261103.htm"
-      },
-      {
-        "form": "424B3",
-        "filed": "2026-11-06",
-        "accession": "0001527541-26-000433",
-        "file_number": "333-298634",
-        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000433/0001527541-26-000433-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000433/aredemptionupdatenovember5.htm"
-      },
-      {
-        "form": "424B3",
-        "filed": "2026-11-06",
-        "accession": "0001527541-26-000431",
-        "file_number": "333-296944",
-        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000431/0001527541-26-000431-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000431/aredemptionupdatenovember5.htm"
-      },
-      {
-        "form": "424B3",
-        "filed": "2026-11-06",
-        "accession": "0001527541-26-000429",
-        "file_number": "333-256699",
-        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000429/0001527541-26-000429-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000429/aredemptionupdatenovember5.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -317,7 +317,7 @@
     {
       "file_number": "333-299965",
       "status": "Effectiveness notice observed; current applicability unverified",
-      "latest_date": "2026-11-24",
+      "latest_date": "2026-12-07",
       "events": [
         {
           "form": "424B3",
@@ -348,20 +348,20 @@
           "filed": "2026-11-24",
           "accession": "0001527541-26-000473",
           "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000473/0001527541-26-000473-index.html"
+        },
+        {
+          "form": "424B3",
+          "filed": "2026-12-07",
+          "accession": "0001527541-26-000481",
+          "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000481/0001527541-26-000481-index.html"
         }
       ]
     },
     {
       "file_number": "333-298634",
       "status": "No registration or effectiveness notice in captured window",
-      "latest_date": "2026-11-24",
+      "latest_date": "2026-12-07",
       "events": [
-        {
-          "form": "424B3",
-          "filed": "2026-11-06",
-          "accession": "0001527541-26-000433",
-          "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000433/0001527541-26-000433-index.html"
-        },
         {
           "form": "424B3",
           "filed": "2026-11-09",
@@ -391,26 +391,20 @@
           "filed": "2026-11-24",
           "accession": "0001527541-26-000475",
           "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000475/0001527541-26-000475-index.html"
+        },
+        {
+          "form": "424B3",
+          "filed": "2026-12-07",
+          "accession": "0001527541-26-000483",
+          "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000483/0001527541-26-000483-index.html"
         }
       ]
     },
     {
       "file_number": "333-256699",
       "status": "No registration or effectiveness notice in captured window",
-      "latest_date": "2026-11-24",
+      "latest_date": "2026-12-07",
       "events": [
-        {
-          "form": "424B3",
-          "filed": "2026-11-06",
-          "accession": "0001527541-26-000429",
-          "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000429/0001527541-26-000429-index.html"
-        },
-        {
-          "form": "424B3",
-          "filed": "2026-11-09",
-          "accession": "0001527541-26-000437",
-          "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000437/0001527541-26-000437-index.html"
-        },
         {
           "form": "424B3",
           "filed": "2026-11-18",
@@ -434,6 +428,12 @@
           "filed": "2026-11-24",
           "accession": "0001527541-26-000471",
           "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000471/0001527541-26-000471-index.html"
+        },
+        {
+          "form": "424B3",
+          "filed": "2026-12-07",
+          "accession": "0001527541-26-000479",
+          "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000479/0001527541-26-000479-index.html"
         }
       ]
     },
@@ -442,12 +442,6 @@
       "status": "No registration or effectiveness notice in captured window",
       "latest_date": "2026-11-18",
       "events": [
-        {
-          "form": "424B3",
-          "filed": "2026-11-06",
-          "accession": "0001527541-26-000431",
-          "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000431/0001527541-26-000431-index.html"
-        },
         {
           "form": "424B3",
           "filed": "2026-11-09",
@@ -466,7 +460,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1527541,
-    "checked_at": "2026-12-06T16:15:48+00:00",
+    "checked_at": "2026-12-08T14:17:41+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -799,6 +793,34 @@
     "metrics": {},
     "events": [
       {
+        "filed": "2026-12-08",
+        "form": "8-K",
+        "accession": "0001527541-26-000485",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000485/whlr-20261202.htm",
+        "items": [
+          {
+            "code": "3.02",
+            "label": "Unregistered sales of equity securities"
+          },
+          {
+            "code": "8.01",
+            "label": "Other events"
+          }
+        ]
+      },
+      {
+        "filed": "2026-12-07",
+        "form": "8-K",
+        "accession": "0001527541-26-000477",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000477/whlr-20261204.htm",
+        "items": [
+          {
+            "code": "5.07",
+            "label": "Submission of matters to vote"
+          }
+        ]
+      },
+      {
         "filed": "2026-11-24",
         "form": "8-K",
         "accession": "0001527541-26-000469",
@@ -869,21 +891,255 @@
             "label": "Unregistered sales of equity securities"
           }
         ]
-      },
-      {
-        "filed": "2026-11-09",
-        "form": "8-K",
-        "accession": "0001527541-26-000435",
-        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000435/whlr-20261103.htm",
-        "items": [
-          {
-            "code": "3.02",
-            "label": "Unregistered sales of equity securities"
-          }
-        ]
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-12-08",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000485/whlr-20261202.htm",
+        "accession": "0001527541-26-000485",
+        "file_number": "001-35713",
+        "hits": [
+          {
+            "excerpt": "on which registered Common Stock, $0.01 par value per share WHLR Nasdaq Capital Market Series B Preferred Stock WHLRP Nasdaq Capital Market Series D Cumulative Convertible Preferred Stock WHLRD Nasdaq Capital Market 7.00% Subordinated Convertible Notes due 2031 WHLRL Nasdaq Capital Market Item 3.02 Unregistered Sales of Equity Securities On December 2, 2026, Wheeler Real Estate Investment Trust, Inc. (the “C",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ital Market Series B Preferred Stock WHLRP Nasdaq Capital Market Series D Cumulative Convertible Preferred Stock WHLRD Nasdaq Capital Market 7.00% Subordinated Convertible Notes due 2031 WHLRL Nasdaq Capital Market Item 3.02 Unregistered Sales of Equity Securities On December 2, 2026, Wheeler Real Estate Investment Trust, Inc. (the “Company”) agreed to issue an aggregate amount of 1,251,310 shares of its",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-12-07",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000483/a8-k2026annualmeeting.htm",
+        "accession": "0001527541-26-000483",
+        "file_number": "333-298634",
+        "hits": [
+          {
+            "excerpt": "on which registered Common Stock, $0.01 par value per share WHLR Nasdaq Capital Market Series B Preferred Stock WHLRP Nasdaq Capital Market Series D Cumulative Convertible Preferred Stock WHLRD Nasdaq Capital Market 7.00% Subordinated Convertible Notes due 2031 WHLRL Nasdaq Capital Market Item 5.07. Submission of Matters to a Vote of Security Holders The 2026 Annual Meeting of Stockholders (the “Annual Meeti",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ital Market Series B Preferred Stock WHLRP Nasdaq Capital Market Series D Cumulative Convertible Preferred Stock WHLRD Nasdaq Capital Market 7.00% Subordinated Convertible Notes due 2031 WHLRL Nasdaq Capital Market Item 5.07. Submission of Matters to a Vote of Security Holders The 2026 Annual Meeting of Stockholders (the “Annual Meeting”) of Wheeler Real Estate Investment Trust, Inc. (the “Company”) was",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-12-07",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000483/a8-k2026annualmeeting.htm",
+        "accession": "0001527541-26-000483",
+        "file_number": "333-298634",
+        "hits": [
+          {
+            "excerpt": "of up to 710,466 shares of Series B Preferred Stock, without par value (the “ Series B Preferred Stock ”), of Wheeler Real Estate Investment Trust, Inc. by the selling stockholders identified in the Prospectus. Terms used but not defined in this Prospectus Supplement have the meanings ascribed to them in the Prospectus. We have attached to this Prospectus Supplement our Current Report on Form 8-K filed on D",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-12-07",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000483/a8-k2026annualmeeting.htm",
+        "accession": "0001527541-26-000483",
+        "file_number": "333-298634",
+        "hits": [
+          {
+            "excerpt": "ults were as follows: Votes For Votes Against Abstentions Broker Non-Votes 733,449 8,142 5,525 186,856 Proposal 4: Authorize the Board of Directors to Effect a Reverse Stock Split of the Company's Common Stock from January 1, 2027 through January 31, 2027 The Company’s stockholders authorized the Board of Directors to effect, in its sole discretion, a reverse stock split of the Company’s outstanding Common",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "'s Common Stock from January 1, 2027 through January 31, 2027 The Company’s stockholders authorized the Board of Directors to effect, in its sole discretion, a reverse stock split of the Company’s outstanding Common Stock at an exchange ratio between one-for-two and one-for-100, and at any time from January 1, 2027 through January 31, 2027, pursuant to an amendment to the Company’s charter, and the voting",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-12-07",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000483/a8-k2026annualmeeting.htm",
+        "accession": "0001527541-26-000483",
+        "file_number": "333-298634",
+        "hits": [
+          {
+            "excerpt": "ults were as follows: Votes For Votes Against Abstentions Broker Non-Votes 733,449 8,142 5,525 186,856 Proposal 4: Authorize the Board of Directors to Effect a Reverse Stock Split of the Company's Common Stock from January 1, 2027 through January 31, 2027 The Company’s stockholders authorized the Board of Directors to effect, in its sole discretion, a reverse stock split of the Company’s outstanding Common",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-12-07",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000481/a8-k2026annualmeeting.htm",
+        "accession": "0001527541-26-000481",
+        "file_number": "333-299965",
+        "hits": [
+          {
+            "excerpt": "on which registered Common Stock, $0.01 par value per share WHLR Nasdaq Capital Market Series B Preferred Stock WHLRP Nasdaq Capital Market Series D Cumulative Convertible Preferred Stock WHLRD Nasdaq Capital Market 7.00% Subordinated Convertible Notes due 2031 WHLRL Nasdaq Capital Market Item 5.07. Submission of Matters to a Vote of Security Holders The 2026 Annual Meeting of Stockholders (the “Annual Meeti",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ital Market Series B Preferred Stock WHLRP Nasdaq Capital Market Series D Cumulative Convertible Preferred Stock WHLRD Nasdaq Capital Market 7.00% Subordinated Convertible Notes due 2031 WHLRL Nasdaq Capital Market Item 5.07. Submission of Matters to a Vote of Security Holders The 2026 Annual Meeting of Stockholders (the “Annual Meeting”) of Wheeler Real Estate Investment Trust, Inc. (the “Company”) was",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-12-07",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000481/a8-k2026annualmeeting.htm",
+        "accession": "0001527541-26-000481",
+        "file_number": "333-299965",
+        "hits": [
+          {
+            "excerpt": "ults were as follows: Votes For Votes Against Abstentions Broker Non-Votes 733,449 8,142 5,525 186,856 Proposal 4: Authorize the Board of Directors to Effect a Reverse Stock Split of the Company's Common Stock from January 1, 2027 through January 31, 2027 The Company’s stockholders authorized the Board of Directors to effect, in its sole discretion, a reverse stock split of the Company’s outstanding Common",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "'s Common Stock from January 1, 2027 through January 31, 2027 The Company’s stockholders authorized the Board of Directors to effect, in its sole discretion, a reverse stock split of the Company’s outstanding Common Stock at an exchange ratio between one-for-two and one-for-100, and at any time from January 1, 2027 through January 31, 2027, pursuant to an amendment to the Company’s charter, and the voting",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-12-07",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000481/a8-k2026annualmeeting.htm",
+        "accession": "0001527541-26-000481",
+        "file_number": "333-299965",
+        "hits": [
+          {
+            "excerpt": "ults were as follows: Votes For Votes Against Abstentions Broker Non-Votes 733,449 8,142 5,525 186,856 Proposal 4: Authorize the Board of Directors to Effect a Reverse Stock Split of the Company's Common Stock from January 1, 2027 through January 31, 2027 The Company’s stockholders authorized the Board of Directors to effect, in its sole discretion, a reverse stock split of the Company’s outstanding Common",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-12-07",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000479/a8-k2026annualmeeting.htm",
+        "accession": "0001527541-26-000479",
+        "file_number": "333-256699",
+        "hits": [
+          {
+            "excerpt": "pectus ”), relating to the issuance from time to time by Wheeler Real Estate Investment Trust, Inc. of our Series B Preferred Stock and our Series D Cumulative Convertible Preferred Stock as interest payment on our 7.00% Subordinated Convertible Notes due 2031. Terms used but not defined in this Prospectus Supplement have the meanings ascribed to them in the Prospectus. We have attached to this Prospectus Su",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "te Investment Trust, Inc. of our Series B Preferred Stock and our Series D Cumulative Convertible Preferred Stock as interest payment on our 7.00% Subordinated Convertible Notes due 2031. Terms used but not defined in this Prospectus Supplement have the meanings ascribed to them in the Prospectus. We have attached to this Prospectus Supplement our Current Report on Form 8-K filed on December 7, 2026. The",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-12-07",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000479/a8-k2026annualmeeting.htm",
+        "accession": "0001527541-26-000479",
+        "file_number": "333-256699",
+        "hits": [
+          {
+            "excerpt": "ults were as follows: Votes For Votes Against Abstentions Broker Non-Votes 733,449 8,142 5,525 186,856 Proposal 4: Authorize the Board of Directors to Effect a Reverse Stock Split of the Company's Common Stock from January 1, 2027 through January 31, 2027 The Company’s stockholders authorized the Board of Directors to effect, in its sole discretion, a reverse stock split of the Company’s outstanding Common",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "'s Common Stock from January 1, 2027 through January 31, 2027 The Company’s stockholders authorized the Board of Directors to effect, in its sole discretion, a reverse stock split of the Company’s outstanding Common Stock at an exchange ratio between one-for-two and one-for-100, and at any time from January 1, 2027 through January 31, 2027, pursuant to an amendment to the Company’s charter, and the voting",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-12-07",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000479/a8-k2026annualmeeting.htm",
+        "accession": "0001527541-26-000479",
+        "file_number": "333-256699",
+        "hits": [
+          {
+            "excerpt": "ults were as follows: Votes For Votes Against Abstentions Broker Non-Votes 733,449 8,142 5,525 186,856 Proposal 4: Authorize the Board of Directors to Effect a Reverse Stock Split of the Company's Common Stock from January 1, 2027 through January 31, 2027 The Company’s stockholders authorized the Board of Directors to effect, in its sole discretion, a reverse stock split of the Company’s outstanding Common",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-12-07",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000477/whlr-20261204.htm",
+        "accession": "0001527541-26-000477",
+        "file_number": "001-35713",
+        "hits": [
+          {
+            "excerpt": "on which registered Common Stock, $0.01 par value per share WHLR Nasdaq Capital Market Series B Preferred Stock WHLRP Nasdaq Capital Market Series D Cumulative Convertible Preferred Stock WHLRD Nasdaq Capital Market 7.00% Subordinated Convertible Notes due 2031 WHLRL Nasdaq Capital Market Item 5.07. Submission of Matters to a Vote of Security Holders The 2026 Annual Meeting of Stockholders (the “Annual Meeti",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ital Market Series B Preferred Stock WHLRP Nasdaq Capital Market Series D Cumulative Convertible Preferred Stock WHLRD Nasdaq Capital Market 7.00% Subordinated Convertible Notes due 2031 WHLRL Nasdaq Capital Market Item 5.07. Submission of Matters to a Vote of Security Holders The 2026 Annual Meeting of Stockholders (the “Annual Meeting”) of Wheeler Real Estate Investment Trust, Inc. (the “Company”) was",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-12-07",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000477/whlr-20261204.htm",
+        "accession": "0001527541-26-000477",
+        "file_number": "001-35713",
+        "hits": [
+          {
+            "excerpt": "ults were as follows: Votes For Votes Against Abstentions Broker Non-Votes 733,449 8,142 5,525 186,856 Proposal 4: Authorize the Board of Directors to Effect a Reverse Stock Split of the Company's Common Stock from January 1, 2027 through January 31, 2027 The Company’s stockholders authorized the Board of Directors to effect, in its sole discretion, a reverse stock split of the Company’s outstanding Common",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "'s Common Stock from January 1, 2027 through January 31, 2027 The Company’s stockholders authorized the Board of Directors to effect, in its sole discretion, a reverse stock split of the Company’s outstanding Common Stock at an exchange ratio between one-for-two and one-for-100, and at any time from January 1, 2027 through January 31, 2027, pursuant to an amendment to the Company’s charter, and the voting",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-12-07",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000477/whlr-20261204.htm",
+        "accession": "0001527541-26-000477",
+        "file_number": "001-35713",
+        "hits": [
+          {
+            "excerpt": "ults were as follows: Votes For Votes Against Abstentions Broker Non-Votes 733,449 8,142 5,525 186,856 Proposal 4: Authorize the Board of Directors to Effect a Reverse Stock Split of the Company's Common Stock from January 1, 2027 through January 31, 2027 The Company’s stockholders authorized the Board of Directors to effect, in its sole discretion, a reverse stock split of the Company’s outstanding Common",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "Convertible securities",
@@ -1282,7 +1538,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 11
   },
   "reviewed_context": [
     {

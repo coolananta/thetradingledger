@@ -1,7 +1,7 @@
 {
   "ticker": "BFRG",
   "cik": 1829247,
-  "snapshot": "2026-12-06T16:15:47+00:00",
+  "snapshot": "2026-12-08T14:17:39+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
@@ -37,6 +37,12 @@
       "form": "424B3",
       "source": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226032150/form424b3.htm",
       "excerpt": "ing requirements. Notably, at a Special Meeting of Stockholders in October 2025, the Company received stockholder approval to effect a reverse stock split at a ratio of not less than 1-to-2 and not more than 1-to-15, such ratio and timing to be determined in the discretion of the Company’s Board of Directors. The Company intends to monitor th"
+    },
+    {
+      "filed": "2025-12-01",
+      "form": "424B3",
+      "source": "https://www.sec.gov/Archives/edgar/data/1829247/000149315225025570/form424b3.htm",
+      "excerpt": "2025 at 10:00 a.m. Eastern Time (the “Special Meeting”). At the Special Meeting, the stockholders will vote on a proposal to approve a reverse stock split of the Company’s common stock at a ratio of not less than 1-to-2 and not more than 1-to-15. If the reverse stock split is approved at the Special Meeting, the final ratio will be determined"
     }
   ],
   "variable": [],

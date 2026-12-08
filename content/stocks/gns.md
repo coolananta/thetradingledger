@@ -7,7 +7,7 @@
     "ticker": "GNS",
     "cik": 1847806,
     "company": "Genius Group Ltd",
-    "checked_at": "2026-12-05T15:25:12+00:00",
+    "checked_at": "2026-12-08T14:17:15+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001847806.json",
     "shares_history": [
       {
@@ -47,6 +47,14 @@
       }
     ],
     "filings": [
+      {
+        "form": "6-K",
+        "filed": "2026-12-08",
+        "accession": "0001493152-26-055770",
+        "file_number": "001-41353",
+        "url": "https://www.sec.gov/Archives/edgar/data/1847806/000149315226055770/0001493152-26-055770-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1847806/000149315226055770/form6-k.htm"
+      },
       {
         "form": "6-K",
         "filed": "2026-11-20",
@@ -242,14 +250,6 @@
         "file_number": "333-288534",
         "url": "https://www.sec.gov/Archives/edgar/data/1847806/000149315226017010/0001493152-26-017010-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/1847806/000149315226017010/form424b5.htm"
-      },
-      {
-        "form": "6-K",
-        "filed": "2026-04-06",
-        "accession": "0001493152-26-015338",
-        "file_number": "001-41353",
-        "url": "https://www.sec.gov/Archives/edgar/data/1847806/000149315226015338/0001493152-26-015338-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1847806/000149315226015338/form6-k.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -311,7 +311,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1847806,
-    "checked_at": "2026-12-05T15:25:12+00:00",
+    "checked_at": "2026-12-08T14:17:15+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -653,6 +653,13 @@
     },
     "events": [
       {
+        "filed": "2026-12-08",
+        "form": "6-K",
+        "accession": "0001493152-26-055770",
+        "url": "https://www.sec.gov/Archives/edgar/data/1847806/000149315226055770/form6-k.htm",
+        "items": []
+      },
+      {
         "filed": "2026-11-20",
         "form": "6-K",
         "accession": "0001493152-26-053384",
@@ -777,13 +784,6 @@
         "accession": "0001493152-26-018594",
         "url": "https://www.sec.gov/Archives/edgar/data/1847806/000149315226018594/form6-k.htm",
         "items": []
-      },
-      {
-        "filed": "2026-04-06",
-        "form": "6-K",
-        "accession": "0001493152-26-015338",
-        "url": "https://www.sec.gov/Archives/edgar/data/1847806/000149315226015338/form6-k.htm",
-        "items": []
       }
     ],
     "evidence": [
@@ -803,7 +803,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "reviewed_context": [],
   "seo_noindex": true

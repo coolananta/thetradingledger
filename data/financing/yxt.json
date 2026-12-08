@@ -5,8 +5,8 @@
   "company": "YXT.COM GROUP HOLDING Ltd",
   "snapshot_checked_at": "2026-12-06T16:16:02+00:00",
   "counts": {
-    "primary": 4,
-    "excerpt": 2,
+    "primary": 5,
+    "excerpt": 1,
     "metadata": 19
   },
   "term_count": 2,
@@ -106,7 +106,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926092688/0001104659-26-092688-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926092688/tm2622534d1_6k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {

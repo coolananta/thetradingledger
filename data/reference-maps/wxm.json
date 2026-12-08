@@ -1,7 +1,7 @@
 {
   "ticker": "WXM",
   "cik": 1979610,
-  "snapshot": "2026-12-05T15:24:59+00:00",
+  "snapshot": "2026-12-08T14:17:03+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
@@ -16,8 +16,8 @@
           "source": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001226/e7935_6k.htm",
           "filed": "2026-09-11",
           "form": "6-K",
-          "coverage": "excerpt",
-          "excerpt": "d issue to the Purchasers, in a registered direct offering (the “ Offering ”), 5,000,000 ordinary shares, par value $0.00001 per share, of the Company (the “ Shares ”), at an offering price of $1.10 per share. The Offering is expected to close on September 14, 2026. The Shares are offere",
+          "coverage": "primary",
+          "excerpt": "d issue to the Purchasers, in a registered direct offering (the “ Offering ”), 5,000,000 ordinary shares, par value $0.00001 per share, of the Company (the “ Shares ”), at an offering price of $1.10 per share. The Offering is expected to close on September 14, 2026. The Shares are offered and sold pursuant to the Company’s shelf re",
           "match": "offering price of $1.10 per share"
         }
       ]

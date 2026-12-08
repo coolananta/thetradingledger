@@ -3,10 +3,10 @@
   "ticker": "ELMT",
   "cik": 2101698,
   "company": "Elmet Group Co.",
-  "snapshot_checked_at": "2026-12-06T16:15:38+00:00",
+  "snapshot_checked_at": "2026-12-08T14:17:31+00:00",
   "counts": {
-    "primary": 4,
-    "excerpt": 4,
+    "primary": 5,
+    "excerpt": 3,
     "metadata": 17
   },
   "term_count": 6,
@@ -172,7 +172,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2101698/000162828026072288/0001628280-26-072288-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/2101698/000162828026072288/elmt-20261109.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

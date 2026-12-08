@@ -55,6 +55,22 @@
       ]
     },
     {
+      "price": "4.03",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526381149/apvo-august_2026-424b4.htm",
+          "filed": "2026-09-03",
+          "form": "424B4",
+          "coverage": "primary",
+          "excerpt": "uable upon the exercise of common warrants at an exercise price of $8.00 per share; and • 5,583,150 shares of common stock issuable upon the exercise of common warrants at an exercise price of $4.03 per share. 5 DESCRIPTION O F CAPITAL STOCK As of the date of this prospectus, our certificate of incorporation authorizes us to issue",
+          "match": "exercise price of $4.03 per share"
+        }
+      ]
+    },
+    {
       "price": "8",
       "unit": "share",
       "kind": "exercise price",
@@ -74,6 +90,14 @@
           "form": "S-1",
           "coverage": "primary",
           "excerpt": "ck issuable upon the exercise of common warrants at an exercise price of $11.70 per share; • 53,201 shares of common stock issuable upon the exercise of common warrants at an exercise price of $8.00 per share; • 2,805,372 shares of common stock issuable upon the exercise of common warrants at an exercise price of $0.48 per share; 6",
+          "match": "exercise price of $8.00 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526381149/apvo-august_2026-424b4.htm",
+          "filed": "2026-09-03",
+          "form": "424B4",
+          "coverage": "primary",
+          "excerpt": "ck issuable upon the exercise of common warrants at an exercise price of $11.70 per share; • 53,201 shares of common stock issuable upon the exercise of common warrants at an exercise price of $8.00 per share; and • 5,583,150 shares of common stock issuable upon the exercise of common warrants at an exercise price of $4.03 per shar",
           "match": "exercise price of $8.00 per share"
         }
       ]
@@ -99,6 +123,30 @@
           "coverage": "primary",
           "excerpt": "issuable upon the exercise of common warrants at an exercise price of $428.40 per share; • 414,276 shares of common stock issuable upon the exercise of common warrants at an exercise price of $11.70 per share; • 53,201 shares of common stock issuable upon the exercise of common warrants at an exercise price of $8.00 per share; • 2,",
           "match": "exercise price of $11.70 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526381149/apvo-august_2026-424b4.htm",
+          "filed": "2026-09-03",
+          "form": "424B4",
+          "coverage": "primary",
+          "excerpt": "issuable upon the exercise of common warrants at an exercise price of $428.40 per share; • 414,276 shares of common stock issuable upon the exercise of common warrants at an exercise price of $11.70 per share; • 53,201 shares of common stock issuable upon the exercise of common warrants at an exercise price of $8.00 per share; and",
+          "match": "exercise price of $11.70 per share"
+        }
+      ]
+    },
+    {
+      "price": "310.32",
+      "unit": "share",
+      "kind": "purchase price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526381149/apvo-august_2026-424b4.htm",
+          "filed": "2026-09-03",
+          "form": "424B4",
+          "coverage": "primary",
+          "excerpt": "direct offering (the April 22, 2025 Offering and together with the April 4, 2025 Offering, the “April 2025 Offerings”), in which we issued 6,455 shares of common stock at a 7 purchase price of $310.32 per share. We received $2.0 million in gross proceeds less total issuance costs of $0.2 million. We did not issue any common warrants",
+          "match": "purchase price of $310.32 per share"
         }
       ]
     },
@@ -120,6 +168,14 @@
           "source": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526470268/apvo-20261120.htm",
           "filed": "2026-11-20",
           "form": "S-1",
+          "coverage": "primary",
+          "excerpt": "issuable upon the exercise of common warrants at an exercise price of $17,982.00 per share; • 7,700 shares of common stock issuable upon the exercise of common warrants at an exercise price of $428.40 per share; • 414,276 shares of common stock issuable upon the exercise of common warrants at an exercise price of $11.70 per share; •",
+          "match": "exercise price of $428.40 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526381149/apvo-august_2026-424b4.htm",
+          "filed": "2026-09-03",
+          "form": "424B4",
           "coverage": "primary",
           "excerpt": "issuable upon the exercise of common warrants at an exercise price of $17,982.00 per share; • 7,700 shares of common stock issuable upon the exercise of common warrants at an exercise price of $428.40 per share; • 414,276 shares of common stock issuable upon the exercise of common warrants at an exercise price of $11.70 per share; •",
           "match": "exercise price of $428.40 per share"
@@ -147,6 +203,14 @@
           "coverage": "primary",
           "excerpt": "se of Series A-1 and Series A-2 common warrants at an exercise price of $136,555.20 per share; • 56 shares of common stock issuable upon the exercise of common warrants at an exercise price of $3,096.00 per share; • 11 shares of common stock issuable upon the exercise of common warrants at an exercise price of $17,982.00 per share; • 7",
           "match": "exercise price of $3,096.00 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526381149/apvo-august_2026-424b4.htm",
+          "filed": "2026-09-03",
+          "form": "424B4",
+          "coverage": "primary",
+          "excerpt": "se of Series A-1 and Series A-2 common warrants at an exercise price of $136,555.20 per share; • 56 shares of common stock issuable upon the exercise of common warrants at an exercise price of $3,096.00 per share; • 11 shares of common stock issuable upon the exercise of common warrants at an exercise price of $17,982.00 per share; • 7",
+          "match": "exercise price of $3,096.00 per share"
         }
       ]
     },
@@ -171,6 +235,14 @@
           "coverage": "primary",
           "excerpt": "ock issuable upon the exercise of common warrants at an exercise price of $3,096.00 per share; • 11 shares of common stock issuable upon the exercise of common warrants at an exercise price of $17,982.00 per share; • 7,700 shares of common stock issuable upon the exercise of common warrants at an exercise price of $428.40 per share; • 4",
           "match": "exercise price of $17,982.00 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526381149/apvo-august_2026-424b4.htm",
+          "filed": "2026-09-03",
+          "form": "424B4",
+          "coverage": "primary",
+          "excerpt": "ock issuable upon the exercise of common warrants at an exercise price of $3,096.00 per share; • 11 shares of common stock issuable upon the exercise of common warrants at an exercise price of $17,982.00 per share; • 7,700 shares of common stock issuable upon the exercise of common warrants at an exercise price of $428.40 per share; • 4",
+          "match": "exercise price of $17,982.00 per share"
         }
       ]
     },
@@ -192,6 +264,14 @@
           "source": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526470268/apvo-20261120.htm",
           "filed": "2026-11-20",
           "form": "S-1",
+          "coverage": "primary",
+          "excerpt": "mon warrants at an exercise price of $363,369.60 per share; • 2 aggregate shares of common stock issuable upon the exercise of Series A-1 and Series A-2 common warrants at an exercise price of $136,555.20 per share; • 56 shares of common stock issuable upon the exercise of common warrants at an exercise price of $3,096.00 per share; • 11",
+          "match": "exercise price of $136,555.20 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526381149/apvo-august_2026-424b4.htm",
+          "filed": "2026-09-03",
+          "form": "424B4",
           "coverage": "primary",
           "excerpt": "mon warrants at an exercise price of $363,369.60 per share; • 2 aggregate shares of common stock issuable upon the exercise of Series A-1 and Series A-2 common warrants at an exercise price of $136,555.20 per share; • 56 shares of common stock issuable upon the exercise of common warrants at an exercise price of $3,096.00 per share; • 11",
           "match": "exercise price of $136,555.20 per share"
@@ -224,10 +304,16 @@
       "form": "8-K",
       "source": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526458751/apvo-20261111.htm",
       "excerpt": "n addition, the Company has agreed that, for a period of one year following the closing date of the Transaction, the ratio of its next reverse stock split will not exceed 1-for-10. The foregoing descriptions of the Inducement Letters and the Inducement Warrants do not purport to be complete and are qualified in their entirety by reference to"
+    },
+    {
+      "filed": "2026-09-03",
+      "form": "424B4",
+      "source": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526381149/apvo-august_2026-424b4.htm",
+      "excerpt": "uarter ended June 30, 2026 and we believe we are in compliance with the Stockholders’ Equity Rule. On December 29, 2025, we effected a reverse stock split of our Common Stock at the reverse split ratio of 1-for-18. Nasdaq requires that we maintain a minimum closing bid price of $1.00 per share, among other requirements. If the sale price of o"
     }
   ],
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 8
+  "lead_count": 10
 }

@@ -5,9 +5,9 @@
   "company": "Ocean Power Technologies, Inc.",
   "snapshot_checked_at": "2026-12-08T02:03:57+00:00",
   "counts": {
-    "primary": 4,
+    "primary": 5,
     "excerpt": 2,
-    "metadata": 19
+    "metadata": 18
   },
   "term_count": 3,
   "topics": [
@@ -240,9 +240,26 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226047060/0001493152-26-047060-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226047060/form424b5.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "uire a total of 719,060 shares of common stock, and (iii) 833,334 shares of common stock issuable upon exercise of certain outstanding warrants. Description of Common Stock Voting . Holders of common stock are entitled to one vote for each share held on all matters submitted to a vote of stockholders and do not have cumulative voti"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "ons, our financial condition and our operating performance; ● our ability to comply with the covenants and other obligations under our convertible notes; ● our ability to do business with properly qualified customers that have good credit ratings and pay their obligation on a timely basis; ● our failure to apply technology, data analytics a"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "ed Pursuant to Rule 424(b)(5) Registration No. 333-298559 PROSPECTUS OCEAN POWER TECHNOLOGIES, INC. 366,162 Shares of Common Stock The selling stockholders identified in this prospectus (which term as used in this prospectus includes their respective partners, pledgees, donees (including charitable organizations), transferees or other successo"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "e effected a 1-for-30 reverse split of our outstanding shares of common stock. No fractional shares were issued in connection with the reverse stock split and all such fractional interests were rounded up to the nearest whole number of shares of common stock. All information presented in this prospectus has been retrospectively restated to gi"
+        }
+      ],
       "amounts": []
     },
     {

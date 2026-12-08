@@ -1,7 +1,7 @@
 {
   "ticker": "GOVX",
   "cik": 832489,
-  "snapshot": "2026-12-06T16:15:58+00:00",
+  "snapshot": "2026-12-08T14:17:50+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
@@ -13,6 +13,14 @@
       "qualifier": "Prefunded residual may be included",
       "sources": [
         {
+          "source": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005817/govx424b4120726.htm",
+          "filed": "2026-12-07",
+          "form": "424B4",
+          "coverage": "primary",
+          "excerpt": "rtunity to purchase, if any such purchaser so chooses, Pre-Funded Warrants in lieu of Shares. Each Pre-Funded Warrant is exercisable for one share of our Common Stock, has an exercise price of $0.001 per share, is immediately exercisable and may be exercised at any time until exercised in full. There is no established trading market",
+          "match": "exercise price of $0.001 per share"
+        },
+        {
           "source": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005677/govxs1a1112226.htm",
           "filed": "2026-11-30",
           "form": "S-1/A",
@@ -23,11 +31,35 @@
       ]
     },
     {
+      "price": "3.408",
+      "unit": "share",
+      "kind": "public offering price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005817/govx424b4120726.htm",
+          "filed": "2026-12-07",
+          "form": "424B4",
+          "coverage": "primary",
+          "excerpt": "tus. You should also read the form of Pre-Funded Warrant, which is filed as an exhibit to the registration statement of which this prospectus forms a part. Offering Price The public offering price is $3.408 per Share and $3.407 per Pre-Funded Warrant. Common Stock Outstanding Prior to This Offering 545,483 shares as of November 20, 2026 Co",
+          "match": "public offering price is $3.408 per Share"
+        }
+      ]
+    },
+    {
       "price": "15.36",
       "unit": "share",
       "kind": "exercise price",
       "qualifier": "Prefunded residual may be included",
       "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005817/govx424b4120726.htm",
+          "filed": "2026-12-07",
+          "form": "424B4",
+          "coverage": "primary",
+          "excerpt": "rcise of the Pre-Funded Warrants and the issuance of the Pre-Funded Warrant Shares. In addition, the exercise of outstanding warrants, including the August 2026 Warrant at an exercise price of $15.36 per share, which was approved by our stockholders at the Special Meeting, and options would result in further dilution. See “Dilution”",
+          "match": "exercise price of $15.36 per share"
+        },
         {
           "source": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005677/govxs1a1112226.htm",
           "filed": "2026-11-30",
@@ -41,6 +73,12 @@
   ],
   "scale": {},
   "split_leads": [
+    {
+      "filed": "2026-12-07",
+      "form": "424B4",
+      "source": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005817/govx424b4120726.htm",
+      "excerpt": "1 INCORPORATION OF CERTAIN INFORMATION BY REFERENCE 42 SUPPLEMENTAL SHARE AND PER-SHARE INFORMATION GIVING EFFECT TO THE NOVEMBER 2026 REVERSE STOCK SPLIT 43 i Table of Contents ABOUT THIS PROSPECTUS The registration statement on Form S-1 of which this prospectus forms a part and that we have filed with the SEC, includes exhibits that provide"
+    },
     {
       "filed": "2026-11-30",
       "form": "S-1/A",
@@ -69,5 +107,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 2
+  "lead_count": 3
 }

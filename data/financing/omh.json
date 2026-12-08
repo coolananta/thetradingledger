@@ -5,11 +5,11 @@
   "company": "Ohmyswift Ltd",
   "snapshot_checked_at": "2026-12-08T02:03:52+00:00",
   "counts": {
-    "primary": 4,
+    "primary": 5,
     "excerpt": 4,
-    "metadata": 17
+    "metadata": 16
   },
-  "term_count": 1,
+  "term_count": 2,
   "topics": [
     "Convertible securities",
     "Equity line",
@@ -331,9 +331,34 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026082050/0001213900-26-082050-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026082050/ea0299434-424b5_ohmyhome.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "public offering price",
+          "price": "1.35",
+          "unit": "share",
+          "match": "public offering price of $1.35 per ordinary share",
+          "excerpt": "s or expenses. On February 16, 2024, the Company completed its upsized public offering of Ordinary Shares. In this offering, the Company issued 3,555,555 Ordinary Shares at a public offering price of $1.35 per ordinary share. The Company received gross proceeds in the amount of US$4.8 million before deducting placement agent fees and other offerin"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "37 Prospectus Supplement (To Prospectus dated March 18, 2025) Ohmyhome Limited 8,000,000 Class A Ordinary Shares 12,000,000 Pre-Funded Warrants to Purchase Class A Ordinary Shares 12,000,000 Class A Ordinary Shares Issuable upon Exercise of 12,000,000 Pre-Funded Warrants This prospectus supplement and the accompanying base prospect"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "The debt securities will either be senior debt securities, senior subordinated debt or subordinated debt securities. We may also issue convertible debt securities. Debt securities issued under an indenture (which we refer to herein as an Indenture) will be entered into between us and a trustee to be named therein. It is likely that convert"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "r Business Startups Act of 2012, as amended, and, as such, will be subject to reduced public company reporting requirements. The final public offering price of the Class A Ordinary Shares was determined through negotiation between us and the select investors based upon a number of factors, including our history and our prospects, the indu"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "writer within the meaning of Section 2(a)(11) of the Securities Act, and any commissions received by it and any profit realized on the resale of the securities sold by it while acting as principal might be deemed to be underwriting discounts or commissions under the Securities Act. As an underwriter, the Placement Agent would be req"
+        }
+      ],
       "amounts": []
     },
     {

@@ -7,6 +7,54 @@
   "supply_slug": "offerings",
   "preview": [
     {
+      "ticker": "AKAN",
+      "date": "2026-12-08",
+      "kind": "424B4",
+      "detail": "Prospectus or registration filing; inspect underlying terms.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026127410/0001213900-26-127410-index.html",
+      "evidence": "Filing metadata"
+    },
+    {
+      "ticker": "WHLR",
+      "date": "2026-12-07",
+      "kind": "424B3",
+      "detail": "Prospectus or registration filing; inspect underlying terms.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000483/0001527541-26-000483-index.html",
+      "evidence": "Filing metadata"
+    },
+    {
+      "ticker": "WHLR",
+      "date": "2026-12-07",
+      "kind": "424B3",
+      "detail": "Prospectus or registration filing; inspect underlying terms.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000481/0001527541-26-000481-index.html",
+      "evidence": "Filing metadata"
+    },
+    {
+      "ticker": "WHLR",
+      "date": "2026-12-07",
+      "kind": "424B3",
+      "detail": "Prospectus or registration filing; inspect underlying terms.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000479/0001527541-26-000479-index.html",
+      "evidence": "Filing metadata"
+    },
+    {
+      "ticker": "RETO",
+      "date": "2026-12-07",
+      "kind": "424B5",
+      "detail": "Prospectus or registration filing; inspect underlying terms.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026127079/0001213900-26-127079-index.html",
+      "evidence": "Filing metadata"
+    },
+    {
+      "ticker": "GOVX",
+      "date": "2026-12-07",
+      "kind": "424B4",
+      "detail": "Prospectus or registration filing; inspect underlying terms.",
+      "source": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005817/0001185185-26-005817-index.html",
+      "evidence": "Filing metadata"
+    },
+    {
       "ticker": "BIAF",
       "date": "2026-12-03",
       "kind": "424B3",
@@ -76,54 +124,6 @@
       "kind": "S-3",
       "detail": "Prospectus or registration filing; inspect underlying terms.",
       "source": "https://www.sec.gov/Archives/edgar/data/1854270/000114036126045721/0001140361-26-045721-index.html",
-      "evidence": "Filing metadata"
-    },
-    {
-      "ticker": "SBFM",
-      "date": "2026-11-25",
-      "kind": "424B3",
-      "detail": "Prospectus or registration filing; inspect underlying terms.",
-      "source": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826009144/0001683168-26-009144-index.html",
-      "evidence": "Filing metadata"
-    },
-    {
-      "ticker": "BIAF",
-      "date": "2026-11-25",
-      "kind": "S-1/A",
-      "detail": "Prospectus or registration filing; inspect underlying terms.",
-      "source": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054208/0001493152-26-054208-index.html",
-      "evidence": "Filing metadata"
-    },
-    {
-      "ticker": "WHLR",
-      "date": "2026-11-24",
-      "kind": "424B3",
-      "detail": "Prospectus or registration filing; inspect underlying terms.",
-      "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000475/0001527541-26-000475-index.html",
-      "evidence": "Filing metadata"
-    },
-    {
-      "ticker": "WHLR",
-      "date": "2026-11-24",
-      "kind": "424B3",
-      "detail": "Prospectus or registration filing; inspect underlying terms.",
-      "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000473/0001527541-26-000473-index.html",
-      "evidence": "Filing metadata"
-    },
-    {
-      "ticker": "WHLR",
-      "date": "2026-11-24",
-      "kind": "424B3",
-      "detail": "Prospectus or registration filing; inspect underlying terms.",
-      "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000471/0001527541-26-000471-index.html",
-      "evidence": "Filing metadata"
-    },
-    {
-      "ticker": "ELMT",
-      "date": "2026-11-24",
-      "kind": "S-1",
-      "detail": "Prospectus or registration filing; inspect underlying terms.",
-      "source": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026123658/0001213900-26-123658-index.html",
       "evidence": "Filing metadata"
     }
   ]

@@ -5,11 +5,11 @@
   "company": "Lion Group Holding Ltd",
   "snapshot_checked_at": "2026-12-08T02:04:14+00:00",
   "counts": {
-    "primary": 4,
+    "primary": 5,
     "excerpt": 4,
-    "metadata": 18
+    "metadata": 17
   },
-  "term_count": 1,
+  "term_count": 7,
   "topics": [
     "Convertible securities",
     "Offering",
@@ -308,9 +308,69 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390025119891/0001213900-25-119891-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390025119891/ea0268741-424b3_liongroup.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "4.00",
+          "unit": "ADS",
+          "match": "exercise price of $4.00 per ADS",
+          "excerpt": "es and Exchange Commission. “Series D Warrant” means a warrant until on or prior to 5:00 p.m. (New York City time) on February 18, 2030, exercisable into 1,750,000 ADSs at an exercise price of $4.00 per ADS pursuant to the Series D American Depositary Shares Purchase Warrant dated February 18, 2021 and its amendments. “Series E W"
+        },
+        {
+          "kind": "exercise price",
+          "price": "95.00",
+          "unit": "ADS",
+          "match": "exercise price of $95.00 per ADS",
+          "excerpt": "e holder of the Series G Warrant. “Series H Warrant” means a warrant until on or prior to 5:00 p.m. (New York City time) on September 2, 2028, exercisable into 263 ADSs at an exercise price of $95.00 per ADS pursuant to the Series H American Depositary Shares Purchase Warrant dated September 2, 2023, but the exercisability of whic"
+        },
+        {
+          "kind": "exercise price",
+          "price": "56.50",
+          "unit": "ADS",
+          "match": "exercise price of $56.50 per ADS",
+          "excerpt": "he holder of the Series H Warrant. “Series I Warrant” means a warrant until on or prior to 5:00 p.m. (New York City time) on January 23, 2029, exercisable into 177 ADSs at an exercise price of $56.50 per ADS pursuant to the Series H American Depositary Shares Purchase Warrant dated January 23, 2024, but the exercisability of which"
+        },
+        {
+          "kind": "exercise price",
+          "price": "14.00",
+          "unit": "ADS",
+          "match": "exercise price of $14.00 per ADS",
+          "excerpt": "e holder of the Series I Warrant. “Series J Warrant” means a warrant until on or prior to 5:00 p.m. (New York City time) on August 9, 2031, exercisable into 80,357 ADSs at an exercise price of $14.00 per ADS pursuant to the Series H American Depositary Shares Purchase Warrant dated August 9, 2024, but the exercisability of which s"
+        },
+        {
+          "kind": "exercise price",
+          "price": "8.00",
+          "unit": "ADS",
+          "match": "exercise price of $8.00 per ADS",
+          "excerpt": "older of the Series J Warrant. “Series K Warrant” means a warrant until on or prior to 5:00 p.m. (New York City time) on January 23, 2032, exercisable into 200,156 ADSs at an exercise price of $8.00 per ADS pursuant to the Series H American Depositary Shares Purchase Warrant dated January 23, 2025, but the exercisability of which"
+        },
+        {
+          "kind": "conversion price",
+          "price": "2.4348",
+          "unit": "ADS",
+          "match": "conversion price of $2.4348 per ADS",
+          "excerpt": "II LP, consisting of (i) 2,771,925,000 Class A ordinary shares underlying the Debenture, dated January 23, 2025, held by ATW Opportunities Master Fund II LP, convertible at a conversion price of $2.4348 per ADS or $0.0009739 per share, none of which shares are being registered for resale under this prospectus; (ii) 32,895,000 Class A"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "the sale of the Resale ADSs being offered by the Selling Securityholders, although we may receive proceeds from cash exercises of the warrants. See “Plan of Distribution” beginning on page 79 of this prospectus. Pursuant to General Instruction I.B.5. of Form F-3, in no event will we sell the securities covered hereby in a public p"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "ale ADSs” issuable upon deposit of the Class A Ordinary Shares at the option of the security holder as set forth in the Senior Secured Convertible Debenture Due June 23, 2028 (the “June Note”) and July 21, 2028 (the “July Note,” collectively with the June Note, the “Notes”) held by the security holder identified as the Selling Securityholders i"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "ling Securityholders in the section of this prospectus entitled “SELLING SECURITYHOLDER.” Subject to certain conditions contained in a Securities Purchase Agreement dated June 17, 2025 (“Purchase Agreement”) between the Company and a certain institutional investor (the “Buyer”), the Company may sell to the Buyer up to an aggregate of $600 million in ne"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "32,293 American Depositary Shares Underlying Debentures Offered by the Selling Securityholder This prospectus relates to the offer and resale of up to an aggregate of 14,580,732,500 Class A ordinary shares in the form of 5,832,293 American Depositary Shares (the “ADSs”), each ADS representing two thousand five hundred (2,500) of our"
+        }
+      ],
       "amounts": []
     },
     {

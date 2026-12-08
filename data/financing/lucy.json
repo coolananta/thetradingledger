@@ -5,8 +5,8 @@
   "company": "Innovative Eyewear Inc",
   "snapshot_checked_at": "2026-12-06T16:16:16+00:00",
   "counts": {
-    "primary": 4,
-    "excerpt": 5,
+    "primary": 5,
+    "excerpt": 4,
     "metadata": 16
   },
   "term_count": 1,
@@ -121,7 +121,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626011182/0001829126-26-011182-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626011182/innovativeeyewear_8k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {

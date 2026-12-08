@@ -3,11 +3,11 @@
   "ticker": "WXM",
   "cik": 1979610,
   "company": "WF International Ltd.",
-  "snapshot_checked_at": "2026-12-05T15:24:59+00:00",
+  "snapshot_checked_at": "2026-12-08T14:17:03+00:00",
   "counts": {
-    "primary": 2,
-    "excerpt": 4,
-    "metadata": 19
+    "primary": 5,
+    "excerpt": 2,
+    "metadata": 18
   },
   "term_count": 6,
   "topics": [
@@ -28,14 +28,14 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001226/0001731122-26-001226-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001226/e7935_6k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [
         {
           "kind": "offering price",
           "price": "1.10",
           "unit": "share",
           "match": "offering price of $1.10 per share",
-          "excerpt": "d issue to the Purchasers, in a registered direct offering (the “ Offering ”), 5,000,000 ordinary shares, par value $0.00001 per share, of the Company (the “ Shares ”), at an offering price of $1.10 per share. The Offering is expected to close on September 14, 2026. The Shares are offere"
+          "excerpt": "d issue to the Purchasers, in a registered direct offering (the “ Offering ”), 5,000,000 ordinary shares, par value $0.00001 per share, of the Company (the “ Shares ”), at an offering price of $1.10 per share. The Offering is expected to close on September 14, 2026. The Shares are offered and sold pursuant to the Company’s shelf re"
         }
       ],
       "topics": [
@@ -109,7 +109,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001221/0001731122-26-001221-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001221/e7934_6-k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []
@@ -398,9 +398,22 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112225001519/0001731122-25-001519-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112225001519/e7029_424b3.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "OSPECTUS SUPPLEMENT NO. 1 (TO PROSPECTUS DATED NOVEMBER 4, 2025) 1,720,688 Units consisting of 1,720,688 Ordinary Shares and 1,720,688 Warrants to purchase 1,720,688 Ordinary Shares and 1,720,688 Ordinary Shares issuable upon exercise of Warrants WF International Limited This is a supplement (“ Prospectus Supplement ”) to the prosp"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "part of the Company’s Registration Statement on Form F-1 (Registration No. 333-290595). On November 6, 2025, the Company consummated a registered direct offering (the “ Offering ”) of 1,720,688 units (the “ Units ”), each consisting of (i) one ordinary share, par value $0.000001 per share, of the Company (such ordinary shares sold in the Offering, t"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "or Warrants under the Securities Act of 1933, as amended, is not then effective or available (or a prospectus is not available for the resale of ordinary shares underlying the Investor Warrants), then in lieu of making the cash payment otherwise contemplated to be made to us upon such exercise in payment of the aggregate exercise pr"
+        }
+      ],
       "amounts": []
     },
     {

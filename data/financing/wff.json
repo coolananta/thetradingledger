@@ -5,9 +5,9 @@
   "company": "WF Holding Ltd",
   "snapshot_checked_at": "2026-12-06T16:16:14+00:00",
   "counts": {
-    "primary": 4,
+    "primary": 5,
     "excerpt": 2,
-    "metadata": 19
+    "metadata": 18
   },
   "term_count": 5,
   "topics": [
@@ -238,9 +238,30 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026083640/0001213900-26-083640-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026083640/ea0299868-424b5_wfholding.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "Equity line",
+          "excerpt": "supplement and the accompanying prospectus directly to Javelin Global Investors Limited, or the Investor, in connection with a Standby Equity Purchase Agreement that we entered into with the Investor on July 30, 2026, or the Purchase Agreement. Under the Purchase Agreement, the Investor has agreed to purchase from us up to an aggregate of $30,000,0"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "egarding Forward-Looking Statements 5 Use of Proceeds 5 Description of Share Capital 5 Description of Debt Securities 5 Description of Warrants 13 Description of Subscription Rights 14 Description of Units 15 Taxation 15 Plan of Distribution 15 Enforceability of Civil Liabilities 17 Expenses of Issuance and Distribution 18 Legal Ma"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "e, our ordinary shares or substantially similar securities. To the extent that we raise additional funds through the sale of equity or convertible debt securities, the issuance of such securities will result in dilution to our shareholders. We may be restricted from issuing certain types of securities without the Investor’s consent. During"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "to us. For these purposes, investment banking services shall include, without limitation, acting as lead manager for any underwritten public offering, acting as placement agent, initial purchaser or financial advisor in connection with any private offering of our securities, and acting as financial advisor in connection with any sale or"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "tion to our issuance of ordinary shares to the Investor pursuant to the Purchase Agreement, this prospectus supplement also covers the resale of those shares from time to time by the Investor to the public. Although we have been advised by the Investor, and the Investor has represented in the Purchase Agreement, that it is purchasin"
+        }
+      ],
       "amounts": []
     },
     {

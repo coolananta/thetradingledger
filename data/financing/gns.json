@@ -3,10 +3,10 @@
   "ticker": "GNS",
   "cik": 1847806,
   "company": "Genius Group Ltd",
-  "snapshot_checked_at": "2026-12-05T15:25:12+00:00",
+  "snapshot_checked_at": "2026-12-08T14:17:15+00:00",
   "counts": {
-    "primary": 2,
-    "excerpt": 5,
+    "primary": 5,
+    "excerpt": 3,
     "metadata": 18
   },
   "term_count": 2,
@@ -21,6 +21,19 @@
   "latest_evidence": "2026-04-16",
   "amount_count": 0,
   "records": [
+    {
+      "accession": "0001493152-26-055770",
+      "filed": "2026-12-08",
+      "form": "6-K",
+      "file_number": "001-41353",
+      "url": "https://www.sec.gov/Archives/edgar/data/1847806/000149315226055770/0001493152-26-055770-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1847806/000149315226055770/form6-k.htm",
+      "stage": "Current report",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
     {
       "accession": "0001493152-26-053384",
       "filed": "2026-11-20",
@@ -42,7 +55,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1847806/000149315226051198/0001493152-26-051198-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1847806/000149315226051198/form6-k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []
@@ -55,7 +68,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1847806/000149315226050886/0001493152-26-050886-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1847806/000149315226050886/form6-k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

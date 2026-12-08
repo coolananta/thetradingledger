@@ -1,6 +1,86 @@
 [
   {
     "ticker": "AKAN",
+    "date": "2026-12-08",
+    "kind": "Offering",
+    "detail": "2,000 of our Series A Convertible Voting Preferred Shares, no par value, each with a stated value of $1,000 per share (the “ Series A Preferred Shares ”), at a public offering price of $1,000 per Series A Preferred Share, for gross proceeds of $12,000,000, and (b) up to 6,888,634 of our Common Shares, no par value (the “ Common Shares ”), issuable from time to time upon conversion of the Series A Prefe",
+    "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026127410/ea0314639-424b4_akanda.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "AKAN",
+    "date": "2026-12-08",
+    "kind": "424B4",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026127410/0001213900-26-127410-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
+    "ticker": "WHLR",
+    "date": "2026-12-07",
+    "kind": "424B3",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000483/0001527541-26-000483-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
+    "ticker": "WHLR",
+    "date": "2026-12-07",
+    "kind": "424B3",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000481/0001527541-26-000481-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
+    "ticker": "WHLR",
+    "date": "2026-12-07",
+    "kind": "424B3",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000479/0001527541-26-000479-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
+    "ticker": "RETO",
+    "date": "2026-12-07",
+    "kind": "Offering",
+    "detail": "-Solutions, Inc. (the “Company”) entered into a securities purchase agreement (the “Securities Purchase Agreement”) with certain investors in connection with a registered direct offering for the offer and sale of (i) 350,000 Class A share of the Company, no par value per share (the “Class A Share”) and (ii) 4,650,000 pre-funded Class A share purchase warrants (the “Pre-Funded Warrants”) in lieu of Class A Shares,",
+    "source": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026127279/ea0314671-6k_reto.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "RETO",
+    "date": "2026-12-07",
+    "kind": "Offering",
+    "detail": "ndirect subsidiaries of ReTo in China, including but not limited to Beijing REIT, REIT Ordos, and REIT Technology. In November 2017, ReTo completed its initial public offering (“IPO”) of 161 common shares at a public offering price of $11,000 per share. In connection with the IPO, the Company’s common shares began trading on the Nasdaq Capital Market beginning on November 29, 2017 under the symbol “RET",
+    "source": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026127079/ea0314647-424b5_reto.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "RETO",
+    "date": "2026-12-07",
+    "kind": "424B5",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026127079/0001213900-26-127079-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
+    "ticker": "GOVX",
+    "date": "2026-12-07",
+    "kind": "Offering",
+    "detail": "f common stock, par value $0.001 per share (the “Common Stock”), of GeoVax Labs, Inc. (“GeoVax,” “us,” “we” or the “Company”) in a firm commitment underwritten public offering at a public offering price of $3.408 per Share. We are also offering pre-funded warrants to purchase up to 1,448,653 shares of Common Stock (the “Pre-Funded Warrants”) to purchasers who elected to purchase Pre-Funded Warrants in",
+    "source": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005817/govx424b4120726.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "GOVX",
+    "date": "2026-12-07",
+    "kind": "424B4",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005817/0001185185-26-005817-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
+    "ticker": "AKAN",
     "date": "2026-12-04",
     "kind": "Offering",
     "detail": "er cover of Form 20-F or Form 40-F. ☒ Form 20-F ☐ Form 40-F On December 4, 2026, Akanda Corp. issued a press release announcing the pricing of its underwritten public offering, a copy of which is furnished herewith as Exhibit 99.1 to this Report on Form 6-K. The press release furnished in this report as Exhibit 99.1 shall not be deemed to be “filed” for the purposes of Section 18 of the Securities Exch",
@@ -672,6 +752,22 @@
     "evidence": "Unreviewed text match"
   },
   {
+    "ticker": "ABEO",
+    "date": "2026-11-18",
+    "kind": "S-3",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/318306/000149315226053066/0001493152-26-053066-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
+    "ticker": "ABEO",
+    "date": "2026-11-18",
+    "kind": "Offering",
+    "detail": "euticals”) in connection with the Company’s acquisition of certain assets relating to APT-1011 (the “Acquisition”), (ii) 6,400,000 shares of Common Stock (the “Private Placement Shares”) issued to the purchasers pursuant to the Securities Purchase Agreement dated November 6, 2026, by and among the Company and the purchasers signatory thereto (the “Securities Purchase Agreement”), and (iii) 1,600,043 shar",
+    "source": "https://www.sec.gov/Archives/edgar/data/318306/000149315226053066/forms-3.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
     "ticker": "SLS",
     "date": "2026-11-17",
     "kind": "Offering",
@@ -1072,14 +1168,6 @@
     "evidence": "Filing metadata"
   },
   {
-    "ticker": "WHLR",
-    "date": "2026-11-09",
-    "kind": "424B3",
-    "detail": "Prospectus or registration filing; inspect underlying terms.",
-    "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000437/0001527541-26-000437-index.html",
-    "evidence": "Filing metadata"
-  },
-  {
     "ticker": "IBRX",
     "date": "2026-11-09",
     "kind": "Offering",
@@ -1096,28 +1184,20 @@
     "evidence": "Unreviewed text match"
   },
   {
-    "ticker": "WHLR",
-    "date": "2026-11-06",
-    "kind": "424B3",
-    "detail": "Prospectus or registration filing; inspect underlying terms.",
-    "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000433/0001527541-26-000433-index.html",
-    "evidence": "Filing metadata"
+    "ticker": "ABEO",
+    "date": "2026-11-09",
+    "kind": "Offering",
+    "detail": "d to successfully defend against any third-party challenges to the validity, scope, or enforcement of such intellectual property; our ability to consummate the private placement transaction announced on November 9, 2026 or realize the anticipated benefits from the transaction; the risk that commercial demand for FAYUVI may be less than anticipated and we thus may not receive any milestone, royalty, or ot",
+    "source": "https://www.sec.gov/Archives/edgar/data/318306/000149315226050738/form10-q.htm",
+    "evidence": "Unreviewed text match"
   },
   {
-    "ticker": "WHLR",
-    "date": "2026-11-06",
-    "kind": "424B3",
-    "detail": "Prospectus or registration filing; inspect underlying terms.",
-    "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000431/0001527541-26-000431-index.html",
-    "evidence": "Filing metadata"
-  },
-  {
-    "ticker": "WHLR",
-    "date": "2026-11-06",
-    "kind": "424B3",
-    "detail": "Prospectus or registration filing; inspect underlying terms.",
-    "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000429/0001527541-26-000429-index.html",
-    "evidence": "Filing metadata"
+    "ticker": "ABEO",
+    "date": "2026-11-09",
+    "kind": "Offering",
+    "detail": "t on Form 8-K. The Company has determined that the Transaction does not constitute the acquisition of a business as defined in Rule 11-01(d) of Regulation S-X. Private Placement On November 6, 2026, the Company entered into a Securities Purchase Agreement (the “Securities Purchase Agreement”) with a group of investors (the “Purchasers”) providing for the private placement (the “Private Placement”) to the",
+    "source": "https://www.sec.gov/Archives/edgar/data/318306/000149315226050606/form8-k.htm",
+    "evidence": "Unreviewed text match"
   },
   {
     "ticker": "BIVI",
@@ -2252,6 +2332,14 @@
     "evidence": "Filing metadata"
   },
   {
+    "ticker": "ABEO",
+    "date": "2026-08-13",
+    "kind": "Offering",
+    "detail": "ng warrants that are classified as liabilities: SCHEDULE OF OUTSTANDING WARRANT LIABILITIES June 30, 2026 December 31, 2025 Warrants issued as part of the 2021 public offering, expiration date December 2026, exercise price of $ 9.75 per share 1,788,000 1,788,000 Warrants issued as part of the 2022 Private Placement Offering, expiration date November 2027, exercise price $ 4.75 per share 5,762,053 5,762",
+    "source": "https://www.sec.gov/Archives/edgar/data/318306/000149315226037576/form10-q.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
     "ticker": "SDEV",
     "date": "2026-08-11",
     "kind": "S-3",
@@ -2497,6 +2585,14 @@
     "kind": "S-1",
     "detail": "Prospectus or registration filing; inspect underlying terms.",
     "source": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526300954/0001193125-26-300954-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
+    "ticker": "ABEO",
+    "date": "2026-07-10",
+    "kind": "424B3",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/318306/000149315226032852/0001493152-26-032852-index.html",
     "evidence": "Filing metadata"
   },
   {
@@ -2941,14 +3037,6 @@
     "kind": "424B5",
     "detail": "Prospectus or registration filing; inspect underlying terms.",
     "source": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000474/0001731122-26-000474-index.html",
-    "evidence": "Filing metadata"
-  },
-  {
-    "ticker": "AKAN",
-    "date": "2026-03-20",
-    "kind": "F-1/A",
-    "detail": "Prospectus or registration filing; inspect underlying terms.",
-    "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026032446/0001213900-26-032446-index.html",
     "evidence": "Filing metadata"
   },
   {

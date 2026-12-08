@@ -19,6 +19,14 @@
           "coverage": "primary",
           "excerpt": "tockholders’ equity include $ 237 received on the exercise of the pre-funded warrants. Each pre-funded warrant was immediately exercisable for one share of common stock at an exercise price of $ 0.0001 per share, has no expiration date, and is subject to a beneficial ownership limitation of 4.99 % ( 9.99 % at the holder’s election). T",
           "match": "exercise price of $ 0.0001 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026102710/ea0306362-424b5_green.htm",
+          "filed": "2026-09-23",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "the share of common stock received. Similarly, the tax basis of the Pre-Funded Warrant should carry over to the share of common stock received upon exercise, increased by the exercise price of $0.0001 per share. Our characterization is not binding on the IRS, and the IRS may treat our Pre-Funded Warrants as warrants to acquire shares",
+          "match": "exercise price of $0.0001 per share"
         }
       ]
     },
@@ -83,6 +91,12 @@
       "filed": "2026-09-28",
       "form": "424B5",
       "source": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026104114/ea0306753-424b5_green.htm",
+      "excerpt": "well as diseases in larger patient populations. The following table describes our α-Klotho product pipeline. S- 1 Recent Developments Reverse Stock Split On August 24, 2026, we filed an amendment to our amended and restated certificate of incorporation, as amended, with the Secretary of State of the State of Delaware to effect a reverse stoc"
+    },
+    {
+      "filed": "2026-09-23",
+      "form": "424B5",
+      "source": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026102710/ea0306362-424b5_green.htm",
       "excerpt": "well as diseases in larger patient populations. The following table describes our α-Klotho product pipeline. S- 1 Recent Developments Reverse Stock Split On August 24, 2026, we filed an amendment to our amended and restated certificate of incorporation, as amended, with the Secretary of State of the State of Delaware to effect a reverse stoc"
     }
   ],

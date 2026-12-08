@@ -7,7 +7,7 @@
     "ticker": "PLAG",
     "cik": 1117057,
     "company": "Planet Green Holdings Corp.",
-    "checked_at": "2026-12-05T15:25:03+00:00",
+    "checked_at": "2026-12-08T14:17:07+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001117057.json",
     "shares_history": [
       {
@@ -96,6 +96,14 @@
       }
     ],
     "filings": [
+      {
+        "form": "8-K",
+        "filed": "2026-12-08",
+        "accession": "0001213900-26-127423",
+        "file_number": "001-34449",
+        "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026127423/0001213900-26-127423-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026127423/ea0314752-8k_planet.htm"
+      },
       {
         "form": "8-K",
         "filed": "2026-12-03",
@@ -289,14 +297,6 @@
         "file_number": "001-34449",
         "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026018410/0001213900-26-018410-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026018410/ea0277714-8k_planet.htm"
-      },
-      {
-        "form": "8-K",
-        "filed": "2026-02-02",
-        "accession": "0001213900-26-010509",
-        "file_number": "001-34449",
-        "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026010509/0001213900-26-010509-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026010509/ea0274968-8k_planet.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -345,7 +345,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1117057,
-    "checked_at": "2026-12-05T15:25:03+00:00",
+    "checked_at": "2026-12-08T14:17:07+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -828,6 +828,22 @@
     },
     "events": [
       {
+        "filed": "2026-12-08",
+        "form": "8-K",
+        "accession": "0001213900-26-127423",
+        "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026127423/ea0314752-8k_planet.htm",
+        "items": [
+          {
+            "code": "7.01",
+            "label": "Regulation FD disclosure"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
         "filed": "2026-12-03",
         "form": "8-K",
         "accession": "0001213900-26-126226",
@@ -1074,22 +1090,6 @@
             "label": "Financial statements and exhibits"
           }
         ]
-      },
-      {
-        "filed": "2026-02-02",
-        "form": "8-K",
-        "accession": "0001213900-26-010509",
-        "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026010509/ea0274968-8k_planet.htm",
-        "items": [
-          {
-            "code": "8.01",
-            "label": "Other events"
-          },
-          {
-            "code": "9.01",
-            "label": "Financial statements and exhibits"
-          }
-        ]
       }
     ],
     "evidence": [
@@ -1226,7 +1226,7 @@
         ]
       }
     ],
-    "document_count": 8
+    "document_count": 9
   },
   "reviewed_context": [],
   "journal_posts": [

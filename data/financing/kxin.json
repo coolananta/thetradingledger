@@ -5,8 +5,8 @@
   "company": "Kaixin Holdings",
   "snapshot_checked_at": "2026-12-08T02:04:25+00:00",
   "counts": {
-    "primary": 4,
-    "excerpt": 3,
+    "primary": 5,
+    "excerpt": 2,
     "metadata": 18
   },
   "term_count": 0,
@@ -125,9 +125,14 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465926042010/0001104659-26-042010-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1713539/000110465926042010/tm2611599d1_6k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "Offering",
+          "excerpt": "ry Smile Auto Sales Co., Ltd. As previously disclosed, on December 2, 2025, Kaixin Holdings (“Kaixin” or “the Company”) entered into a securities purchase agreement with Zhejiang Kaixin Auto Co., Ltd. (the “Purchaser”), the sole shareholder (the “Seller”) of the Target Company and Escrow Agent, pursuant to which the Purchaser agreed to acquire the Sale"
+        }
+      ],
       "amounts": []
     },
     {

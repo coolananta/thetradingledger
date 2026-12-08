@@ -5,11 +5,11 @@
   "company": "INLIF Ltd",
   "snapshot_checked_at": "2026-12-06T16:16:06+00:00",
   "counts": {
-    "primary": 4,
+    "primary": 5,
     "excerpt": 3,
-    "metadata": 18
+    "metadata": 17
   },
-  "term_count": 8,
+  "term_count": 9,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -20,7 +20,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-11-19",
-  "amount_count": 5,
+  "amount_count": 6,
   "records": [
     {
       "accession": "0001213900-26-122372",
@@ -464,10 +464,45 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026027703/0001213900-26-027703-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026027703/ea0280367-424b5_inlif.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
-      "amounts": []
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "purchase price",
+          "price": "0.16012",
+          "unit": "share",
+          "match": "purchase price of $0.16012 per share",
+          "excerpt": "curities purchase agreement with 12 non-U.S. investors relating to the issuance and sale of an aggregate of 202,000,000 Class A ordinary shares (the “Purchased Shares”), at a purchase price of $0.16012 per share, for total gross proceeds of $32,344,240.00 (or RMB 225,617,246.12, converted at an exchange rate of RMB 6.9755 per US$1.0)."
+        }
+      ],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "nt. Sales of our Class A Ordinary Shares, if any, under this prospectus supplement will be made by any method that is deemed to be an “at the market offering” as defined in Rule 415(a)(4) under the Securities Act of 1933, as amended, or the Securities Act. The Sales Agent is not required to sell any specific amount of securities, but will act as"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "TS iv PROSPECTUS SUMMARY 1 RISK FACTORS 12 USE OF PROCEEDS 13 PLAN OF DISTRIBUTION 13 DESCRIPTION OF ORDINARY SHARES 15 DESCRIPTION OF WARRANTS 20 DESCRIPTION OF DEBT SECURITIES 22 DESCRIPTION OF RIGHTS 24 DESCRIPTION OF UNITS 25 ENFORCEABILITY OF CIVIL LIABILITIES 26 TAXATION 27 LEGAL MATTERS 27 EXPERTS 27 WHERE YOU CAN FIND MORE"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "f we become a “large accelerated filer,” our annual gross revenues exceed US$1.235 billion or we issue more than US$1.0 billion of non-convertible debt in any three-year period, we will cease to be an emerging growth company before the end of such five-year period. In addition, Section 107 of the JOBS Act provides that an “emerging growth"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "proved. We may take advantage of these provisions until the last day of our fiscal year following the fifth anniversary of our initial public offering. However, if certain events occur before the end of such five-year period, including if we become a “large accelerated filer,” our annual gross revenues exceed US$1.235 billion or we issue"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "as achieved compliance with the Minimum Bid Price Requirement, and the matter would be resolved. If the Company chooses to implement a reverse stock split, it must complete the split no later than ten business days prior to April 27, 2026, in order to regain compliance. The Company may be eligible for an additional 180-day compliance period u"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $32,344,240.00",
+          "excerpt": "to the issuance and sale of an aggregate of 202,000,000 Class A ordinary shares (the “Purchased Shares”), at a purchase price of $0.16012 per share, for total gross proceeds of $32,344,240.00 (or RMB 225,617,246.12, converted at an exchange rate of RMB 6.9755 per US$1.0). The Purchased Shares were issued in a private placement exempt from"
+        }
+      ]
     },
     {
       "accession": "0001213900-26-024785",

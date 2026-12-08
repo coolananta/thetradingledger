@@ -1,7 +1,7 @@
 {
   "ticker": "HCTI",
   "cik": 1839285,
-  "snapshot": "2026-12-05T15:25:02+00:00",
+  "snapshot": "2026-12-08T14:17:05+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
@@ -19,6 +19,22 @@
           "coverage": "primary",
           "excerpt": "OC Warrant, the “Exercise Shares”, and, together with the ELOC Shares, the “Securities”). The ELOC Warrant is exercisable for five years at any time after June 12, 2026 at an exercise price of $0.00001 per share. The Selling Stockholder may sell the shares of Common Stock described in this prospectus in a number of different ways and",
           "match": "exercise price of $0.00001 per share"
+        }
+      ]
+    },
+    {
+      "price": "0.00001",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026119847/ea0310042-10q_healthcare.htm",
+          "filed": "2026-11-13",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "investors whose purchase of common stock would otherwise have resulted in such investors exceeding applicable beneficial ownership limitations. Each pre-funded warrant had an exercise price of $ 0.00001 per share, was immediately exercisable, and remained exercisable until exercised in full, subject to the beneficial ownership limitati",
+          "match": "exercise price of $ 0.00001 per share"
         }
       ]
     },
@@ -51,7 +67,7 @@
       "filed": "2026-10-27",
       "form": "8-K",
       "source": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026112972/ea0309716-8k_healthcare.htm",
-      "excerpt": "the Company’s outstanding warrants, stock options, and convertible securities, in each case, in accordance with the terms thereof. The Reverse Stock Split reduced the number of shares of Common Stock issued and outstanding from 17,730,008 to 886,587 shares of Comm"
+      "excerpt": "by reference. Item 8.01. Other Events On October 26, 2026, Healthcare Triangle, Inc. (the “Company”) effected a one-for-twenty (1:20) reverse stock split of all issued and outstanding shares of the Company’s common stock, par value $0.00001 per share (the “Common Stock”) effective as of 12:01 a.m. Eastern Time on October 26, 2026 (the “Rever"
     },
     {
       "filed": "2026-10-02",
@@ -69,5 +85,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 2
+  "lead_count": 3
 }

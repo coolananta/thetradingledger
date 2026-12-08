@@ -107,7 +107,7 @@
           "source": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026106421/ea0307544-8k_veea.htm",
           "filed": "2026-10-02",
           "form": "8-K",
-          "coverage": "excerpt",
+          "coverage": "primary",
           "excerpt": "ge on which registered Common stock, par value $0.0001 per share VEEA The Nasdaq Stock Market LLC Warrants, each whole warrant exercisable for one share of common stock at an exercise price of $11.50 per share VEEAW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in",
           "match": "exercise price of $11.50 per share"
         },

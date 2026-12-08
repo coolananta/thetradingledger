@@ -5,8 +5,8 @@
   "company": "CID Holdco, Inc.",
   "snapshot_checked_at": "2026-12-08T02:04:21+00:00",
   "counts": {
-    "primary": 4,
-    "excerpt": 4,
+    "primary": 5,
+    "excerpt": 3,
     "metadata": 17
   },
   "term_count": 15,
@@ -182,7 +182,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026110296/0001213900-26-110296-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026110296/ea0308918-8k_cidhold.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [
         {
           "kind": "exercise price",
