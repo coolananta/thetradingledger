@@ -158,16 +158,34 @@ def main():
  tickers=a.tickers or (journal if a.journal_only else list(dict.fromkeys(base+journal+list(snapshots))))
  auto={}; attempts={}; success=[]
  if a.expand:
-  from engine.discovery import scan,plan,load_config
+  from engine.discovery import scan,scan_submissions,plan,load_config
   day=datetime.now(timezone.utc).date()
   cfg=load_config(ROOT/'data/discovery-config.json')
   discovery_path=ROOT/'data/discovery-state.json'
-  attempts=json.loads(discovery_path.read_text(encoding="utf-8")).get('attempts',{}) if discovery_path.exists() else {}
-  events={}; discovery_error=None
-  if cfg['enabled']:
+  prior=json.loads(discovery_path.read_text(encoding="utf-8")) if discovery_path.exists() else {}
+  attempts=prior.get('attempts',{})
+  events={}; discovery_error=None; discovery_source='disabled'; fallback=None
+  # Don't scan a feed unnecessarily once the configured issuer target is reached.
+  if cfg['enabled'] and cfg['new_per_run']>0 and len({r['cik'] for r in old_records.values()})<cfg['target_issuers']:
+   discovery_source='daily_index'
    try:events=scan(client,day,cfg['lookback_days'])
    except Exception as e:
-    discovery_error=str(e)[:200];print(f'Discovery feed unavailable; existing/manual refresh only: {discovery_error}',flush=True)
+    discovery_error=str(e)[:200];print(f'Discovery feed unavailable: {discovery_error}',flush=True)
+    # Use the independently documented submissions API on a denied or absent
+    # archive feed, never after an explicit rate-limit or timeout.
+    if (isinstance(e,HTTPError) and e.code in (403,404)) or (isinstance(e,RuntimeError) and str(e).startswith('No daily EDGAR indexes')):
+     discovery_source='submissions_api'
+     events,fallback=scan_submissions(client,day,cfg['lookback_days'],lookup,old_records,attempts,prior.get('submissions_cursor',''),budget=60)
+     print(f"Submissions discovery: {fallback['checked']} examined, {fallback['matched']} financing candidates, {fallback['failed']} failed; cursor {fallback['cursor']}",flush=True)
+     if fallback.get('error'):print(f"Submissions discovery error: {fallback['error']}",flush=True)
+     if fallback.get('access_denied'):
+      # Respect the API's own denial instead of continuing the acquisition run.
+      atomic(discovery_path,dict(prior,last_run=day.isoformat(),new_issuers=0,refreshed=0,failed=[],discovery_error=discovery_error,discovery_source='submissions_blocked',submissions_fallback=fallback,submissions_cursor=fallback['cursor']))
+      if a.selection:atomic(a.selection,[])
+      print('Submissions API denied access; preserving all SEC snapshots and ending acquisition.',flush=True)
+      raise SystemExit(1)
+    else:discovery_source='unavailable'
+  elif cfg['enabled']:discovery_source='target_reached_or_new_disabled'
   candidates,refresh=plan(lookup,old_records,events,attempts,day,cfg)
   auto={t:(cik,event) for t,cik,event in candidates}
   # New manual and journal entries are independent of the automated target.
@@ -194,7 +212,7 @@ def main():
    if a.expand and ticker not in snapshots:
     attempts[ticker]={'cik':next(iter(lookup.get(ticker,[])),None),'retry_after':(day+timedelta(days=7)).isoformat(),'reason':str(e)[:200]}
  if a.expand:
-  atomic(discovery_path,{'attempts':{k:v for k,v in attempts.items() if v.get('retry_after','')>day.isoformat()},'last_run':day.isoformat(),'new_issuers':len([t for t in success if t not in snapshots]),'refreshed':len([t for t in success if t in snapshots]),'failed':failed,'discovery_error':discovery_error})
+  atomic(discovery_path,{'attempts':{k:v for k,v in attempts.items() if v.get('retry_after','')>day.isoformat()},'last_run':day.isoformat(),'new_issuers':len([t for t in success if t not in snapshots]),'refreshed':len([t for t in success if t in snapshots]),'failed':failed,'discovery_error':discovery_error,'discovery_source':discovery_source,'submissions_fallback':fallback,'submissions_cursor':fallback['cursor'] if fallback else prior.get('submissions_cursor','')})
  if a.selection:atomic(a.selection,success)
  if failed:
   print('Failed: '+', '.join(failed))
