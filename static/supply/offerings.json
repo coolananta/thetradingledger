@@ -1,5 +1,13 @@
 [
   {
+    "ticker": "VEEA",
+    "date": "2026-12-08",
+    "kind": "Offering",
+    "detail": "emplates the completion of one or more equity financings by NovaGen, or by the Company with investors first introduced by NovaGen, of at least $10,000,000 in a private placement closing prior to or contemporaneously with the Closing (the “Financing”), of which at least $7,500,000 of the net proceeds will be made available for use by the Legacy Business Subsidiary (as defined below) following the Closing,",
+    "source": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026127742/ea0314804-8k_veeainc.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
     "ticker": "AKAN",
     "date": "2026-12-08",
     "kind": "Offering",
@@ -86,6 +94,22 @@
     "detail": "er cover of Form 20-F or Form 40-F. ☒ Form 20-F ☐ Form 40-F On December 4, 2026, Akanda Corp. issued a press release announcing the pricing of its underwritten public offering, a copy of which is furnished herewith as Exhibit 99.1 to this Report on Form 6-K. The press release furnished in this report as Exhibit 99.1 shall not be deemed to be “filed” for the purposes of Section 18 of the Securities Exch",
     "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026126899/ea0314500-6k_akanda.htm",
     "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "ADCT",
+    "date": "2026-12-04",
+    "kind": "Offering",
+    "detail": "areholder value by providing various benefits, including the following: Reducing Corporate Regulatory Obligations and Cost Savings . At the time of our initial public offering, we were a foreign private issuer under SEC rules and thus were exempt from certain provisions of the Exchange Act that are applicable to U.S. domestic companies and were permitted to rely on home country practice in lieu of cert",
+    "source": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326018871/dp257890_424b3.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "ADCT",
+    "date": "2026-12-04",
+    "kind": "424B3",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326018871/0000950103-26-018871-index.html",
+    "evidence": "Filing metadata"
   },
   {
     "ticker": "BNGO",
@@ -680,6 +704,22 @@
     "evidence": "Unreviewed text match"
   },
   {
+    "ticker": "ADCT",
+    "date": "2026-11-19",
+    "kind": "Offering",
+    "detail": "er two or more lines of systemic therapy. ZYNLONTA is also in development in combination with other agents and in earlier lines of therapy. Recent Developments Private Placement On October 7, 2026, we entered into securities purchase agreements for the sale of our equity securities to certain institutional investors in a $86.6 million private placement. In the private placement, we sold 12,911,347 common",
+    "source": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326017874/dp257184_424b3.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "ADCT",
+    "date": "2026-11-19",
+    "kind": "424B3",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326017874/0000950103-26-017874-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
     "ticker": "WHLR",
     "date": "2026-11-18",
     "kind": "424B3",
@@ -1152,6 +1192,14 @@
     "evidence": "Unreviewed text match"
   },
   {
+    "ticker": "ADCT",
+    "date": "2026-11-10",
+    "kind": "S-3",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326017177/0000950103-26-017177-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
     "ticker": "WHLR",
     "date": "2026-11-09",
     "kind": "424B3",
@@ -1181,6 +1229,14 @@
     "kind": "Offering",
     "detail": "of common stock upon vesting of stock appreciation rights, net of shares withheld for taxes — — — — — — 326,135 — ( 4,371 ) — — ( 4,371 ) Proceeds from initial public offering, net of issuance costs and underwriter fees — — — — — 9,857,142 10 125,353 — — 125,363 Conversion of Class A Common Stock to Common Stock in connection with initial public offering — — ( 20,122,721 ) ( 20 ) — 20,122,721 20 — — —",
     "source": "https://www.sec.gov/Archives/edgar/data/2101698/000162828026072286/elmt-20261002.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "ADCT",
+    "date": "2026-11-09",
+    "kind": "Offering",
+    "detail": ") $ ( 74,837 ) $ ( 136,214 ) (1) Excludes share-based compensation. (2) Includes Other expense, net, and Income tax expense. 16. Subsequent events October 2026 Private Placement On October 7, 2026, the Company entered into securities purchase agreements for the sale of its equity securities to certain institutional investors. In the private placement, the Company sold 12,911,347 common shares at $ 1.42 p",
+    "source": "https://www.sec.gov/Archives/edgar/data/1771910/000162828026072178/adc-20260930.htm",
     "evidence": "Unreviewed text match"
   },
   {
@@ -2964,6 +3020,14 @@
     "evidence": "Filing metadata"
   },
   {
+    "ticker": "ADCT",
+    "date": "2026-04-15",
+    "kind": "424B3",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326005754/0000950103-26-005754-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
     "ticker": "ELMT",
     "date": "2026-04-14",
     "kind": "S-1/A",
@@ -3064,11 +3128,27 @@
     "evidence": "Filing metadata"
   },
   {
+    "ticker": "ADCT",
+    "date": "2026-03-16",
+    "kind": "424B3",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326003830/0000950103-26-003830-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
     "ticker": "INLF",
     "date": "2026-03-13",
     "kind": "424B5",
     "detail": "Prospectus or registration filing; inspect underlying terms.",
     "source": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026027703/0001213900-26-027703-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
+    "ticker": "ADCT",
+    "date": "2026-03-10",
+    "kind": "S-3",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326003549/0000950103-26-003549-index.html",
     "evidence": "Filing metadata"
   },
   {

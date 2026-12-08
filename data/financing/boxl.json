@@ -5,8 +5,8 @@
   "company": "Boxlight Corp",
   "snapshot_checked_at": "2026-12-08T14:17:17+00:00",
   "counts": {
-    "primary": 4,
-    "excerpt": 3,
+    "primary": 5,
+    "excerpt": 2,
     "metadata": 18
   },
   "term_count": 1,
@@ -253,9 +253,13 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026118494/0001213900-26-118494-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026118494/ea0311802-8k_boxlight.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
+        {
+          "topic": "Equity line",
+          "excerpt": "ich Series E Preferred Stock votes with the Class A Common Stock on an “as converted” basis, and (c) issuable pursuant to that certain Equity Purchase Agreement, dated August 5, 2026, by and between the Company and Secure Net Capital LLC (the “ELOC”), at prices that may be less than the “minimum price” (as defined in Nasdaq Listing Rule 5635(d)), a"
+        },
         {
           "topic": "Warrants",
           "excerpt": "sales or issuances of Class A Common Stock at prices below the exercise price then in effect under the existing WhiteHawk Finance LLC warrant agreement, dated as of December 31, 2021 (the “WhiteHawk Proposal”). The number of shares that voted for, against, abstained, and broker non-votes on this WhiteHawk Proposal is summarized i"
@@ -266,11 +270,7 @@
         },
         {
           "topic": "Offering",
-          "excerpt": ", 2026, by and among the Company and the purchasers named therein (the “Securities Purchase Agreement”), (b) issuable upon conversion of the Company’s Series E Convertible Preferred Stock (the “Series E Preferred Stock”), which was issued and sold pursuant to that certain Securities Purchas"
-        },
-        {
-          "topic": "Equity line",
-          "excerpt": "ich Series E Preferred Stock votes with the Class A Common Stock on an “as converted” basis, and (c) issuable pursuant to that certain Equity Purchase Agreement, dated August 5, 2026, by and between the Company and Secure Net Capital LLC (the “ELOC”), at prices that may be less than the “minimum price” (as defined in Nasdaq Listing Rule 5635(d)), a"
+          "excerpt": "mmon Stock, (a) issuable upon conversion of the Company’s Series D Preferred Stock, which was issued and sold pursuant to that certain Securities Purchase Agreement, dated August 5, 2026, by and among the Company and the purchasers named therein (the “Securities Purchase Agreement”), (b) issuable upon conversion of the Company’s Series E Convertible Pr"
         }
       ],
       "amounts": []

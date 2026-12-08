@@ -5,8 +5,8 @@
   "company": "Elmet Group Co.",
   "snapshot_checked_at": "2026-12-08T14:17:31+00:00",
   "counts": {
-    "primary": 5,
-    "excerpt": 3,
+    "primary": 6,
+    "excerpt": 2,
     "metadata": 17
   },
   "term_count": 6,
@@ -207,7 +207,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026111199/0001213900-26-111199-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026111199/ea0309114-8k_elmet.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
@@ -216,7 +216,7 @@
         },
         {
           "topic": "Offering",
-          "excerpt": "00,000 units (the “Units”) in a private placement transaction, with each Unit comprised of one common share of Blue Moon (“BM Share”) and one BM Share purchase warrant (“BM Warrant”) at a price per unit of CAD 10.00 (the “BM Investment”)."
+          "excerpt": "o issue and sell, and the Company agreed to purchase, newly issued equity in Blue Moon comprised of 3,500,000 units (the “Units”) in a private placement transaction, with each Unit comprised of one common share of Blue Moon (“BM Share”) and one BM Share purchase warrant (“BM Warrant”) at a price per unit of CAD 10.00 (the “BM Investment”)."
         }
       ],
       "amounts": []

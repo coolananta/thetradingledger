@@ -5,11 +5,11 @@
   "company": "WF International Ltd.",
   "snapshot_checked_at": "2026-12-08T14:17:03+00:00",
   "counts": {
-    "primary": 5,
+    "primary": 6,
     "excerpt": 2,
-    "metadata": 18
+    "metadata": 17
   },
-  "term_count": 6,
+  "term_count": 8,
   "topics": [
     "Convertible securities",
     "Offering",
@@ -18,7 +18,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-09-11",
-  "amount_count": 2,
+  "amount_count": 4,
   "records": [
     {
       "accession": "0001731122-26-001226",
@@ -437,10 +437,49 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112225001482/0001731122-25-001482-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112225001482/e7002_424b4.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
-      "amounts": []
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "4.00",
+          "unit": "share",
+          "match": "exercise price of $4.00 per share",
+          "excerpt": "connection with the IPO, the Company warrants (the “IPO Representative’s Warrant”) to the underwriters of the IPO for purchase of an aggregate of 70,000 ordinary shares at an exercise price of $4.00 per share. As of the date of this prospectus, no IPO Representative’s Warrants have been exercised. Implications of Being an Emerging"
+        },
+        {
+          "kind": "public offering price",
+          "price": "4.00",
+          "unit": "share",
+          "match": "public offering price of $4.00 per share",
+          "excerpt": "ommissions and offering expenses payable by us; and ● on a pro forma as adjusted basis to give effect to: (i) the sale of 1,400,000 ordinary shares in our IPO, at the initial public offering price of $4.00 per share, after deducting the underwriting discounts and commissions and offering expenses payable by us; (ii) our issuance and sale"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "tus Filed Pursuant to Rule 424(b)(4) Registration No. 333-290595 1,720,688 Units consisting of 1,720,688 Ordinary Shares and 1,720,688 Warrants to purchase 1,720,688 Ordinary Shares and 1,720,688 Ordinary Shares issuable upon exercise of Warrants WF International Limited We are offering, on a reasonable best effort basis, 1,720,688"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "The Trial Measures states that, any post-listing follow-on offering by an issuer in an overseas market, including issuance of shares, convertible notes, exchangeable notes and preferred shares, shall be subject to filing requirement within three business days after the completion of the offering. In the opinion of our PRC counsel, Yuan Tai"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "amount of the securities. Because there is no minimum offering amount required as a condition to closing in this offering, the actual public offering amount, placement agent fees, and proceeds to us, if any, are not presently determinable and may be substantially less than the total maximum offering amounts set forth above and throughout"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $5,600,000",
+          "excerpt": "plan to explore opportunities in the overseas market. On April 2, 2025, we closed the initial public offering of our ordinary shares (the “IPO”) for aggregate gross proceeds of $5,600,000, before deducting underwriting discounts and offering expenses. The ordinary shares began trading on the Nasdaq Capital Market on April 1, 2025 under"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $3.44 million",
+          "excerpt": "20,688 Units, with each Unit consisting of one (1) ordinary share and one (1) Warrant to purchase one ordinary share at an offering price of $2.00 per Unit for gross proceeds of approximately $3.44 million before deduction of placement agent fees and offering expenses, in a reasonable best-efforts offering. There is no minimum amount of proceeds that is"
+        }
+      ]
     },
     {
       "accession": "0001731122-25-001389",

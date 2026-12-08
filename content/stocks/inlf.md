@@ -7,7 +7,7 @@
     "ticker": "INLF",
     "cik": 1991592,
     "company": "INLIF Ltd",
-    "checked_at": "2026-12-06T16:16:06+00:00",
+    "checked_at": "2026-12-08T23:35:56+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001991592.json",
     "shares_history": [
       {
@@ -26,6 +26,14 @@
       }
     ],
     "filings": [
+      {
+        "form": "6-K",
+        "filed": "2026-12-07",
+        "accession": "0001213900-26-127288",
+        "file_number": "001-42456",
+        "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026127288/0001213900-26-127288-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026127288/ea0313638-6k_inlif.htm"
+      },
       {
         "form": "6-K",
         "filed": "2026-11-20",
@@ -217,14 +225,6 @@
         "file_number": "001-42456",
         "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026024760/0001213900-26-024760-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026024760/ea0278051-20f_inlifltd.htm"
-      },
-      {
-        "form": "6-K",
-        "filed": "2026-02-10",
-        "accession": "0001213900-26-014425",
-        "file_number": "001-42456",
-        "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026014425/0001213900-26-014425-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026014425/ea0276223-6k_inlif.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -273,7 +273,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1991592,
-    "checked_at": "2026-12-06T16:16:06+00:00",
+    "checked_at": "2026-12-08T23:35:56+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -533,6 +533,13 @@
     },
     "events": [
       {
+        "filed": "2026-12-07",
+        "form": "6-K",
+        "accession": "0001213900-26-127288",
+        "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026127288/ea0313638-6k_inlif.htm",
+        "items": []
+      },
+      {
         "filed": "2026-11-20",
         "form": "6-K",
         "accession": "0001213900-26-122372",
@@ -657,16 +664,28 @@
         "accession": "0001213900-26-024785",
         "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026024785/ea0280306-6k_inlif.htm",
         "items": []
-      },
-      {
-        "filed": "2026-02-10",
-        "form": "6-K",
-        "accession": "0001213900-26-014425",
-        "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026014425/ea0276223-6k_inlif.htm",
-        "items": []
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-12-07",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026127288/ea0313638-6k_inlif.htm",
+        "accession": "0001213900-26-127288",
+        "file_number": "001-42456",
+        "hits": [
+          {
+            "excerpt": "hare capital of the Company will remain US$850,000. Immediately prior to the effectiveness of the Share Consolidation, the Company had outstanding (i) Series A warrants to purchase Class A ordinary shares, at an exercise price of US$0.30 per share (the “Series A Warrants”), and (ii) Series B warrants to purchase up units (each, a “Series B Unit”), each Series B Unit consisting of one Class A ord",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "Consolidation, the Company had outstanding (i) Series A warrants to purchase Class A ordinary shares, at an exercise price of US$0.30 per share (the “Series A Warrants”), and (ii) Series B warrants to purchase up units (each, a “Series B Unit”), each Series B Unit consisting of one Class A ordinary share (or one pre-funded warrant in lieu thereof) and one Series A Warrant, at an exercise price",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "ATM",
@@ -935,7 +954,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "reviewed_context": [],
   "journal_posts": [

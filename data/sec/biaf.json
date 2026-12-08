@@ -2,7 +2,7 @@
   "ticker": "BIAF",
   "cik": 1712762,
   "company": "bioAffinity Technologies, Inc.",
-  "checked_at": "2026-12-08T02:04:05+00:00",
+  "checked_at": "2026-12-08T23:36:30+00:00",
   "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001712762.json",
   "shares_history": [
     {
@@ -91,6 +91,14 @@
     }
   ],
   "filings": [
+    {
+      "form": "8-K",
+      "filed": "2026-12-08",
+      "accession": "0001493152-26-055776",
+      "file_number": "001-41463",
+      "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226055776/0001493152-26-055776-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226055776/form8-k.htm"
+    },
     {
       "form": "EFFECT",
       "filed": "2026-12-03",
@@ -285,14 +293,6 @@
       "file_number": "001-41463",
       "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226043654/0001493152-26-043654-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226043654/form8-k.htm"
-    },
-    {
-      "form": "8-K",
-      "filed": "2026-09-17",
-      "accession": "0001493152-26-043052",
-      "file_number": "001-41463",
-      "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226043052/0001493152-26-043052-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226043052/form8-k.htm"
     }
   ],
   "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."

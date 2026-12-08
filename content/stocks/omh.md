@@ -7,7 +7,7 @@
     "ticker": "OMH",
     "cik": 1944902,
     "company": "Ohmyswift Ltd",
-    "checked_at": "2026-12-08T02:03:52+00:00",
+    "checked_at": "2026-12-08T23:36:16+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001944902.json",
     "shares_history": [
       {
@@ -287,7 +287,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1944902,
-    "checked_at": "2026-12-08T02:03:52+00:00",
+    "checked_at": "2026-12-08T23:36:16+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

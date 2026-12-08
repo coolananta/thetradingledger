@@ -3,9 +3,9 @@
   "ticker": "INLF",
   "cik": 1991592,
   "company": "INLIF Ltd",
-  "snapshot_checked_at": "2026-12-06T16:16:06+00:00",
+  "snapshot_checked_at": "2026-12-08T23:35:56+00:00",
   "counts": {
-    "primary": 5,
+    "primary": 6,
     "excerpt": 3,
     "metadata": 17
   },
@@ -19,9 +19,27 @@
     "Reverse split",
     "Warrants"
   ],
-  "latest_evidence": "2026-11-19",
+  "latest_evidence": "2026-12-07",
   "amount_count": 6,
   "records": [
+    {
+      "accession": "0001213900-26-127288",
+      "filed": "2026-12-07",
+      "form": "6-K",
+      "file_number": "001-42456",
+      "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026127288/0001213900-26-127288-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026127288/ea0313638-6k_inlif.htm",
+      "stage": "Current report",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "ny will remain US$850,000. Immediately prior to the effectiveness of the Share Consolidation, the Company had outstanding (i) Series A warrants to purchase Class A ordinary shares, at an exercise price of US$0.30 per share (the “Series A Warrants”), and (ii) Series B warrants to purchase up units (each, a “Series B Unit”), each Ser"
+        }
+      ],
+      "amounts": []
+    },
     {
       "accession": "0001213900-26-122372",
       "filed": "2026-11-20",

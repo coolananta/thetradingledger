@@ -7,6 +7,13 @@
     "reviewed": 0
   },
   {
+    "ticker": "ADCT",
+    "company": "ADC Therapeutics SA",
+    "checked_at": "2026-12-08T23:35:50+00:00",
+    "documents": 6,
+    "reviewed": 0
+  },
+  {
     "ticker": "AEMD",
     "company": "AETHLON MEDICAL INC",
     "checked_at": "2026-12-08T02:04:23+00:00",
@@ -23,14 +30,14 @@
   {
     "ticker": "AMIX",
     "company": "Autonomix Medical, Inc.",
-    "checked_at": "2026-12-08T02:04:07+00:00",
+    "checked_at": "2026-12-08T23:36:32+00:00",
     "documents": 6,
     "reviewed": 0
   },
   {
     "ticker": "APVO",
     "company": "Aptevo Therapeutics Inc.",
-    "checked_at": "2026-12-08T02:03:50+00:00",
+    "checked_at": "2026-12-08T23:36:14+00:00",
     "documents": 7,
     "reviewed": 0
   },
@@ -44,8 +51,8 @@
   {
     "ticker": "BIAF",
     "company": "bioAffinity Technologies, Inc.",
-    "checked_at": "2026-12-08T02:04:05+00:00",
-    "documents": 7,
+    "checked_at": "2026-12-08T23:36:30+00:00",
+    "documents": 8,
     "reviewed": 0
   },
   {
@@ -65,7 +72,7 @@
   {
     "ticker": "BNGO",
     "company": "Bionano Genomics, Inc.",
-    "checked_at": "2026-12-08T02:04:01+00:00",
+    "checked_at": "2026-12-08T23:36:27+00:00",
     "documents": 7,
     "reviewed": 0
   },
@@ -100,14 +107,14 @@
   {
     "ticker": "DARE",
     "company": "Dare Bioscience, Inc.",
-    "checked_at": "2026-12-08T02:04:03+00:00",
+    "checked_at": "2026-12-08T23:36:29+00:00",
     "documents": 6,
     "reviewed": 0
   },
   {
     "ticker": "DCOY",
     "company": "Decoy Therapeutics Inc.",
-    "checked_at": "2026-12-06T16:16:10+00:00",
+    "checked_at": "2026-12-08T23:36:00+00:00",
     "documents": 6,
     "reviewed": 0
   },
@@ -156,7 +163,7 @@
   {
     "ticker": "GRML",
     "company": "Greenland Mines Ltd",
-    "checked_at": "2026-12-08T02:04:11+00:00",
+    "checked_at": "2026-12-08T23:36:37+00:00",
     "documents": 7,
     "reviewed": 0
   },
@@ -184,15 +191,15 @@
   {
     "ticker": "INAB",
     "company": "IN8BIO, INC.",
-    "checked_at": "2026-12-06T16:16:08+00:00",
+    "checked_at": "2026-12-08T23:35:58+00:00",
     "documents": 6,
     "reviewed": 0
   },
   {
     "ticker": "INLF",
     "company": "INLIF Ltd",
-    "checked_at": "2026-12-06T16:16:06+00:00",
-    "documents": 6,
+    "checked_at": "2026-12-08T23:35:56+00:00",
+    "documents": 7,
     "reviewed": 0
   },
   {
@@ -212,7 +219,7 @@
   {
     "ticker": "LASE",
     "company": "LASE Corp.",
-    "checked_at": "2026-12-06T16:16:20+00:00",
+    "checked_at": "2026-12-08T23:36:10+00:00",
     "documents": 6,
     "reviewed": 0
   },
@@ -233,7 +240,7 @@
   {
     "ticker": "LUCY",
     "company": "Innovative Eyewear Inc",
-    "checked_at": "2026-12-06T16:16:16+00:00",
+    "checked_at": "2026-12-08T23:36:06+00:00",
     "documents": 8,
     "reviewed": 0
   },
@@ -247,7 +254,7 @@
   {
     "ticker": "NRSN",
     "company": "NeuroSense Therapeutics Ltd.",
-    "checked_at": "2026-12-08T02:03:56+00:00",
+    "checked_at": "2026-12-08T23:36:19+00:00",
     "documents": 7,
     "reviewed": 0
   },
@@ -268,15 +275,15 @@
   {
     "ticker": "OMH",
     "company": "Ohmyswift Ltd",
-    "checked_at": "2026-12-08T02:03:52+00:00",
+    "checked_at": "2026-12-08T23:36:16+00:00",
     "documents": 7,
     "reviewed": 0
   },
   {
     "ticker": "OPTT",
     "company": "Ocean Power Technologies, Inc.",
-    "checked_at": "2026-12-08T02:03:57+00:00",
-    "documents": 6,
+    "checked_at": "2026-12-08T23:36:21+00:00",
+    "documents": 7,
     "reviewed": 0
   },
   {
@@ -303,7 +310,7 @@
   {
     "ticker": "POM",
     "company": "POMDOCTOR Ltd",
-    "checked_at": "2026-12-06T16:16:21+00:00",
+    "checked_at": "2026-12-08T23:36:12+00:00",
     "documents": 6,
     "reviewed": 0
   },
@@ -324,21 +331,21 @@
   {
     "ticker": "SBFM",
     "company": "Sunshine Biopharma Inc.",
-    "checked_at": "2026-12-08T02:03:54+00:00",
+    "checked_at": "2026-12-08T23:36:17+00:00",
     "documents": 6,
     "reviewed": 0
   },
   {
     "ticker": "SDEV",
     "company": "Stablecoin Development Corp",
-    "checked_at": "2026-12-06T16:16:18+00:00",
+    "checked_at": "2026-12-08T23:36:08+00:00",
     "documents": 6,
     "reviewed": 0
   },
   {
     "ticker": "SEAT",
     "company": "Vivid Seats Inc.",
-    "checked_at": "2026-12-08T02:04:00+00:00",
+    "checked_at": "2026-12-08T23:36:24+00:00",
     "documents": 6,
     "reviewed": 0
   },
@@ -359,28 +366,28 @@
   {
     "ticker": "TOVX",
     "company": "Theriva Biologics, Inc.",
-    "checked_at": "2026-12-06T16:16:12+00:00",
+    "checked_at": "2026-12-08T23:36:02+00:00",
     "documents": 7,
     "reviewed": 0
   },
   {
     "ticker": "VEEA",
     "company": "VEEA INC.",
-    "checked_at": "2026-12-08T02:04:09+00:00",
-    "documents": 6,
+    "checked_at": "2026-12-08T23:36:34+00:00",
+    "documents": 7,
     "reviewed": 2
   },
   {
     "ticker": "VEEE",
     "company": "Twin Vee PowerCats, Co.",
-    "checked_at": "2026-12-08T02:04:12+00:00",
+    "checked_at": "2026-12-08T23:36:38+00:00",
     "documents": 6,
     "reviewed": 2
   },
   {
     "ticker": "WFF",
     "company": "WF Holding Ltd",
-    "checked_at": "2026-12-06T16:16:14+00:00",
+    "checked_at": "2026-12-08T23:36:04+00:00",
     "documents": 6,
     "reviewed": 0
   },
@@ -401,7 +408,7 @@
   {
     "ticker": "XBIO",
     "company": "Xenetic Biosciences, Inc.",
-    "checked_at": "2026-12-06T16:16:04+00:00",
+    "checked_at": "2026-12-08T23:35:54+00:00",
     "documents": 6,
     "reviewed": 0
   },
@@ -415,7 +422,7 @@
   {
     "ticker": "YXT",
     "company": "YXT.COM GROUP HOLDING Ltd",
-    "checked_at": "2026-12-06T16:16:02+00:00",
+    "checked_at": "2026-12-08T23:35:52+00:00",
     "documents": 6,
     "reviewed": 0
   }

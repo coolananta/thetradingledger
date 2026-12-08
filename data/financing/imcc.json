@@ -5,8 +5,8 @@
   "company": "IM Cannabis Corp.",
   "snapshot_checked_at": "2026-12-08T02:04:19+00:00",
   "counts": {
-    "primary": 5,
-    "excerpt": 3,
+    "primary": 6,
+    "excerpt": 2,
     "metadata": 18
   },
   "term_count": 0,
@@ -134,7 +134,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005019/0001178913-26-005019-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005019/zk2636339.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
@@ -142,12 +142,12 @@
           "excerpt": "ts under cover Form 20-F or Form 40-F. Form 20-F ☒ Form 40-F ☐ CONTENTS Securities Purchase Agreement, Convertible Promissory Note and Warrant On November 4, 2026, IM Cannabis Corp. (the “ Company ”) entered into a Securities Purchase Agreement (the “ Purchase Agreement ”) with an institutional investor (the “ Investor ”), pursuan"
         },
         {
-          "topic": "Offering",
-          "excerpt": "or will file annual reports under cover Form 20-F or Form 40-F. Form 20-F ☒ Form 40-F ☐ CONTENTS Securities Purchase Agreement, Convertible Promissory Note and Warrant On November 4, 2026, IM Cannabis Corp. (the “ Company ”) entered into a Securities Purchase Agreement (the “ Purchase Agreement ”) with an instituti"
-        },
-        {
           "topic": "Convertible securities",
           "excerpt": "ss Release On November 4, 2026, the Company issued a press release titled: “IM Cannabis Corp. Raises US$1,200,000 of Gross Proceeds in Convertible Note Financing”. A copy of this press release is furnished herewith as Exhibit 99.1 Incorporation by Reference This Report of Foreign Private Issuer on Form 6-K is incorporated by reference into"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "eck mark whether the registrant files or will file annual reports under cover Form 20-F or Form 40-F. Form 20-F ☒ Form 40-F ☐ CONTENTS Securities Purchase Agreement, Convertible Promissory Note and Warrant On November 4, 2026, IM Cannabis Corp. (the “ Company ”) entered into a Securities Purchase Agreement (the “ Purchase Agreement ”) with an instituti"
         }
       ],
       "amounts": []

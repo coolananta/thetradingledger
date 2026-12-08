@@ -5,8 +5,8 @@
   "company": "ImmunityBio, Inc.",
   "snapshot_checked_at": "2026-12-08T14:17:35+00:00",
   "counts": {
-    "primary": 5,
-    "excerpt": 3,
+    "primary": 6,
+    "excerpt": 2,
     "metadata": 17
   },
   "term_count": 5,
@@ -136,7 +136,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000091/0001326110-26-000091-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000091/ibrx-20261109.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

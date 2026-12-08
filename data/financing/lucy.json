@@ -3,10 +3,10 @@
   "ticker": "LUCY",
   "cik": 1808377,
   "company": "Innovative Eyewear Inc",
-  "snapshot_checked_at": "2026-12-06T16:16:16+00:00",
+  "snapshot_checked_at": "2026-12-08T23:36:06+00:00",
   "counts": {
-    "primary": 5,
-    "excerpt": 4,
+    "primary": 6,
+    "excerpt": 3,
     "metadata": 16
   },
   "term_count": 1,
@@ -143,7 +143,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626010910/0001829126-26-010910-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626010910/innovativeeyewear_8k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {

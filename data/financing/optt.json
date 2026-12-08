@@ -3,9 +3,9 @@
   "ticker": "OPTT",
   "cik": 1378140,
   "company": "Ocean Power Technologies, Inc.",
-  "snapshot_checked_at": "2026-12-08T02:03:57+00:00",
+  "snapshot_checked_at": "2026-12-08T23:36:21+00:00",
   "counts": {
-    "primary": 5,
+    "primary": 6,
     "excerpt": 2,
     "metadata": 18
   },
@@ -17,9 +17,31 @@
     "Reverse split",
     "Warrants"
   ],
-  "latest_evidence": "2026-11-24",
+  "latest_evidence": "2026-12-08",
   "amount_count": 0,
   "records": [
+    {
+      "accession": "0001493152-26-055850",
+      "filed": "2026-12-08",
+      "form": "8-K",
+      "file_number": "001-33417",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226055850/0001493152-26-055850-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226055850/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "ommon Stock or preferred stock of the Company. Pursuant to the terms of the Company’s outstanding convertible securities, options, and warrants, the number of shares into which such convertible securities may be converted will be proportionately adjusted to reflect the Reverse Stock Split, a proportionate adjustment will be made to"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "held on November 24, 2026, the Company’s stockholders approved an amendment to the Company’s Certificate of Incorporation to effect a reverse stock split of the Company’s common stock, par value $0.001 (the “Common Stock”), at 1-for-6.6 and authorized the Board of Directors (the “Board”) to, at their sole discretion, determine when to effect"
+        }
+      ],
+      "amounts": []
+    },
     {
       "accession": "0001493152-26-054056",
       "filed": "2026-11-24",

@@ -55,6 +55,14 @@
       "evidence": "Filing metadata"
     },
     {
+      "ticker": "ADCT",
+      "date": "2026-12-04",
+      "kind": "424B3",
+      "detail": "Prospectus or registration filing; inspect underlying terms.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326018871/0000950103-26-018871-index.html",
+      "evidence": "Filing metadata"
+    },
+    {
       "ticker": "BIAF",
       "date": "2026-12-03",
       "kind": "424B3",
@@ -116,14 +124,6 @@
       "kind": "S-1/A",
       "detail": "Prospectus or registration filing; inspect underlying terms.",
       "source": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226054462/0001493152-26-054462-index.html",
-      "evidence": "Filing metadata"
-    },
-    {
-      "ticker": "SNTI",
-      "date": "2026-11-25",
-      "kind": "S-3",
-      "detail": "Prospectus or registration filing; inspect underlying terms.",
-      "source": "https://www.sec.gov/Archives/edgar/data/1854270/000114036126045721/0001140361-26-045721-index.html",
       "evidence": "Filing metadata"
     }
   ]

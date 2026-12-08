@@ -7,7 +7,7 @@
     "ticker": "INAB",
     "cik": 1740279,
     "company": "IN8BIO, INC.",
-    "checked_at": "2026-12-06T16:16:08+00:00",
+    "checked_at": "2026-12-08T23:35:58+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001740279.json",
     "shares_history": [
       {
@@ -365,7 +365,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1740279,
-    "checked_at": "2026-12-06T16:16:08+00:00",
+    "checked_at": "2026-12-08T23:35:58+00:00",
     "financial": {
       "assets": {
         "label": "Current assets",

@@ -31,6 +31,22 @@
       ]
     },
     {
+      "price": "1.09",
+      "unit": "share",
+      "kind": "purchase price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226053451/form8-k.htm",
+          "filed": "2026-11-20",
+          "form": "8-K",
+          "coverage": "primary",
+          "excerpt": "Gerald Commissiong, the Co-Chief Executive Officer of DataMEDS AI, Inc. (the “Company”) purchased 5,000 shares of the Company’s common stock on the Nasdaq Capital Market at a purchase price of $1.09 per share. - 2 - SIGNATURES Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this r",
+          "match": "purchase price of $1.09 per share"
+        }
+      ]
+    },
+    {
       "price": "1.55",
       "unit": "share",
       "kind": "purchase price",
@@ -65,5 +81,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 2
+  "lead_count": 3
 }

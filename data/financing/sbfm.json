@@ -3,13 +3,13 @@
   "ticker": "SBFM",
   "cik": 1402328,
   "company": "Sunshine Biopharma Inc.",
-  "snapshot_checked_at": "2026-12-08T02:03:54+00:00",
+  "snapshot_checked_at": "2026-12-08T23:36:17+00:00",
   "counts": {
-    "primary": 4,
+    "primary": 5,
     "excerpt": 3,
-    "metadata": 18
+    "metadata": 17
   },
-  "term_count": 5,
+  "term_count": 7,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -19,7 +19,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-11-25",
-  "amount_count": 3,
+  "amount_count": 8,
   "records": [
     {
       "accession": "9999999995-26-003634",
@@ -415,10 +415,72 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826005657/0001683168-26-005657-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826005657/sunshine_424b5.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
-      "amounts": []
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "2.00",
+          "unit": "share",
+          "match": "exercise price of $2.00 per share",
+          "excerpt": "2023, the Company issued 1,173 shares of common stock and received net proceeds of $2,346 in connection with the exercise of all 1,173 remaining May Pre-Funded Warrants at an exercise price of $2.00 per share. On February 8, 2024, the Company issued 20,000 shares of Series B Preferred Stock to the Company’s CEO for a purchase price"
+        },
+        {
+          "kind": "purchase price",
+          "price": "0.10",
+          "unit": "share",
+          "match": "purchase price of $0.10 per share",
+          "excerpt": "May Pre-Funded Warrants at an exercise price of $2.00 per share. On February 8, 2024, the Company issued 20,000 shares of Series B Preferred Stock to the Company’s CEO for a purchase price of $0.10 per share. On February 15, 2024, the Company completed an underwritten public offering and in connection therewith it issued an aggreg"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "mon stock, if any, under this prospectus supplement and the accompanying prospectus may be made in transactions that are deemed to be “at-the-market offerings” as defined in Rule 415 under the Securities Act of 1933, as amended (the “Securities Act”). The Sales Agent is not required to sell any specific number or dollar amount of shares, but wil"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "NSHINE BIOPHARMA INC. 3 RISK FACTORS 3 USE OF PROCEEDS 3 DESCRIPTION OF COMMON STOCK 4 DESCRIPTION OF PREFERRED STOCK 5 DESCRIPTION OF WARRANTS 7 DESCRIPTION OF RIGHTS 9 DESCRIPTION OF UNITS 10 PLAN OF DISTRIBUTION 11 AUDITED FINANCIAL STATEMENTS F-1 LEGAL MATTERS 13 EXPERTS 13 WHERE YOU CAN FIND MORE INFORMATION 13 INFORMATION INC"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "we will need to issue additional shares of common stock or securities convertible or exercisable for shares of common stock, including convertible preferred stock, convertible notes, stock options or warrants. The issuance of additional securities in the future will dilute the percentage ownership of then-current stockholders. The actual number"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "illion from time to time. Because there is no minimum offering amount required as a condition to close this offering, the actual total public offering amount, commissions and proceeds to us, if any, are not determinable at this time. There can be no assurance that we will sell any shares under this prospectus supplement or fully utilize t"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "n stock maintain a minimum bid price of at least $1.00 to maintain its listing on Nasdaq (the “Bid Price Rule”). Prior to our 10-for-1 reverse stock split that was effective on June 1, 2026, our common stock had recently traded at prices below the $1.00 Nasdaq required minimum bid price requirement. In addition, the Company is and will remain"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Stated offering/program ceiling",
+          "match": "aggregate offering price of up to $4.0 million",
+          "excerpt": "i) SBFM-PL4, a protease inhibitor for treatment of SARS Coronavirus infections. S- 2 THE OFFERING Common stock offered by us Shares of our common stock with an aggregate offering price of up to $4.0 million. Plan of distribution “At-the-market offering” that may be made from time to time through or to the Sales Agent, as agent or principal. See “ Plan of"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "net proceeds of $6,833,071",
+          "excerpt": "Preferred Stock were outstanding and held by the Company’s Chief Executive Officer. On February 17, 2022, the Company completed a public offering and received net proceeds of $6,833,071 from the offering. Pursuant to the public offering, the Company issued and sold an aggregate of 941 shares of common stock and 20,051 warrants to pur"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "net proceeds of $6,781,199",
+          "excerpt": "entered into the amendment to the Warrant Agent Agreement on October 18, 2023. F- 15 On March 14, 2022, the Company completed a private placement and received net proceeds of $6,781,199. In connection with this private placement, the Company issued (i) 1,150 shares of its common stock together with investor warrants (“Investor Warran"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "net proceeds of $16,752,915",
+          "excerpt": "exercisable upon issuance and will expire five years from the date of issuance. On April 28, 2022, the Company completed another private placement and received net proceeds of $16,752,915. In connection with this private placement, the Company issued (i) 1,236 shares of its common stock together with warrants (“April Warrants”) to purc"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $5 million",
+          "excerpt": "from 11,292 to 9,064. On May 16, 2023, the Company completed a private placement pursuant to a securities purchase agreement with an institutional investor for gross proceeds of approximately $5 million, before deducting fees to the placement agent and other offering expenses payable by the Company. The net proceeds received by the Company were $4,08"
+        }
+      ]
     },
     {
       "accession": "0001683168-26-005656",

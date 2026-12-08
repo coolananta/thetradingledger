@@ -5,11 +5,11 @@
   "company": "Paranovus Entertainment Technology Ltd.",
   "snapshot_checked_at": "2026-12-08T14:17:48+00:00",
   "counts": {
-    "primary": 5,
+    "primary": 6,
     "excerpt": 3,
-    "metadata": 17
+    "metadata": 16
   },
-  "term_count": 3,
+  "term_count": 5,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -369,9 +369,49 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000097/0001929980-26-000097-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000097/pavs_424b5.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "public offering price",
+          "price": "0.35",
+          "unit": "share",
+          "match": "public offering price of $0.35 per share",
+          "excerpt": "e-Funded Warrant” or “Warrant”, and, collectively, the “Pre-Funded Warrants” or “Warrants”; the Class A Ordinary Shares underlying the Warrants, the “Warrant Shares”), at the public offering price of $0.35 per share (the “Offering”). The purchase price of each pre-funded warrant equals the price per share at which Class A ordinary shares"
+        },
+        {
+          "kind": "exercise price",
+          "price": "0.0001",
+          "unit": "share",
+          "match": "exercise price of $0.0001 per share",
+          "excerpt": "ce. Specifically, commencing on the date of issuance, holders of the pre-funded warrants may acquire the Class A Ordinary Shares issuable upon exercise of such warrants at an exercise price of $0.0001 per share. Moreover, following this offering, the market value of the pre-funded warrants will be uncertain, and there can be no assur"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "ners (the “Sales Agent”) to issue and sell Company’s Class A ordinary shares, par value $0.01 per share, from time to time, through an at the market offering under which the Sales Agent will act as sales agent and/or principal. In connection with this sales agreement, the Company filed a prospectus supplement to offer up to an aggregate of 166,6"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "PLEMENT (To prospectus dated December 3 , 2025) Paranovus Entertainment Technology Ltd. 330,000 Class A Ordinary Shares and Pre-Funded Warrants to Purchase 13,955,715 Class A Ordinary Shares Up to 13,955,715 Class A Ordinary Shares Underlying such Pre-Funded Warrants Paranovus Entertainment Technology Ltd. (“we,” “our,” “us,” or “C"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "The debt securities will either be senior debt securities, senior subordinated debt or subordinated debt securities. We may also issue convertible debt securities. Debt securities issued under an indenture (which we refer to herein as an Indenture) will be entered into between us and a trustee to be named therein. It is likely that convert"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "lectively, the “Pre-Funded Warrants” or “Warrants”; the Class A Ordinary Shares underlying the Warrants, the “Warrant Shares”), at the public offering price of $0.35 per share (the “Offering”). The purchase price of each pre-funded warrant equals the price per share at which Class A ordinary shares are being sold to the public in this off"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "September 13, 2024, the Company filed a Form F-3 registration statement, which became effective on September 27, 2024, to register the resale of up to an aggregate of 60,000,000 Class A ordinary shares, par value $0.01 per share, by the investors from the offering that closed on August 7, 2024. On September 30, 2024 and January 13,"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "22, 2026. As of March 23, 2026, the Company has sold 5,880,052 Class A Ordinary Shares (on an adjusted basis to reflect the 1-for-100 reverse share split effective on December 18, 2025) pursuant to the Sales Agreement. The following chart illustrates our corporate structure as of the date of this prospectus supplement, showing the Company’s"
+        }
+      ],
       "amounts": []
     },
     {

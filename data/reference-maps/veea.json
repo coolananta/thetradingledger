@@ -1,7 +1,7 @@
 {
   "ticker": "VEEA",
   "cik": 1840317,
-  "snapshot": "2026-12-08T02:04:09+00:00",
+  "snapshot": "2026-12-08T23:36:34+00:00",
   "chain": [
     {
       "effective": "2026-08-28",
@@ -87,6 +87,14 @@
       "kind": "exercise price",
       "qualifier": "",
       "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026127742/ea0314804-8k_veeainc.htm",
+          "filed": "2026-12-08",
+          "form": "8-K",
+          "coverage": "primary",
+          "excerpt": "ge on which registered Common stock, par value $0.0001 per share VEEA The Nasdaq Stock Market LLC Warrants, each whole warrant exercisable for one share of common stock at an exercise price of $11.50 per share VEEAW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in",
+          "match": "exercise price of $11.50 per share"
+        },
         {
           "source": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026108466/ea0308208-8k_veea.htm",
           "filed": "2026-10-09",

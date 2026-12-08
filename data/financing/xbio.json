@@ -3,10 +3,10 @@
   "ticker": "XBIO",
   "cik": 1534525,
   "company": "Xenetic Biosciences, Inc.",
-  "snapshot_checked_at": "2026-12-06T16:16:04+00:00",
+  "snapshot_checked_at": "2026-12-08T23:35:54+00:00",
   "counts": {
-    "primary": 5,
-    "excerpt": 3,
+    "primary": 6,
+    "excerpt": 2,
     "metadata": 17
   },
   "term_count": 2,
@@ -108,7 +108,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826007181/0001683168-26-007181-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826007181/xenetic_8k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {

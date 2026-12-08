@@ -3,10 +3,10 @@
   "ticker": "INAB",
   "cik": 1740279,
   "company": "IN8BIO, INC.",
-  "snapshot_checked_at": "2026-12-06T16:16:08+00:00",
+  "snapshot_checked_at": "2026-12-08T23:35:58+00:00",
   "counts": {
-    "primary": 5,
-    "excerpt": 2,
+    "primary": 6,
+    "excerpt": 1,
     "metadata": 18
   },
   "term_count": 15,
@@ -208,7 +208,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526337944/0001193125-26-337944-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526337944/inab-20260806.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

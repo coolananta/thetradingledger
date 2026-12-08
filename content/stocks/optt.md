@@ -7,7 +7,7 @@
     "ticker": "OPTT",
     "cik": 1378140,
     "company": "Ocean Power Technologies, Inc.",
-    "checked_at": "2026-12-08T02:03:57+00:00",
+    "checked_at": "2026-12-08T23:36:21+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001378140.json",
     "shares_history": [
       {
@@ -96,6 +96,14 @@
       }
     ],
     "filings": [
+      {
+        "form": "8-K",
+        "filed": "2026-12-08",
+        "accession": "0001493152-26-055850",
+        "file_number": "001-33417",
+        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226055850/0001493152-26-055850-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226055850/form8-k.htm"
+      },
       {
         "form": "8-K",
         "filed": "2026-11-24",
@@ -292,14 +300,6 @@
         "file_number": "001-33417",
         "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226038739/0001493152-26-038739-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226038739/form8-k.htm"
-      },
-      {
-        "form": "8-K",
-        "filed": "2026-08-05",
-        "accession": "0001493152-26-036203",
-        "file_number": "001-33417",
-        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226036203/0001493152-26-036203-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226036203/form8-k.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -379,7 +379,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1378140,
-    "checked_at": "2026-12-08T02:03:57+00:00",
+    "checked_at": "2026-12-08T23:36:21+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -885,6 +885,26 @@
     },
     "events": [
       {
+        "filed": "2026-12-08",
+        "form": "8-K",
+        "accession": "0001493152-26-055850",
+        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226055850/form8-k.htm",
+        "items": [
+          {
+            "code": "3.03",
+            "label": "Material modification of security-holder rights"
+          },
+          {
+            "code": "5.03",
+            "label": "Amendments to charter or bylaws"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
         "filed": "2026-11-24",
         "form": "8-K",
         "accession": "0001493152-26-054056",
@@ -1159,25 +1179,62 @@
             "label": "Financial statements and exhibits"
           }
         ]
-      },
-      {
-        "filed": "2026-08-05",
-        "form": "8-K",
-        "accession": "0001493152-26-036203",
-        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226036203/form8-k.htm",
-        "items": [
-          {
-            "code": "8.01",
-            "label": "Other events"
-          },
-          {
-            "code": "9.01",
-            "label": "Financial statements and exhibits"
-          }
-        ]
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-12-08",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226055850/form8-k.htm",
+        "accession": "0001493152-26-055850",
+        "file_number": "001-33417",
+        "hits": [
+          {
+            "excerpt": "zed number of shares of Common Stock or preferred stock of the Company. Pursuant to the terms of the Company’s outstanding convertible securities, options, and warrants, the number of shares into which such convertible securities may be converted will be proportionately adjusted to reflect the Reverse Stock Split, a proportionate adjustment will be made to the per-share exercise price and number",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "a proportionate adjustment will be made to the per-share exercise price and number of shares issuable under all of the Company’s outstanding stock options and warrants to purchase shares of Common Stock, and the number of shares reserved for issuance pursuant to the Company’s equity compensation plans will be reduced proportionately. In addition, pursuant to the terms of that certain Amended an",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-12-08",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226055850/form8-k.htm",
+        "accession": "0001493152-26-055850",
+        "file_number": "001-33417",
+        "hits": [
+          {
+            "excerpt": "ies, Inc. (the “Company”) held on November 24, 2026, the Company’s stockholders approved an amendment to the Company’s Certificate of Incorporation to effect a reverse stock split of the Company’s common stock, par value $0.001 (the “Common Stock”), at 1-for-6.6 and authorized the Board of Directors (the “Board”) to, at their sole discretion, determine when to effect such split. The Board met, considered a",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "zed the Board of Directors (the “Board”) to, at their sole discretion, determine when to effect such split. The Board met, considered and determined to set the reverse stock split ratio at 1-for-6.6 (the “Reverse Stock Split”). The Reverse Stock Split will become effective as of 5:00 p.m., Eastern Time on December 11, 2026 (the “Effective Time”), pursuant to a Certificate of Amendment (the “Certificate of",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-12-08",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226055850/form8-k.htm",
+        "accession": "0001493152-26-055850",
+        "file_number": "001-33417",
+        "hits": [
+          {
+            "excerpt": "ies, Inc. (the “Company”) held on November 24, 2026, the Company’s stockholders approved an amendment to the Company’s Certificate of Incorporation to effect a reverse stock split of the Company’s common stock, par value $0.001 (the “Common Stock”), at 1-for-6.6 and authorized the Board of Directors (the “Board”) to, at their sole discretion, determine when to effect such split. The Board met, considered a",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "Convertible securities",
@@ -1589,7 +1646,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "reviewed_context": [],
   "seo_noindex": true

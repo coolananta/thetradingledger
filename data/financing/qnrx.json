@@ -5,11 +5,11 @@
   "company": "Quoin Pharmaceuticals Ltd.",
   "snapshot_checked_at": "2026-12-08T14:17:02+00:00",
   "counts": {
-    "primary": 5,
+    "primary": 6,
     "excerpt": 1,
-    "metadata": 19
+    "metadata": 18
   },
-  "term_count": 4,
+  "term_count": 7,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -18,7 +18,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-11-12",
-  "amount_count": 1,
+  "amount_count": 2,
   "records": [
     {
       "accession": "0001104659-26-126328",
@@ -272,10 +272,51 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926111012/0001104659-26-111012-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926111012/tm2625587d3_424b3.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
-      "amounts": []
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.0001",
+          "unit": "ADS",
+          "match": "exercise price of $0.0001 per ADS",
+          "excerpt": "d-average exercise price $14.79 per ADS; · 26,407,430 Ordinary Shares represented by 754,498 ADSs issuable upon the exercise of outstanding pre-funded warrants, which have an exercise price of $0.0001 per ADS; · 310,951,297 Ordinary Shares represented by 8,884,323 ADSs issuable upon the exercise of outstanding warrants, which have"
+        },
+        {
+          "kind": "exercise price",
+          "price": "12.04",
+          "unit": "ADS",
+          "match": "exercise price of $12.04 per ADS",
+          "excerpt": "ercise price of $0.0001 per ADS; · 310,951,297 Ordinary Shares represented by 8,884,323 ADSs issuable upon the exercise of outstanding warrants, which have a weighted-average exercise price of $12.04 per ADS; · 1,003,975 Ordinary Shares represented by 28,685 ADS issuable upon the exercise of outstanding Ordinary Warrants issued in"
+        },
+        {
+          "kind": "exercise price",
+          "price": "6.10",
+          "unit": "ADS",
+          "match": "exercise price of $6.10 per ADS",
+          "excerpt": "nary Warrants . The Ordinary Warrants are exercisable at any time after their original issuance, subject to the Beneficial Ownership Limitation. The Ordinary Warrants have an exercise price of $6.10 per ADS and may be exercised until the earlier of (i) five years from the Closing Date or (ii) 30 days after our public announcement"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "asers named therein (the “Purchasers”); (ii) 3,802,130 ADSs (the “Pre-Funded ADSs”) issued or issuable upon the exercise of pre-funded warrants (the “Pre-Funded Warrants”) that were issued pursuant to the Purchase Agreement, and (iii) 3,123,965 ADSs (the “Ordinary Warrant ADSs”) issuable upon the exercise of ordinary warrants (the"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "stered for resale herewith consist of: (i) 2,445,800 ADSs (the “Offered ADSs”) which Offered ADSs were issued pursuant to that certain securities purchase agreement (the “Purchase Agreement”), dated as of August 27, 2026, by and among us and the purchasers named therein (the “Purchasers”); (ii) 3,802,130 ADSs (the “Pre-Funded ADSs”) issued or issuable"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "28,016,325 ordinary shares, no par value per share (“Ordinary Shares”) of Quoin Pharmaceuticals Ltd. (the “Company” or “Quoin”) by the selling shareholders identified in this prospectus, including their pledgees, assignees or successors-in-interest (collectively, the “Selling Shareholders”). Throughout this prospectus references to ADSs mean A"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "net proceeds of approximately $29.0 million",
+          "excerpt": "ot participating in this offering and are not included as Selling Shareholders in this prospectus. The Private Placement closed on August 31, 2026. We received net proceeds of approximately $29.0 million from the Private Placement on the Closing Date, after deducting estimated offering expenses payable by us, including placement agent fees and expense"
+        }
+      ]
     },
     {
       "accession": "0001104659-26-109639",

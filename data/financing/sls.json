@@ -5,8 +5,8 @@
   "company": "SELLAS Life Sciences Group, Inc.",
   "snapshot_checked_at": "2026-12-08T14:17:28+00:00",
   "counts": {
-    "primary": 5,
-    "excerpt": 2,
+    "primary": 6,
+    "excerpt": 1,
     "metadata": 18
   },
   "term_count": 7,
@@ -150,7 +150,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1390478/000139047826000021/0001390478-26-000021-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1390478/000139047826000021/sls-20261112.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

@@ -5,9 +5,9 @@
   "company": "Kaixin Holdings",
   "snapshot_checked_at": "2026-12-08T02:04:25+00:00",
   "counts": {
-    "primary": 5,
+    "primary": 6,
     "excerpt": 2,
-    "metadata": 18
+    "metadata": 17
   },
   "term_count": 0,
   "topics": [
@@ -181,7 +181,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465926018591/0001104659-26-018591-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1713539/000110465926018591/tm267040d1_6k.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

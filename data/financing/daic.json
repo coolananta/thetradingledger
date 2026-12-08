@@ -5,8 +5,8 @@
   "company": "CID Holdco, Inc.",
   "snapshot_checked_at": "2026-12-08T02:04:21+00:00",
   "counts": {
-    "primary": 5,
-    "excerpt": 3,
+    "primary": 6,
+    "excerpt": 2,
     "metadata": 17
   },
   "term_count": 15,
@@ -212,7 +212,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026109108/0001213900-26-109108-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026109108/ea0308419-8k_cidhold.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [
         {
           "kind": "exercise price",
@@ -224,16 +224,20 @@
       ],
       "topics": [
         {
+          "topic": "Equity line",
+          "excerpt": "ferred Stock into shares of Common Stock, (ii) the conversion of the H Capital Convertible Note, (iii) any issuances under the standby equity purchase agreement contemplated by the Purchase Agreement requiring stockholder approval under applicable Nasdaq rules, (iv) the change of control and other stockholder approvals required under Nasdaq Listing"
+        },
+        {
           "topic": "Warrants",
           "excerpt": "ding Symbol(s) Name of each exchange on which registered Common Stock, par value of $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share DAICW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging grow"
         },
         {
           "topic": "Convertible securities",
-          "excerpt": "into Common Stock, the Company may not issue, or enter into any agreement to issue, any equity or equity-linked securities (including convertible notes, warrants and options) without the prior written consent of the Requisite Holders, other than Exempt Issuances, and without limiting BladeRanger’s consent rights under the Purchase Agreemen"
+          "excerpt": "convertible promissory note issued by Envoy to Blink, dated July 22, 2026, in the original principal amount of $12,500,000 (the “Envoy Convertible Note”), which was issued in connection with BladeRanger’s acquisition of Envoy pursuant to a Stock Purchase Agreement, dated as of June 5, 2026, between Envoy Mobility Inc., BladeRanger and Blin"
         },
         {
-          "topic": "Equity line",
-          "excerpt": "ferred Stock into shares of Common Stock, (ii) the conversion of the H Capital Convertible Note, (iii) any issuances under the standby equity purchase agreement contemplated by the Purchase Agreement requiring stockholder approval under applicable Nasdaq rules, (iv) the change of control and other stockholder approvals required under Nasdaq Listing"
+          "topic": "Offering",
+          "excerpt": "accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 1.01. Entry into a Material Definitive Agreement. Securities Purchase Agreement As previously reported in the Current Report on Form 8-K filed by CID HoldCo, Inc., a Delaware corporation (the “Company”), with the Securities and Exchange Commission (the “SEC”) on Septem"
         },
         {
           "topic": "Resale",

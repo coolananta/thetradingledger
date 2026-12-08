@@ -5,11 +5,11 @@
   "company": "DataMeds AI, Inc.",
   "snapshot_checked_at": "2026-12-08T14:17:43+00:00",
   "counts": {
-    "primary": 5,
-    "excerpt": 3,
+    "primary": 6,
+    "excerpt": 2,
     "metadata": 17
   },
-  "term_count": 3,
+  "term_count": 4,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -120,8 +120,16 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226053451/0001493152-26-053451-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226053451/form8-k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
-      "terms": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "purchase price",
+          "price": "1.09",
+          "unit": "share",
+          "match": "purchase price of $1.09 per share",
+          "excerpt": "Gerald Commissiong, the Co-Chief Executive Officer of DataMEDS AI, Inc. (the “Company”) purchased 5,000 shares of the Company’s common stock on the Nasdaq Capital Market at a purchase price of $1.09 per share. - 2 - SIGNATURES Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this r"
+        }
+      ],
       "topics": [],
       "amounts": []
     },

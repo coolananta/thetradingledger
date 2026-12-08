@@ -638,6 +638,17 @@
     "accession": "0001493152-26-009368"
   },
   {
+    "id": "1771910:0000950103-26-003549:registration",
+    "cik": 1771910,
+    "ticker": "ADCT",
+    "date": "2026-03-10",
+    "group": "registration",
+    "form": "S-3",
+    "detail": "Registration filing or amendment.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326003549/0000950103-26-003549-index.html",
+    "accession": "0000950103-26-003549"
+  },
+  {
     "id": "1991592:0001213900-26-027703:prospectus",
     "cik": 1991592,
     "ticker": "INLF",
@@ -647,6 +658,28 @@
     "detail": "Prospectus filing; not proof of a completed offering.",
     "source": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026027703/0001213900-26-027703-index.html",
     "accession": "0001213900-26-027703"
+  },
+  {
+    "id": "1771910:0000950103-26-003830:prospectus",
+    "cik": 1771910,
+    "ticker": "ADCT",
+    "date": "2026-03-16",
+    "group": "prospectus",
+    "form": "424B3",
+    "detail": "Prospectus filing; not proof of a completed offering.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326003830/0000950103-26-003830-index.html",
+    "accession": "0000950103-26-003830"
+  },
+  {
+    "id": "1771910:9999999995-26-000834:effect",
+    "cik": 1771910,
+    "ticker": "ADCT",
+    "date": "2026-03-16",
+    "group": "effect",
+    "form": "EFFECT",
+    "detail": "Notice of effectiveness; not proof of issuance.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1771910/999999999526000834/9999999995-26-000834-index.html",
+    "accession": "9999999995-26-000834"
   },
   {
     "id": "1117057:0001213900-26-029188:registration",
@@ -801,6 +834,17 @@
     "detail": "Registration filing or amendment.",
     "source": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026043190/0001213900-26-043190-index.html",
     "accession": "0001213900-26-043190"
+  },
+  {
+    "id": "1771910:0000950103-26-005754:prospectus",
+    "cik": 1771910,
+    "ticker": "ADCT",
+    "date": "2026-04-15",
+    "group": "prospectus",
+    "form": "424B3",
+    "detail": "Prospectus filing; not proof of a completed offering.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326005754/0000950103-26-005754-index.html",
+    "accession": "0000950103-26-005754"
   },
   {
     "id": "1847806:0001493152-26-017010:prospectus",
@@ -3146,6 +3190,17 @@
     "accession": "0001213900-26-117784"
   },
   {
+    "id": "1771910:0000950103-26-017177:registration",
+    "cik": 1771910,
+    "ticker": "ADCT",
+    "date": "2026-11-10",
+    "group": "registration",
+    "form": "S-3",
+    "detail": "Registration filing or amendment.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326017177/0000950103-26-017177-index.html",
+    "accession": "0000950103-26-017177"
+  },
+  {
     "id": "1792030:0001178913-26-005120:registration",
     "cik": 1792030,
     "ticker": "IMCC",
@@ -3496,6 +3551,28 @@
     "detail": "Prospectus filing; not proof of a completed offering.",
     "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000458/0001527541-26-000458-index.html",
     "accession": "0001527541-26-000458"
+  },
+  {
+    "id": "1771910:0000950103-26-017874:prospectus",
+    "cik": 1771910,
+    "ticker": "ADCT",
+    "date": "2026-11-19",
+    "group": "prospectus",
+    "form": "424B3",
+    "detail": "Prospectus filing; not proof of a completed offering.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326017874/0000950103-26-017874-index.html",
+    "accession": "0000950103-26-017874"
+  },
+  {
+    "id": "1771910:9999999995-26-003584:effect",
+    "cik": 1771910,
+    "ticker": "ADCT",
+    "date": "2026-11-19",
+    "group": "effect",
+    "form": "EFFECT",
+    "detail": "Notice of effectiveness; not proof of issuance.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1771910/999999999526003584/9999999995-26-003584-index.html",
+    "accession": "9999999995-26-003584"
   },
   {
     "id": "1991592:0001213900-26-121997:prospectus",
@@ -3991,6 +4068,28 @@
     "detail": "Notice of effectiveness; not proof of issuance.",
     "source": "https://www.sec.gov/Archives/edgar/data/1712762/999999999526003696/9999999995-26-003696-index.html",
     "accession": "9999999995-26-003696"
+  },
+  {
+    "id": "1771910:0000950103-26-018871:prospectus",
+    "cik": 1771910,
+    "ticker": "ADCT",
+    "date": "2026-12-04",
+    "group": "prospectus",
+    "form": "424B3",
+    "detail": "Prospectus filing; not proof of a completed offering.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326018871/0000950103-26-018871-index.html",
+    "accession": "0000950103-26-018871"
+  },
+  {
+    "id": "1771910:9999999995-26-003713:effect",
+    "cik": 1771910,
+    "ticker": "ADCT",
+    "date": "2026-12-04",
+    "group": "effect",
+    "form": "EFFECT",
+    "detail": "Notice of effectiveness; not proof of issuance.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1771910/999999999526003713/9999999995-26-003713-index.html",
+    "accession": "9999999995-26-003713"
   },
   {
     "id": "832489:9999999995-26-003714:effect",

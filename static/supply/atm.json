@@ -1,5 +1,13 @@
 [
   {
+    "ticker": "VEEA",
+    "date": "2026-12-08",
+    "kind": "ATM",
+    "detail": "its business in the ordinary course during the period between signing and the Closing, subject to specified exceptions (including issuances under the Company’s at-the-market offering program); (ii) by each party not to solicit, initiate, encourage or negotiate any alternative acquisition proposal; (iii) by the Company, until the Stockholder Approval is obtained, not to take specified actions (including incurr",
+    "source": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026127742/ea0314804-8k_veeainc.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
     "ticker": "BNGO",
     "date": "2026-12-03",
     "kind": "ATM",

@@ -5,8 +5,8 @@
   "company": "Senti Biosciences Holdings, Inc.",
   "snapshot_checked_at": "2026-12-08T02:04:28+00:00",
   "counts": {
-    "primary": 5,
-    "excerpt": 2,
+    "primary": 6,
+    "excerpt": 1,
     "metadata": 18
   },
   "term_count": 4,
@@ -171,7 +171,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026067624/0001628280-26-067624-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026067624/snti-20261026.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

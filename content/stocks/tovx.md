@@ -7,7 +7,7 @@
     "ticker": "TOVX",
     "cik": 894158,
     "company": "Theriva Biologics, Inc.",
-    "checked_at": "2026-12-06T16:16:12+00:00",
+    "checked_at": "2026-12-08T23:36:02+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000894158.json",
     "shares_history": [
       {
@@ -305,7 +305,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 894158,
-    "checked_at": "2026-12-06T16:16:12+00:00",
+    "checked_at": "2026-12-08T23:36:02+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

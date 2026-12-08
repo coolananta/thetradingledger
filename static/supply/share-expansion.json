@@ -546,6 +546,19 @@
     "basis": "Unadjusted reported observations; split or reporting-basis changes may dominate."
   },
   {
+    "ticker": "ADCT",
+    "date": "2026-08-03",
+    "kind": "Reported observations",
+    "detail": "127,191,158 (2026-04-27) → 127,667,695 (2026-08-03); raw change +0.37%.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1771910/000162828026056711/0001628280-26-056711-index.html",
+    "evidence": "Reported share facts",
+    "previous_source": "https://www.sec.gov/Archives/edgar/data/1771910/000162828026029819/0001628280-26-029819-index.html",
+    "previous": 127191158,
+    "latest": 127667695,
+    "change": 0.37,
+    "basis": "Unadjusted reported observations; split or reporting-basis changes may dominate."
+  },
+  {
     "ticker": "OFAL",
     "date": "2026-07-13",
     "kind": "Reported observations",

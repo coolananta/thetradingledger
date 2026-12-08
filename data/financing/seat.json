@@ -3,11 +3,11 @@
   "ticker": "SEAT",
   "cik": 1856031,
   "company": "Vivid Seats Inc.",
-  "snapshot_checked_at": "2026-12-08T02:04:00+00:00",
+  "snapshot_checked_at": "2026-12-08T23:36:24+00:00",
   "counts": {
-    "primary": 5,
+    "primary": 6,
     "excerpt": 1,
-    "metadata": 19
+    "metadata": 18
   },
   "term_count": 3,
   "topics": [
@@ -181,9 +181,14 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526271103/0001193125-26-271103-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526271103/seat-20260609.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "Symbol(s) Name of each exchange on which registered Class A common stock, par value $0.0001 per share SEAT The Nasdaq Stock Market LLC Warrants to purchase Class A common stock SEATW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act o"
+        }
+      ],
       "amounts": []
     },
     {

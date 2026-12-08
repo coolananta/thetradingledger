@@ -15,6 +15,14 @@
       "evidence": "Filing metadata"
     },
     {
+      "ticker": "ADCT",
+      "date": "2026-12-04",
+      "kind": "EFFECT",
+      "detail": "Notice of effectiveness; file 333-299802",
+      "source": "https://www.sec.gov/Archives/edgar/data/1771910/999999999526003713/9999999995-26-003713-index.html",
+      "evidence": "Filing metadata"
+    },
+    {
       "ticker": "FTFT",
       "date": "2026-12-03",
       "kind": "EFFECT",
@@ -116,14 +124,6 @@
       "kind": "EFFECT",
       "detail": "Notice of effectiveness; file 333-300047",
       "source": "https://www.sec.gov/Archives/edgar/data/1615219/999999999526003599/9999999995-26-003599-index.html",
-      "evidence": "Filing metadata"
-    },
-    {
-      "ticker": "WHLR",
-      "date": "2026-11-18",
-      "kind": "EFFECT",
-      "detail": "Notice of effectiveness; file 333-299965",
-      "source": "https://www.sec.gov/Archives/edgar/data/1527541/999999999526003577/9999999995-26-003577-index.html",
       "evidence": "Filing metadata"
     }
   ]

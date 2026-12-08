@@ -1,11 +1,27 @@
 {
   "ticker": "BIAF",
   "cik": 1712762,
-  "snapshot": "2026-12-08T02:04:05+00:00",
+  "snapshot": "2026-12-08T23:36:30+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
   "leads": [
+    {
+      "price": "0.007",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226046454/form424b5.htm",
+          "filed": "2026-10-09",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "awards that may be granted under our 2024 Equity Incentive Plan; ● 536,836 shares of common stock issuable upon exercise of pre-funded warrants issued in this offering at an exercise price of $0.007 per share; ● 980,072 shares of common stock issuable upon exercise of Unregistered Warrants issued in the Concurrent Private Placement",
+          "match": "exercise price of $0.007 per share"
+        }
+      ]
+    },
     {
       "price": "0.23",
       "unit": "share",
@@ -35,6 +51,14 @@
           "coverage": "primary",
           "excerpt": "the Conversion Price will be reduced to such new issuance price subject to a floor price of $0.10. Warrants Private Placement Warrants The Private Placement Warrants have an exercise price of $6.122 per share and are exercisable commencing on the date of stockholder approval (the “Initial Exercise Date”) and for a period of five ye",
           "match": "exercise price of $6.122 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226046454/form424b5.htm",
+          "filed": "2026-10-09",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "ng at an exercise price of $0.007 per share; ● 980,072 shares of common stock issuable upon exercise of Unregistered Warrants issued in the Concurrent Private Placement at an exercise price of $6.122 per share; and ● 19,602 shares of common stock issuable upon exercise of placement agent warrants to be issued as compensation to Wall",
+          "match": "exercise price of $6.122 per share"
         }
       ]
     }
@@ -63,5 +87,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 2
+  "lead_count": 3
 }

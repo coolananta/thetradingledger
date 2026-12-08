@@ -5,9 +5,9 @@
   "company": "CLEARONE INC",
   "snapshot_checked_at": "2026-12-08T14:17:45+00:00",
   "counts": {
-    "primary": 5,
+    "primary": 6,
     "excerpt": 1,
-    "metadata": 19
+    "metadata": 18
   },
   "term_count": 8,
   "topics": [
@@ -284,9 +284,14 @@
       "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626001641/0001753926-26-001641-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/840715/000175392626001641/clro-20260825.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "g Rule 5635(d), the issuance of units consisting of one share of the Company’s common stock, par value $0.001 (“Common Stock”) and one warrant to purchase one share of Common Stock for aggregate gross proceeds of up to $15,000,000 at a price below the Minimum Price (as defined in Nasdaq Listing Rule 5635(d)), which issuance may re"
+        }
+      ],
       "amounts": []
     },
     {

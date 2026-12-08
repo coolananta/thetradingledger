@@ -7,7 +7,7 @@
     "ticker": "BIAF",
     "cik": 1712762,
     "company": "bioAffinity Technologies, Inc.",
-    "checked_at": "2026-12-08T02:04:05+00:00",
+    "checked_at": "2026-12-08T23:36:30+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001712762.json",
     "shares_history": [
       {
@@ -96,6 +96,14 @@
       }
     ],
     "filings": [
+      {
+        "form": "8-K",
+        "filed": "2026-12-08",
+        "accession": "0001493152-26-055776",
+        "file_number": "001-41463",
+        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226055776/0001493152-26-055776-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226055776/form8-k.htm"
+      },
       {
         "form": "EFFECT",
         "filed": "2026-12-03",
@@ -290,14 +298,6 @@
         "file_number": "001-41463",
         "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226043654/0001493152-26-043654-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226043654/form8-k.htm"
-      },
-      {
-        "form": "8-K",
-        "filed": "2026-09-17",
-        "accession": "0001493152-26-043052",
-        "file_number": "001-41463",
-        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226043052/0001493152-26-043052-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226043052/form8-k.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -390,7 +390,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1712762,
-    "checked_at": "2026-12-08T02:04:05+00:00",
+    "checked_at": "2026-12-08T23:36:30+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -833,6 +833,22 @@
     },
     "events": [
       {
+        "filed": "2026-12-08",
+        "form": "8-K",
+        "accession": "0001493152-26-055776",
+        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226055776/form8-k.htm",
+        "items": [
+          {
+            "code": "8.01",
+            "label": "Other events"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
         "filed": "2026-12-01",
         "form": "8-K",
         "accession": "0001493152-26-054778",
@@ -1051,25 +1067,24 @@
             "label": "Financial statements and exhibits"
           }
         ]
-      },
-      {
-        "filed": "2026-09-17",
-        "form": "8-K",
-        "accession": "0001493152-26-043052",
-        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226043052/form8-k.htm",
-        "items": [
-          {
-            "code": "8.01",
-            "label": "Other events"
-          },
-          {
-            "code": "9.01",
-            "label": "Financial statements and exhibits"
-          }
-        ]
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-12-08",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226055776/form8-k.htm",
+        "accession": "0001493152-26-055776",
+        "file_number": "001-41463",
+        "hits": [
+          {
+            "excerpt": "ass Trading Symbols Name of each exchange on which registered Common Stock, par value $0.007 per share BIAF The Nasdaq Stock Market LLC (Nasdaq Capital Market) Warrants to purchase Common Stock BIAFW The Nasdaq Stock Market LLC (Nasdaq Capital Market) Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "Warrants",
@@ -1764,7 +1779,7 @@
         ]
       }
     ],
-    "document_count": 7
+    "document_count": 8
   },
   "reviewed_context": [],
   "seo_noindex": true

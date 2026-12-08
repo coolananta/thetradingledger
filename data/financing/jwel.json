@@ -5,9 +5,9 @@
   "company": "Jowell Global Ltd.",
   "snapshot_checked_at": "2026-12-08T02:04:31+00:00",
   "counts": {
-    "primary": 5,
+    "primary": 6,
     "excerpt": 1,
-    "metadata": 19
+    "metadata": 18
   },
   "term_count": 4,
   "topics": [
@@ -203,7 +203,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1805594/000121390024110581/0001213900-24-110581-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1805594/000121390024110581/ea0225092-6k_jowell.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

@@ -27,6 +27,14 @@
           "coverage": "primary",
           "excerpt": "verage exercise price $14.78 per ADS; · 159,481,980 Ordinary Shares represented by 4,556,628 ADSs issuable upon the exercise of outstanding pre-funded warrants, which have an exercise price of $0.0001 per ADS; · 421,294,125 Ordinary Shares represented by 12,036,975 ADSs issuable upon the exercise of outstanding warrants, which have",
           "match": "exercise price of $0.0001 per ADS"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926111012/tm2625587d3_424b3.htm",
+          "filed": "2026-09-25",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "d-average exercise price $14.79 per ADS; · 26,407,430 Ordinary Shares represented by 754,498 ADSs issuable upon the exercise of outstanding pre-funded warrants, which have an exercise price of $0.0001 per ADS; · 310,951,297 Ordinary Shares represented by 8,884,323 ADSs issuable upon the exercise of outstanding warrants, which have",
+          "match": "exercise price of $0.0001 per ADS"
         }
       ]
     },
@@ -43,6 +51,14 @@
           "coverage": "primary",
           "excerpt": "nary Warrants . The Ordinary Warrants are exercisable at any time after their original issuance, subject to the Beneficial Ownership Limitation. The Ordinary Warrants have an exercise price of $ 6.10 per ADS and may be exercised until the earlier of (i) five years from the Closing Date or (ii) 30 days after the public announcement",
           "match": "exercise price of $ 6.10 per ADS"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926111012/tm2625587d3_424b3.htm",
+          "filed": "2026-09-25",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "nary Warrants . The Ordinary Warrants are exercisable at any time after their original issuance, subject to the Beneficial Ownership Limitation. The Ordinary Warrants have an exercise price of $6.10 per ADS and may be exercised until the earlier of (i) five years from the Closing Date or (ii) 30 days after our public announcement",
+          "match": "exercise price of $6.10 per ADS"
         }
       ]
     },
@@ -61,6 +77,22 @@
           "match": "exercise price of $10.49 per ADS"
         }
       ]
+    },
+    {
+      "price": "12.04",
+      "unit": "ADS",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926111012/tm2625587d3_424b3.htm",
+          "filed": "2026-09-25",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "ercise price of $0.0001 per ADS; · 310,951,297 Ordinary Shares represented by 8,884,323 ADSs issuable upon the exercise of outstanding warrants, which have a weighted-average exercise price of $12.04 per ADS; · 1,003,975 Ordinary Shares represented by 28,685 ADS issuable upon the exercise of outstanding Ordinary Warrants issued in",
+          "match": "exercise price of $12.04 per ADS"
+        }
+      ]
     }
   ],
   "scale": {},
@@ -68,5 +100,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 3
+  "lead_count": 4
 }

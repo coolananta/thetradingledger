@@ -1,7 +1,7 @@
 {
   "ticker": "VEEE",
   "cik": 1855509,
-  "snapshot": "2026-12-08T02:04:12+00:00",
+  "snapshot": "2026-12-08T23:36:38+00:00",
   "chain": [
     {
       "effective": "2025-04-07",
@@ -134,6 +134,14 @@
           "coverage": "primary",
           "excerpt": "d sold directly to various investors in a best efforts public offering (the “February 2026 Offering”) an aggregate of 6,383,000 shares (the “Shares”) of our common stock at a public offering price of $0.47 per share. The Shares were sold pursuant to a registration statement on Form S-1 (File No. 333-292661) relating to the securities file",
           "match": "public offering price of $0.47 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000362/e7398_424b5.htm",
+          "filed": "2026-03-09",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "d sold directly to various investors in a best efforts public offering (the “February 2026 Offering”) an aggregate of 6,383,000 shares (the “Shares”) of our common stock at a public offering price of $0.47 per share. The Shares were sold pursuant to a registration statement on Form S-1 (File No. 333-292661) relating to the securities file",
+          "match": "public offering price of $0.47 per share"
         }
       ]
     },
@@ -154,6 +162,14 @@
         {
           "source": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000410/e7449_424b5.htm",
           "filed": "2026-03-17",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "ell to the Representative in a firm commitment underwritten public offering (the “May 2025 Offering”) an aggregate of 750,000 shares (the “Shares”) of our common stock at the public offering price of $4.00 per share, resulting in gross proceeds of $3.0 million, before deducting underwriting discounts, commissions and offering expenses. Th",
+          "match": "public offering price of $4.00 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000362/e7398_424b5.htm",
+          "filed": "2026-03-09",
           "form": "424B5",
           "coverage": "primary",
           "excerpt": "ell to the Representative in a firm commitment underwritten public offering (the “May 2025 Offering”) an aggregate of 750,000 shares (the “Shares”) of our common stock at the public offering price of $4.00 per share, resulting in gross proceeds of $3.0 million, before deducting underwriting discounts, commissions and offering expenses. Th",
@@ -293,6 +309,12 @@
       "filed": "2026-03-17",
       "form": "424B5",
       "source": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000410/e7449_424b5.htm",
+      "excerpt": "an amendment (the “Amendment”) to our Certificate of Incorporation with the Secretary of State of the State of Delaware to effect the Reverse Stock Split at a ratio of 1-for-10, effective as of 11:59 p.m. Eastern Time, on April 7, 2025 (the “Effective Time”), in order to regain compliance with the Minimum Bid Price Requirement. Our common st"
+    },
+    {
+      "filed": "2026-03-09",
+      "form": "424B5",
+      "source": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226000362/e7398_424b5.htm",
       "excerpt": "an amendment (the “Amendment”) to our Certificate of Incorporation with the Secretary of State of the State of Delaware to effect the Reverse Stock Split at a ratio of 1-for-10, effective as of 11:59 p.m. Eastern Time, on April 7, 2025 (the “Effective Time”), in order to regain compliance with the Minimum Bid Price Requirement. Our common st"
     }
   ],

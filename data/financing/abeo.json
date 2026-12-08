@@ -5,9 +5,9 @@
   "company": "ABEONA THERAPEUTICS INC.",
   "snapshot_checked_at": "2026-12-08T14:17:00+00:00",
   "counts": {
-    "primary": 6,
+    "primary": 7,
     "excerpt": 0,
-    "metadata": 19
+    "metadata": 18
   },
   "term_count": 9,
   "topics": [
@@ -284,9 +284,18 @@
       "url": "https://www.sec.gov/Archives/edgar/data/318306/000149315226032852/0001493152-26-032852-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/318306/000149315226032852/form424b3.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "stration statement on Form S-3 (No. 333-268619). This prospectus supplement is being filed to reflect the assignment of 760,870 Common Warrants, previously issued to Point72 Associates, LLC to SILV Fund, Ltd. The shares covered hereby were previously registered for resale pursuant to the registration statement referenced herein. Th"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "ospectus Supplement dated July 10, 2026 (To Prospectus dated December 12, 2022) Up to 15,219,758 Shares of Common Stock Offered by the Selling Stockholders This prospectus supplement supplements the prospectus dated December 12, 2022 (the “prospectus”), which forms a part of our registration statement on Form S-3 (No. 333-268619). This prospec"
+        }
+      ],
       "amounts": []
     },
     {

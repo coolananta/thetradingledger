@@ -1,0 +1,32 @@
+{
+  "ticker": "ADCT",
+  "cik": 1771910,
+  "snapshot": "2026-12-08T23:35:50+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [
+    {
+      "price": "8.3",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1771910/000162828026072178/adc-20260930.htm",
+          "filed": "2026-11-09",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "eement. On August 15, 2022, the Company also issued to the lenders under the Loan Agreement warrants to purchase an aggregate of 527,295 common shares, which warrants have an exercise price of $ 8.30 per share (the “Lender Warrants”). Each warrant is exercisable, on a cash or a cashless basis, at the option of the holder at any time",
+          "match": "exercise price of $ 8.30 per share"
+        }
+      ]
+    }
+  ],
+  "scale": {},
+  "split_leads": [],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 1
+}

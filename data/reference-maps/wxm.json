@@ -85,6 +85,38 @@
           "match": "exercise price of $2.50 per share"
         }
       ]
+    },
+    {
+      "price": "4",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1979610/000173112225001482/e7002_424b4.htm",
+          "filed": "2025-11-05",
+          "form": "424B4",
+          "coverage": "primary",
+          "excerpt": "connection with the IPO, the Company warrants (the “IPO Representative’s Warrant”) to the underwriters of the IPO for purchase of an aggregate of 70,000 ordinary shares at an exercise price of $4.00 per share. As of the date of this prospectus, no IPO Representative’s Warrants have been exercised. Implications of Being an Emerging",
+          "match": "exercise price of $4.00 per share"
+        }
+      ]
+    },
+    {
+      "price": "4",
+      "unit": "share",
+      "kind": "public offering price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1979610/000173112225001482/e7002_424b4.htm",
+          "filed": "2025-11-05",
+          "form": "424B4",
+          "coverage": "primary",
+          "excerpt": "ommissions and offering expenses payable by us; and ● on a pro forma as adjusted basis to give effect to: (i) the sale of 1,400,000 ordinary shares in our IPO, at the initial public offering price of $4.00 per share, after deducting the underwriting discounts and commissions and offering expenses payable by us; (ii) our issuance and sale",
+          "match": "public offering price of $4.00 per share"
+        }
+      ]
     }
   ],
   "scale": {},
@@ -105,5 +137,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 4
+  "lead_count": 6
 }

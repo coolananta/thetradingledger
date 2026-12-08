@@ -19,6 +19,14 @@
           "coverage": "primary",
           "excerpt": "ce. Specifically, commencing on the date of issuance, holders of the pre-funded warrants may acquire the Class A Ordinary Shares issuable upon exercise of such warrants at an exercise price of $0.0001 per share. Moreover, following this offering, the market value of the pre-funded warrants will be uncertain, and there can be no assur",
           "match": "exercise price of $0.0001 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000097/pavs_424b5.htm",
+          "filed": "2026-03-25",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "ce. Specifically, commencing on the date of issuance, holders of the pre-funded warrants may acquire the Class A Ordinary Shares issuable upon exercise of such warrants at an exercise price of $0.0001 per share. Moreover, following this offering, the market value of the pre-funded warrants will be uncertain, and there can be no assur",
+          "match": "exercise price of $0.0001 per share"
         }
       ]
     },
@@ -35,6 +43,22 @@
           "coverage": "primary",
           "excerpt": "e-Funded Warrant” or “Warrant”, and, collectively, the “Pre-Funded Warrants” or “Warrants”; the Class A Ordinary Shares underlying the Warrants, the “Warrant Shares”), at the public offering price of $0.20 per share (the “Offering”). The purchase price of each pre-funded warrant equals the price per share at which Class A ordinary shares",
           "match": "public offering price of $0.20 per share"
+        }
+      ]
+    },
+    {
+      "price": "0.35",
+      "unit": "share",
+      "kind": "public offering price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000097/pavs_424b5.htm",
+          "filed": "2026-03-25",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "e-Funded Warrant” or “Warrant”, and, collectively, the “Pre-Funded Warrants” or “Warrants”; the Class A Ordinary Shares underlying the Warrants, the “Warrant Shares”), at the public offering price of $0.35 per share (the “Offering”). The purchase price of each pre-funded warrant equals the price per share at which Class A ordinary shares",
+          "match": "public offering price of $0.35 per share"
         }
       ]
     },
@@ -62,10 +86,16 @@
       "form": "20-F",
       "source": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000454/pavs_20f.htm",
       "excerpt": "arch 22, 2026. As of the termination date, the Company had sold approximately 4,900 Class A Ordinary Shares, adjusted for the 1-for-12 reverse share split effective March 31, 2026 and for the 1-for-100 reverse share split effective June 29, 2026, under the sales agreement. A copy of the sales agreement was filed as Exhibit 1.1 to the Current"
+    },
+    {
+      "filed": "2026-03-25",
+      "form": "424B5",
+      "source": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000097/pavs_424b5.htm",
+      "excerpt": "22, 2026. As of March 23, 2026, the Company has sold 5,880,052 Class A Ordinary Shares (on an adjusted basis to reflect the 1-for-100 reverse share split effective on December 18, 2025) pursuant to the Sales Agreement. The following chart illustrates our corporate structure as of the date of this prospectus supplement, showing the Company’s"
     }
   ],
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 3
+  "lead_count": 4
 }

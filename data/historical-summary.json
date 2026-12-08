@@ -1,15 +1,15 @@
 {
   "counts": {
-    "effect": 89,
-    "prospectus": 138,
-    "registration": 131,
+    "effect": 92,
+    "prospectus": 142,
+    "registration": 133,
     "offering": 4,
     "reverse-split": 3,
     "warrant": 3,
     "convertible": 1,
     "atm": 1
   },
-  "total": 370,
+  "total": 379,
   "groups": {
     "effect": "Effectiveness notices",
     "prospectus": "Prospectus filings",
@@ -20,7 +20,7 @@
     "convertible": "Reviewed convertible disclosures",
     "atm": "Reviewed ATM/equity-line disclosures"
   },
-  "issuers": 54,
+  "issuers": 55,
   "latest": [
     {
       "id": "1888014:0001213900-26-127410:prospectus",
@@ -100,6 +100,28 @@
       "accession": "9999999995-26-003714"
     },
     {
+      "id": "1771910:9999999995-26-003713:effect",
+      "cik": 1771910,
+      "ticker": "ADCT",
+      "date": "2026-12-04",
+      "group": "effect",
+      "form": "EFFECT",
+      "detail": "Notice of effectiveness; not proof of issuance.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1771910/999999999526003713/9999999995-26-003713-index.html",
+      "accession": "9999999995-26-003713"
+    },
+    {
+      "id": "1771910:0000950103-26-018871:prospectus",
+      "cik": 1771910,
+      "ticker": "ADCT",
+      "date": "2026-12-04",
+      "group": "prospectus",
+      "form": "424B3",
+      "detail": "Prospectus filing; not proof of a completed offering.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326018871/0000950103-26-018871-index.html",
+      "accession": "0000950103-26-018871"
+    },
+    {
       "id": "1712762:9999999995-26-003696:effect",
       "cik": 1712762,
       "ticker": "BIAF",
@@ -164,28 +186,6 @@
       "detail": "Notice of effectiveness; not proof of issuance.",
       "source": "https://www.sec.gov/Archives/edgar/data/1671584/999999999526003679/9999999995-26-003679-index.html",
       "accession": "9999999995-26-003679"
-    },
-    {
-      "id": "1580149:9999999995-26-003682:effect",
-      "cik": 1580149,
-      "ticker": "BIVI",
-      "date": "2026-12-02",
-      "group": "effect",
-      "form": "EFFECT",
-      "detail": "Notice of effectiveness; not proof of issuance.",
-      "source": "https://www.sec.gov/Archives/edgar/data/1580149/999999999526003682/9999999995-26-003682-index.html",
-      "accession": "9999999995-26-003682"
-    },
-    {
-      "id": "2101698:9999999995-26-003671:effect",
-      "cik": 2101698,
-      "ticker": "ELMT",
-      "date": "2026-12-01",
-      "group": "effect",
-      "form": "EFFECT",
-      "detail": "Notice of effectiveness; not proof of issuance.",
-      "source": "https://www.sec.gov/Archives/edgar/data/2101698/999999999526003671/9999999995-26-003671-index.html",
-      "accession": "9999999995-26-003671"
     }
   ],
   "earliest": "2024-11-14",

@@ -16,7 +16,7 @@
     "ticker": "VEEA",
     "cik": 1840317,
     "company": "VEEA INC.",
-    "checked_at": "2026-12-08T02:04:09+00:00",
+    "checked_at": "2026-12-08T23:36:34+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001840317.json",
     "shares_history": [
       {
@@ -84,6 +84,14 @@
       }
     ],
     "filings": [
+      {
+        "form": "8-K",
+        "filed": "2026-12-08",
+        "accession": "0001213900-26-127742",
+        "file_number": "001-40218",
+        "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026127742/0001213900-26-127742-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026127742/ea0314804-8k_veeainc.htm"
+      },
       {
         "form": "10-Q",
         "filed": "2026-11-12",
@@ -276,14 +284,6 @@
         "file_number": "333-288878",
         "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026054003/0001213900-26-054003-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026054003/ea0289388-posam_veea.htm"
-      },
-      {
-        "form": "POS AM",
-        "filed": "2026-05-08",
-        "accession": "0001213900-26-053995",
-        "file_number": "333-283775",
-        "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026053995/0001213900-26-053995-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026053995/ea0289384-posam_veeainc.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -352,12 +352,6 @@
       "latest_date": "2026-05-12",
       "events": [
         {
-          "form": "POS AM",
-          "filed": "2026-05-08",
-          "accession": "0001213900-26-053995",
-          "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026053995/0001213900-26-053995-index.html"
-        },
-        {
           "form": "EFFECT",
           "filed": "2026-05-12",
           "accession": "9999999995-26-001581",
@@ -404,7 +398,7 @@
   ],
   "profile": {
     "cik": 1840317,
-    "checked_at": "2026-12-08T02:04:09+00:00",
+    "checked_at": "2026-12-08T23:36:34+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -788,6 +782,34 @@
     },
     "events": [
       {
+        "filed": "2026-12-08",
+        "form": "8-K",
+        "accession": "0001213900-26-127742",
+        "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026127742/ea0314804-8k_veeainc.htm",
+        "items": [
+          {
+            "code": "1.01",
+            "label": "Entry into a material definitive agreement"
+          },
+          {
+            "code": "2.03",
+            "label": "Creation of direct financial obligation"
+          },
+          {
+            "code": "3.02",
+            "label": "Unregistered sales of equity securities"
+          },
+          {
+            "code": "7.01",
+            "label": "Regulation FD disclosure"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
         "filed": "2026-10-09",
         "form": "8-K",
         "accession": "0001213900-26-108466",
@@ -1057,6 +1079,104 @@
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-12-08",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026127742/ea0314804-8k_veeainc.htm",
+        "accession": "0001213900-26-127742",
+        "file_number": "001-40218",
+        "hits": [
+          {
+            "excerpt": "its business in the ordinary course during the period between signing and the Closing, subject to specified exceptions (including issuances under the Company’s at-the-market offering program); (ii) by each party not to solicit, initiate, encourage or negotiate any alternative acquisition proposal; (iii) by the Company, until the Stockholder Approval is obtained, not to take specified actions (including incurr",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-12-08",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026127742/ea0314804-8k_veeainc.htm",
+        "accession": "0001213900-26-127742",
+        "file_number": "001-40218",
+        "hits": [
+          {
+            "excerpt": "Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common stock, par value $0.0001 per share VEEA The Nasdaq Stock Market LLC Warrants, each whole warrant exercisable for one share of common stock at an exercise price of $11.50 per share VEEAW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Ru",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ass Trading Symbol(s) Name of each exchange on which registered Common stock, par value $0.0001 per share VEEA The Nasdaq Stock Market LLC Warrants, each whole warrant exercisable for one share of common stock at an exercise price of $11.50 per share VEEAW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securi",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-12-08",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026127742/ea0314804-8k_veeainc.htm",
+        "accession": "0001213900-26-127742",
+        "file_number": "001-40218",
+        "hits": [
+          {
+            "excerpt": "e Closing an aggregate of 355,403.01 shares of a newly designated series of the Company’s preferred stock, par value $0.0001 per share, designated as “Series B Convertible Preferred Stock” (the “Series B Preferred Stock”), each having a stated value of $2,000 per share and convertible into shares (the “Conversion Shares”) of the Company’s common stock, par value $0.0001 per share (the “Common Stock”), at an",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "o by the Founders, the Company is required to (i) procure the conversion, repayment, redemption, cancellation or other extinguishment of all of its outstanding convertible notes and other indebtedness for borrowed money (or the exchange of such indebtedness for indebtedness of the Legacy Business Subsidiary on terms reasonably acceptable to the Sellers), other than certain indebtedness specified in a sch",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-12-08",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026127742/ea0314804-8k_veeainc.htm",
+        "accession": "0001213900-26-127742",
+        "file_number": "001-40218",
+        "hits": [
+          {
+            "excerpt": "emplates the completion of one or more equity financings by NovaGen, or by the Company with investors first introduced by NovaGen, of at least $10,000,000 in a private placement closing prior to or contemporaneously with the Closing (the “Financing”), of which at least $7,500,000 of the net proceeds will be made available for use by the Legacy Business Subsidiary (as defined below) following the Closing,",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-12-08",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026127742/ea0314804-8k_veeainc.htm",
+        "accession": "0001213900-26-127742",
+        "file_number": "001-40218",
+        "hits": [
+          {
+            "excerpt": "e for a termination fee. 5 The Series B Certificate of Designation, the registration rights agreement (pursuant to which the Company will agree to register the resale of the Conversion Shares) and the CVR Agreement contemplated by the Exchange Agreement, among other Ancillary Documents, will be in forms to be agreed upon by the parties. The Exchange Agreement has been included to provide investor",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-12-08",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026127742/ea0314804-8k_veeainc.htm",
+        "accession": "0001213900-26-127742",
+        "file_number": "001-40218",
+        "hits": [
+          {
+            "excerpt": "emplates the completion of one or more equity financings by NovaGen, or by the Company with investors first introduced by NovaGen, of at least $10,000,000 in a private placement closing prior to or contemporaneously with the Closing (the “Financing”), of which at least $7,500,000 of the net proceeds will be made available for use by the Legacy Business Subsidiary (as defined below) following the Closing,",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "ATM",
@@ -1344,7 +1464,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "reviewed_context": [
     {

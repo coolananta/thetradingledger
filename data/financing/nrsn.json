@@ -3,10 +3,10 @@
   "ticker": "NRSN",
   "cik": 1875091,
   "company": "NeuroSense Therapeutics Ltd.",
-  "snapshot_checked_at": "2026-12-08T02:03:56+00:00",
+  "snapshot_checked_at": "2026-12-08T23:36:19+00:00",
   "counts": {
-    "primary": 5,
-    "excerpt": 3,
+    "primary": 6,
+    "excerpt": 2,
     "metadata": 17
   },
   "term_count": 10,
@@ -255,7 +255,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026114732/0001213900-26-114732-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026114732/ea0310480-6k_neurosense.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

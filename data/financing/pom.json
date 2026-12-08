@@ -3,10 +3,10 @@
   "ticker": "POM",
   "cik": 1877971,
   "company": "POMDOCTOR Ltd",
-  "snapshot_checked_at": "2026-12-06T16:16:21+00:00",
+  "snapshot_checked_at": "2026-12-08T23:36:12+00:00",
   "counts": {
-    "primary": 5,
-    "excerpt": 1,
+    "primary": 6,
+    "excerpt": 0,
     "metadata": 19
   },
   "term_count": 0,
@@ -94,7 +94,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026106373/0001213900-26-106373-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026106373/ea0307400-6k_pomdoc.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

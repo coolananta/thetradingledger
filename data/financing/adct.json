@@ -1,0 +1,402 @@
+{
+  "version": 2,
+  "ticker": "ADCT",
+  "cik": 1771910,
+  "company": "ADC Therapeutics SA",
+  "snapshot_checked_at": "2026-12-08T23:35:50+00:00",
+  "counts": {
+    "primary": 6,
+    "excerpt": 0,
+    "metadata": 19
+  },
+  "term_count": 1,
+  "topics": [
+    "Convertible securities",
+    "Offering",
+    "Resale",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-12-04",
+  "amount_count": 2,
+  "records": [
+    {
+      "accession": "9999999995-26-003713",
+      "filed": "2026-12-04",
+      "form": "EFFECT",
+      "file_number": "333-299802",
+      "url": "https://www.sec.gov/Archives/edgar/data/1771910/999999999526003713/9999999995-26-003713-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1771910/999999999526003713/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0000950103-26-018871",
+      "filed": "2026-12-04",
+      "form": "424B3",
+      "file_number": "333-299802",
+      "url": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326018871/0000950103-26-018871-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326018871/dp257890_424b3.htm",
+      "stage": "Prospectus filing",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": ".‎ As of the record date, we had 140,665,068 common shares outstanding and 117,363,686 common shares reserved for issuance pursuant to warrants and equity-based compensation plans. We are asking our shareholders for approval of the Proposed Constitutive Documents. The Constitutive Documents Proposal is conditioned on the approval o"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "ing various benefits, including the following: Reducing Corporate Regulatory Obligations and Cost Savings . At the time of our initial public offering, we were a foreign private issuer under SEC rules and thus were exempt from certain provisions of the Exchange Act that are applicable to U.S. domestic companies and were permitted to rely"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-003584",
+      "filed": "2026-11-19",
+      "form": "EFFECT",
+      "file_number": "333-299941",
+      "url": "https://www.sec.gov/Archives/edgar/data/1771910/999999999526003584/9999999995-26-003584-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1771910/999999999526003584/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0000950103-26-017874",
+      "filed": "2026-11-19",
+      "form": "424B3",
+      "file_number": "333-299941",
+      "url": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326017874/0000950103-26-017874-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326017874/dp257184_424b3.htm",
+      "stage": "Prospectus filing",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "us forms a part to permit the resale of 12,911,347 common shares and 48,088,653 common shares issuable upon exercise of the pre-funded warrants, in each case, issued and sold to the selling shareholders pursuant to such securities purchase agreements. We do not know whether, when or the extent to which the selling shareholders will"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "ystemic therapy. ZYNLONTA is also in development in combination with other agents and in earlier lines of therapy. Recent Developments Private Placement On October 7, 2026, we entered into securities purchase agreements for the sale of our equity securities to certain institutional investors in a $86.6 million private placement. In the priv"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "to Rule 424(b)(3) Registration No. 333-299941 PROSPECTUS ADC THERAPEUTICS SA 61,000,000 Common Shares Pursuant to this prospectus, the selling shareholders may offer an aggregate of 61,000,000 common shares from time to time if and to the extent as they may determine as described in the section entitled “Plan of Distribution” at prevailing mar"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0000950103-26-017177",
+      "filed": "2026-11-10",
+      "form": "S-3",
+      "file_number": "333-299941",
+      "url": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326017177/0000950103-26-017177-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326017177/dp256517_exfilingfees.htm",
+      "stage": "Registration filing",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-072178",
+      "filed": "2026-11-09",
+      "form": "10-Q",
+      "file_number": "001-39071",
+      "url": "https://www.sec.gov/Archives/edgar/data/1771910/000162828026072178/0001628280-26-072178-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1771910/000162828026072178/adc-20260930.htm",
+      "stage": "Periodic report",
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "8.30",
+          "unit": "share",
+          "match": "exercise price of $ 8.30 per share",
+          "excerpt": "eement. On August 15, 2022, the Company also issued to the lenders under the Loan Agreement warrants to purchase an aggregate of 527,295 common shares, which warrants have an exercise price of $ 8.30 per share (the “Lender Warrants”). Each warrant is exercisable, on a cash or a cashless basis, at the option of the holder at any time"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "liabilities 78,125 70,163 Deferred royalty obligation, long-term 303,488 322,525 Senior secured term loans, long-term 108,304 112,452 Warrant obligations 5,381 — Other long-term liabilities 9,738 3,844 Total liabilities 505,036 508,984 Commitments and contingencies ( See Note 9 ) Shareholders’ (deficit) equity Common shares, at C"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "s, if at all. Sources of Liquidity and Capital Resources To date, we have financed our operations primarily through equity financings, convertible debt and senior secured term loan financings, and additional funds provided by collaborations and royalty financings and sales of ZYNLONTA in the United States. On October 22, 2026, we sold 12,9"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "4 ) (1) Excludes share-based compensation. (2) Includes Other expense, net, and Income tax expense. 16. Subsequent events October 2026 Private Placement On October 7, 2026, the Company entered into securities purchase agreements for the sale of its equity securities to certain institutional investors. In the private placement, the Company s"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "net proceeds were approximately $ 76.3 million",
+          "excerpt": "ober 2026 Private Placement were $ 82.0 million, and, after giving effect to approximately $ 5.7 million of transaction costs related to the private placement, net proceeds were approximately $ 76.3 million. The October 2026 Pre-Funded Warrants are exercisable, on a cash or cashless basis, at the option of the holder after the date of issuance until the"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "net proceeds of $76.3 million",
+          "excerpt": "nus the exercise price of CHF 0.08 per pre-funded warrant to certain institutional investors (collectively, the “October 2026 Private Placement”), resulting in net proceeds of $76.3 million. In addition, on October 22, 2026, we prepaid $70.0 million of outstanding term loans under the Loan Agreement (inclusive of the Company’s September"
+        }
+      ]
+    },
+    {
+      "accession": "0001628280-26-071899",
+      "filed": "2026-11-09",
+      "form": "8-K",
+      "file_number": "001-39071",
+      "url": "https://www.sec.gov/Archives/edgar/data/1771910/000162828026071899/0001628280-26-071899-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1771910/000162828026071899/adc-20261109.htm",
+      "stage": "Current report",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0000950103-26-016945",
+      "filed": "2026-11-04",
+      "form": "8-K",
+      "file_number": "001-39071",
+      "url": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326016945/0000950103-26-016945-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326016945/dp256258_8k.htm",
+      "stage": "Current report",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0000950103-26-015465",
+      "filed": "2026-10-13",
+      "form": "8-K",
+      "file_number": "001-39071",
+      "url": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326015465/0000950103-26-015465-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326015465/dp254756_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-056711",
+      "filed": "2026-08-13",
+      "form": "10-Q",
+      "file_number": "001-39071",
+      "url": "https://www.sec.gov/Archives/edgar/data/1771910/000162828026056711/0001628280-26-056711-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1771910/000162828026056711/adc-20260630.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0000950103-26-012287",
+      "filed": "2026-08-13",
+      "form": "8-K",
+      "file_number": "001-39071",
+      "url": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326012287/0000950103-26-012287-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326012287/dp251718_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0000950103-26-010195",
+      "filed": "2026-07-02",
+      "form": "8-K",
+      "file_number": "001-39071",
+      "url": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326010195/0000950103-26-010195-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326010195/dp249055_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0000950103-26-009416",
+      "filed": "2026-06-24",
+      "form": "8-K",
+      "file_number": "001-39071",
+      "url": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326009416/0000950103-26-009416-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326009416/dp248849_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0000950103-26-008465",
+      "filed": "2026-06-03",
+      "form": "8-K",
+      "file_number": "001-39071",
+      "url": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326008465/0000950103-26-008465-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326008465/dp247928_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0000950103-26-008321",
+      "filed": "2026-06-02",
+      "form": "8-K",
+      "file_number": "001-39071",
+      "url": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326008321/0000950103-26-008321-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326008321/dp247757_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-029819",
+      "filed": "2026-05-04",
+      "form": "10-Q",
+      "file_number": "001-39071",
+      "url": "https://www.sec.gov/Archives/edgar/data/1771910/000162828026029819/0001628280-26-029819-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1771910/000162828026029819/adc-20260331.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-029524",
+      "filed": "2026-05-04",
+      "form": "8-K",
+      "file_number": "001-39071",
+      "url": "https://www.sec.gov/Archives/edgar/data/1771910/000162828026029524/0001628280-26-029524-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1771910/000162828026029524/adc-20260504.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0000950103-26-005754",
+      "filed": "2026-04-15",
+      "form": "424B3",
+      "file_number": "333-288437",
+      "url": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326005754/0000950103-26-005754-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326005754/dp245204_424b3.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-000834",
+      "filed": "2026-03-16",
+      "form": "EFFECT",
+      "file_number": "333-294191",
+      "url": "https://www.sec.gov/Archives/edgar/data/1771910/999999999526000834/9999999995-26-000834-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1771910/999999999526000834/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0000950103-26-003830",
+      "filed": "2026-03-16",
+      "form": "424B3",
+      "file_number": "333-294191",
+      "url": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326003830/0000950103-26-003830-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326003830/dp243254_424b3.htm",
+      "stage": "Prospectus filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-016491",
+      "filed": "2026-03-10",
+      "form": "10-K",
+      "file_number": "001-39071",
+      "url": "https://www.sec.gov/Archives/edgar/data/1771910/000162828026016491/0001628280-26-016491-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1771910/000162828026016491/adc-20251231.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-016238",
+      "filed": "2026-03-10",
+      "form": "8-K",
+      "file_number": "001-39071",
+      "url": "https://www.sec.gov/Archives/edgar/data/1771910/000162828026016238/0001628280-26-016238-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1771910/000162828026016238/adc-20260310.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0000950103-26-003549",
+      "filed": "2026-03-10",
+      "form": "S-3",
+      "file_number": "333-294191",
+      "url": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326003549/0000950103-26-003549-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326003549/dp243049_exfilingfees.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0000950103-26-002466",
+      "filed": "2026-02-23",
+      "form": "8-K",
+      "file_number": "001-39071",
+      "url": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326002466/0000950103-26-002466-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326002466/dp241844_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0000950103-26-000349",
+      "filed": "2026-01-12",
+      "form": "8-K",
+      "file_number": "001-39071",
+      "url": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326000349/0000950103-26-000349-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326000349/dp239825_8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

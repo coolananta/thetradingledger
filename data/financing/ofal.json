@@ -5,8 +5,8 @@
   "company": "OFA Group",
   "snapshot_checked_at": "2026-12-08T14:17:09+00:00",
   "counts": {
-    "primary": 4,
-    "excerpt": 2,
+    "primary": 5,
+    "excerpt": 1,
     "metadata": 19
   },
   "term_count": 1,
@@ -119,7 +119,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2036307/000149315226046519/0001493152-26-046519-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/2036307/000149315226046519/form8-k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

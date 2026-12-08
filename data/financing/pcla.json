@@ -5,8 +5,8 @@
   "company": "PicoCELA Inc.",
   "snapshot_checked_at": "2026-12-08T02:04:18+00:00",
   "counts": {
-    "primary": 5,
-    "excerpt": 2,
+    "primary": 6,
+    "excerpt": 1,
     "metadata": 18
   },
   "term_count": 2,
@@ -83,7 +83,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2018462/000149315226033179/0001493152-26-033179-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/2018462/000149315226033179/form6-k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

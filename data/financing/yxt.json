@@ -3,10 +3,10 @@
   "ticker": "YXT",
   "cik": 1872090,
   "company": "YXT.COM GROUP HOLDING Ltd",
-  "snapshot_checked_at": "2026-12-06T16:16:02+00:00",
+  "snapshot_checked_at": "2026-12-08T23:35:52+00:00",
   "counts": {
-    "primary": 5,
-    "excerpt": 1,
+    "primary": 6,
+    "excerpt": 0,
     "metadata": 19
   },
   "term_count": 2,
@@ -170,7 +170,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926088990/0001104659-26-088990-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926088990/tm2621802d1_6k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

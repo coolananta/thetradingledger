@@ -3,10 +3,10 @@
   "ticker": "OMH",
   "cik": 1944902,
   "company": "Ohmyswift Ltd",
-  "snapshot_checked_at": "2026-12-08T02:03:52+00:00",
+  "snapshot_checked_at": "2026-12-08T23:36:16+00:00",
   "counts": {
-    "primary": 5,
-    "excerpt": 4,
+    "primary": 6,
+    "excerpt": 3,
     "metadata": 16
   },
   "term_count": 2,
@@ -107,7 +107,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026123410/0001213900-26-123410-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026123410/ea0313264-6k_ohmyswift.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

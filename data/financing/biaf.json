@@ -3,24 +3,43 @@
   "ticker": "BIAF",
   "cik": 1712762,
   "company": "bioAffinity Technologies, Inc.",
-  "snapshot_checked_at": "2026-12-08T02:04:05+00:00",
+  "snapshot_checked_at": "2026-12-08T23:36:30+00:00",
   "counts": {
-    "primary": 4,
+    "primary": 6,
     "excerpt": 5,
-    "metadata": 16
+    "metadata": 15
   },
-  "term_count": 2,
+  "term_count": 4,
   "topics": [
     "ATM",
     "Convertible securities",
+    "Equity line",
     "Offering",
     "Resale",
     "Reverse split",
     "Warrants"
   ],
-  "latest_evidence": "2026-12-03",
+  "latest_evidence": "2026-12-08",
   "amount_count": 0,
   "records": [
+    {
+      "accession": "0001493152-26-055776",
+      "filed": "2026-12-08",
+      "form": "8-K",
+      "file_number": "001-41463",
+      "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226055776/0001493152-26-055776-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226055776/form8-k.htm",
+      "stage": "Current report",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "of each exchange on which registered Common Stock, par value $0.007 per share BIAF The Nasdaq Stock Market LLC (Nasdaq Capital Market) Warrants to purchase Common Stock BIAFW The Nasdaq Stock Market LLC (Nasdaq Capital Market) Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the"
+        }
+      ],
+      "amounts": []
+    },
     {
       "accession": "9999999995-26-003696",
       "filed": "2026-12-03",
@@ -381,9 +400,49 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226046454/0001493152-26-046454-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226046454/form424b5.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.007",
+          "unit": "share",
+          "match": "exercise price of $0.007 per share",
+          "excerpt": "awards that may be granted under our 2024 Equity Incentive Plan; ● 536,836 shares of common stock issuable upon exercise of pre-funded warrants issued in this offering at an exercise price of $0.007 per share; ● 980,072 shares of common stock issuable upon exercise of Unregistered Warrants issued in the Concurrent Private Placement"
+        },
+        {
+          "kind": "exercise price",
+          "price": "6.122",
+          "unit": "share",
+          "match": "exercise price of $6.122 per share",
+          "excerpt": "ng at an exercise price of $0.007 per share; ● 980,072 shares of common stock issuable upon exercise of Unregistered Warrants issued in the Concurrent Private Placement at an exercise price of $6.122 per share; and ● 19,602 shares of common stock issuable upon exercise of placement agent warrants to be issued as compensation to Wall"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "d in the Placement Agency Agreement) for 6 months after the closing date of this offering, provided, however, that the prohibition on “at-the-market offerings” and the issuance of common stock pursuant to an equity line of credit shall expire on the six-month anniversary of the closing date of this offering. The foregoing does not purport to be"
+        },
+        {
+          "topic": "Equity line",
+          "excerpt": "of this offering, provided, however, that the prohibition on “at-the-market offerings” and the issuance of common stock pursuant to an equity line of credit shall expire on the six-month anniversary of the closing date of this offering. The foregoing does not purport to be a complete statement of the terms and conditions of the Placement Agency"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "5) Registration No. 333-275608 Prospectus Supplement (to Prospectus dated November 27, 2023) 116,545 Shares of Common Stock Pre-Funded Warrants to purchase up to 536,836 Shares of Common Stock 536,836 Shares of Common Stock Underlying such Pre-Funded Warrants bioAffinity Technologies, Inc. We are offering 116,545 shares of our comm"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "outstanding as of October 8, 2026, and excludes: ● 3,333 shares of common stock issuable upon the conversion of 150 shares of Series B Convertible Preferred Stock at an initial conversion price of $45.00 per share; ● 1,242,437 shares of common stock issuable upon the exercise of outstanding warrants with a weighted average exercise price equal"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "res of common stock issuable upon exercise of the pre-funded warrants (as defined herein) pursuant to this prospectus. In a concurrent private placement, we are also selling to the purchasers common stock warrants to purchase up to 980,072 shares (the “Unregistered Warrant Shares”) of our common stock. The Unregistered Warrants and Unregist"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "issuable upon the exercise of such security only pursuant to an effective registration statement under the Securities Act covering the resale of those shares, an exemption under Rule 144 under the Securities Act or another applicable exemption under the Securities Act or, if and only if there is no effective registration statement r"
+        }
+      ],
       "amounts": []
     },
     {

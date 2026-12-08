@@ -3,10 +3,10 @@
   "ticker": "APVO",
   "cik": 1671584,
   "company": "Aptevo Therapeutics Inc.",
-  "snapshot_checked_at": "2026-12-08T02:03:50+00:00",
+  "snapshot_checked_at": "2026-12-08T23:36:14+00:00",
   "counts": {
-    "primary": 4,
-    "excerpt": 5,
+    "primary": 5,
+    "excerpt": 4,
     "metadata": 16
   },
   "term_count": 24,
@@ -319,7 +319,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526462254/0001193125-26-462254-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526462254/apvo-20261116.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

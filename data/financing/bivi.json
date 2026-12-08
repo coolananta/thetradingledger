@@ -5,9 +5,9 @@
   "company": "BIOVIE INC.",
   "snapshot_checked_at": "2026-12-08T14:17:13+00:00",
   "counts": {
-    "primary": 5,
+    "primary": 6,
     "excerpt": 2,
-    "metadata": 18
+    "metadata": 17
   },
   "term_count": 12,
   "topics": [
@@ -324,9 +324,26 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000389/0001520138-26-000389-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000389/bivi-424b5.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "es of our common stock, if any, under this prospectus supplement and the accompanying prospectus may be made in sales deemed to be an “at the market offering” as defined in Rule 415(a)(4) promulgated under the Securities Act of 1933, as amended (the “Securities Act”) , including sales made directly on or through Nasdaq or any other existing trad"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "SPECIAL NOTE REGARDING FORWARD-LOOKING STATEMENTS 6 DIVIDEND POLICY 8 USE OF PROCEEDS 9 DESCRIPTION OF CAPITAL STOCK 10 DESCRIPTION OF WARRANTS 13 DESCRIPTION OF DEBT SECURITIES 14 DESCRIPTION OF RIGHTS 20 DESCRIPTION OF UNITS 21 PLAN OF DISTRIBUTION 24 LEGAL MATTERS 26 EXPERTS 26 WHERE YOU CAN FIND MORE INFORMATION 26 INFORMATION"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "ficient funds for our current or future operating plans. To the extent that additional capital is raised through the sale of equity or convertible debt securities, the issuance of these securities could result in further dilution to our stockholders. S- 9 PLAN OF DISTRIBUTION On September 11, 2026, we entered into the Sales Agreement with"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "64,341 from time to time. Because there is no minimum offering amount required as a condition to close this offering, the actual total public offering amount, commissions and proceeds to us, if any, are not determinable at this time. We will retain broad discretion over the use of the net proceeds from the sale of the securities offered h"
+        }
+      ],
       "amounts": []
     },
     {
