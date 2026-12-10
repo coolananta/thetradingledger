@@ -7,7 +7,7 @@
     "ticker": "DKI",
     "cik": 2058584,
     "company": "DarkIris Inc.",
-    "checked_at": "2026-12-08T02:04:26+00:00",
+    "checked_at": "2026-12-10T03:07:45+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002058584.json",
     "shares_history": [],
     "filings": [
@@ -260,7 +260,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 2058584,
-    "checked_at": "2026-12-08T02:04:26+00:00",
+    "checked_at": "2026-12-10T03:07:45+00:00",
     "financial": {
       "assets": {
         "label": "Current assets",

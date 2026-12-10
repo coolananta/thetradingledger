@@ -7,7 +7,7 @@
     "ticker": "IMCC",
     "cik": 1792030,
     "company": "IM Cannabis Corp.",
-    "checked_at": "2026-12-08T02:04:19+00:00",
+    "checked_at": "2026-12-10T03:07:37+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001792030.json",
     "shares_history": [
       {
@@ -100,7 +100,7 @@
         "accession": "0001178913-26-005120",
         "file_number": "333-299963",
         "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005120/0001178913-26-005120-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005120/zk2636369.htm",
+        "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005120/exhibit_107.htm",
         "effect_notice": "https://www.sec.gov/Archives/edgar/data/1792030/999999999526003576/9999999995-26-003576-index.html"
       },
       {
@@ -125,7 +125,7 @@
         "accession": "0001178913-26-004744",
         "file_number": "333-299370",
         "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004744/0001178913-26-004744-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004744/zk2636210.htm",
+        "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004744/exhibit_107.htm",
         "effect_notice": "https://www.sec.gov/Archives/edgar/data/1792030/999999999526003302/9999999995-26-003302-index.html"
       },
       {
@@ -317,7 +317,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1792030,
-    "checked_at": "2026-12-08T02:04:19+00:00",
+    "checked_at": "2026-12-10T03:07:37+00:00",
     "financial": {},
     "metrics": {},
     "events": [

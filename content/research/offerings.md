@@ -7,11 +7,27 @@
   "supply_slug": "offerings",
   "preview": [
     {
+      "ticker": "NXL",
+      "date": "2026-12-08",
+      "kind": "S-1",
+      "detail": "Prospectus or registration filing; inspect underlying terms.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013243/0001829126-26-013243-index.html",
+      "evidence": "Filing metadata"
+    },
+    {
       "ticker": "AKAN",
       "date": "2026-12-08",
       "kind": "424B4",
       "detail": "Prospectus or registration filing; inspect underlying terms.",
       "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026127410/0001213900-26-127410-index.html",
+      "evidence": "Filing metadata"
+    },
+    {
+      "ticker": "ABEO",
+      "date": "2026-12-08",
+      "kind": "424B3",
+      "detail": "Prospectus or registration filing; inspect underlying terms.",
+      "source": "https://www.sec.gov/Archives/edgar/data/318306/000149315226055862/0001493152-26-055862-index.html",
       "evidence": "Filing metadata"
     },
     {
@@ -108,22 +124,6 @@
       "kind": "424B3",
       "detail": "Prospectus or registration filing; inspect underlying terms.",
       "source": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026125551/0001213900-26-125551-index.html",
-      "evidence": "Filing metadata"
-    },
-    {
-      "ticker": "GOVX",
-      "date": "2026-11-30",
-      "kind": "S-1/A",
-      "detail": "Prospectus or registration filing; inspect underlying terms.",
-      "source": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005677/0001185185-26-005677-index.html",
-      "evidence": "Filing metadata"
-    },
-    {
-      "ticker": "MEDS",
-      "date": "2026-11-27",
-      "kind": "S-1/A",
-      "detail": "Prospectus or registration filing; inspect underlying terms.",
-      "source": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226054462/0001493152-26-054462-index.html",
       "evidence": "Filing metadata"
     }
   ]

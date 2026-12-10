@@ -7,7 +7,7 @@
     "ticker": "JWEL",
     "cik": 1805594,
     "company": "Jowell Global Ltd.",
-    "checked_at": "2026-12-08T02:04:31+00:00",
+    "checked_at": "2026-12-10T03:07:51+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001805594.json",
     "shares_history": [
       {
@@ -284,7 +284,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1805594,
-    "checked_at": "2026-12-08T02:04:31+00:00",
+    "checked_at": "2026-12-10T03:07:51+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

@@ -3,11 +3,11 @@
   "ticker": "KXIN",
   "cik": 1713539,
   "company": "Kaixin Holdings",
-  "snapshot_checked_at": "2026-12-08T02:04:25+00:00",
+  "snapshot_checked_at": "2026-12-10T03:07:43+00:00",
   "counts": {
-    "primary": 6,
+    "primary": 7,
     "excerpt": 2,
-    "metadata": 17
+    "metadata": 16
   },
   "term_count": 0,
   "topics": [
@@ -194,7 +194,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465926010623/0001104659-26-010623-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1713539/000110465926010623/tm264906d1_6k.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

@@ -1,10 +1,28 @@
 [
   {
+    "ticker": "NXL",
+    "date": "2026-12-08",
+    "kind": "S-1",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013243/0001829126-26-013243-index.html",
+    "evidence": "Filing metadata",
+    "hub": "offerings"
+  },
+  {
     "ticker": "AKAN",
     "date": "2026-12-08",
     "kind": "424B4",
     "detail": "Prospectus or registration filing; inspect underlying terms.",
     "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026127410/0001213900-26-127410-index.html",
+    "evidence": "Filing metadata",
+    "hub": "offerings"
+  },
+  {
+    "ticker": "ABEO",
+    "date": "2026-12-08",
+    "kind": "424B3",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/318306/000149315226055862/0001493152-26-055862-index.html",
     "evidence": "Filing metadata",
     "hub": "offerings"
   },
@@ -54,38 +72,20 @@
     "hub": "offerings"
   },
   {
-    "ticker": "GOVX",
-    "date": "2026-12-04",
+    "ticker": "AES",
+    "date": "2026-12-07",
     "kind": "EFFECT",
-    "detail": "Notice of effectiveness; file 333-299807",
-    "source": "https://www.sec.gov/Archives/edgar/data/832489/999999999526003714/9999999995-26-003714-index.html",
+    "detail": "Notice of effectiveness; file 333-83767",
+    "source": "https://www.sec.gov/Archives/edgar/data/874761/999999999526003753/9999999995-26-003753-index.html",
     "evidence": "Filing metadata",
     "hub": "effect"
   },
   {
-    "ticker": "ADCT",
-    "date": "2026-12-04",
+    "ticker": "AES",
+    "date": "2026-12-07",
     "kind": "EFFECT",
-    "detail": "Notice of effectiveness; file 333-299802",
-    "source": "https://www.sec.gov/Archives/edgar/data/1771910/999999999526003713/9999999995-26-003713-index.html",
-    "evidence": "Filing metadata",
-    "hub": "effect"
-  },
-  {
-    "ticker": "ADCT",
-    "date": "2026-12-04",
-    "kind": "424B3",
-    "detail": "Prospectus or registration filing; inspect underlying terms.",
-    "source": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326018871/0000950103-26-018871-index.html",
-    "evidence": "Filing metadata",
-    "hub": "offerings"
-  },
-  {
-    "ticker": "FTFT",
-    "date": "2026-12-03",
-    "kind": "EFFECT",
-    "detail": "Notice of effectiveness; file 333-300142",
-    "source": "https://www.sec.gov/Archives/edgar/data/1066923/999999999526003693/9999999995-26-003693-index.html",
+    "detail": "Notice of effectiveness; file 333-64572",
+    "source": "https://www.sec.gov/Archives/edgar/data/874761/999999999526003752/9999999995-26-003752-index.html",
     "evidence": "Filing metadata",
     "hub": "effect"
   }

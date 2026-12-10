@@ -7,7 +7,7 @@
     "ticker": "PCLA",
     "cik": 2018462,
     "company": "PicoCELA Inc.",
-    "checked_at": "2026-12-08T02:04:18+00:00",
+    "checked_at": "2026-12-10T03:07:35+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002018462.json",
     "shares_history": [
       {
@@ -262,7 +262,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 2018462,
-    "checked_at": "2026-12-08T02:04:18+00:00",
+    "checked_at": "2026-12-10T03:07:35+00:00",
     "financial": {},
     "metrics": {},
     "events": [

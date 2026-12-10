@@ -7,7 +7,7 @@
     "ticker": "CETX",
     "cik": 1435064,
     "company": "CEMTREX INC",
-    "checked_at": "2026-12-08T14:17:11+00:00",
+    "checked_at": "2026-12-10T03:08:08+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001435064.json",
     "shares_history": [
       {
@@ -337,7 +337,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1435064,
-    "checked_at": "2026-12-08T14:17:11+00:00",
+    "checked_at": "2026-12-10T03:08:08+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

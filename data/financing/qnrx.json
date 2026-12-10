@@ -3,11 +3,11 @@
   "ticker": "QNRX",
   "cik": 1671502,
   "company": "Quoin Pharmaceuticals Ltd.",
-  "snapshot_checked_at": "2026-12-08T14:17:02+00:00",
+  "snapshot_checked_at": "2026-12-10T03:07:58+00:00",
   "counts": {
-    "primary": 6,
+    "primary": 7,
     "excerpt": 1,
-    "metadata": 18
+    "metadata": 17
   },
   "term_count": 7,
   "topics": [
@@ -443,9 +443,18 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926069166/0001104659-26-069166-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926069166/tm2616061d1_424b3.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "r the caption “Selling Shareholders” commencing on page 14 of the Prospectus to reflect in the Selling Shareholder table a transfer of warrants to purchase up to an aggregate of 909,090 ADSs from Point72 Associates, LLC (“Point72”), a Selling Shareholder previously identified in the Prospectus, to SILV Fund Ltd, another entity, whi"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "y Shares (“ADSs”) representing 351,590,925 ordinary shares, no par value per share of Quoin Pharmaceuticals Ltd. (the Company”) by the Selling Shareholders identified in the Prospectus (the “Selling Shareholders”), including their pledgees, assignees or successors-in-interest. The purpose of this Prospectus Supplement No. 1 is solely to update"
+        }
+      ],
       "amounts": []
     },
     {

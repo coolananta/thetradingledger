@@ -3,13 +3,13 @@
   "ticker": "CETX",
   "cik": 1435064,
   "company": "CEMTREX INC",
-  "snapshot_checked_at": "2026-12-08T14:17:11+00:00",
+  "snapshot_checked_at": "2026-12-10T03:08:08+00:00",
   "counts": {
-    "primary": 6,
+    "primary": 7,
     "excerpt": 4,
-    "metadata": 15
+    "metadata": 14
   },
-  "term_count": 13,
+  "term_count": 16,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -565,9 +565,56 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225027205/0001493152-25-027205-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225027205/form424b5.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "purchase price",
+          "price": "3.00",
+          "unit": "share",
+          "match": "purchase price of $3.00 per share",
+          "excerpt": "hares of our common stock, par value $0.001 per share (or, at the election of the purchaser, pre-funded warrants to purchase shares of our common stock in lieu thereof), at a purchase price of $3.00 per share of common stock or $2.999 per pre-funded warrant. Common stock to be outstanding after the offering Approximately 6,883,714"
+        },
+        {
+          "kind": "public offering price",
+          "price": "3.00",
+          "unit": "share",
+          "match": "public offering price of $3.00 per share",
+          "excerpt": "book value per share” is net tangible book value divided by the total number of shares outstanding. After giving effect to our sale of 666,667 shares of our common stock at a public offering price of $3.00 per share, and after deducting offering expenses payable by us, our pro forma net tangible book value as of June 30, 2025 would have b"
+        },
+        {
+          "kind": "exercise price",
+          "price": "0.001",
+          "unit": "share",
+          "match": "exercise price of $0.001 per share",
+          "excerpt": "orated by reference herein. The following summary is qualified in its entirety by reference to the full text of the form of Pre-Funded Warrant. Each Pre-Funded Warrant has an exercise price of $0.001 per share of common stock, is immediately exercisable upon issuance, and will remain exercisable until exercised in full. There is no"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "fer and sale of securities in the prospectus supplement. We may also sell equity securities covered by this registration statement in “at the market offerings.” Underwriters may offer and sell the securities at a fixed price or prices, which may be changed. Underwriters may also offer and sell securities at market prices, at prices related to ma"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "nt No. 333-283995 Prospectus Supplement (To Prospectus dated February 3, 2025) CEMTREX, INC. $2,000,000 of Common Stock (or Pre-Funded Warrants in Lieu Thereof) Cemtrex, Inc. (the “Company,” “we,” “us,” or ‘our”) is offering and selling up to $2,000,000 in aggregate offering price of shares of our common stock, par value $0.001 per"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "stock split effective September 29, 2025, which reduced outstanding shares but increased dilution potential from existing warrants and convertible debt. ■ Our securities may experience extreme price and volume fluctuations, which could lead to costly litigation for us and make an investment in us less appealing. ■ We face ongoing Nasdaq li"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "ares of Common Stock (the “Pre-Funded Warrants”) in lieu of shares of Common Stock, to a single accredited institutional investor in a registered direct offering (this “Offering”). The shares of Common Stock and Pre-Funded Warrants are being offered pursuant to our effective shelf registration statement on Form S-3 (Registration No. 333-283995) (the"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "tion of the securities may be deemed to be underwriters, and any discounts and commissions they receive and any profit they realize on resale of the securities may be deemed to be underwriting discounts and commissions. We may enter into agreements with underwriters, dealers and agents providing them indemnification against and cont"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "had $7,032,530 in cash as of June 30, 2025. To address ongoing liquidity needs and Nasdaq compliance, the Company effected a 1-for-15 reverse stock split of its common stock on September 29, 2025, which reduced the number of outstanding shares and helped maintain the minimum bid price requirement. Additionally, the Company has (i) secured a"
+        }
+      ],
       "amounts": []
     },
     {

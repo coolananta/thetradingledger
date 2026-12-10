@@ -3,9 +3,9 @@
   "ticker": "XCUR",
   "cik": 1698530,
   "company": "EXICURE, INC.",
-  "snapshot_checked_at": "2026-12-08T14:17:24+00:00",
+  "snapshot_checked_at": "2026-12-10T03:08:17+00:00",
   "counts": {
-    "primary": 5,
+    "primary": 6,
     "excerpt": 2,
     "metadata": 18
   },
@@ -18,6 +18,19 @@
   "latest_evidence": "2026-11-30",
   "amount_count": 1,
   "records": [
+    {
+      "accession": "0001193125-26-491046",
+      "filed": "2026-12-08",
+      "form": "8-K",
+      "file_number": "001-39011",
+      "url": "https://www.sec.gov/Archives/edgar/data/1698530/000119312526491046/0001193125-26-491046-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1698530/000119312526491046/xcur-20261208.htm",
+      "stage": "Current report",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
     {
       "accession": "0001193125-26-484116",
       "filed": "2026-12-02",

@@ -7,6 +7,46 @@
   "supply_slug": "effect",
   "preview": [
     {
+      "ticker": "AES",
+      "date": "2026-12-07",
+      "kind": "EFFECT",
+      "detail": "Notice of effectiveness; file 333-83767",
+      "source": "https://www.sec.gov/Archives/edgar/data/874761/999999999526003753/9999999995-26-003753-index.html",
+      "evidence": "Filing metadata"
+    },
+    {
+      "ticker": "AES",
+      "date": "2026-12-07",
+      "kind": "EFFECT",
+      "detail": "Notice of effectiveness; file 333-64572",
+      "source": "https://www.sec.gov/Archives/edgar/data/874761/999999999526003752/9999999995-26-003752-index.html",
+      "evidence": "Filing metadata"
+    },
+    {
+      "ticker": "AES",
+      "date": "2026-12-07",
+      "kind": "EFFECT",
+      "detail": "Notice of effectiveness; file 333-46564",
+      "source": "https://www.sec.gov/Archives/edgar/data/874761/999999999526003751/9999999995-26-003751-index.html",
+      "evidence": "Filing metadata"
+    },
+    {
+      "ticker": "AES",
+      "date": "2026-12-07",
+      "kind": "EFFECT",
+      "detail": "Notice of effectiveness; file 333-45916",
+      "source": "https://www.sec.gov/Archives/edgar/data/874761/999999999526003750/9999999995-26-003750-index.html",
+      "evidence": "Filing metadata"
+    },
+    {
+      "ticker": "AES",
+      "date": "2026-12-07",
+      "kind": "EFFECT",
+      "detail": "Notice of effectiveness; file 333-44698",
+      "source": "https://www.sec.gov/Archives/edgar/data/874761/999999999526003749/9999999995-26-003749-index.html",
+      "evidence": "Filing metadata"
+    },
+    {
       "ticker": "GOVX",
       "date": "2026-12-04",
       "kind": "EFFECT",
@@ -84,46 +124,6 @@
       "kind": "EFFECT",
       "detail": "Notice of effectiveness; file 333-298154",
       "source": "https://www.sec.gov/Archives/edgar/data/2030763/999999999526003651/9999999995-26-003651-index.html",
-      "evidence": "Filing metadata"
-    },
-    {
-      "ticker": "BIAF",
-      "date": "2026-11-27",
-      "kind": "EFFECT",
-      "detail": "Notice of effectiveness; file 333-300194",
-      "source": "https://www.sec.gov/Archives/edgar/data/1712762/999999999526003646/9999999995-26-003646-index.html",
-      "evidence": "Filing metadata"
-    },
-    {
-      "ticker": "ABEO",
-      "date": "2026-11-27",
-      "kind": "EFFECT",
-      "detail": "Notice of effectiveness; file 333-300134",
-      "source": "https://www.sec.gov/Archives/edgar/data/318306/999999999526003644/9999999995-26-003644-index.html",
-      "evidence": "Filing metadata"
-    },
-    {
-      "ticker": "SBFM",
-      "date": "2026-11-25",
-      "kind": "EFFECT",
-      "detail": "Notice of effectiveness; file 333-300133",
-      "source": "https://www.sec.gov/Archives/edgar/data/1402328/999999999526003634/9999999995-26-003634-index.html",
-      "evidence": "Filing metadata"
-    },
-    {
-      "ticker": "SDEV",
-      "date": "2026-11-23",
-      "kind": "EFFECT",
-      "detail": "Notice of effectiveness; file 333-298229",
-      "source": "https://www.sec.gov/Archives/edgar/data/1389545/999999999526003602/9999999995-26-003602-index.html",
-      "evidence": "Filing metadata"
-    },
-    {
-      "ticker": "DCOY",
-      "date": "2026-11-20",
-      "kind": "EFFECT",
-      "detail": "Notice of effectiveness; file 333-300047",
-      "source": "https://www.sec.gov/Archives/edgar/data/1615219/999999999526003599/9999999995-26-003599-index.html",
       "evidence": "Filing metadata"
     }
   ]

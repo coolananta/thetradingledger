@@ -5,9 +5,9 @@
   "company": "CLEARONE INC",
   "snapshot_checked_at": "2026-12-08T14:17:45+00:00",
   "counts": {
-    "primary": 6,
+    "primary": 7,
     "excerpt": 1,
-    "metadata": 18
+    "metadata": 17
   },
   "term_count": 8,
   "topics": [
@@ -315,7 +315,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626001428/0001753926-26-001428-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/840715/000175392626001428/clro-20260807.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

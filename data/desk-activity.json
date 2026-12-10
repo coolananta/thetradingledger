@@ -1,11 +1,11 @@
 {
-  "asof": "2026-12-08",
+  "asof": "2026-12-10",
   "issuers": {
     "ABEO": {
       "counts": {
-        "30": 2,
-        "90": 2,
-        "365": 3
+        "30": 3,
+        "90": 3,
+        "365": 4
       },
       "months": [
         {
@@ -15,9 +15,24 @@
         {
           "month": "2026-11",
           "count": 2
+        },
+        {
+          "month": "2026-12",
+          "count": 1
         }
       ],
       "recent": [
+        {
+          "id": "318306:0001493152-26-055862:prospectus",
+          "cik": 318306,
+          "ticker": "ABEO",
+          "date": "2026-12-08",
+          "group": "prospectus",
+          "form": "424B3",
+          "detail": "Prospectus filing; not proof of a completed offering.",
+          "source": "https://www.sec.gov/Archives/edgar/data/318306/000149315226055862/0001493152-26-055862-index.html",
+          "accession": "0001493152-26-055862"
+        },
         {
           "id": "318306:9999999995-26-003644:effect",
           "cik": 318306,
@@ -52,13 +67,13 @@
           "accession": "0001493152-26-032852"
         }
       ],
-      "latest": "2026-11-27",
+      "latest": "2026-12-08",
       "groups": {
-        "prospectus": 1,
+        "prospectus": 2,
         "registration": 1,
         "effect": 1
       },
-      "records": 3
+      "records": 4
     },
     "ADCT": {
       "counts": {
@@ -273,6 +288,81 @@
         "effect": 1
       },
       "records": 6
+    },
+    "AES": {
+      "counts": {
+        "30": 5,
+        "90": 5,
+        "365": 5
+      },
+      "months": [
+        {
+          "month": "2026-12",
+          "count": 5
+        }
+      ],
+      "recent": [
+        {
+          "id": "874761:9999999995-26-003753:effect",
+          "cik": 874761,
+          "ticker": "AES",
+          "date": "2026-12-07",
+          "group": "effect",
+          "form": "EFFECT",
+          "detail": "Notice of effectiveness; not proof of issuance.",
+          "source": "https://www.sec.gov/Archives/edgar/data/874761/999999999526003753/9999999995-26-003753-index.html",
+          "accession": "9999999995-26-003753"
+        },
+        {
+          "id": "874761:9999999995-26-003752:effect",
+          "cik": 874761,
+          "ticker": "AES",
+          "date": "2026-12-07",
+          "group": "effect",
+          "form": "EFFECT",
+          "detail": "Notice of effectiveness; not proof of issuance.",
+          "source": "https://www.sec.gov/Archives/edgar/data/874761/999999999526003752/9999999995-26-003752-index.html",
+          "accession": "9999999995-26-003752"
+        },
+        {
+          "id": "874761:9999999995-26-003751:effect",
+          "cik": 874761,
+          "ticker": "AES",
+          "date": "2026-12-07",
+          "group": "effect",
+          "form": "EFFECT",
+          "detail": "Notice of effectiveness; not proof of issuance.",
+          "source": "https://www.sec.gov/Archives/edgar/data/874761/999999999526003751/9999999995-26-003751-index.html",
+          "accession": "9999999995-26-003751"
+        },
+        {
+          "id": "874761:9999999995-26-003750:effect",
+          "cik": 874761,
+          "ticker": "AES",
+          "date": "2026-12-07",
+          "group": "effect",
+          "form": "EFFECT",
+          "detail": "Notice of effectiveness; not proof of issuance.",
+          "source": "https://www.sec.gov/Archives/edgar/data/874761/999999999526003750/9999999995-26-003750-index.html",
+          "accession": "9999999995-26-003750"
+        },
+        {
+          "id": "874761:9999999995-26-003749:effect",
+          "cik": 874761,
+          "ticker": "AES",
+          "date": "2026-12-07",
+          "group": "effect",
+          "form": "EFFECT",
+          "detail": "Notice of effectiveness; not proof of issuance.",
+          "source": "https://www.sec.gov/Archives/edgar/data/874761/999999999526003749/9999999995-26-003749-index.html",
+          "accession": "9999999995-26-003749"
+        }
+      ],
+      "latest": "2026-12-07",
+      "groups": {
+        "effect": 5
+      },
+      "records": 5
     },
     "AKAN": {
       "counts": {
@@ -1823,12 +1913,12 @@
       "counts": {
         "30": 0,
         "90": 0,
-        "365": 10
+        "365": 9
       },
       "months": [
         {
           "month": "2025-12",
-          "count": 4
+          "count": 3
         },
         {
           "month": "2026-04",
@@ -2927,7 +3017,7 @@
     "LASE": {
       "counts": {
         "30": 0,
-        "90": 4,
+        "90": 1,
         "365": 10
       },
       "months": [
@@ -3328,9 +3418,9 @@
     },
     "NXL": {
       "counts": {
-        "30": 1,
-        "90": 3,
-        "365": 5
+        "30": 2,
+        "90": 4,
+        "365": 6
       },
       "months": [
         {
@@ -3348,9 +3438,24 @@
         {
           "month": "2026-11",
           "count": 1
+        },
+        {
+          "month": "2026-12",
+          "count": 1
         }
       ],
       "recent": [
+        {
+          "id": "1527352:0001829126-26-013243:registration",
+          "cik": 1527352,
+          "ticker": "NXL",
+          "date": "2026-12-08",
+          "group": "registration",
+          "form": "S-1",
+          "detail": "Registration filing or amendment.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013243/0001829126-26-013243-index.html",
+          "accession": "0001829126-26-013243"
+        },
         {
           "id": "1527352:0001829126-26-012319:warrant",
           "cik": 1527352,
@@ -3429,16 +3534,16 @@
           "accession": "0001829126-26-009171"
         }
       ],
-      "latest": "2026-11-12",
+      "latest": "2026-12-08",
       "groups": {
         "prospectus": 1,
-        "registration": 2,
+        "registration": 3,
         "effect": 1,
         "atm": 1,
         "offering": 1,
         "warrant": 1
       },
-      "records": 7
+      "records": 8
     },
     "OFAL": {
       "counts": {
@@ -4546,7 +4651,7 @@
     "SNTI": {
       "counts": {
         "30": 1,
-        "90": 5,
+        "90": 4,
         "365": 7
       },
       "months": [
@@ -5001,7 +5106,7 @@
     },
     "WHLR": {
       "counts": {
-        "30": 20,
+        "30": 17,
         "90": 23,
         "365": 23
       },

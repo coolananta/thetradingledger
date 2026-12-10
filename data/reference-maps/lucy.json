@@ -21,6 +21,38 @@
           "match": "exercise price of $1.10 per share"
         }
       ]
+    },
+    {
+      "price": "1.35",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626007468/innovativeeyewear_8k.htm",
+          "filed": "2026-07-09",
+          "form": "8-K",
+          "coverage": "primary",
+          "excerpt": "ements on Form S-1 (No. 333-287142 and No. 333-288777). Pursuant to the Inducement Letter Agreement, the Holder agreed to exercise for cash the Existing Warrants at a reduced exercise price of $1.35 per share in consideration of the Company’s agreement to issue new unregistered Series J warrants (the “Series J Warrants” or “New War",
+          "match": "exercise price of $1.35 per share"
+        }
+      ]
+    },
+    {
+      "price": "1.6875",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626007468/innovativeeyewear_8k.htm",
+          "filed": "2026-07-09",
+          "form": "8-K",
+          "coverage": "primary",
+          "excerpt": "t Shares”). The PA Warrants are immediately exercisable, have a term of twenty-four (24) months following the effective date of the Resale Registration Statement, and have an exercise price of $1.6875 per share. Pursuant to the Engagement Agreement, the Company has also agreed to pay Wainwright a cash fee equal to 7.5% of the gross p",
+          "match": "exercise price of $1.6875 per share"
+        }
+      ]
     }
   ],
   "scale": {},
@@ -47,5 +79,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 1
+  "lead_count": 3
 }

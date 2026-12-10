@@ -3,10 +3,10 @@
   "ticker": "DKI",
   "cik": 2058584,
   "company": "DarkIris Inc.",
-  "snapshot_checked_at": "2026-12-08T02:04:26+00:00",
+  "snapshot_checked_at": "2026-12-10T03:07:45+00:00",
   "counts": {
-    "primary": 6,
-    "excerpt": 2,
+    "primary": 7,
+    "excerpt": 1,
     "metadata": 17
   },
   "term_count": 2,
@@ -94,7 +94,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226049880/0001493152-26-049880-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226049880/form6-ka.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
@@ -106,7 +106,7 @@
         {
           "kind": "Reported proceeds wording",
           "match": "net proceeds of $4.59 million",
-          "excerpt": "correct the net proceeds from its best efforts public offering reported in its Form 6-K filed on October 9, 2026 (the “Original 6-K”), which incorrectly stated net proceeds of $4.59 million instead of approximately $5.58 million. All other information in the Original 6-K remains unchanged. S"
+          "excerpt": "correct the net proceeds from its best efforts public offering reported in its Form 6-K filed on October 9, 2026 (the “Original 6-K”), which incorrectly stated net proceeds of $4.59 million instead of approximately $5.58 million. All other information in the Original 6-K remains unchanged. SIGNATURES Pursuant to the requirements of the S"
         }
       ]
     },

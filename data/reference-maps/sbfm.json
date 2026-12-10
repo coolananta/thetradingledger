@@ -19,6 +19,14 @@
           "coverage": "primary",
           "excerpt": "at such nominal price at a later date. Duration . The Pre-Funded Warrants offered hereby will entitle the holders thereof to purchase our shares of common stock at a nominal exercise price of $0.00001 per share, commencing immediately on the date of issuance. There is no expiration date for the Pre-Funded Warrants. Exercise Limitatio",
           "match": "exercise price of $0.00001 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826004098/sunshine_424b4.htm",
+          "filed": "2026-05-19",
+          "form": "424B4",
+          "coverage": "primary",
+          "excerpt": "at such nominal price at a later date. Duration . The Pre-Funded Warrants offered hereby will entitle the holders thereof to purchase our shares of common stock at a nominal exercise price of $0.00001 per share, commencing immediately on the date of issuance. There is no expiration date for the Pre-Funded Warrants. Exercise Limitatio",
+          "match": "exercise price of $0.00001 per share"
         }
       ]
     },
@@ -142,6 +150,12 @@
       "form": "424B5",
       "source": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826005657/sunshine_424b5.htm",
       "excerpt": "n stock maintain a minimum bid price of at least $1.00 to maintain its listing on Nasdaq (the “Bid Price Rule”). Prior to our 10-for-1 reverse stock split that was effective on June 1, 2026, our common stock had recently traded at prices below the $1.00 Nasdaq required minimum bid price requirement. In addition, the Company is and will remain"
+    },
+    {
+      "filed": "2026-05-19",
+      "form": "424B4",
+      "source": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826004098/sunshine_424b4.htm",
+      "excerpt": "um bid price requirement. In addition, though we have obtained stockholder approval to authorize the board of directors to implement a reverse stock split in its discretion, in a ratio of up to 1-for-10, there is no assurance that, even if we implement a reverse split, we will be able to maintain compliance with the Bid Price Rule or other ap"
     }
   ],
   "variable": [],

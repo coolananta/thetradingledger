@@ -5,9 +5,9 @@
   "company": "FOCUS UNIVERSAL INC.",
   "snapshot_checked_at": "2026-12-08T14:17:52+00:00",
   "counts": {
-    "primary": 6,
+    "primary": 7,
     "excerpt": 1,
-    "metadata": 18
+    "metadata": 17
   },
   "term_count": 2,
   "topics": [
@@ -174,9 +174,22 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1590418/000168316826004961/0001683168-26-004961-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1590418/000168316826004961/focus_8k.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "ges of the holders of the Common Stock will be substantially unaffected by the Reverse Split. All options, convertible securities, and warrants of the Company outstanding immediately prior to the Reverse Split will be appropriately adjusted by dividing the number of Common Stock shares into which the options, convertible securities"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "ock, par value $0.001 per share (the “ Preferred Stock ”), nor the existing designations for the Series A Preferred Stock and Series B Convertible Preferred Stock. The Reverse Split will also have no effect on the stated par value of the Common Stock or Preferred Stock. The Company remains authorized to issue 1,000,000,000 shares of Common Stoc"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "ation to Rights of Security Holders. The Board of Directors of Focus Universal Inc., a Nevada corporation (the “ Company ”) approved a reverse stock split of the Company’s issued and outstanding shares of common stock, par value $0.001 per share (the “ Common Stock ”) at a ratio of 4 to 1 (the “ Reverse Split ”). Reason for the Reverse Stock"
+        }
+      ],
       "amounts": []
     },
     {

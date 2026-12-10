@@ -16,7 +16,7 @@
       "reason": "Unknown or ambiguous ticker"
     }
   },
-  "last_run": "2026-12-08",
+  "last_run": "2026-12-10",
   "new_issuers": 1,
   "refreshed": 24,
   "failed": [],
@@ -26,8 +26,8 @@
     "checked": 60,
     "matched": 1,
     "failed": 0,
-    "cursor": "AEIB",
+    "cursor": "AIBRF",
     "error": null
   },
-  "submissions_cursor": "AEIB"
+  "submissions_cursor": "AIBRF"
 }

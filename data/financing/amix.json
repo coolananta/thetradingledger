@@ -5,11 +5,11 @@
   "company": "Autonomix Medical, Inc.",
   "snapshot_checked_at": "2026-12-08T23:36:32+00:00",
   "counts": {
-    "primary": 6,
+    "primary": 7,
     "excerpt": 1,
-    "metadata": 18
+    "metadata": 17
   },
-  "term_count": 6,
+  "term_count": 8,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -500,9 +500,45 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1617867/000143774925037748/0001437749-25-037748-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1617867/000143774925037748/amix20251211_424b3.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.8607",
+          "unit": "share",
+          "match": "exercise price equal to $0.8607 per share",
+          "excerpt": "rrants”), issued to the Selling Stockholder in a private placement transaction (the “PIPE Transaction”). The Common Warrants were issued on November 19, 2025, have an initial exercise price equal to $0.8607 per share, are immediately exercisable, and will expire five and a half years from the date of issuance. The Pre-Funded Warrants were"
+        },
+        {
+          "kind": "exercise price",
+          "price": "0.001",
+          "unit": "share",
+          "match": "exercise price equal to $0.001 per share",
+          "excerpt": "share, are immediately exercisable, and will expire five and a half years from the date of issuance. The Pre-Funded Warrants were issued on November 19, 2025, have an initial exercise price equal to $0.001 per share, are immediately exercisable, and will expire once such Pre-Funded Warrant is fully exercised. See “Prospectus Summary – Nov"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "ion statement of which this prospectus forms a part has been effective for at least 60 days, we are permitted to make sales under our “at-the-market offering” sales agreement if the price per share of Common Stock in such transaction is greater than $1.1107 per share. Implications of Being an Emerging Growth Company As a company with less than $"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "Registration No. 333-291825 PROSPECTUS AUTONOMIX MEDICAL, INC. 9,003,332 Shares of Common Stock Issuable upon Exercise of Outstanding Warrants 4,501,666 Shares of Common Stock Issuable upon Exercise of Outstanding Pre-Funded Warrants This prospectus relates to the resale, from time to time, by the selling stockholder (the “Selling"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "ng if we become a “large accelerated filer,” our annual gross revenues exceed $1.235 billion or we issue more than $1.0 billion of non-convertible debt in any three-year period, we will cease to be an emerging growth company prior to the end of such five-year period. The JOBS Act provides that an emerging growth company can take advantage"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "funded warrants (the “Pre-Funded Warrants,” together with the Common Warrants, the “Warrants”), issued to the Selling Stockholder in a private placement transaction (the “PIPE Transaction”). The Common Warrants were issued on November 19, 2025, have an initial exercise price equal to $0.8607 per share, are immediately exercisable, and will"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "sed on a cashless basis if there is no registration statement registering, or a prospectus contained therein is not available for, the resale of the shares of common stock underlying the Common Warrants after the six-month anniversary of the Initial Exercise Date. The holder of a Common Warrant is prohibited from exercising of any s"
+        }
+      ],
       "amounts": []
     },
     {

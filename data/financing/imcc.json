@@ -3,11 +3,11 @@
   "ticker": "IMCC",
   "cik": 1792030,
   "company": "IM Cannabis Corp.",
-  "snapshot_checked_at": "2026-12-08T02:04:19+00:00",
+  "snapshot_checked_at": "2026-12-10T03:07:37+00:00",
   "counts": {
-    "primary": 6,
+    "primary": 7,
     "excerpt": 2,
-    "metadata": 18
+    "metadata": 17
   },
   "term_count": 0,
   "topics": [
@@ -203,7 +203,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004699/0001178913-26-004699-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004699/zk2636170.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

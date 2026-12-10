@@ -3,13 +3,13 @@
   "ticker": "BNAI",
   "cik": 1838163,
   "company": "Brand Engagement Network Inc.",
-  "snapshot_checked_at": "2026-12-08T02:04:32+00:00",
+  "snapshot_checked_at": "2026-12-10T03:07:53+00:00",
   "counts": {
-    "primary": 6,
+    "primary": 7,
     "excerpt": 1,
-    "metadata": 18
+    "metadata": 17
   },
-  "term_count": 12,
+  "term_count": 15,
   "topics": [
     "Convertible securities",
     "Equity line",
@@ -303,9 +303,40 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226043663/0001493152-26-043663-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226043663/form8-k.htm",
       "stage": "Current report",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "115.00",
+          "unit": "share",
+          "match": "exercise price of $115.00 per share",
+          "excerpt": "registered Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in"
+        },
+        {
+          "kind": "purchase price",
+          "price": "8.50",
+          "unit": "share",
+          "match": "purchase price of $8.50 per share",
+          "excerpt": "issue and sell to the Purchasers, in a private placement, an aggregate of 123,650 shares of the Company’s common stock, par value $0.0001 per share (the “Common Stock”), at a purchase price of $8.50 per share, for total gross proceeds of $1,051,025.00. The purchase price represents a premium of more than twenty percent (20%) to the"
+        },
+        {
+          "kind": "exercise price",
+          "price": "8.50",
+          "unit": "share",
+          "match": "exercise price of $8.50 per share",
+          "excerpt": "issue to the Purchasers common warrants (the “Common Warrants”) to purchase a number of shares of Common Stock equal to the number of shares purchased in that tranche, at an exercise price of $8.50 per share, with a term of six (6) months from issuance. If the SPA is funded in full, the Common Warrants will be exercisable for up t"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "bol(s) Name of each exchange on which registered Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "m 1.01 Entry into a Material Definitive Agreement. On September 21, 2026, Brand Engagement Network Inc. (the “Company”) entered into a Securities Purchase Agreement (the “SPA”) with BEN Capital Fund I, LLC, a Wyoming limited liability company, and Joseph Bevash, an individual resident of Wyoming (together, the “Purchasers”). Pursuant to the SPA, the Co"
+        }
+      ],
       "amounts": []
     },
     {

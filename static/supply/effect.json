@@ -1,5 +1,45 @@
 [
   {
+    "ticker": "AES",
+    "date": "2026-12-07",
+    "kind": "EFFECT",
+    "detail": "Notice of effectiveness; file 333-83767",
+    "source": "https://www.sec.gov/Archives/edgar/data/874761/999999999526003753/9999999995-26-003753-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
+    "ticker": "AES",
+    "date": "2026-12-07",
+    "kind": "EFFECT",
+    "detail": "Notice of effectiveness; file 333-64572",
+    "source": "https://www.sec.gov/Archives/edgar/data/874761/999999999526003752/9999999995-26-003752-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
+    "ticker": "AES",
+    "date": "2026-12-07",
+    "kind": "EFFECT",
+    "detail": "Notice of effectiveness; file 333-46564",
+    "source": "https://www.sec.gov/Archives/edgar/data/874761/999999999526003751/9999999995-26-003751-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
+    "ticker": "AES",
+    "date": "2026-12-07",
+    "kind": "EFFECT",
+    "detail": "Notice of effectiveness; file 333-45916",
+    "source": "https://www.sec.gov/Archives/edgar/data/874761/999999999526003750/9999999995-26-003750-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
+    "ticker": "AES",
+    "date": "2026-12-07",
+    "kind": "EFFECT",
+    "detail": "Notice of effectiveness; file 333-44698",
+    "source": "https://www.sec.gov/Archives/edgar/data/874761/999999999526003749/9999999995-26-003749-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
     "ticker": "GOVX",
     "date": "2026-12-04",
     "kind": "EFFECT",

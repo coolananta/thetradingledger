@@ -5,9 +5,9 @@
   "company": "Decoy Therapeutics Inc.",
   "snapshot_checked_at": "2026-12-08T23:36:00+00:00",
   "counts": {
-    "primary": 6,
+    "primary": 7,
     "excerpt": 1,
-    "metadata": 18
+    "metadata": 17
   },
   "term_count": 7,
   "topics": [
@@ -404,7 +404,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526304949/0001193125-26-304949-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526304949/dcoy-20260714.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

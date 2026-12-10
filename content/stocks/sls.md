@@ -7,7 +7,7 @@
     "ticker": "SLS",
     "cik": 1390478,
     "company": "SELLAS Life Sciences Group, Inc.",
-    "checked_at": "2026-12-08T14:17:28+00:00",
+    "checked_at": "2026-12-10T03:08:20+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001390478.json",
     "shares_history": [
       {
@@ -358,7 +358,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1390478,
-    "checked_at": "2026-12-08T14:17:28+00:00",
+    "checked_at": "2026-12-10T03:08:20+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

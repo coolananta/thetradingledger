@@ -494,6 +494,19 @@
     "basis": "Unadjusted reported observations; split or reporting-basis changes may dominate."
   },
   {
+    "ticker": "AES",
+    "date": "2026-10-30",
+    "kind": "Reported observations",
+    "detail": "713,438,630 (2026-07-31) → 713,564,658 (2026-10-30); raw change +0.02%.",
+    "source": "https://www.sec.gov/Archives/edgar/data/874761/000087476126000156/0000874761-26-000156-index.html",
+    "evidence": "Reported share facts",
+    "previous_source": "https://www.sec.gov/Archives/edgar/data/874761/000087476126000144/0000874761-26-000144-index.html",
+    "previous": 713438630,
+    "latest": 713564658,
+    "change": 0.02,
+    "basis": "Unadjusted reported observations; split or reporting-basis changes may dominate."
+  },
+  {
     "ticker": "SDEV",
     "date": "2026-10-26",
     "kind": "Reported observations",

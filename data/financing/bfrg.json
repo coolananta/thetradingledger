@@ -5,9 +5,9 @@
   "company": "BullFrog AI Holdings, Inc.",
   "snapshot_checked_at": "2026-12-08T14:17:39+00:00",
   "counts": {
-    "primary": 6,
+    "primary": 7,
     "excerpt": 4,
-    "metadata": 16
+    "metadata": 15
   },
   "term_count": 0,
   "topics": [
@@ -488,9 +488,14 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315225021283/0001493152-25-021283-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1829247/000149315225021283/form424b5.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "ting to the offer and sale of shares of our common stock, $0.00001 par value per share, from time to time pursuant to the terms of the At-the-Market Sales Agreement, or the Sales Agreement, with BTIG, LLC, or the sales agent. This Prospectus Supplement No. 2 should be read in conjunction with the ATM Prospectus, and is qualified by reference"
+        }
+      ],
       "amounts": []
     },
     {

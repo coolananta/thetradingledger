@@ -5,8 +5,8 @@
   "company": "INLIF Ltd",
   "snapshot_checked_at": "2026-12-08T23:35:56+00:00",
   "counts": {
-    "primary": 6,
-    "excerpt": 3,
+    "primary": 7,
+    "excerpt": 2,
     "metadata": 17
   },
   "term_count": 9,
@@ -203,7 +203,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026116623/0001213900-26-116623-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026116623/ea0311188-6ka1_inlif.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

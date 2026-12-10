@@ -7,7 +7,7 @@
     "ticker": "AEMD",
     "cik": 882291,
     "company": "AETHLON MEDICAL INC",
-    "checked_at": "2026-12-08T02:04:23+00:00",
+    "checked_at": "2026-12-10T03:07:41+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000882291.json",
     "shares_history": [
       {
@@ -359,7 +359,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 882291,
-    "checked_at": "2026-12-08T02:04:23+00:00",
+    "checked_at": "2026-12-10T03:07:41+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

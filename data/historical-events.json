@@ -4158,6 +4158,72 @@
     "accession": "0001185185-26-005817"
   },
   {
+    "id": "874761:9999999995-26-003749:effect",
+    "cik": 874761,
+    "ticker": "AES",
+    "date": "2026-12-07",
+    "group": "effect",
+    "form": "EFFECT",
+    "detail": "Notice of effectiveness; not proof of issuance.",
+    "source": "https://www.sec.gov/Archives/edgar/data/874761/999999999526003749/9999999995-26-003749-index.html",
+    "accession": "9999999995-26-003749"
+  },
+  {
+    "id": "874761:9999999995-26-003750:effect",
+    "cik": 874761,
+    "ticker": "AES",
+    "date": "2026-12-07",
+    "group": "effect",
+    "form": "EFFECT",
+    "detail": "Notice of effectiveness; not proof of issuance.",
+    "source": "https://www.sec.gov/Archives/edgar/data/874761/999999999526003750/9999999995-26-003750-index.html",
+    "accession": "9999999995-26-003750"
+  },
+  {
+    "id": "874761:9999999995-26-003751:effect",
+    "cik": 874761,
+    "ticker": "AES",
+    "date": "2026-12-07",
+    "group": "effect",
+    "form": "EFFECT",
+    "detail": "Notice of effectiveness; not proof of issuance.",
+    "source": "https://www.sec.gov/Archives/edgar/data/874761/999999999526003751/9999999995-26-003751-index.html",
+    "accession": "9999999995-26-003751"
+  },
+  {
+    "id": "874761:9999999995-26-003752:effect",
+    "cik": 874761,
+    "ticker": "AES",
+    "date": "2026-12-07",
+    "group": "effect",
+    "form": "EFFECT",
+    "detail": "Notice of effectiveness; not proof of issuance.",
+    "source": "https://www.sec.gov/Archives/edgar/data/874761/999999999526003752/9999999995-26-003752-index.html",
+    "accession": "9999999995-26-003752"
+  },
+  {
+    "id": "874761:9999999995-26-003753:effect",
+    "cik": 874761,
+    "ticker": "AES",
+    "date": "2026-12-07",
+    "group": "effect",
+    "form": "EFFECT",
+    "detail": "Notice of effectiveness; not proof of issuance.",
+    "source": "https://www.sec.gov/Archives/edgar/data/874761/999999999526003753/9999999995-26-003753-index.html",
+    "accession": "9999999995-26-003753"
+  },
+  {
+    "id": "1527352:0001829126-26-013243:registration",
+    "cik": 1527352,
+    "ticker": "NXL",
+    "date": "2026-12-08",
+    "group": "registration",
+    "form": "S-1",
+    "detail": "Registration filing or amendment.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013243/0001829126-26-013243-index.html",
+    "accession": "0001829126-26-013243"
+  },
+  {
     "id": "1888014:0001213900-26-127410:prospectus",
     "cik": 1888014,
     "ticker": "AKAN",
@@ -4167,5 +4233,16 @@
     "detail": "Prospectus filing; not proof of a completed offering.",
     "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026127410/0001213900-26-127410-index.html",
     "accession": "0001213900-26-127410"
+  },
+  {
+    "id": "318306:0001493152-26-055862:prospectus",
+    "cik": 318306,
+    "ticker": "ABEO",
+    "date": "2026-12-08",
+    "group": "prospectus",
+    "form": "424B3",
+    "detail": "Prospectus filing; not proof of a completed offering.",
+    "source": "https://www.sec.gov/Archives/edgar/data/318306/000149315226055862/0001493152-26-055862-index.html",
+    "accession": "0001493152-26-055862"
   }
 ]

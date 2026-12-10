@@ -3,10 +3,10 @@
   "ticker": "OFAL",
   "cik": 2036307,
   "company": "OFA Group",
-  "snapshot_checked_at": "2026-12-08T14:17:09+00:00",
+  "snapshot_checked_at": "2026-12-10T03:08:06+00:00",
   "counts": {
-    "primary": 5,
-    "excerpt": 1,
+    "primary": 6,
+    "excerpt": 0,
     "metadata": 19
   },
   "term_count": 1,
@@ -132,7 +132,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2036307/000149315226045748/0001493152-26-045748-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/2036307/000149315226045748/form8-k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {

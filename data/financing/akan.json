@@ -5,9 +5,9 @@
   "company": "AKANDA CORP.",
   "snapshot_checked_at": "2026-12-08T14:17:34+00:00",
   "counts": {
-    "primary": 6,
+    "primary": 7,
     "excerpt": 2,
-    "metadata": 19
+    "metadata": 18
   },
   "term_count": 18,
   "topics": [
@@ -488,7 +488,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026098448/0001213900-26-098448-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026098448/ea030501701-6k_akanda.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

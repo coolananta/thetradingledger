@@ -7,6 +7,22 @@
   "other": [],
   "leads": [
     {
+      "price": "0.001",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1617867/000143774925037748/amix20251211_424b3.htm",
+          "filed": "2025-12-12",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "share, are immediately exercisable, and will expire five and a half years from the date of issuance. The Pre-Funded Warrants were issued on November 19, 2025, have an initial exercise price equal to $0.001 per share, are immediately exercisable, and will expire once such Pre-Funded Warrant is fully exercised. See “Prospectus Summary – Nov",
+          "match": "exercise price equal to $0.001 per share"
+        }
+      ]
+    },
+    {
       "price": "0.02",
       "unit": "share",
       "kind": "exercise price",
@@ -43,6 +59,22 @@
           "coverage": "primary",
           "excerpt": "he terms of such July 2025 Inducement Warrants. Subsequent to the July 2025 Inducement Letter, 29,649 modified November 2024 Existing Warrants were exercised at the remaining exercise price of $ 0.021 per share. The Company will periodically grant warrants to holders in connection with equity financing or to third -party service prov",
           "match": "exercise price of $ 0.021 per share"
+        }
+      ]
+    },
+    {
+      "price": "0.8607",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1617867/000143774925037748/amix20251211_424b3.htm",
+          "filed": "2025-12-12",
+          "form": "424B3",
+          "coverage": "primary",
+          "excerpt": "rrants”), issued to the Selling Stockholder in a private placement transaction (the “PIPE Transaction”). The Common Warrants were issued on November 19, 2025, have an initial exercise price equal to $0.8607 per share, are immediately exercisable, and will expire five and a half years from the date of issuance. The Pre-Funded Warrants were",
+          "match": "exercise price equal to $0.8607 per share"
         }
       ]
     },
@@ -111,5 +143,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 4
+  "lead_count": 6
 }

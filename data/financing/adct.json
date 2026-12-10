@@ -5,9 +5,9 @@
   "company": "ADC Therapeutics SA",
   "snapshot_checked_at": "2026-12-08T23:35:50+00:00",
   "counts": {
-    "primary": 6,
+    "primary": 7,
     "excerpt": 0,
-    "metadata": 19
+    "metadata": 18
   },
   "term_count": 1,
   "topics": [
@@ -302,9 +302,14 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326005754/0000950103-26-005754-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326005754/dp245204_424b3.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "Resale",
+          "excerpt": "nt updates ADC Therapeutics SA’s (the “Company”) prospectus dated July 9, 2025 relating to the offer and sale from time to time by the selling shareholders of 27,726,052 common shares. This prospectus supplement should be read in conjunction with the prospectus and is not complete without, and may not be used or delivered except in connection"
+        }
+      ],
       "amounts": []
     },
     {

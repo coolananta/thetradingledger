@@ -3,11 +3,11 @@
   "ticker": "LPCN",
   "cik": 1535955,
   "company": "Lipocine Inc.",
-  "snapshot_checked_at": "2026-12-08T02:04:16+00:00",
+  "snapshot_checked_at": "2026-12-10T03:07:33+00:00",
   "counts": {
-    "primary": 6,
+    "primary": 7,
     "excerpt": 0,
-    "metadata": 19
+    "metadata": 18
   },
   "term_count": 0,
   "topics": [
@@ -112,7 +112,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1535955/000149315226042466/0001493152-26-042466-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1535955/000149315226042466/form8-k.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

@@ -5,8 +5,8 @@
   "company": "DataMeds AI, Inc.",
   "snapshot_checked_at": "2026-12-08T14:17:43+00:00",
   "counts": {
-    "primary": 6,
-    "excerpt": 2,
+    "primary": 7,
+    "excerpt": 1,
     "metadata": 17
   },
   "term_count": 4,
@@ -193,7 +193,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226052897/0001493152-26-052897-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226052897/form8-k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

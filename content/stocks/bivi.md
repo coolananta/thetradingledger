@@ -7,7 +7,7 @@
     "ticker": "BIVI",
     "cik": 1580149,
     "company": "BIOVIE INC.",
-    "checked_at": "2026-12-08T14:17:13+00:00",
+    "checked_at": "2026-12-10T03:08:10+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001580149.json",
     "shares_history": [
       {
@@ -97,6 +97,14 @@
     ],
     "filings": [
       {
+        "form": "8-K",
+        "filed": "2026-12-08",
+        "accession": "0001520138-26-000564",
+        "file_number": "001-39015",
+        "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000564/0001520138-26-000564-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000564/bivi-20261208_8k.htm"
+      },
+      {
         "form": "EFFECT",
         "filed": "2026-12-02",
         "accession": "9999999995-26-003682",
@@ -143,7 +151,7 @@
         "accession": "0001520138-26-000457",
         "file_number": "333-296924",
         "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000457/0001520138-26-000457-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000457/bivi-424b5.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000457/bivi-424b5ex107.htm"
       },
       {
         "form": "424B5",
@@ -175,7 +183,7 @@
         "accession": "0001520138-26-000389",
         "file_number": "333-296924",
         "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000389/0001520138-26-000389-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000389/bivi-424b5.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000389/bivi-424b5ex107.htm"
       },
       {
         "form": "S-1/A",
@@ -289,14 +297,6 @@
         "file_number": "001-39015",
         "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013825000343/0001520138-25-000343-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013825000343/bivi-20250930_10q.htm"
-      },
-      {
-        "form": "POS AM",
-        "filed": "2025-10-06",
-        "accession": "0001520138-25-000294",
-        "file_number": "333-288525",
-        "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013825000294/0001520138-25-000294-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013825000294/bivi_posam.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -403,12 +403,6 @@
       "latest_date": "2025-11-18",
       "events": [
         {
-          "form": "POS AM",
-          "filed": "2025-10-06",
-          "accession": "0001520138-25-000294",
-          "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013825000294/0001520138-25-000294-index.html"
-        },
-        {
           "form": "EFFECT",
           "filed": "2025-11-18",
           "accession": "9999999995-25-003311",
@@ -420,7 +414,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1580149,
-    "checked_at": "2026-12-08T14:17:13+00:00",
+    "checked_at": "2026-12-10T03:08:10+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -944,6 +938,22 @@
     },
     "events": [
       {
+        "filed": "2026-12-08",
+        "form": "8-K",
+        "accession": "0001520138-26-000564",
+        "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000564/bivi-20261208_8k.htm",
+        "items": [
+          {
+            "code": "8.01",
+            "label": "Other events"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
         "filed": "2026-11-10",
         "form": "8-K",
         "accession": "0001520138-26-000471",
@@ -1041,6 +1051,21 @@
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-12-08",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000564/bivi-20261208_8k.htm",
+        "accession": "0001520138-26-000564",
+        "file_number": "001-39015",
+        "hits": [
+          {
+            "excerpt": "e of each class Trading Symbol(s) Name of each exchange on which registered Class A Common Stock, Par Value $0.0001 Per Share BIVI The Nasdaq Stock Market, LLC Warrants to purchase Class A Common Stock, $0.0001 par value per share BIVIW The Nasdaq Stock Market, LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§2",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "Warrants",
@@ -1586,7 +1611,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "reviewed_context": [],
   "journal_posts": [

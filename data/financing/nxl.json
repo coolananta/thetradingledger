@@ -3,9 +3,9 @@
   "ticker": "NXL",
   "cik": 1527352,
   "company": "Nexalin Technology, Inc.",
-  "snapshot_checked_at": "2026-12-08T14:17:19+00:00",
+  "snapshot_checked_at": "2026-12-10T03:08:16+00:00",
   "counts": {
-    "primary": 6,
+    "primary": 7,
     "excerpt": 2,
     "metadata": 18
   },
@@ -19,9 +19,31 @@
     "Reverse split",
     "Warrants"
   ],
-  "latest_evidence": "2026-11-12",
+  "latest_evidence": "2026-12-08",
   "amount_count": 9,
   "records": [
+    {
+      "accession": "0001829126-26-013243",
+      "filed": "2026-12-08",
+      "form": "S-1",
+      "file_number": "333-300480",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013243/0001829126-26-013243-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013243/nexalintech_ex107.htm",
+      "stage": "Registration filing",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "Fee Fees to Be Paid Equity Common Stock, par value $0.001 per share (2)(3) 457(o) - $ - $ 5,000,000 0.00008700 $ 435 Equity Pre-Funded Warrants to purchase shares of Common Stock (3)(4) Other - - - - Equity Common Stock issuable upon exercise of the Pre-Funded Warrants (2)(3) 457(o) - - - - Equity Common Warrants to purchase shares"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "under the Securities Act based on the exercise price of the common warrants of $1.39 per share, which is 100% of the assumed combined public offering price per share of common stock and accompanying common warrant. The common warrants are exercisable for up to 3,597,122 shares of common stock."
+        }
+      ],
+      "amounts": []
+    },
     {
       "accession": "0001829126-26-013154",
       "filed": "2026-12-04",

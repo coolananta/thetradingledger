@@ -1,7 +1,7 @@
 {
   "ticker": "BNAI",
   "cik": 1838163,
-  "snapshot": "2026-12-08T02:04:32+00:00",
+  "snapshot": "2026-12-10T03:07:53+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
@@ -19,6 +19,14 @@
           "coverage": "primary",
           "excerpt": "ts to purchase a number of shares of Common Stock equal to the number of shares purchased in the applicable tranche (the “September Warrants”). The September Warrants have an exercise price of $ 8.50 per share and expire six months from their respective issuance dates. If the September 2026 Purchase Agreement is fully funded, the Co",
           "match": "exercise price of $ 8.50 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226043663/form8-k.htm",
+          "filed": "2026-09-22",
+          "form": "8-K",
+          "coverage": "primary",
+          "excerpt": "issue to the Purchasers common warrants (the “Common Warrants”) to purchase a number of shares of Common Stock equal to the number of shares purchased in that tranche, at an exercise price of $8.50 per share, with a term of six (6) months from issuance. If the SPA is funded in full, the Common Warrants will be exercisable for up t",
+          "match": "exercise price of $8.50 per share"
         }
       ]
     },
@@ -35,6 +43,14 @@
           "coverage": "primary",
           "excerpt": "n therewith, the Company will issue an aggregate of 45,364 shares of Common Stock, consisting of 19,552 shares at a purchase price of $ 17.82 per share and 25,812 shares at a purchase price of $ 8.50 per share. Pursuant to the terms of the September 2026 Purchase Agreement, the Company will issue warrants to purchase 25,812 shares o",
           "match": "purchase price of $ 8.50 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226043663/form8-k.htm",
+          "filed": "2026-09-22",
+          "form": "8-K",
+          "coverage": "primary",
+          "excerpt": "issue and sell to the Purchasers, in a private placement, an aggregate of 123,650 shares of the Company’s common stock, par value $0.0001 per share (the “Common Stock”), at a purchase price of $8.50 per share, for total gross proceeds of $1,051,025.00. The purchase price represents a premium of more than twenty percent (20%) to the",
+          "match": "purchase price of $8.50 per share"
         }
       ]
     },
@@ -143,6 +159,14 @@
         {
           "source": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226047314/form8-k.htm",
           "filed": "2026-10-16",
+          "form": "8-K",
+          "coverage": "primary",
+          "excerpt": "registered Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in",
+          "match": "exercise price of $115.00 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226043663/form8-k.htm",
+          "filed": "2026-09-22",
           "form": "8-K",
           "coverage": "primary",
           "excerpt": "registered Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in",

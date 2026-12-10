@@ -3,10 +3,10 @@
   "ticker": "PLAG",
   "cik": 1117057,
   "company": "Planet Green Holdings Corp.",
-  "snapshot_checked_at": "2026-12-08T14:17:07+00:00",
+  "snapshot_checked_at": "2026-12-10T03:08:04+00:00",
   "counts": {
-    "primary": 6,
-    "excerpt": 5,
+    "primary": 7,
+    "excerpt": 4,
     "metadata": 15
   },
   "term_count": 1,
@@ -93,7 +93,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026121944/0001213900-26-121944-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026121944/ea0312604-8k_planet.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

@@ -5,9 +5,9 @@
   "company": "bioAffinity Technologies, Inc.",
   "snapshot_checked_at": "2026-12-08T23:36:30+00:00",
   "counts": {
-    "primary": 6,
+    "primary": 7,
     "excerpt": 5,
-    "metadata": 15
+    "metadata": 14
   },
   "term_count": 4,
   "topics": [
@@ -453,7 +453,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226046449/0001493152-26-046449-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226046449/form424b5.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

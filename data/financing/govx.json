@@ -5,9 +5,9 @@
   "company": "GeoVax Labs, Inc.",
   "snapshot_checked_at": "2026-12-08T14:17:50+00:00",
   "counts": {
-    "primary": 6,
+    "primary": 7,
     "excerpt": 1,
-    "metadata": 20
+    "metadata": 19
   },
   "term_count": 5,
   "topics": [
@@ -249,7 +249,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/832489/000143774926035579/0001437749-26-035579-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/832489/000143774926035579/govx20261106c_8k.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

@@ -5,11 +5,11 @@
   "company": "ReTo Eco-Solutions, Inc.",
   "snapshot_checked_at": "2026-12-08T14:17:47+00:00",
   "counts": {
-    "primary": 6,
+    "primary": 7,
     "excerpt": 2,
-    "metadata": 19
+    "metadata": 18
   },
-  "term_count": 5,
+  "term_count": 6,
   "topics": [
     "Convertible securities",
     "Offering",
@@ -247,9 +247,34 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026101201/0001213900-26-101201-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026101201/ea0305902-424b5_retoeco.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "public offering price",
+          "price": "11000",
+          "unit": "share",
+          "match": "public offering price of $11,000 per share",
+          "excerpt": "na, including but not limited to Beijing REIT, REIT Ordos, and REIT Technology. In November 2017, ReTo completed its initial public offering (“IPO”) of 161 common shares at a public offering price of $11,000 per share. In connection with the IPO, the Company’s common shares began trading on the Nasdaq Capital Market beginning on November 29"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "3-297016 PROSPECTUS SUPPLEMENT (To Prospectus Dated June 25, 2026) ReTo Eco-Solutions, Inc. 10,000,000 Class A Shares Up to 10,000,000 Warrants to Purchase Class A Shares Up to 90,000,000 Class A Shares Underlying 10,000,000 Warrants (which contains a zero exercise price exercise option) ReTo Eco-Solutions, Inc. (the “Company,” “we"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "ass A Shares to acquire a new entity on February 7, 2026, (ii) the issuance of 396,542 Class A shares in connection with conversion of convertible notes from January to April in 2026; (ii) the issuance of 3,125,000 Class A Shares at a per share price of $0.48 on May 12, 2026 in a private placement; (iii) the issuance of 2,968,747 Class A Sh"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "to certain investors pursuant to this prospectus supplement and the accompanying prospectus (the “Offering”). Pursuant to that certain securities purchase agreement (the “Securities Purchase Agreement”) dated September 17, 2026 by and between us and the investors named therein, the purchase price for each Class A Share is $1.50 and the exercise price f"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "writer within the meaning of Section 2(a)(11) of the Securities Act, and any commissions received by it and any profit realized on the resale of the securities sold by it while acting as principal might be deemed to be underwriting discounts or commissions under the Securities Act. As an underwriter, the Placement Agent would be req"
+        }
+      ],
       "amounts": []
     },
     {

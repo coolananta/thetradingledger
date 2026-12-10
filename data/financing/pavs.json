@@ -5,8 +5,8 @@
   "company": "Paranovus Entertainment Technology Ltd.",
   "snapshot_checked_at": "2026-12-08T14:17:48+00:00",
   "counts": {
-    "primary": 6,
-    "excerpt": 3,
+    "primary": 7,
+    "excerpt": 2,
     "metadata": 16
   },
   "term_count": 5,
@@ -128,9 +128,14 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000302/0001929980-26-000302-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1751876/000192998026000302/pavs_6k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "Offering",
+          "excerpt": "raph (a)(1)(v) of Item 304 of Regulation S-K). Entry Into Material Definitive Agreements On June 30, 2026, the Company, entered into a securities purchase agreement (the “ Securities Purchase Agreement ”) with Happy Group Inc., a Cayman Islands company and an existing shareholder of the Company, which is wholly owned by the Company’s Chairwoman of the"
+        }
+      ],
       "amounts": []
     },
     {

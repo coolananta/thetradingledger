@@ -33,7 +33,7 @@
     "ticker": "NXL",
     "cik": 1527352,
     "company": "Nexalin Technology, Inc.",
-    "checked_at": "2026-12-08T14:17:19+00:00",
+    "checked_at": "2026-12-10T03:08:16+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001527352.json",
     "shares_history": [
       {
@@ -123,6 +123,14 @@
     ],
     "filings": [
       {
+        "form": "S-1",
+        "filed": "2026-12-08",
+        "accession": "0001829126-26-013243",
+        "file_number": "333-300480",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013243/0001829126-26-013243-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013243/nexalintech_ex107.htm"
+      },
+      {
         "form": "8-K",
         "filed": "2026-12-04",
         "accession": "0001829126-26-013154",
@@ -185,7 +193,7 @@
         "accession": "0001829126-26-009723",
         "file_number": "333-298744",
         "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626009723/0001829126-26-009723-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626009723/nexalintech_s1.htm",
+        "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626009723/nexalintech_ex107.htm",
         "effect_notice": "https://www.sec.gov/Archives/edgar/data/1527352/999999999526003253/9999999995-26-003253-index.html"
       },
       {
@@ -315,19 +323,24 @@
         "file_number": "001-41507",
         "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626001634/0001829126-26-001634-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626001634/nexalintec_8k.htm"
-      },
-      {
-        "form": "8-K",
-        "filed": "2026-01-23",
-        "accession": "0001829126-26-000513",
-        "file_number": "001-41507",
-        "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626000513/0001829126-26-000513-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626000513/nexalintech_8k.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
   },
   "registration_timelines": [
+    {
+      "file_number": "333-300480",
+      "status": "Registration filing observed; effectiveness not established",
+      "latest_date": "2026-12-08",
+      "events": [
+        {
+          "form": "S-1",
+          "filed": "2026-12-08",
+          "accession": "0001829126-26-013243",
+          "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013243/0001829126-26-013243-index.html"
+        }
+      ]
+    },
     {
       "file_number": "333-298744",
       "status": "Effectiveness notice observed; current applicability unverified",
@@ -426,7 +439,7 @@
   ],
   "profile": {
     "cik": 1527352,
-    "checked_at": "2026-12-08T14:17:19+00:00",
+    "checked_at": "2026-12-10T03:08:16+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -1145,29 +1158,43 @@
             "label": "Financial statements and exhibits"
           }
         ]
-      },
-      {
-        "filed": "2026-01-23",
-        "form": "8-K",
-        "accession": "0001829126-26-000513",
-        "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626000513/nexalintech_8k.htm",
-        "items": [
-          {
-            "code": "3.01",
-            "label": "Listing or transfer deficiency notice"
-          },
-          {
-            "code": "8.01",
-            "label": "Other events"
-          },
-          {
-            "code": "9.01",
-            "label": "Financial statements and exhibits"
-          }
-        ]
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-12-08",
+        "form": "S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013243/nexalintech_ex107.htm",
+        "accession": "0001829126-26-013243",
+        "file_number": "333-300480",
+        "hits": [
+          {
+            "excerpt": "e Amount of Registration Fee Fees to Be Paid Equity Common Stock, par value $0.001 per share (2)(3) 457(o) - $ - $ 5,000,000 0.00008700 $ 435 Equity Pre-Funded Warrants to purchase shares of Common Stock (3)(4) Other - - - - Equity Common Stock issuable upon exercise of the Pre-Funded Warrants (2)(3) 457(o) - - - - Equity Common Warrants to purchase shares of Common Stock (4) Other - - Equity Co",
+            "qualifiers": []
+          },
+          {
+            "excerpt": ".00008700 $ 435 Equity Pre-Funded Warrants to purchase shares of Common Stock (3)(4) Other - - - - Equity Common Stock issuable upon exercise of the Pre-Funded Warrants (2)(3) 457(o) - - - - Equity Common Warrants to purchase shares of Common Stock (4) Other - - Equity Common Stock issuable upon exercise of the Common Warrants (2)(5) 457(o) - - $ 5,000,000 0.00008700 $ 435 Total Offering Amounts",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-12-08",
+        "form": "S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013243/nexalintech_ex107.htm",
+        "accession": "0001829126-26-013243",
+        "file_number": "333-300480",
+        "hits": [
+          {
+            "excerpt": "d pursuant to Rule 457(g) under the Securities Act based on the exercise price of the common warrants of $1.39 per share, which is 100% of the assumed combined public offering price per share of common stock and accompanying common warrant. The common warrants are exercisable for up to 3,597,122 shares of common stock.",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "catalysts",
         "category": "Commercial agreement",
@@ -1864,7 +1891,7 @@
         ]
       }
     ],
-    "document_count": 7
+    "document_count": 8
   },
   "reviewed_context": [],
   "journal_posts": [

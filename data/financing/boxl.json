@@ -3,11 +3,11 @@
   "ticker": "BOXL",
   "cik": 1624512,
   "company": "Boxlight Corp",
-  "snapshot_checked_at": "2026-12-08T14:17:17+00:00",
+  "snapshot_checked_at": "2026-12-10T03:08:14+00:00",
   "counts": {
-    "primary": 5,
+    "primary": 6,
     "excerpt": 2,
-    "metadata": 18
+    "metadata": 17
   },
   "term_count": 1,
   "topics": [
@@ -309,9 +309,18 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026108859/0001213900-26-108859-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026108859/ea0308365-8ka1_boxlight.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "Convertible securities",
+          "excerpt": "h replaces Exhibit 10.4 to the Original Form 8-K. Exhibit No. Description 10.4 Consent, Waiver and Ratification of Holders of Series D Convertible Preferred Stock of Boxlight Corporation, effective as of September 30, 2026, among the Series D Majority Holders, acknowledged and agreed by Boxlight Corporation and J.J. Astor & Co. 104 Cover Page I"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "such time as no shares of Series D Preferred Stock remain outstanding and (ii) the date on which a registration statement covering the resale of all shares of Class A Common Stock issuable upon conversion of the Series D Preferred Stock has been declared effective and the Required Stockholder Approvals have been obtained. Item 9.01"
+        }
+      ],
       "amounts": []
     },
     {

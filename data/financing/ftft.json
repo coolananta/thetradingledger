@@ -5,9 +5,9 @@
   "company": "Future FinTech Group Inc.",
   "snapshot_checked_at": "2026-12-08T14:17:37+00:00",
   "counts": {
-    "primary": 6,
+    "primary": 7,
     "excerpt": 3,
-    "metadata": 18
+    "metadata": 17
   },
   "term_count": 2,
   "topics": [
@@ -220,9 +220,18 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026076459/0001213900-26-076459-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026076459/ea0297411-8k_future.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "will be made to the number of shares of Common Stock issuable upon the exercise or vesting of the Company’s outstanding stock options, warrants, and other equity-based awards, and to the applicable exercise or conversion prices thereof, in accordance with their respective terms. The Common Stock will begin trading on The Nasdaq Cap"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "of Incorporation (the “Articles of Amendment”) with the Secretary of State of the State of Florida to effect a one-for-four (1-for-4) reverse stock split (the “Reverse Stock Split”) of the Company’s common stock, par value $0.001 per share (the “Common Stock”). The Articles of Amendment shall become effective at 4:00 p.m., Eastern Time, on J"
+        }
+      ],
       "amounts": []
     },
     {

@@ -51,6 +51,14 @@
           "coverage": "primary",
           "excerpt": "ment Warrants were issued pursuant to those certain Warrant Inducement and Reload Letters, dated November 11, 2026 (the “Inducement Letters”). The Inducement Warrants have an exercise price of $1.08 per share and are not exercisable until we obtain the required stockholder approval. The Inducement Warrant Shares are referred to her",
           "match": "exercise price of $1.08 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526458751/apvo-20261111.htm",
+          "filed": "2026-11-12",
+          "form": "8-K",
+          "coverage": "primary",
+          "excerpt": "13,888,890 shares of Common Stock (the “Inducement Warrant Shares”), representing 500% of the number of Existing Warrant Shares issued pursuant to the Warrant Exercise, at an exercise price of $1.08 per share (the “Warrant Reload” and, together with the Warrant Exercise, the “Transaction”). The Inducement Warrants will be exercisab",
+          "match": "exercise price of $1.08 per share"
         }
       ]
     },

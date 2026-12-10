@@ -27,6 +27,14 @@
           "coverage": "primary",
           "excerpt": "the share of common stock received. Similarly, the tax basis of the Pre-Funded Warrant should carry over to the share of common stock received upon exercise, increased by the exercise price of $0.0001 per share. Our characterization is not binding on the IRS, and the IRS may treat our Pre-Funded Warrants as warrants to acquire shares",
           "match": "exercise price of $0.0001 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026094216/ea0303562-424b5_green.htm",
+          "filed": "2026-08-27",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "the share of common stock received. Similarly, the tax basis of the Pre-Funded Warrant should carry over to the share of common stock received upon exercise, increased by the exercise price of $0.0001 per share. Our characterization is not binding on the IRS, and the IRS may treat our Pre-Funded Warrants as warrants to acquire shares",
+          "match": "exercise price of $0.0001 per share"
         }
       ]
     },
@@ -59,6 +67,22 @@
           "coverage": "primary",
           "excerpt": "9,999,763. In September 2026, we raised gross proceeds of $55.56 million in two registered direct offerings and received $3.7 million on the exercise of warrants at a reduced exercise price of $5.00 per share. See Notes 10 and 13. On September 25, 2026, our common stock began trading on the Frankfurt Stock Exchange under the symbol",
           "match": "exercise price of $5.00 per share"
+        }
+      ]
+    },
+    {
+      "price": "5",
+      "unit": "share",
+      "kind": "public offering price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026094216/ea0303562-424b5_green.htm",
+          "filed": "2026-08-27",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "by the number of shares of our common stock outstanding as of June 30, 2026. After giving further effect to the sale of shares of our common stock by us in this offering at a public offering price of $5.00 per share and Pre-Funded Warrants to purchase shares of common stock at the public offering price of $4.9999 per Pre-Funded Warrant (w",
+          "match": "public offering price of $5.00 per share"
         }
       ]
     },
@@ -98,10 +122,16 @@
       "form": "424B5",
       "source": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026102710/ea0306362-424b5_green.htm",
       "excerpt": "well as diseases in larger patient populations. The following table describes our α-Klotho product pipeline. S- 1 Recent Developments Reverse Stock Split On August 24, 2026, we filed an amendment to our amended and restated certificate of incorporation, as amended, with the Secretary of State of the State of Delaware to effect a reverse stoc"
+    },
+    {
+      "filed": "2026-08-27",
+      "form": "424B5",
+      "source": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026094216/ea0303562-424b5_green.htm",
+      "excerpt": "ket, the liquidity of the Pre-Funded Warrants will be limited. Effective as of 12:01 Eastern Time on August 24, 2026, we implemented a reverse stock split of our issued and outstanding shares of common stock at a ratio of one-for-fifty (1:50) (the “Reverse Stock Split”). All shares of common stock, pre-funded warrants, restricted stock and co"
     }
   ],
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 4
+  "lead_count": 5
 }

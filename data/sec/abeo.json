@@ -2,7 +2,7 @@
   "ticker": "ABEO",
   "cik": 318306,
   "company": "ABEONA THERAPEUTICS INC.",
-  "checked_at": "2026-12-08T14:17:00+00:00",
+  "checked_at": "2026-12-10T03:07:54+00:00",
   "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000318306.json",
   "shares_history": [
     {
@@ -92,6 +92,14 @@
   ],
   "filings": [
     {
+      "form": "424B3",
+      "filed": "2026-12-08",
+      "accession": "0001493152-26-055862",
+      "file_number": "333-300134",
+      "url": "https://www.sec.gov/Archives/edgar/data/318306/000149315226055862/0001493152-26-055862-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/318306/000149315226055862/form424b3.htm"
+    },
+    {
       "form": "EFFECT",
       "filed": "2026-11-27",
       "accession": "9999999995-26-003644",
@@ -105,7 +113,7 @@
       "accession": "0001493152-26-053066",
       "file_number": "333-300134",
       "url": "https://www.sec.gov/Archives/edgar/data/318306/000149315226053066/0001493152-26-053066-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/318306/000149315226053066/forms-3.htm",
+      "document": "https://www.sec.gov/Archives/edgar/data/318306/000149315226053066/ex107.htm",
       "effect_notice": "https://www.sec.gov/Archives/edgar/data/318306/999999999526003644/9999999995-26-003644-index.html"
     },
     {
@@ -283,14 +291,6 @@
       "file_number": "001-15771",
       "url": "https://www.sec.gov/Archives/edgar/data/318306/000164117225023715/0001641172-25-023715-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/318306/000164117225023715/form8-k.htm"
-    },
-    {
-      "form": "8-K",
-      "filed": "2025-07-18",
-      "accession": "0001641172-25-020227",
-      "file_number": "001-15771",
-      "url": "https://www.sec.gov/Archives/edgar/data/318306/000164117225020227/0001641172-25-020227-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/318306/000164117225020227/form8-k.htm"
     }
   ],
   "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."

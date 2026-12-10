@@ -7,7 +7,7 @@
     "ticker": "ABEO",
     "cik": 318306,
     "company": "ABEONA THERAPEUTICS INC.",
-    "checked_at": "2026-12-08T14:17:00+00:00",
+    "checked_at": "2026-12-10T03:07:54+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000318306.json",
     "shares_history": [
       {
@@ -97,6 +97,14 @@
     ],
     "filings": [
       {
+        "form": "424B3",
+        "filed": "2026-12-08",
+        "accession": "0001493152-26-055862",
+        "file_number": "333-300134",
+        "url": "https://www.sec.gov/Archives/edgar/data/318306/000149315226055862/0001493152-26-055862-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/318306/000149315226055862/form424b3.htm"
+      },
+      {
         "form": "EFFECT",
         "filed": "2026-11-27",
         "accession": "9999999995-26-003644",
@@ -110,7 +118,7 @@
         "accession": "0001493152-26-053066",
         "file_number": "333-300134",
         "url": "https://www.sec.gov/Archives/edgar/data/318306/000149315226053066/0001493152-26-053066-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/318306/000149315226053066/forms-3.htm",
+        "document": "https://www.sec.gov/Archives/edgar/data/318306/000149315226053066/ex107.htm",
         "effect_notice": "https://www.sec.gov/Archives/edgar/data/318306/999999999526003644/9999999995-26-003644-index.html"
       },
       {
@@ -288,14 +296,6 @@
         "file_number": "001-15771",
         "url": "https://www.sec.gov/Archives/edgar/data/318306/000164117225023715/0001641172-25-023715-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/318306/000164117225023715/form8-k.htm"
-      },
-      {
-        "form": "8-K",
-        "filed": "2025-07-18",
-        "accession": "0001641172-25-020227",
-        "file_number": "001-15771",
-        "url": "https://www.sec.gov/Archives/edgar/data/318306/000164117225020227/0001641172-25-020227-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/318306/000164117225020227/form8-k.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -306,7 +306,7 @@
     {
       "file_number": "333-300134",
       "status": "Effectiveness notice observed; current applicability unverified",
-      "latest_date": "2026-11-27",
+      "latest_date": "2026-12-08",
       "events": [
         {
           "form": "S-3",
@@ -319,6 +319,12 @@
           "filed": "2026-11-27",
           "accession": "9999999995-26-003644",
           "url": "https://www.sec.gov/Archives/edgar/data/318306/999999999526003644/9999999995-26-003644-index.html"
+        },
+        {
+          "form": "424B3",
+          "filed": "2026-12-08",
+          "accession": "0001493152-26-055862",
+          "url": "https://www.sec.gov/Archives/edgar/data/318306/000149315226055862/0001493152-26-055862-index.html"
         }
       ]
     },
@@ -339,7 +345,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 318306,
-    "checked_at": "2026-12-08T14:17:00+00:00",
+    "checked_at": "2026-12-10T03:07:54+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -1154,29 +1160,28 @@
             "label": "Financial statements and exhibits"
           }
         ]
-      },
-      {
-        "filed": "2025-07-18",
-        "form": "8-K",
-        "accession": "0001641172-25-020227",
-        "url": "https://www.sec.gov/Archives/edgar/data/318306/000164117225020227/form8-k.htm",
-        "items": [
-          {
-            "code": "1.01",
-            "label": "Entry into a material definitive agreement"
-          },
-          {
-            "code": "2.03",
-            "label": "Creation of direct financial obligation"
-          },
-          {
-            "code": "9.01",
-            "label": "Financial statements and exhibits"
-          }
-        ]
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-12-08",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/318306/000149315226055862/form424b3.htm",
+        "accession": "0001493152-26-055862",
+        "file_number": "333-300134",
+        "hits": [
+          {
+            "excerpt": "ember 27, 2026 (the “ Prospectus ”). This Prospectus Supplement must be delivered with the Prospectus. The information in the Prospectus in the section titled “Selling Stockholders” is amended by this Prospectus Supplement to reflect the transfer by Marshall Wace Investment Strategies - Eureka Fund of 266,667 shares of common stock to Marshall Wace Master Funds SPC – SP Global Healthcare Opportunities Fund.",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "r accuracy of this Prospectus Supplement. Any representation to the contrary is a criminal offense. The date of this Prospectus Supplement is December 8, 2026. SELLING STOCKHOLDERS SUPPLEMENTAL INFORMATION The table beginning on page 8 of the Prospectus in the section titled “Selling Stockholders” is amended by replacing the row for Marshall Wace Investment Strategies - Eureka Fund and the corresponding foo",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "Warrants",
@@ -1631,7 +1636,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "reviewed_context": [],
   "seo_noindex": true

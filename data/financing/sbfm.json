@@ -5,11 +5,11 @@
   "company": "Sunshine Biopharma Inc.",
   "snapshot_checked_at": "2026-12-08T23:36:17+00:00",
   "counts": {
-    "primary": 5,
+    "primary": 6,
     "excerpt": 3,
-    "metadata": 17
+    "metadata": 16
   },
-  "term_count": 7,
+  "term_count": 8,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -542,9 +542,38 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826004098/0001683168-26-004098-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826004098/sunshine_424b4.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.00001",
+          "unit": "share",
+          "match": "exercise price of $0.00001 per share",
+          "excerpt": "at such nominal price at a later date. Duration . The Pre-Funded Warrants offered hereby will entitle the holders thereof to purchase our shares of common stock at a nominal exercise price of $0.00001 per share, commencing immediately on the date of issuance. There is no expiration date for the Pre-Funded Warrants. Exercise Limitatio"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "No. 333-295800 PROSPECTUS $6,000,000 11,160,000 Common Units Each Common Unit Consisting of One Share of Common Stock and Two Series C Warrants 840,000 Pre-Funded Units Each Pre-Funded Unit Consisting of One Pre-Funded Warrant to Purchase One Share of Common Stock and Two Series C Warrants 11,160,000 Shares of Common Stock Included"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "we will need to issue additional shares of common stock or securities convertible or exercisable for shares of common stock, including convertible preferred stock, convertible notes, stock options or warrants. The issuance of additional securities in the future will dilute the percentage ownership of then current stockholders. If we are unable"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "able for one share of common stock. The Series C Warrants will have an initial exercise price of $0.50 per share (equal to 100% of the public offering price per Common Unit), subject to adjustment, and will be exercisable for a period of five years commencing upon issuance. See “ Description of Capital Stock—Series C Warrants Offered in t"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "writer within the meaning of Section 2(a)(11) of the Securities Act, and any commissions received by it and any profit realized on the resale of the securities sold by it while acting as principal might be deemed to be underwriting discounts or commissions under the Securities Act. As an underwriter, the placement agent would be req"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "um bid price requirement. In addition, though we have obtained stockholder approval to authorize the board of directors to implement a reverse stock split in its discretion, in a ratio of up to 1-for-10, there is no assurance that, even if we implement a reverse split, we will be able to maintain compliance with the Bid Price Rule or other ap"
+        }
+      ],
       "amounts": []
     },
     {

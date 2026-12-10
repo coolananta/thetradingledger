@@ -7,7 +7,7 @@
     "ticker": "PLAG",
     "cik": 1117057,
     "company": "Planet Green Holdings Corp.",
-    "checked_at": "2026-12-08T14:17:07+00:00",
+    "checked_at": "2026-12-10T03:08:04+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001117057.json",
     "shares_history": [
       {
@@ -270,7 +270,7 @@
         "accession": "0001213900-26-039497",
         "file_number": "333-294386",
         "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026039497/0001213900-26-039497-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026039497/ea0284782-s3a1_planet.htm",
+        "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026039497/ea028478201ex-fee.htm",
         "effect_notice": "https://www.sec.gov/Archives/edgar/data/1117057/999999999526001171/9999999995-26-001171-index.html"
       },
       {
@@ -287,7 +287,7 @@
         "accession": "0001213900-26-029188",
         "file_number": "333-294386",
         "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026029188/0001213900-26-029188-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026029188/ea0279233-s3_planet.htm",
+        "document": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026029188/ea027923301ex-fee.htm",
         "effect_notice": "https://www.sec.gov/Archives/edgar/data/1117057/999999999526001171/9999999995-26-001171-index.html"
       },
       {
@@ -345,7 +345,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1117057,
-    "checked_at": "2026-12-08T14:17:07+00:00",
+    "checked_at": "2026-12-10T03:08:04+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

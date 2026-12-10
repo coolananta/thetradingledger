@@ -1,7 +1,7 @@
 {
   "ticker": "CETX",
   "cik": 1435064,
-  "snapshot": "2026-12-08T14:17:11+00:00",
+  "snapshot": "2026-12-10T03:08:08+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
@@ -31,6 +31,14 @@
         {
           "source": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225028991/form424b5.htm",
           "filed": "2025-12-23",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "orated by reference herein. The following summary is qualified in its entirety by reference to the full text of the form of Pre-Funded Warrant. Each Pre-Funded Warrant has an exercise price of $0.001 per share of common stock, is immediately exercisable upon issuance, and will remain exercisable until exercised in full. There is no",
+          "match": "exercise price of $0.001 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225027205/form424b5.htm",
+          "filed": "2025-12-11",
           "form": "424B5",
           "coverage": "primary",
           "excerpt": "orated by reference herein. The following summary is qualified in its entirety by reference to the full text of the form of Pre-Funded Warrant. Each Pre-Funded Warrant has an exercise price of $0.001 per share of common stock, is immediately exercisable upon issuance, and will remain exercisable until exercised in full. There is no",
@@ -181,6 +189,38 @@
           "match": "purchase price of $2.722 per share"
         }
       ]
+    },
+    {
+      "price": "3",
+      "unit": "share",
+      "kind": "public offering price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225027205/form424b5.htm",
+          "filed": "2025-12-11",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "book value per share” is net tangible book value divided by the total number of shares outstanding. After giving effect to our sale of 666,667 shares of our common stock at a public offering price of $3.00 per share, and after deducting offering expenses payable by us, our pro forma net tangible book value as of June 30, 2025 would have b",
+          "match": "public offering price of $3.00 per share"
+        }
+      ]
+    },
+    {
+      "price": "3",
+      "unit": "share",
+      "kind": "purchase price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225027205/form424b5.htm",
+          "filed": "2025-12-11",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "hares of our common stock, par value $0.001 per share (or, at the election of the purchaser, pre-funded warrants to purchase shares of our common stock in lieu thereof), at a purchase price of $3.00 per share of common stock or $2.999 per pre-funded warrant. Common stock to be outstanding after the offering Approximately 6,883,714",
+          "match": "purchase price of $3.00 per share"
+        }
+      ]
     }
   ],
   "scale": {},
@@ -226,10 +266,16 @@
       "form": "424B5",
       "source": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225028991/form424b5.htm",
       "excerpt": "had $7,032,530 in cash as of June 30, 2025. To address ongoing liquidity needs and Nasdaq compliance, the Company effected a 1-for-15 reverse stock split of its common stock on September 29, 2025, which reduced the number of outstanding shares and helped maintain the minimum bid price requirement. Additionally, the Company has (i) secured a"
+    },
+    {
+      "filed": "2025-12-11",
+      "form": "424B5",
+      "source": "https://www.sec.gov/Archives/edgar/data/1435064/000149315225027205/form424b5.htm",
+      "excerpt": "had $7,032,530 in cash as of June 30, 2025. To address ongoing liquidity needs and Nasdaq compliance, the Company effected a 1-for-15 reverse stock split of its common stock on September 29, 2025, which reduced the number of outstanding shares and helped maintain the minimum bid price requirement. Additionally, the Company has (i) secured a"
     }
   ],
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 9
+  "lead_count": 11
 }

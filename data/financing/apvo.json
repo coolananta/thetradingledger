@@ -5,11 +5,11 @@
   "company": "Aptevo Therapeutics Inc.",
   "snapshot_checked_at": "2026-12-08T23:36:14+00:00",
   "counts": {
-    "primary": 5,
-    "excerpt": 4,
+    "primary": 6,
+    "excerpt": 3,
     "metadata": 16
   },
-  "term_count": 24,
+  "term_count": 25,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -20,7 +20,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-12-03",
-  "amount_count": 11,
+  "amount_count": 13,
   "records": [
     {
       "accession": "0001193125-26-486942",
@@ -332,8 +332,16 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526458751/0001193125-26-458751-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526458751/apvo-20261111.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
-      "terms": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "1.08",
+          "unit": "share",
+          "match": "exercise price of $1.08 per share",
+          "excerpt": "13,888,890 shares of Common Stock (the “Inducement Warrant Shares”), representing 500% of the number of Existing Warrant Shares issued pursuant to the Warrant Exercise, at an exercise price of $1.08 per share (the “Warrant Reload” and, together with the Warrant Exercise, the “Transaction”). The Inducement Warrants will be exercisab"
+        }
+      ],
       "topics": [
         {
           "topic": "Warrants",
@@ -348,7 +356,18 @@
           "excerpt": "n addition, the Company has agreed that, for a period of one year following the closing date of the Transaction, the ratio of its next reverse stock split will not exceed 1-for-10. The foregoing descriptions of the Inducement Letters and the Inducement Warrants do not purport to be complete and are qualified in their entirety by reference to"
         }
       ],
-      "amounts": []
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $3.0 million",
+          "excerpt": "obtains the required stockholder approval and will expire on the five-year anniversary of the date of such stockholder approval. The Company received aggregate gross proceeds of approximately $3.0 million from the Warrant Exercise, before deducting placement agent fees and other offering expenses payable by the Company. If the Inducement Warrants are e"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $15.0 million",
+          "excerpt": "agent fees and other offering expenses payable by the Company. If the Inducement Warrants are exercised in full for cash, the Company would receive additional gross proceeds of approximately $15.0 million. The Company intends to use the net proceeds from the Transaction for working capital and general corporate purposes. The closing of the Transaction"
+        }
+      ]
     },
     {
       "accession": "0001193125-26-452737",

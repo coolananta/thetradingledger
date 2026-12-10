@@ -1,7 +1,7 @@
 {
   "ticker": "HCTI",
   "cik": 1839285,
-  "snapshot": "2026-12-08T14:17:05+00:00",
+  "snapshot": "2026-12-10T03:08:02+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
@@ -73,7 +73,7 @@
       "filed": "2026-10-02",
       "form": "8-K",
       "source": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026106533/ea0307459-8k_healthcare.htm",
-      "excerpt": "ts over the prior two-year period with a cumulative ratio of 250 shares or more to one. Specifically, the Company effected a 1-for-249 reverse stock split on August 1, 2025, and a 1-for-60 reverse stock split on February 10, 2026,"
+      "excerpt": "ts over the prior two-year period with a cumulative ratio of 250 shares or more to one. Specifically, the Company effected a 1-for-249 reverse stock split on August 1, 2025, and a 1-for-60 reverse stock split on February 10, 2026, resulting in a cumulative reverse stock split ratio of 1-for-14,940 over the prior two-year period. Nasdaq Listin"
     },
     {
       "filed": "2026-07-16",

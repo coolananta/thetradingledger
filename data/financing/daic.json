@@ -3,10 +3,10 @@
   "ticker": "DAIC",
   "cik": 2033770,
   "company": "CID Holdco, Inc.",
-  "snapshot_checked_at": "2026-12-08T02:04:21+00:00",
+  "snapshot_checked_at": "2026-12-10T03:07:39+00:00",
   "counts": {
-    "primary": 6,
-    "excerpt": 2,
+    "primary": 7,
+    "excerpt": 1,
     "metadata": 17
   },
   "term_count": 15,
@@ -284,7 +284,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026104296/0001213900-26-104296-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026104296/ea0306797-8k_cidhold.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [
         {
           "kind": "exercise price",
@@ -296,6 +296,10 @@
       ],
       "topics": [
         {
+          "topic": "Equity line",
+          "excerpt": "ol and prior to issuance of shares of Common Stock upon conversion of the Series C Preferred or the H Capital Note, or pursuant to any equity line of credit entered into in connection with Closing, to the extent such issuances exceed applicable Nasdaq limitations. Stockholder approval is not a condition to Closing, and the parties are required"
+        },
+        {
           "topic": "Warrants",
           "excerpt": "ding Symbol(s) Name of each exchange on which registered Common Stock, par value of $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share DAICW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging grow"
         },
@@ -304,8 +308,8 @@
           "excerpt": "to BladeRanger, which represent 9.99% of shares outstanding immediately prior to Closing; and (ii) shares of newly authorized Series C Convertible Preferred Stock (the “Series C Preferred” ), of which 8,433,123 shares will be issued to BladeRanger . As discussed in more detail below, the holder (the “ Envoy Convertible Noteholder ”) of a $12.5"
         },
         {
-          "topic": "Equity line",
-          "excerpt": "ol and prior to issuance of shares of Common Stock upon conversion of the Series C Preferred or the H Capital Note, or pursuant to any equity line of credit entered into in connection with Closing, to the extent such issuances exceed applicable Nasdaq limitations. Stockholder approval is not a condition to Closing, and the parties are required"
+          "topic": "Offering",
+          "excerpt": "accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 1.01. Entry into a Material Definitive Agreement. Securities Purchase Agreement On September 25, 2026, CID HoldCo, Inc., a Delaware corporation (the “Company” ), entered into a Securities Purchase Agreement (the “Purchase Agreement” ) with BladeRanger Ltd. (TASE: BLRN)"
         }
       ],
       "amounts": []

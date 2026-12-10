@@ -2,8 +2,8 @@
   {
     "ticker": "ABEO",
     "company": "ABEONA THERAPEUTICS INC.",
-    "checked_at": "2026-12-08T14:17:00+00:00",
-    "documents": 6,
+    "checked_at": "2026-12-10T03:07:54+00:00",
+    "documents": 7,
     "reviewed": 0
   },
   {
@@ -16,7 +16,14 @@
   {
     "ticker": "AEMD",
     "company": "AETHLON MEDICAL INC",
-    "checked_at": "2026-12-08T02:04:23+00:00",
+    "checked_at": "2026-12-10T03:07:41+00:00",
+    "documents": 6,
+    "reviewed": 0
+  },
+  {
+    "ticker": "AES",
+    "company": "AES CORP",
+    "checked_at": "2026-12-10T03:07:29+00:00",
     "documents": 6,
     "reviewed": 0
   },
@@ -58,14 +65,14 @@
   {
     "ticker": "BIVI",
     "company": "BIOVIE INC.",
-    "checked_at": "2026-12-08T14:17:13+00:00",
-    "documents": 6,
+    "checked_at": "2026-12-10T03:08:10+00:00",
+    "documents": 7,
     "reviewed": 0
   },
   {
     "ticker": "BNAI",
     "company": "Brand Engagement Network Inc.",
-    "checked_at": "2026-12-08T02:04:32+00:00",
+    "checked_at": "2026-12-10T03:07:53+00:00",
     "documents": 7,
     "reviewed": 0
   },
@@ -79,14 +86,14 @@
   {
     "ticker": "BOXL",
     "company": "Boxlight Corp",
-    "checked_at": "2026-12-08T14:17:17+00:00",
+    "checked_at": "2026-12-10T03:08:14+00:00",
     "documents": 7,
     "reviewed": 0
   },
   {
     "ticker": "CETX",
     "company": "CEMTREX INC",
-    "checked_at": "2026-12-08T14:17:11+00:00",
+    "checked_at": "2026-12-10T03:08:08+00:00",
     "documents": 7,
     "reviewed": 0
   },
@@ -100,7 +107,7 @@
   {
     "ticker": "DAIC",
     "company": "CID Holdco, Inc.",
-    "checked_at": "2026-12-08T02:04:21+00:00",
+    "checked_at": "2026-12-10T03:07:39+00:00",
     "documents": 7,
     "reviewed": 0
   },
@@ -121,7 +128,7 @@
   {
     "ticker": "DKI",
     "company": "DarkIris Inc.",
-    "checked_at": "2026-12-08T02:04:26+00:00",
+    "checked_at": "2026-12-10T03:07:45+00:00",
     "documents": 6,
     "reviewed": 0
   },
@@ -149,7 +156,7 @@
   {
     "ticker": "GNS",
     "company": "Genius Group Ltd",
-    "checked_at": "2026-12-08T14:17:15+00:00",
+    "checked_at": "2026-12-10T03:08:11+00:00",
     "documents": 7,
     "reviewed": 0
   },
@@ -170,7 +177,7 @@
   {
     "ticker": "HCTI",
     "company": "Healthcare Triangle, Inc.",
-    "checked_at": "2026-12-08T14:17:05+00:00",
+    "checked_at": "2026-12-10T03:08:02+00:00",
     "documents": 6,
     "reviewed": 0
   },
@@ -184,7 +191,7 @@
   {
     "ticker": "IMCC",
     "company": "IM Cannabis Corp.",
-    "checked_at": "2026-12-08T02:04:19+00:00",
+    "checked_at": "2026-12-10T03:07:37+00:00",
     "documents": 7,
     "reviewed": 0
   },
@@ -205,14 +212,14 @@
   {
     "ticker": "JWEL",
     "company": "Jowell Global Ltd.",
-    "checked_at": "2026-12-08T02:04:31+00:00",
+    "checked_at": "2026-12-10T03:07:51+00:00",
     "documents": 6,
     "reviewed": 0
   },
   {
     "ticker": "KXIN",
     "company": "Kaixin Holdings",
-    "checked_at": "2026-12-08T02:04:25+00:00",
+    "checked_at": "2026-12-10T03:07:43+00:00",
     "documents": 6,
     "reviewed": 0
   },
@@ -226,14 +233,14 @@
   {
     "ticker": "LGHL",
     "company": "Lion Group Holding Ltd",
-    "checked_at": "2026-12-08T02:04:14+00:00",
+    "checked_at": "2026-12-10T03:07:31+00:00",
     "documents": 7,
     "reviewed": 0
   },
   {
     "ticker": "LPCN",
     "company": "Lipocine Inc.",
-    "checked_at": "2026-12-08T02:04:16+00:00",
+    "checked_at": "2026-12-10T03:07:33+00:00",
     "documents": 6,
     "reviewed": 0
   },
@@ -261,14 +268,14 @@
   {
     "ticker": "NXL",
     "company": "Nexalin Technology, Inc.",
-    "checked_at": "2026-12-08T14:17:19+00:00",
-    "documents": 7,
+    "checked_at": "2026-12-10T03:08:16+00:00",
+    "documents": 8,
     "reviewed": 4
   },
   {
     "ticker": "OFAL",
     "company": "OFA Group",
-    "checked_at": "2026-12-08T14:17:09+00:00",
+    "checked_at": "2026-12-10T03:08:06+00:00",
     "documents": 6,
     "reviewed": 0
   },
@@ -296,14 +303,14 @@
   {
     "ticker": "PCLA",
     "company": "PicoCELA Inc.",
-    "checked_at": "2026-12-08T02:04:18+00:00",
+    "checked_at": "2026-12-10T03:07:35+00:00",
     "documents": 6,
     "reviewed": 0
   },
   {
     "ticker": "PLAG",
     "company": "Planet Green Holdings Corp.",
-    "checked_at": "2026-12-08T14:17:07+00:00",
+    "checked_at": "2026-12-10T03:08:04+00:00",
     "documents": 9,
     "reviewed": 0
   },
@@ -317,7 +324,7 @@
   {
     "ticker": "QNRX",
     "company": "Quoin Pharmaceuticals Ltd.",
-    "checked_at": "2026-12-08T14:17:02+00:00",
+    "checked_at": "2026-12-10T03:07:58+00:00",
     "documents": 6,
     "reviewed": 0
   },
@@ -352,14 +359,14 @@
   {
     "ticker": "SLS",
     "company": "SELLAS Life Sciences Group, Inc.",
-    "checked_at": "2026-12-08T14:17:28+00:00",
+    "checked_at": "2026-12-10T03:08:20+00:00",
     "documents": 6,
     "reviewed": 0
   },
   {
     "ticker": "SNTI",
     "company": "Senti Biosciences Holdings, Inc.",
-    "checked_at": "2026-12-08T02:04:28+00:00",
+    "checked_at": "2026-12-10T03:07:47+00:00",
     "documents": 6,
     "reviewed": 0
   },
@@ -401,7 +408,7 @@
   {
     "ticker": "WXM",
     "company": "WF International Ltd.",
-    "checked_at": "2026-12-08T14:17:03+00:00",
+    "checked_at": "2026-12-10T03:07:59+00:00",
     "documents": 6,
     "reviewed": 0
   },
@@ -415,8 +422,8 @@
   {
     "ticker": "XCUR",
     "company": "EXICURE, INC.",
-    "checked_at": "2026-12-08T14:17:24+00:00",
-    "documents": 7,
+    "checked_at": "2026-12-10T03:08:17+00:00",
+    "documents": 8,
     "reviewed": 0
   },
   {

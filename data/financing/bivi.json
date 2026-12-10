@@ -3,9 +3,9 @@
   "ticker": "BIVI",
   "cik": 1580149,
   "company": "BIOVIE INC.",
-  "snapshot_checked_at": "2026-12-08T14:17:13+00:00",
+  "snapshot_checked_at": "2026-12-10T03:08:10+00:00",
   "counts": {
-    "primary": 6,
+    "primary": 7,
     "excerpt": 2,
     "metadata": 17
   },
@@ -17,9 +17,27 @@
     "Resale",
     "Warrants"
   ],
-  "latest_evidence": "2026-11-24",
+  "latest_evidence": "2026-12-08",
   "amount_count": 4,
   "records": [
+    {
+      "accession": "0001520138-26-000564",
+      "filed": "2026-12-08",
+      "form": "8-K",
+      "file_number": "001-39015",
+      "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000564/0001520138-26-000564-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000564/bivi-20261208_8k.htm",
+      "stage": "Current report",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "ymbol(s) Name of each exchange on which registered Class A Common Stock, Par Value $0.0001 Per Share BIVI The Nasdaq Stock Market, LLC Warrants to purchase Class A Common Stock, $0.0001 par value per share BIVIW The Nasdaq Stock Market, LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Ru"
+        }
+      ],
+      "amounts": []
+    },
     {
       "accession": "9999999995-26-003682",
       "filed": "2026-12-02",

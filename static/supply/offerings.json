@@ -8,6 +8,22 @@
     "evidence": "Unreviewed text match"
   },
   {
+    "ticker": "NXL",
+    "date": "2026-12-08",
+    "kind": "S-1",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013243/0001829126-26-013243-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
+    "ticker": "NXL",
+    "date": "2026-12-08",
+    "kind": "Offering",
+    "detail": "d pursuant to Rule 457(g) under the Securities Act based on the exercise price of the common warrants of $1.39 per share, which is 100% of the assumed combined public offering price per share of common stock and accompanying common warrant. The common warrants are exercisable for up to 3,597,122 shares of common stock.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013243/nexalintech_ex107.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
     "ticker": "AKAN",
     "date": "2026-12-08",
     "kind": "Offering",
@@ -21,6 +37,14 @@
     "kind": "424B4",
     "detail": "Prospectus or registration filing; inspect underlying terms.",
     "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026127410/0001213900-26-127410-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
+    "ticker": "ABEO",
+    "date": "2026-12-08",
+    "kind": "424B3",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/318306/000149315226055862/0001493152-26-055862-index.html",
     "evidence": "Filing metadata"
   },
   {
@@ -1438,6 +1462,14 @@
     "detail": "Prospectus or registration filing; inspect underlying terms.",
     "source": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226049806/0001493152-26-049806-index.html",
     "evidence": "Filing metadata"
+  },
+  {
+    "ticker": "AES",
+    "date": "2026-11-03",
+    "kind": "Offering",
+    "detail": "ance. The proceeds of the Notes will be used for general corporate purposes. The Notes will be sold on customary terms in the U.S. commercial paper market on a private placement basis. The commercial paper program is backed by the Company's $ 1.8 billion in revolving credit facilities, and the Company cannot issue commercial paper in an aggregate amount exceeding the then available capacity under its rev",
+    "source": "https://www.sec.gov/Archives/edgar/data/874761/000087476126000156/aes-20260930.htm",
+    "evidence": "Unreviewed text match"
   },
   {
     "ticker": "BNGO",

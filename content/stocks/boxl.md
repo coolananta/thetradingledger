@@ -7,7 +7,7 @@
     "ticker": "BOXL",
     "cik": 1624512,
     "company": "Boxlight Corp",
-    "checked_at": "2026-12-08T14:17:17+00:00",
+    "checked_at": "2026-12-10T03:08:14+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001624512.json",
     "shares_history": [
       {
@@ -353,7 +353,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1624512,
-    "checked_at": "2026-12-08T14:17:17+00:00",
+    "checked_at": "2026-12-10T03:08:14+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

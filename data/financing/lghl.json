@@ -3,10 +3,10 @@
   "ticker": "LGHL",
   "cik": 1806524,
   "company": "Lion Group Holding Ltd",
-  "snapshot_checked_at": "2026-12-08T02:04:14+00:00",
+  "snapshot_checked_at": "2026-12-10T03:07:31+00:00",
   "counts": {
-    "primary": 6,
-    "excerpt": 3,
+    "primary": 7,
+    "excerpt": 2,
     "metadata": 17
   },
   "term_count": 7,
@@ -88,7 +88,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026101676/0001213900-26-101676-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026101676/ea0306083-6k_lion.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

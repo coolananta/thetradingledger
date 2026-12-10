@@ -3,11 +3,11 @@
   "ticker": "JWEL",
   "cik": 1805594,
   "company": "Jowell Global Ltd.",
-  "snapshot_checked_at": "2026-12-08T02:04:31+00:00",
+  "snapshot_checked_at": "2026-12-10T03:07:51+00:00",
   "counts": {
-    "primary": 6,
+    "primary": 7,
     "excerpt": 1,
-    "metadata": 18
+    "metadata": 17
   },
   "term_count": 4,
   "topics": [
@@ -229,7 +229,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1805594/000121390024021842/0001213900-24-021842-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1805594/000121390024021842/ea0201534-6k_jowell.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

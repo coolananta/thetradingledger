@@ -2,7 +2,7 @@
   "ticker": "GNS",
   "cik": 1847806,
   "company": "Genius Group Ltd",
-  "checked_at": "2026-12-08T14:17:15+00:00",
+  "checked_at": "2026-12-10T03:08:11+00:00",
   "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001847806.json",
   "shares_history": [
     {
@@ -227,7 +227,7 @@
       "accession": "0001493152-26-020940",
       "file_number": "333-295512",
       "url": "https://www.sec.gov/Archives/edgar/data/1847806/000149315226020940/0001493152-26-020940-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1847806/000149315226020940/formf-3.htm",
+      "document": "https://www.sec.gov/Archives/edgar/data/1847806/000149315226020940/ex107.htm",
       "effect_notice": "https://www.sec.gov/Archives/edgar/data/1847806/999999999526002309/9999999995-26-002309-index.html"
     },
     {
