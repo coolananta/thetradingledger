@@ -1,10 +1,50 @@
 [
   {
+    "ticker": "WFF",
+    "date": "2026-12-09",
+    "kind": "Equity line",
+    "detail": "t effect or enter into any variable rate transaction. The Company has also agreed to suspend all additional advances, drawdowns and issuances under its standby equity purchase agreement, dated July 30, 2026, with an institutional investor until the date that is forty-five (45) calendar days following the initial closing date, and not to enter into or utilize any new at-the-market offering, equity line of credit",
+    "source": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026128052/ea0314947-6k_wfhold.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "WFF",
+    "date": "2026-12-09",
+    "kind": "Equity line",
+    "detail": "ne 30, 2026: ● on an actual basis; and ● on a pro forma basis, to give effect to (i) the issuance of 128,047,152 Ordinary Shares in connection with the Standby Equity Purchase Agreement dated July 30, 2026; (ii) the issuance of 120,000,000 Ordinary Shares in connection with the Securities Purchase Agreement dated October 14, 2026 and (iii) the 1-for-25 share consolidation of Class A shares and Ordinary Shares ef",
+    "source": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026127865/ea0314946-424b5_wfholding.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "WFF",
+    "date": "2026-12-09",
+    "kind": "ATM",
+    "detail": "ith an institutional investor until the date that is forty-five (45) calendar days following the initial closing date, and not to enter into or utilize any new at-the-market offering, equity line of credit or similar facility during such period without the consent of investors holding a majority in interest of the Securities. In addition, the Company’s directors, officers and holders of 5% or more of the Ordi",
+    "source": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026128052/ea0314947-6k_wfhold.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "WFF",
+    "date": "2026-12-09",
+    "kind": "ATM",
+    "detail": "curities Purchase Agreement). We have also agreed to suspend all additional advances, drawdowns and issuances under the SEPA, and not to effect sales under any at-the-market offering or similar financing facility, until forty-five (45) calendar days following the initial closing date of this Offering, without the prior written consent of purchasers holding a majority in interest of the securities then held by",
+    "source": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026127865/ea0314946-424b5_wfholding.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
     "ticker": "VEEA",
     "date": "2026-12-08",
     "kind": "ATM",
     "detail": "its business in the ordinary course during the period between signing and the Closing, subject to specified exceptions (including issuances under the Company’s at-the-market offering program); (ii) by each party not to solicit, initiate, encourage or negotiate any alternative acquisition proposal; (iii) by the Company, until the Stockholder Approval is obtained, not to take specified actions (including incurr",
     "source": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026127742/ea0314804-8k_veeainc.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "MEDS",
+    "date": "2026-12-08",
+    "kind": "ATM",
+    "detail": "The Company must provide notice at least five business days before the anticipated closing and arrange for direct payment to the Holder. The Company’s existing at-the-market offering under its November 16, 2026 Sales Agreement with Dawson James Securities, Inc. is expressly permitted and does not trigger mandatory repayment, breach the Note’s covenants, constitute an event of default, or affect the special pr",
+    "source": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226055851/form8-k.htm",
     "evidence": "Unreviewed text match"
   },
   {

@@ -3,9 +3,9 @@
   "ticker": "WHLR",
   "cik": 1527541,
   "company": "Wheeler Real Estate Investment Trust, Inc.",
-  "snapshot_checked_at": "2026-12-08T14:17:41+00:00",
+  "snapshot_checked_at": "2026-12-11T05:54:52+00:00",
   "counts": {
-    "primary": 9,
+    "primary": 12,
     "excerpt": 2,
     "metadata": 19
   },
@@ -19,6 +19,64 @@
   "latest_evidence": "2026-12-08",
   "amount_count": 0,
   "records": [
+    {
+      "accession": "0001527541-26-000491",
+      "filed": "2026-12-08",
+      "form": "424B3",
+      "file_number": "333-298634",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000491/0001527541-26-000491-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000491/aredemptionupdatedecember2.htm",
+      "stage": "Prospectus filing",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Convertible securities",
+          "excerpt": "n Stock, $0.01 par value per share WHLR Nasdaq Capital Market Series B Preferred Stock WHLRP Nasdaq Capital Market Series D Cumulative Convertible Preferred Stock WHLRD Nasdaq Capital Market 7.00% Subordinated Convertible Notes due 2031 WHLRL Nasdaq Capital Market Item 3.02 Unregistered Sales of Equity Securities On December 2, 2026, Wheeler Re"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "f Series B Preferred Stock, without par value (the “ Series B Preferred Stock ”), of Wheeler Real Estate Investment Trust, Inc. by the selling stockholders identified in the Prospectus. Terms used but not defined in this Prospectus Supplement have the meanings ascribed to them in the Prospectus. We have attached to this Prospectus Supplement o"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001527541-26-000489",
+      "filed": "2026-12-08",
+      "form": "424B3",
+      "file_number": "333-299965",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000489/0001527541-26-000489-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000489/aredemptionupdatedecember2.htm",
+      "stage": "Prospectus filing",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Convertible securities",
+          "excerpt": "n Stock, $0.01 par value per share WHLR Nasdaq Capital Market Series B Preferred Stock WHLRP Nasdaq Capital Market Series D Cumulative Convertible Preferred Stock WHLRD Nasdaq Capital Market 7.00% Subordinated Convertible Notes due 2031 WHLRL Nasdaq Capital Market Item 3.02 Unregistered Sales of Equity Securities On December 2, 2026, Wheeler Re"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001527541-26-000487",
+      "filed": "2026-12-08",
+      "form": "424B3",
+      "file_number": "333-256699",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000487/0001527541-26-000487-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000487/aredemptionupdatedecember2.htm",
+      "stage": "Prospectus filing",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Convertible securities",
+          "excerpt": "e issuance from time to time by Wheeler Real Estate Investment Trust, Inc. of our Series B Preferred Stock and our Series D Cumulative Convertible Preferred Stock as interest payment on our 7.00% Subordinated Convertible Notes due 2031. Terms used but not defined in this Prospectus Supplement have the meanings ascribed to them in the Prospectus"
+        }
+      ],
+      "amounts": []
+    },
     {
       "accession": "0001527541-26-000485",
       "filed": "2026-12-08",

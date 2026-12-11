@@ -3,11 +3,11 @@
   "ticker": "ADCT",
   "cik": 1771910,
   "company": "ADC Therapeutics SA",
-  "snapshot_checked_at": "2026-12-08T23:35:50+00:00",
+  "snapshot_checked_at": "2026-12-11T05:55:05+00:00",
   "counts": {
-    "primary": 7,
+    "primary": 8,
     "excerpt": 0,
-    "metadata": 18
+    "metadata": 17
   },
   "term_count": 1,
   "topics": [
@@ -333,9 +333,22 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326003830/0000950103-26-003830-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326003830/dp243254_424b3.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "elling shareholders will pay any brokerage commissions and/or similar charges incurred for the sale of such shares. As required by the warrants that we issued to the selling shareholders on February 18, 2026, we are filing the registration statement of which this prospectus forms a part to permit the resale of 9,834,776 common shar"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "t such conditions, limitations and requirements once registered. However, any shareholders who held more than 15% prior to our initial public offering remain registered with voting rights for such shares. Furthermore, the board of directors may in special cases approve exceptions to these restrictions. Dividends and Other Distributions Ou"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "to Rule 424(b)(3) Registration No. 333-294191 PROSPECTUS ADC THERAPEUTICS SA 9,834,776 Common Shares Pursuant to this prospectus, the selling shareholders may offer an aggregate of 9,834,776 common shares from time to time if and to the extent as they may determine as described in the section entitled “Plan of Distribution” at prevailing mark"
+        }
+      ],
       "amounts": []
     },
     {

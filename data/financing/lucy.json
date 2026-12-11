@@ -3,11 +3,11 @@
   "ticker": "LUCY",
   "cik": 1808377,
   "company": "Innovative Eyewear Inc",
-  "snapshot_checked_at": "2026-12-08T23:36:06+00:00",
+  "snapshot_checked_at": "2026-12-11T05:55:20+00:00",
   "counts": {
-    "primary": 7,
+    "primary": 8,
     "excerpt": 3,
-    "metadata": 15
+    "metadata": 14
   },
   "term_count": 3,
   "topics": [
@@ -305,9 +305,14 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626000089/0001829126-26-000089-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626000089/innovativeeye_8k.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "rading Symbol(s) Name of each exchange on which registered Common Stock, par value $0.00001 per share LUCY The Nasdaq Stock Market LLC Warrants to purchase Common Stock LUCYW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 ("
+        }
+      ],
       "amounts": []
     },
     {

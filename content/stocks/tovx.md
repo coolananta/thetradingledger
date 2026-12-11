@@ -7,7 +7,7 @@
     "ticker": "TOVX",
     "cik": 894158,
     "company": "Theriva Biologics, Inc.",
-    "checked_at": "2026-12-08T23:36:02+00:00",
+    "checked_at": "2026-12-11T05:55:17+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000894158.json",
     "shares_history": [
       {
@@ -96,6 +96,14 @@
       }
     ],
     "filings": [
+      {
+        "form": "8-K",
+        "filed": "2026-12-10",
+        "accession": "0001104659-26-136108",
+        "file_number": "001-12584",
+        "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465926136108/0001104659-26-136108-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/894158/000110465926136108/tm2631626d1_8k.htm"
+      },
       {
         "form": "8-K",
         "filed": "2026-12-02",
@@ -287,14 +295,6 @@
         "file_number": "001-12584",
         "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465926002750/0001104659-26-002750-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/894158/000110465926002750/tm262896d1_8k.htm"
-      },
-      {
-        "form": "8-K",
-        "filed": "2025-12-29",
-        "accession": "0001104659-25-124523",
-        "file_number": "001-12584",
-        "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465925124523/0001104659-25-124523-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/894158/000110465925124523/tm2534356d1_8k.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -305,7 +305,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 894158,
-    "checked_at": "2026-12-08T23:36:02+00:00",
+    "checked_at": "2026-12-11T05:55:17+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -856,6 +856,26 @@
     },
     "events": [
       {
+        "filed": "2026-12-10",
+        "form": "8-K",
+        "accession": "0001104659-26-136108",
+        "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465926136108/tm2631626d1_8k.htm",
+        "items": [
+          {
+            "code": "7.01",
+            "label": "Regulation FD disclosure"
+          },
+          {
+            "code": "8.01",
+            "label": "Other events"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
         "filed": "2026-12-02",
         "form": "8-K",
         "accession": "0001104659-26-133811",
@@ -1198,26 +1218,6 @@
             "label": "Financial statements and exhibits"
           }
         ]
-      },
-      {
-        "filed": "2025-12-29",
-        "form": "8-K",
-        "accession": "0001104659-25-124523",
-        "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465925124523/tm2534356d1_8k.htm",
-        "items": [
-          {
-            "code": "7.01",
-            "label": "Regulation FD disclosure"
-          },
-          {
-            "code": "8.01",
-            "label": "Other events"
-          },
-          {
-            "code": "9.01",
-            "label": "Financial statements and exhibits"
-          }
-        ]
       }
     ],
     "evidence": [
@@ -1517,7 +1517,7 @@
         ]
       }
     ],
-    "document_count": 7
+    "document_count": 8
   },
   "reviewed_context": [],
   "seo_noindex": true

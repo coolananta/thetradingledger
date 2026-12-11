@@ -3,10 +3,10 @@
   "ticker": "INLF",
   "cik": 1991592,
   "company": "INLIF Ltd",
-  "snapshot_checked_at": "2026-12-08T23:35:56+00:00",
+  "snapshot_checked_at": "2026-12-11T05:55:11+00:00",
   "counts": {
-    "primary": 7,
-    "excerpt": 2,
+    "primary": 8,
+    "excerpt": 1,
     "metadata": 17
   },
   "term_count": 9,
@@ -216,7 +216,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026115967/0001213900-26-115967-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026115967/ea0310813-6k_inlif.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

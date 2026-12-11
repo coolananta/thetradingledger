@@ -7,7 +7,7 @@
     "ticker": "MEDS",
     "cik": 2030763,
     "company": "DataMeds AI, Inc.",
-    "checked_at": "2026-12-08T14:17:43+00:00",
+    "checked_at": "2026-12-11T05:54:54+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002030763.json",
     "shares_history": [
       {
@@ -68,6 +68,14 @@
       }
     ],
     "filings": [
+      {
+        "form": "8-K",
+        "filed": "2026-12-08",
+        "accession": "0001493152-26-055851",
+        "file_number": "001-42530",
+        "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226055851/0001493152-26-055851-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226055851/form8-k.htm"
+      },
       {
         "form": "8-K",
         "filed": "2026-12-02",
@@ -262,15 +270,6 @@
         "file_number": "001-42530",
         "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226038475/0001493152-26-038475-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226038475/form8-k.htm"
-      },
-      {
-        "form": "S-1",
-        "filed": "2026-08-07",
-        "accession": "0001493152-26-036665",
-        "file_number": "333-298154",
-        "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226036665/0001493152-26-036665-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226036665/forms-1.htm",
-        "effect_notice": "https://www.sec.gov/Archives/edgar/data/2030763/999999999526003651/9999999995-26-003651-index.html"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -283,12 +282,6 @@
       "status": "Effectiveness notice observed; current applicability unverified",
       "latest_date": "2026-11-30",
       "events": [
-        {
-          "form": "S-1",
-          "filed": "2026-08-07",
-          "accession": "0001493152-26-036665",
-          "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226036665/0001493152-26-036665-index.html"
-        },
         {
           "form": "S-1/A",
           "filed": "2026-10-09",
@@ -338,7 +331,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 2030763,
-    "checked_at": "2026-12-08T14:17:43+00:00",
+    "checked_at": "2026-12-11T05:54:54+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -709,6 +702,30 @@
     },
     "events": [
       {
+        "filed": "2026-12-08",
+        "form": "8-K",
+        "accession": "0001493152-26-055851",
+        "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226055851/form8-k.htm",
+        "items": [
+          {
+            "code": "1.01",
+            "label": "Entry into a material definitive agreement"
+          },
+          {
+            "code": "2.03",
+            "label": "Creation of direct financial obligation"
+          },
+          {
+            "code": "3.02",
+            "label": "Unregistered sales of equity securities"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
         "filed": "2026-12-02",
         "form": "8-K",
         "accession": "0001493152-26-055021",
@@ -978,6 +995,70 @@
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-12-08",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226055851/form8-k.htm",
+        "accession": "0001493152-26-055851",
+        "file_number": "001-42530",
+        "hits": [
+          {
+            "excerpt": "The Company must provide notice at least five business days before the anticipated closing and arrange for direct payment to the Holder. The Company’s existing at-the-market offering under its November 16, 2026 Sales Agreement with Dawson James Securities, Inc. is expressly permitted and does not trigger mandatory repayment, breach the Note’s covenants, constitute an event of default, or affect the special pr",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ote’s covenants, constitute an event of default, or affect the special prepayment right described below. This exception does not extend to a new or replacement at-the-market offering without the Holder’s prior written consent. The Company may voluntarily prepay all or part of the Note upon written notice by paying 125% of the outstanding balance being prepaid, including the applicable principal, accrued and u",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-12-08",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226055851/form8-k.htm",
+        "accession": "0001493152-26-055851",
+        "file_number": "001-42530",
+        "hits": [
+          {
+            "excerpt": "icable law. The Company must apply 100% of the first available proceeds of any Financing, as broadly defined in the Note to include debt and equity financings, warrant exercises, asset sales, and other transactions resulting in cash proceeds to the Company or a subsidiary, to repay the Note in full, subject to an exception for disclosed, reasonable and customary third-party closing costs necess",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-12-08",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226055851/form8-k.htm",
+        "accession": "0001493152-26-055851",
+        "file_number": "001-42530",
+        "hits": [
+          {
+            "excerpt": "plicable default conversion price, disregarding those limitations solely for reserve calculations. The Company agreed to file a registration statement covering resale of shares issuable upon a default conversion within 30 calendar days after the SEC declares effective the Form S-1 registration statement on file as of the Note’s issue date. The Company must use its best efforts to obtain effective",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-12-08",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226055851/form8-k.htm",
+        "accession": "0001493152-26-055851",
+        "file_number": "001-42530",
+        "hits": [
+          {
+            "excerpt": "The Company must provide notice at least five business days before the anticipated closing and arrange for direct payment to the Holder. The Company’s existing at-the-market offering under its November 16, 2026 Sales Agreement with Dawson James Securities, Inc. is expressly permitted and does not trigger mandatory repayment, breach the Note’s covenants, constitute an event of default, or affect the special pr",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "Convertible securities",
@@ -1254,7 +1335,7 @@
         ]
       }
     ],
-    "document_count": 7
+    "document_count": 8
   },
   "reviewed_context": [],
   "seo_noindex": true

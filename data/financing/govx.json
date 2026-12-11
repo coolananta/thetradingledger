@@ -3,23 +3,58 @@
   "ticker": "GOVX",
   "cik": 832489,
   "company": "GeoVax Labs, Inc.",
-  "snapshot_checked_at": "2026-12-08T14:17:50+00:00",
+  "snapshot_checked_at": "2026-12-11T05:55:02+00:00",
   "counts": {
-    "primary": 7,
+    "primary": 8,
     "excerpt": 1,
     "metadata": 19
   },
-  "term_count": 5,
+  "term_count": 6,
   "topics": [
+    "ATM",
     "Convertible securities",
     "Offering",
     "Resale",
     "Reverse split",
     "Warrants"
   ],
-  "latest_evidence": "2026-12-07",
+  "latest_evidence": "2026-12-10",
   "amount_count": 2,
   "records": [
+    {
+      "accession": "0001185185-26-005942",
+      "filed": "2026-12-10",
+      "form": "8-K",
+      "file_number": "001-39563",
+      "url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005942/0001185185-26-005942-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005942/govx8k121026.htm",
+      "stage": "Current report",
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.001",
+          "unit": "share",
+          "match": "exercise price of $0.001 per share",
+          "excerpt": "e Pre-Funded Warrants at an underwriting discount of 4.0% of the public offering price. Each Pre-Funded Warrant is immediately exercisable for one share of Common Stock at an exercise price of $0.001 per share and does not expire. A holder may not exercise any portion of a Pre-Funded Warrant to the extent that, after giving effect t"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "te transaction” (as defined in the Underwriting Agreement) or make sales in any “at-the-market” offering, including under its existing at-the-market program, during the same period, without the prior written consent of the Underwriter, in each case subject to certain exceptions. In addition, the Company’s directors and executive officers entere"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "(i) 287,552 shares (the “Shares”) of the Company’s common stock, par value $0.001 per share (the “Common Stock”), and (ii) pre-funded warrants (the “Pre-Funded Warrants”) to purchase up to 1,448,653 shares of Common Stock (the “Pre-Funded Warrant Shares”). The public offering price was $3.408 per Share and $3.407 per Pre-Funded Wa"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "g Agreement”) with E.F. Hutton & Co. LLC (the “Underwriter”), as sole book-running manager, relating to a firm commitment underwritten public offering (the “Offering”) of (i) 287,552 shares (the “Shares”) of the Company’s common stock, par value $0.001 per share (the “Common Stock”), and (ii) pre-funded warrants (the “Pre-Funded Warrants”"
+        }
+      ],
+      "amounts": []
+    },
     {
       "accession": "0001185185-26-005817",
       "filed": "2026-12-07",

@@ -5,9 +5,9 @@
   "company": "Boxlight Corp",
   "snapshot_checked_at": "2026-12-10T03:08:14+00:00",
   "counts": {
-    "primary": 6,
+    "primary": 7,
     "excerpt": 2,
-    "metadata": 17
+    "metadata": 16
   },
   "term_count": 1,
   "topics": [
@@ -331,9 +331,26 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026107308/0001213900-26-107308-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026107308/ea0307650-8k_boxlight.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "Equity line",
+          "excerpt": "The Company also agreed not to enter into any Variable Rate Transactions (as defined therein), other than with respect to the existing equity line of credit with Secure Net Capital LLC pursuant to the Equity Purchase Agreement dated August 5, 2026 (the “ELOC”). In addition, the Company is prohibited from effecting any reverse or forward stock s"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "Series D Purchasers”), pursuant to which the Company agreed to issue and sell an aggregate of 937,500 shares of the Company’s Series D Convertible Preferred Stock, par value $0.0001 per share (the “Series D Preferred Stock”), with a stated value of $10.00 per share (aggregate stated value of $9,375,000), at a purchase price of $8.00 per share ("
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "d pursuant to Section 13(a) of the Exchange Act. ☐ Item 1.01 Entry into a Material Definitive Agreement. Series D – First Amendment to Securities Purchase Agreement As previously disclosed by the Company in its Current Report on Form 8-K filed with the Securities and Exchange Commission on August 11, 2026 (the “August 8-K”), on August 5, 2026, the Comp"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "the Release Date (as defined therein) and (y) the date on which no shares of Series E Preferred Stock remain outstanding, except for a reverse stock split of up to 500:1 or as required to meet applicable listing standards. The Company has covenanted to hold a stockholder meeting within 180 days of the Initial Issuance Date (as defined therein"
+        }
+      ],
       "amounts": []
     },
     {

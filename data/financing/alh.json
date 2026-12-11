@@ -1,0 +1,431 @@
+{
+  "version": 2,
+  "ticker": "ALH",
+  "cik": 1317685,
+  "company": "Alliance Laundry Holdings Inc.",
+  "snapshot_checked_at": "2026-12-11T05:54:39+00:00",
+  "counts": {
+    "primary": 7,
+    "excerpt": 0,
+    "metadata": 18
+  },
+  "term_count": 2,
+  "topics": [
+    "Convertible securities",
+    "Offering",
+    "Resale",
+    "Reverse split",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-12-09",
+  "amount_count": 0,
+  "records": [
+    {
+      "accession": "0001628280-26-078200",
+      "filed": "2026-12-09",
+      "form": "8-K",
+      "file_number": "001-42897",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000162828026078200/0001628280-26-078200-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000162828026078200/all-20261207.htm",
+      "stage": "Current report",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Offering",
+          "excerpt": "ase from the Selling Stockholder, 14,000,000 shares of the Company’s common stock, par value $0.01 per share (the “Common Stock”) in a public offering (the “Offering”). The closing of the Offering and the Share Repurchase (as defined below) occurred on December 9, 2026. The Company did not receive any proceeds from the Offering. The Compa"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-135656",
+      "filed": "2026-12-09",
+      "form": "424B7",
+      "file_number": "333-300456",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000110465926135656/0001104659-26-135656-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000110465926135656/tm2631340d5_424b7.htm",
+      "stage": "Prospectus filing",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "umber of shares beneficially owned by a selling stockholder and their percentage ownership, shares of common stock subject to options, warrants or other rights held by such selling stockholder that are currently exercisable or will become exercisable within 60 days of December 4, 2026 are considered outstanding. The selling stockho"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "E INFORMATION; INCORPORATION BY REFERENCE S-3 PROSPECTUS SUPPLEMENT SUMMARY S-5 THE OFFERING S-7 RISK FACTORS S-9 USE OF PROCEEDS S-14 SELLING STOCKHOLDERS S-16 MATERIAL U.S. FEDERAL INCOME TAX CONSEQUENCES TO NON-U.S. HOLDERS S-17 UNDERWRITING (CONFLICTS OF INTEREST) S-20 LEGAL MATTERS S-26 EXPERTS S-26 PROSPECTUS ABOUT THIS PROSPECTUS 1 SPEC"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-135283",
+      "filed": "2026-12-07",
+      "form": "424B7",
+      "file_number": "333-300456",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000110465926135283/0001104659-26-135283-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000110465926135283/tm2631340d2_424b7.htm",
+      "stage": "Prospectus filing",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "umber of shares beneficially owned by a selling stockholder and their percentage ownership, shares of common stock subject to options, warrants or other rights held by such selling stockholder that are currently exercisable or will become exercisable within 60 days of December 4, 2026 are considered outstanding. The selling stockho"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "E INFORMATION; INCORPORATION BY REFERENCE S-3 PROSPECTUS SUPPLEMENT SUMMARY S-5 THE OFFERING S-7 RISK FACTORS S-9 USE OF PROCEEDS S-14 SELLING STOCKHOLDERS S-16 MATERIAL U.S. FEDERAL INCOME TAX CONSEQUENCES TO NON-U.S. HOLDERS S-17 UNDERWRITING (CONFLICTS OF INTEREST) S-20 LEGAL MATTERS S-26 EXPERTS S-26 PROSPECTUS ABOUT THIS PROSPECTUS 1 SPEC"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-072698",
+      "filed": "2026-11-10",
+      "form": "10-Q",
+      "file_number": "001-42897",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000162828026072698/0001628280-26-072698-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000162828026072698/all-20260930.htm",
+      "stage": "Periodic report",
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "public offering price",
+          "price": "23.50",
+          "unit": "share",
+          "match": "public offering price of $ 23.50 per share",
+          "excerpt": ", entities affiliated with BDT & MSD Partners, LLC (“BDT”), completed an underwritten public offering (the “Offering”) of 22,550,000 shares of the Company’s common stock at a public offering price of $ 23.50 per share. The underwriters exercised in full their option to purchase an additional 3,382,500 shares from the selling stockholder, wh"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "7 $ ( 1,752 ) $ ( 277,328 ) Net income — — — 81,159 — 81,159 Foreign currency translation adjustment — — — — 59,155 59,155 Exercise of warrants 453 ( 453 ) — — — — Exercise of stock options and taxes paid for net share settlement 17 ( 1,954 ) — — — ( 1,937 ) Exercise of stock options 10 5,662 — — — 5,672 Repurchase of common stock"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "f $ 710.0 million, consisting of a $ 525.0 million prepayment on October 17, 2025, funded with net proceeds from the Company's initial public offering and cash on hand, and $ 185.0 million of other voluntary prepayments made during the year. The repayments were first applied to and eliminated the future required quarterly installment prin"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-072509",
+      "filed": "2026-11-10",
+      "form": "8-K",
+      "file_number": "001-42897",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000162828026072509/0001628280-26-072509-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000162828026072509/all-20261110.htm",
+      "stage": "Current report",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-098828",
+      "filed": "2026-08-19",
+      "form": "424B4",
+      "file_number": "333-298370",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000110465926098828/0001104659-26-098828-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000110465926098828/tm2613541-7_424b4.htm",
+      "stage": "Prospectus filing",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "securities that such security holder has the right to acquire within 60 days after such date through (1) the exercise of any option or warrant, (2) the conversion of a security, (3) the power to revoke a trust, discretionary account or similar arrangement or (4) the automatic termination of a trust, discretionary account or simila"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "corporated by reference herein to read about factors you should consider before buying shares of our common stock. Per Share Total (1) Public offering price $ 23.50 $ 452,405,456.00 Underwriting discount (2) $ .7638 $ 14,704,139.88 Proceeds, before expenses, to our principal stockholder $ 22.7362 $ 437,701,316.12 (1) The shares of our com"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "red the shares of common stock underlying equity awards we will make to our employees and certain other qualifying individuals and the resale of those shares of common stock on Form S-8, which became effective upon filing. As a result, subject to the satisfaction of applicable exercise periods, the registered shares, including those"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-26-002703",
+      "filed": "2026-08-18",
+      "form": "EFFECT",
+      "file_number": "333-298370",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/999999999526002703/9999999995-26-002703-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/999999999526002703/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001104659-26-097534",
+      "filed": "2026-08-17",
+      "form": "S-1",
+      "file_number": "333-298370",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000110465926097534/0001104659-26-097534-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000110465926097534/tm2613541d3_ex-filingfees.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-056784",
+      "filed": "2026-08-13",
+      "form": "10-Q",
+      "file_number": "001-42897",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000162828026056784/0001628280-26-056784-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000162828026056784/all-20260630.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-056465",
+      "filed": "2026-08-13",
+      "form": "8-K",
+      "file_number": "001-42897",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000162828026056465/0001628280-26-056465-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000162828026056465/all-20260813.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001317685-26-000020",
+      "filed": "2026-06-29",
+      "form": "8-K",
+      "file_number": "001-42897",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000131768526000020/0001317685-26-000020-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000131768526000020/all-20260629.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-043168",
+      "filed": "2026-06-15",
+      "form": "8-K",
+      "file_number": "001-42897",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000162828026043168/0001628280-26-043168-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000162828026043168/all-20260611.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001317685-26-000018",
+      "filed": "2026-06-02",
+      "form": "8-K",
+      "file_number": "001-42897",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000131768526000018/0001317685-26-000018-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000131768526000018/all-20260602.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-26-033885",
+      "filed": "2026-05-12",
+      "form": "8-K",
+      "file_number": "001-42897",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000162828026033885/0001628280-26-033885-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000162828026033885/all-20260512.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001317685-26-000015",
+      "filed": "2026-05-12",
+      "form": "10-Q",
+      "file_number": "001-42897",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000131768526000015/0001317685-26-000015-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000131768526000015/all-20260331.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001317685-26-000011",
+      "filed": "2026-03-13",
+      "form": "10-K",
+      "file_number": "001-42897",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000131768526000011/0001317685-26-000011-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000131768526000011/all-20251231.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001317685-26-000006",
+      "filed": "2026-03-12",
+      "form": "8-K",
+      "file_number": "001-42897",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000131768526000006/0001317685-26-000006-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000131768526000006/all-20260312.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001317685-25-000023",
+      "filed": "2025-11-13",
+      "form": "10-Q",
+      "file_number": "001-42897",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000131768525000023/0001317685-25-000023-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000131768525000023/all-20250930.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001317685-25-000020",
+      "filed": "2025-11-13",
+      "form": "8-K",
+      "file_number": "001-42897",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000131768525000020/0001317685-25-000020-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000131768525000020/all-20251113.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-25-044802",
+      "filed": "2025-10-10",
+      "form": "8-K",
+      "file_number": "001-42897",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000162828025044802/0001628280-25-044802-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000162828025044802/all-20251008.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-25-044698",
+      "filed": "2025-10-09",
+      "form": "424B4",
+      "file_number": "333-290217",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000162828025044698/0001628280-25-044698-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000162828025044698/alliancelaundryholdingsinc.htm",
+      "stage": "Prospectus filing",
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "public offering price",
+          "price": "22.00",
+          "unit": "share",
+          "match": "public offering price of $22.00 per share",
+          "excerpt": "ompensation Plan (the “2025 Plan”), including 405,000 shares of our common stock (based on the aggregate IPO Grant (as defined below) size of $8.91 million and the initial 16 public offering price of $22.00 per share) issuable in respect of the IPO Grants, as more fully described in “Executive Compensation—Post-Offering Compensation—IPO Gr"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "award. In addition, upon any reorganization, merger, consolidation, combination, repurchase or exchange of our securities, issuance of warrants or other rights to purchase our securities or other similar corporate transaction or event (including any “Change of Control” (as defined in the 2025 Plan)) or any change in applicable laws"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "e sufficient funds for our current or future operating plans. To the extent additional capital is raised through the sale of equity or convertible debt securities, the issuance of these securities could result in further dilution to holders of our common stock. To the extent that any outstanding options are exercised, there may be further"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "Rule 424(b)(4) Registration No. 333-290217 Prospectus 37,560,974 Shares Alliance Laundry Holdings Inc. Common Stock This is an initial public offering of shares of the common stock of Alliance Laundry Holdings Inc. We are offering 24,390,243 shares of our common stock, and our principal stockholder, BDT Capital Partners, LLC and its affil"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "New Registration Rights Agreement to use our reasonable best efforts to file a shelf registration statement on Form S-3 to permit the resale of the shares of common stock held by our principal stockholder. The New Registration Rights Agreement does not contemplate the payment of penalties or liquidated damages to our principal stoc"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "ry distribution (whether in the form of cash, shares or other securities or property), recapitalization, rights offering, stock split, reverse stock split, split-up or spin-off, our Compensation Committee will equitably adjust the following, as applicable: (1) the number and kind of securities reserved for issuance under the 2025 Plan, (2) th"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "9999999995-25-003229",
+      "filed": "2025-09-30",
+      "form": "EFFECT",
+      "file_number": "333-290217",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/999999999525003229/9999999995-25-003229-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/999999999525003229/xslEFFECTX01/primary_doc.xml",
+      "stage": "Effectiveness notice",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-25-042998",
+      "filed": "2025-09-29",
+      "form": "S-1/A",
+      "file_number": "333-290217",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000162828025042998/0001628280-25-042998-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000162828025042998/alliancefilingfees.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001628280-25-042181",
+      "filed": "2025-09-19",
+      "form": "S-1/A",
+      "file_number": "333-290217",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000162828025042181/0001628280-25-042181-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000162828025042181/alliancelaundryholdingsinc.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001317685-25-000013",
+      "filed": "2025-09-12",
+      "form": "S-1",
+      "file_number": "333-290217",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000131768525000013/0001317685-25-000013-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000131768525000013/alliancefilingfees.htm",
+      "stage": "Registration filing",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

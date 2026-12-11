@@ -35,6 +35,14 @@
           "coverage": "primary",
           "excerpt": "the share of common stock received. Similarly, the tax basis of the Pre-Funded Warrant should carry over to the share of common stock received upon exercise, increased by the exercise price of $0.0001 per share. Our characterization is not binding on the IRS, and the IRS may treat our Pre-Funded Warrants as warrants to acquire shares",
           "match": "exercise price of $0.0001 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026093597/ea0303382-424b5_green.htm",
+          "filed": "2026-08-25",
+          "form": "424B5",
+          "coverage": "primary",
+          "excerpt": "the share of common stock received. Similarly, the tax basis of the Pre-Funded Warrant should carry over to the share of common stock received upon exercise, increased by the exercise price of $0.0001 per share. Our characterization is not binding on the IRS, and the IRS may treat our Pre-Funded Warrants as warrants to acquire shares",
+          "match": "exercise price of $0.0001 per share"
         }
       ]
     },
@@ -127,6 +135,12 @@
       "filed": "2026-08-27",
       "form": "424B5",
       "source": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026094216/ea0303562-424b5_green.htm",
+      "excerpt": "ket, the liquidity of the Pre-Funded Warrants will be limited. Effective as of 12:01 Eastern Time on August 24, 2026, we implemented a reverse stock split of our issued and outstanding shares of common stock at a ratio of one-for-fifty (1:50) (the “Reverse Stock Split”). All shares of common stock, pre-funded warrants, restricted stock and co"
+    },
+    {
+      "filed": "2026-08-25",
+      "form": "424B5",
+      "source": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026093597/ea0303382-424b5_green.htm",
       "excerpt": "ket, the liquidity of the Pre-Funded Warrants will be limited. Effective as of 12:01 Eastern Time on August 24, 2026, we implemented a reverse stock split of our issued and outstanding shares of common stock at a ratio of one-for-fifty (1:50) (the “Reverse Stock Split”). All shares of common stock, pre-funded warrants, restricted stock and co"
     }
   ],

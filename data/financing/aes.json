@@ -5,9 +5,9 @@
   "company": "AES CORP",
   "snapshot_checked_at": "2026-12-10T03:07:29+00:00",
   "counts": {
-    "primary": 7,
+    "primary": 8,
     "excerpt": 0,
-    "metadata": 18
+    "metadata": 17
   },
   "term_count": 0,
   "topics": [
@@ -255,7 +255,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/874761/000114036126036994/0001140361-26-036994-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/874761/000114036126036994/ef20082051_8k.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

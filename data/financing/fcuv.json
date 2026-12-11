@@ -3,11 +3,11 @@
   "ticker": "FCUV",
   "cik": 1590418,
   "company": "FOCUS UNIVERSAL INC.",
-  "snapshot_checked_at": "2026-12-08T14:17:52+00:00",
+  "snapshot_checked_at": "2026-12-11T05:55:04+00:00",
   "counts": {
-    "primary": 7,
+    "primary": 8,
     "excerpt": 1,
-    "metadata": 17
+    "metadata": 16
   },
   "term_count": 2,
   "topics": [
@@ -234,9 +234,22 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1590418/000168316826004299/0001683168-26-004299-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1590418/000168316826004299/focus_8k.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "losed in the Current Report on Form 8-K filed with the SEC on April 10, 2026, the Company closed a $4,000,000 private placement (the “ Warrant Offering ”) with Armistice Capital Master Fund Ltd. (“ Armistice ”). Pursuant to the Warrant Offering, the Company issued Armistice a Pre-Funded Warrant to purchase up to 1,117,318 shares o"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "(“ SEC ”) on October 27, 2025, the Company entered into a securities purchase agreement to sell 8,236 shares of the Company’s Series B Convertible Preferred Stock, par value $0.001 per share. On or about April 6, 2026, the Company received notice from a majority of the holders of the outstanding shares of Series B Convertible Preferred Stock to"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "Current Report on Form 8-K filed with the Securities and Exchange Commission (“ SEC ”) on October 27, 2025, the Company entered into a securities purchase agreement to sell 8,236 shares of the Company’s Series B Convertible Preferred Stock, par value $0.001 per share. On or about April 6, 2026, the Company received notice from a majority of the holders"
+        }
+      ],
       "amounts": []
     },
     {

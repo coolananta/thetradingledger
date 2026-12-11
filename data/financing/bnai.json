@@ -5,11 +5,11 @@
   "company": "Brand Engagement Network Inc.",
   "snapshot_checked_at": "2026-12-10T03:07:53+00:00",
   "counts": {
-    "primary": 7,
+    "primary": 8,
     "excerpt": 1,
-    "metadata": 17
+    "metadata": 16
   },
-  "term_count": 15,
+  "term_count": 16,
   "topics": [
     "Convertible securities",
     "Equity line",
@@ -347,9 +347,22 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226042965/0001493152-26-042965-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226042965/form8-ka.htm",
       "stage": "Current report",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "115.00",
+          "unit": "share",
+          "match": "exercise price of $115.00 per share",
+          "excerpt": "registered Common stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "bol(s) Name of each exchange on which registered Common stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an"
+        }
+      ],
       "amounts": []
     },
     {

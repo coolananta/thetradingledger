@@ -5,8 +5,8 @@
   "company": "Lion Group Holding Ltd",
   "snapshot_checked_at": "2026-12-10T03:07:31+00:00",
   "counts": {
-    "primary": 7,
-    "excerpt": 2,
+    "primary": 8,
+    "excerpt": 1,
     "metadata": 17
   },
   "term_count": 7,
@@ -101,7 +101,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026096917/0001213900-26-096917-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026096917/ea0304517-6k_lion.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

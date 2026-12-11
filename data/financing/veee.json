@@ -5,8 +5,8 @@
   "company": "Twin Vee PowerCats, Co.",
   "snapshot_checked_at": "2026-12-08T23:36:38+00:00",
   "counts": {
-    "primary": 6,
-    "excerpt": 3,
+    "primary": 7,
+    "excerpt": 2,
     "metadata": 16
   },
   "term_count": 14,
@@ -120,7 +120,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001129/0001731122-26-001129-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001129/e7892_8k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

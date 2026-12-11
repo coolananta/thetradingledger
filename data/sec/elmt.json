@@ -2,7 +2,7 @@
   "ticker": "ELMT",
   "cik": 2101698,
   "company": "Elmet Group Co.",
-  "checked_at": "2026-12-08T14:17:31+00:00",
+  "checked_at": "2026-12-11T05:54:41+00:00",
   "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002101698.json",
   "shares_history": [
     {
@@ -228,7 +228,7 @@
       "accession": "0001213900-26-035970",
       "file_number": "333-294725",
       "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026035970/0001213900-26-035970-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026035970/ea0270360-04.htm",
+      "document": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026035970/ea027036004ex-fee.htm",
       "effect_notice": "https://www.sec.gov/Archives/edgar/data/2101698/999999999526001297/9999999995-26-001297-index.html"
     }
   ],

@@ -364,6 +364,19 @@
     "basis": "Unadjusted reported observations; split or reporting-basis changes may dominate."
   },
   {
+    "ticker": "ALH",
+    "date": "2026-11-05",
+    "kind": "Reported observations",
+    "detail": "198,769,096 (2026-08-06) → 196,450,076 (2026-11-05); raw change -1.17%.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1317685/000162828026072698/0001628280-26-072698-index.html",
+    "evidence": "Reported share facts",
+    "previous_source": "https://www.sec.gov/Archives/edgar/data/1317685/000162828026056784/0001628280-26-056784-index.html",
+    "previous": 198769096,
+    "latest": 196450076,
+    "change": -1.17,
+    "basis": "Unadjusted reported observations; split or reporting-basis changes may dominate."
+  },
+  {
     "ticker": "ABEO",
     "date": "2026-11-05",
     "kind": "Reported observations",

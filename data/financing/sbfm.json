@@ -5,8 +5,8 @@
   "company": "Sunshine Biopharma Inc.",
   "snapshot_checked_at": "2026-12-08T23:36:17+00:00",
   "counts": {
-    "primary": 6,
-    "excerpt": 3,
+    "primary": 7,
+    "excerpt": 2,
     "metadata": 16
   },
   "term_count": 8,
@@ -156,7 +156,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826007845/0001683168-26-007845-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826007845/sunshine_8k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {

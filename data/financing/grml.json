@@ -5,11 +5,11 @@
   "company": "Greenland Mines Ltd",
   "snapshot_checked_at": "2026-12-08T23:36:37+00:00",
   "counts": {
-    "primary": 7,
+    "primary": 8,
     "excerpt": 3,
-    "metadata": 15
+    "metadata": 14
   },
-  "term_count": 7,
+  "term_count": 8,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -432,9 +432,38 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026093597/0001213900-26-093597-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026093597/ea0303382-424b5_green.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.0001",
+          "unit": "share",
+          "match": "exercise price of $0.0001 per share",
+          "excerpt": "the share of common stock received. Similarly, the tax basis of the Pre-Funded Warrant should carry over to the share of common stock received upon exercise, increased by the exercise price of $0.0001 per share. Our characterization is not binding on the IRS, and the IRS may treat our Pre-Funded Warrants as warrants to acquire shares"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "UGUST 25, 2026 PRELIMINARY PROSPECTUS SUPPLEMENT (To Prospectus dated July 28, 2025) Up to Shares of Common Stock and Up to Pre-Funded Warrants to Purchase up to Shares of Common Stock (and the Shares of Common Stock underlying such Pre-Funded Warrants) GREENLAND MINES LTD We are offering up to shares of our common stock, par value"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "ficient funds for our current or future operating plans. To the extent that additional capital is raised through the sale of equity or convertible debt securities, the issuance of these securities could result in further dilution to our stockholders. Unless otherwise indicated, all information contained in this prospectus supplement assume"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "common stock, par value $0.0001 per share (“common stock”) and/or pre-funded warrants in lieu thereof (the “Pre-Funded Warrants”). The public offering price for each share of common stock is $ . The public offering price for each Pre-Funded Warrant is $ . We are offering to those purchasers whose purchase of our common stock in this offer"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "unded Warrants there is no effective registration statement registering, or the prospectus contained therein is not available for, the resale of the shares of common stock issuable upon exercise of the Pre-Funded Warrants, then in lieu of making the cash payment otherwise contemplated to be made to us upon such exercise in payment o"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "ket, the liquidity of the Pre-Funded Warrants will be limited. Effective as of 12:01 Eastern Time on August 24, 2026, we implemented a reverse stock split of our issued and outstanding shares of common stock at a ratio of one-for-fifty (1:50) (the “Reverse Stock Split”). All shares of common stock, pre-funded warrants, restricted stock and co"
+        }
+      ],
       "amounts": []
     },
     {

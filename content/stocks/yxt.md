@@ -7,7 +7,7 @@
     "ticker": "YXT",
     "cik": 1872090,
     "company": "YXT.COM GROUP HOLDING Ltd",
-    "checked_at": "2026-12-08T23:35:52+00:00",
+    "checked_at": "2026-12-11T05:55:07+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001872090.json",
     "shares_history": [
       {
@@ -268,7 +268,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1872090,
-    "checked_at": "2026-12-08T23:35:52+00:00",
+    "checked_at": "2026-12-11T05:55:07+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

@@ -5,8 +5,8 @@
   "company": "DarkIris Inc.",
   "snapshot_checked_at": "2026-12-10T03:07:45+00:00",
   "counts": {
-    "primary": 7,
-    "excerpt": 1,
+    "primary": 8,
+    "excerpt": 0,
     "metadata": 17
   },
   "term_count": 2,
@@ -118,7 +118,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226049713/0001493152-26-049713-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226049713/form6-k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

@@ -5,8 +5,8 @@
   "company": "Healthcare Triangle, Inc.",
   "snapshot_checked_at": "2026-12-10T03:08:02+00:00",
   "counts": {
-    "primary": 7,
-    "excerpt": 1,
+    "primary": 8,
+    "excerpt": 0,
     "metadata": 17
   },
   "term_count": 3,
@@ -179,7 +179,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026103604/0001213900-26-103604-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026103604/ea0306547-8k_healthcare.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {

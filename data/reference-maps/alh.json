@@ -1,0 +1,55 @@
+{
+  "ticker": "ALH",
+  "cik": 1317685,
+  "snapshot": "2026-12-11T05:54:39+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [
+    {
+      "price": "22",
+      "unit": "share",
+      "kind": "public offering price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1317685/000162828025044698/alliancelaundryholdingsinc.htm",
+          "filed": "2025-10-09",
+          "form": "424B4",
+          "coverage": "primary",
+          "excerpt": "ompensation Plan (the “2025 Plan”), including 405,000 shares of our common stock (based on the aggregate IPO Grant (as defined below) size of $8.91 million and the initial 16 public offering price of $22.00 per share) issuable in respect of the IPO Grants, as more fully described in “Executive Compensation—Post-Offering Compensation—IPO Gr",
+          "match": "public offering price of $22.00 per share"
+        }
+      ]
+    },
+    {
+      "price": "23.5",
+      "unit": "share",
+      "kind": "public offering price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1317685/000162828026072698/all-20260930.htm",
+          "filed": "2026-11-10",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": ", entities affiliated with BDT & MSD Partners, LLC (“BDT”), completed an underwritten public offering (the “Offering”) of 22,550,000 shares of the Company’s common stock at a public offering price of $ 23.50 per share. The underwriters exercised in full their option to purchase an additional 3,382,500 shares from the selling stockholder, wh",
+          "match": "public offering price of $ 23.50 per share"
+        }
+      ]
+    }
+  ],
+  "scale": {},
+  "split_leads": [
+    {
+      "filed": "2025-10-09",
+      "form": "424B4",
+      "source": "https://www.sec.gov/Archives/edgar/data/1317685/000162828025044698/alliancelaundryholdingsinc.htm",
+      "excerpt": "ry distribution (whether in the form of cash, shares or other securities or property), recapitalization, rights offering, stock split, reverse stock split, split-up or spin-off, our Compensation Committee will equitably adjust the following, as applicable: (1) the number and kind of securities reserved for issuance under the 2025 Plan, (2) th"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 2
+}

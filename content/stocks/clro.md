@@ -7,7 +7,7 @@
     "ticker": "CLRO",
     "cik": 840715,
     "company": "CLEARONE INC",
-    "checked_at": "2026-12-08T14:17:45+00:00",
+    "checked_at": "2026-12-11T05:54:56+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000840715.json",
     "shares_history": [
       {
@@ -362,7 +362,7 @@
   ],
   "profile": {
     "cik": 840715,
-    "checked_at": "2026-12-08T14:17:45+00:00",
+    "checked_at": "2026-12-11T05:54:56+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

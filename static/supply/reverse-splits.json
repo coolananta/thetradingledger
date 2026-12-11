@@ -1,5 +1,13 @@
 [
   {
+    "ticker": "WFF",
+    "date": "2026-12-09",
+    "kind": "Reverse split",
+    "detail": "y Shares was $1.16 per share. We previously received a notification from Nasdaq in October 2025 regarding a minimum bid price deficiency and effected a 1-for-5 reverse share split in April 2026. In addition, to maintain a listing on the Nasdaq Capital Market, we must satisfy minimum financial and other continued listing requirements and standards, including those regarding director independence and indepen",
+    "source": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026127865/ea0314946-424b5_wfholding.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
     "ticker": "OPTT",
     "date": "2026-12-08",
     "kind": "Reverse split",

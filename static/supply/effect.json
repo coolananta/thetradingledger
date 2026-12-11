@@ -360,6 +360,14 @@
     "evidence": "Filing metadata"
   },
   {
+    "ticker": "ALH",
+    "date": "2026-08-18",
+    "kind": "EFFECT",
+    "detail": "Notice of effectiveness; file 333-298370",
+    "source": "https://www.sec.gov/Archives/edgar/data/1317685/999999999526002703/9999999995-26-002703-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
     "ticker": "LUCY",
     "date": "2026-08-07",
     "kind": "EFFECT",
@@ -701,6 +709,14 @@
     "kind": "EFFECT",
     "detail": "Notice of effectiveness; file 333-288525",
     "source": "https://www.sec.gov/Archives/edgar/data/1580149/999999999525003311/9999999995-25-003311-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
+    "ticker": "ALH",
+    "date": "2025-09-30",
+    "kind": "EFFECT",
+    "detail": "Notice of effectiveness; file 333-290217",
+    "source": "https://www.sec.gov/Archives/edgar/data/1317685/999999999525003229/9999999995-25-003229-index.html",
     "evidence": "Filing metadata"
   },
   {

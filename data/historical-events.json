@@ -121,6 +121,39 @@
     "accession": "9999999995-25-002874"
   },
   {
+    "id": "1317685:0001317685-25-000013:registration",
+    "cik": 1317685,
+    "ticker": "ALH",
+    "date": "2025-09-12",
+    "group": "registration",
+    "form": "S-1",
+    "detail": "Registration filing or amendment.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1317685/000131768525000013/0001317685-25-000013-index.html",
+    "accession": "0001317685-25-000013"
+  },
+  {
+    "id": "1317685:0001628280-25-042181:registration",
+    "cik": 1317685,
+    "ticker": "ALH",
+    "date": "2025-09-19",
+    "group": "registration",
+    "form": "S-1/A",
+    "detail": "Registration filing or amendment.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1317685/000162828025042181/0001628280-25-042181-index.html",
+    "accession": "0001628280-25-042181"
+  },
+  {
+    "id": "1317685:0001628280-25-042998:registration",
+    "cik": 1317685,
+    "ticker": "ALH",
+    "date": "2025-09-29",
+    "group": "registration",
+    "form": "S-1/A",
+    "detail": "Registration filing or amendment.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1317685/000162828025042998/0001628280-25-042998-index.html",
+    "accession": "0001628280-25-042998"
+  },
+  {
     "id": "1066923:0001213900-25-094039:registration",
     "cik": 1066923,
     "ticker": "FTFT",
@@ -130,6 +163,17 @@
     "detail": "Registration filing or amendment.",
     "source": "https://www.sec.gov/Archives/edgar/data/1066923/000121390025094039/0001213900-25-094039-index.html",
     "accession": "0001213900-25-094039"
+  },
+  {
+    "id": "1317685:9999999995-25-003229:effect",
+    "cik": 1317685,
+    "ticker": "ALH",
+    "date": "2025-09-30",
+    "group": "effect",
+    "form": "EFFECT",
+    "detail": "Notice of effectiveness; not proof of issuance.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1317685/999999999525003229/9999999995-25-003229-index.html",
+    "accession": "9999999995-25-003229"
   },
   {
     "id": "1979610:0001731122-25-001329:registration",
@@ -152,6 +196,17 @@
     "detail": "Prospectus filing; not proof of a completed offering.",
     "source": "https://www.sec.gov/Archives/edgar/data/1580149/000152013825000292/0001520138-25-000292-index.html",
     "accession": "0001520138-25-000292"
+  },
+  {
+    "id": "1317685:0001628280-25-044698:prospectus",
+    "cik": 1317685,
+    "ticker": "ALH",
+    "date": "2025-10-09",
+    "group": "prospectus",
+    "form": "424B4",
+    "detail": "Prospectus filing; not proof of a completed offering.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1317685/000162828025044698/0001628280-25-044698-index.html",
+    "accession": "0001628280-25-044698"
   },
   {
     "id": "1390478:0001104659-25-098711:registration",
@@ -1947,6 +2002,17 @@
     "accession": "0001520138-26-000350"
   },
   {
+    "id": "1317685:0001104659-26-097534:registration",
+    "cik": 1317685,
+    "ticker": "ALH",
+    "date": "2026-08-17",
+    "group": "registration",
+    "form": "S-1",
+    "detail": "Registration filing or amendment.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1317685/000110465926097534/0001104659-26-097534-index.html",
+    "accession": "0001104659-26-097534"
+  },
+  {
     "id": "1401914:0001493152-26-038646:prospectus",
     "cik": 1401914,
     "ticker": "DARE",
@@ -1967,6 +2033,28 @@
     "detail": "Prospectus filing; not proof of a completed offering.",
     "source": "https://www.sec.gov/Archives/edgar/data/1872090/000110465926097706/0001104659-26-097706-index.html",
     "accession": "0001104659-26-097706"
+  },
+  {
+    "id": "1317685:9999999995-26-002703:effect",
+    "cik": 1317685,
+    "ticker": "ALH",
+    "date": "2026-08-18",
+    "group": "effect",
+    "form": "EFFECT",
+    "detail": "Notice of effectiveness; not proof of issuance.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1317685/999999999526002703/9999999995-26-002703-index.html",
+    "accession": "9999999995-26-002703"
+  },
+  {
+    "id": "1317685:0001104659-26-098828:prospectus",
+    "cik": 1317685,
+    "ticker": "ALH",
+    "date": "2026-08-19",
+    "group": "prospectus",
+    "form": "424B4",
+    "detail": "Prospectus filing; not proof of a completed offering.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1317685/000110465926098828/0001104659-26-098828-index.html",
+    "accession": "0001104659-26-098828"
   },
   {
     "id": "1527352:0001829126-26-009171:prospectus",
@@ -4103,6 +4191,17 @@
     "accession": "9999999995-26-003714"
   },
   {
+    "id": "1317685:0001104659-26-135283:prospectus",
+    "cik": 1317685,
+    "ticker": "ALH",
+    "date": "2026-12-07",
+    "group": "prospectus",
+    "form": "424B7",
+    "detail": "Prospectus filing; not proof of a completed offering.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1317685/000110465926135283/0001104659-26-135283-index.html",
+    "accession": "0001104659-26-135283"
+  },
+  {
     "id": "1527541:0001527541-26-000479:prospectus",
     "cik": 1527541,
     "ticker": "WHLR",
@@ -4224,6 +4323,39 @@
     "accession": "0001829126-26-013243"
   },
   {
+    "id": "1527541:0001527541-26-000487:prospectus",
+    "cik": 1527541,
+    "ticker": "WHLR",
+    "date": "2026-12-08",
+    "group": "prospectus",
+    "form": "424B3",
+    "detail": "Prospectus filing; not proof of a completed offering.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000487/0001527541-26-000487-index.html",
+    "accession": "0001527541-26-000487"
+  },
+  {
+    "id": "1527541:0001527541-26-000489:prospectus",
+    "cik": 1527541,
+    "ticker": "WHLR",
+    "date": "2026-12-08",
+    "group": "prospectus",
+    "form": "424B3",
+    "detail": "Prospectus filing; not proof of a completed offering.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000489/0001527541-26-000489-index.html",
+    "accession": "0001527541-26-000489"
+  },
+  {
+    "id": "1527541:0001527541-26-000491:prospectus",
+    "cik": 1527541,
+    "ticker": "WHLR",
+    "date": "2026-12-08",
+    "group": "prospectus",
+    "form": "424B3",
+    "detail": "Prospectus filing; not proof of a completed offering.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000491/0001527541-26-000491-index.html",
+    "accession": "0001527541-26-000491"
+  },
+  {
     "id": "1888014:0001213900-26-127410:prospectus",
     "cik": 1888014,
     "ticker": "AKAN",
@@ -4244,5 +4376,27 @@
     "detail": "Prospectus filing; not proof of a completed offering.",
     "source": "https://www.sec.gov/Archives/edgar/data/318306/000149315226055862/0001493152-26-055862-index.html",
     "accession": "0001493152-26-055862"
+  },
+  {
+    "id": "1317685:0001104659-26-135656:prospectus",
+    "cik": 1317685,
+    "ticker": "ALH",
+    "date": "2026-12-09",
+    "group": "prospectus",
+    "form": "424B7",
+    "detail": "Prospectus filing; not proof of a completed offering.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1317685/000110465926135656/0001104659-26-135656-index.html",
+    "accession": "0001104659-26-135656"
+  },
+  {
+    "id": "1980210:0001213900-26-127865:prospectus",
+    "cik": 1980210,
+    "ticker": "WFF",
+    "date": "2026-12-09",
+    "group": "prospectus",
+    "form": "424B5",
+    "detail": "Prospectus filing; not proof of a completed offering.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026127865/0001213900-26-127865-index.html",
+    "accession": "0001213900-26-127865"
   }
 ]

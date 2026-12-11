@@ -1,5 +1,85 @@
 [
   {
+    "ticker": "GOVX",
+    "date": "2026-12-10",
+    "kind": "Offering",
+    "detail": "reement (the “Underwriting Agreement”) with E.F. Hutton & Co. LLC (the “Underwriter”), as sole book-running manager, relating to a firm commitment underwritten public offering (the “Offering”) of (i) 287,552 shares (the “Shares”) of the Company’s common stock, par value $0.001 per share (the “Common Stock”), and (ii) pre-funded warrants (the “Pre-Funded Warrants”) to purchase up to 1,448,653 shares of",
+    "source": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005942/govx8k121026.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "WFF",
+    "date": "2026-12-09",
+    "kind": "Offering",
+    "detail": "8, 2026, WF Holding Limited (the “Company”) entered into a securities purchase agreement (the “Purchase Agreement”) with certain investors in connection with a registered direct offering for the offer and sale of 8,000,000 units (each, a “Unit”), with each Unit consisting of (i) one ordinary share of the Company with a par value of $0.00625 per share (each, an “Ordinary Share”) or in lieu thereof, one pre-funded",
+    "source": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026128052/ea0314947-6k_wfhold.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "WFF",
+    "date": "2026-12-09",
+    "kind": "Offering",
+    "detail": "criminal offense. We have agreed to pay the Placement Agent the Placement Agent fees set forth in the table below. Per Share and Accompanying Warrant Total (2) Public offering price $ 1.00 $ 8,000,000 Placement agent fees (7.0%) (1) $ 0.07 $ 560,000 Proceeds, before expenses, to us (2) $ 0.93 $ 7,440,000 (1) Represents a cash fee equal to 7.0% of the aggregate purchase price paid by investors in this O",
+    "source": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026127865/ea0314946-424b5_wfholding.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "WFF",
+    "date": "2026-12-09",
+    "kind": "424B5",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026127865/0001213900-26-127865-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
+    "ticker": "ALH",
+    "date": "2026-12-09",
+    "kind": "Offering",
+    "detail": "derwriter agreed to purchase from the Selling Stockholder, 14,000,000 shares of the Company’s common stock, par value $0.01 per share (the “Common Stock”) in a public offering (the “Offering”). The closing of the Offering and the Share Repurchase (as defined below) occurred on December 9, 2026. The Company did not receive any proceeds from the Offering. The Company purchased 1,400,000 shares of Common",
+    "source": "https://www.sec.gov/Archives/edgar/data/1317685/000162828026078200/all-20261207.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "ALH",
+    "date": "2026-12-09",
+    "kind": "Offering",
+    "detail": "bject to the applicable provisions of the DGCL and rules of the NYSE. These additional shares may be used for a variety of corporate purposes, including future public offerings to raise additional capital, corporate acquisitions and employee benefit plans. One of the effects of the existence of authorized but unissued common stock or preferred stock may be to enable our Board of Directors to issue shar",
+    "source": "https://www.sec.gov/Archives/edgar/data/1317685/000110465926135656/tm2631340d5_424b7.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "ALH",
+    "date": "2026-12-09",
+    "kind": "424B7",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1317685/000110465926135656/0001104659-26-135656-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
+    "ticker": "WHLR",
+    "date": "2026-12-08",
+    "kind": "424B3",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000491/0001527541-26-000491-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
+    "ticker": "WHLR",
+    "date": "2026-12-08",
+    "kind": "424B3",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000489/0001527541-26-000489-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
+    "ticker": "WHLR",
+    "date": "2026-12-08",
+    "kind": "424B3",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000487/0001527541-26-000487-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
     "ticker": "VEEA",
     "date": "2026-12-08",
     "kind": "Offering",
@@ -21,6 +101,14 @@
     "kind": "Offering",
     "detail": "d pursuant to Rule 457(g) under the Securities Act based on the exercise price of the common warrants of $1.39 per share, which is 100% of the assumed combined public offering price per share of common stock and accompanying common warrant. The common warrants are exercisable for up to 3,597,122 shares of common stock.",
     "source": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013243/nexalintech_ex107.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "AKAN",
+    "date": "2026-12-08",
+    "kind": "Offering",
+    "detail": "Form 20-F ☐ Form 40-F On December 8, 2026, Akanda Corp. (the “Company”) issued a press release announcing the closing of its previously announced underwritten public offering (the “Offering”), a copy of which is furnished herewith as Exhibit 99.1 to this Report on Form 6-K. Univest Securities, LLC (“Univest”) acted as the underwriter in connection with the Offering, and in consideration therefor the C",
+    "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026127720/ea0314874-6k_akanda.htm",
     "evidence": "Unreviewed text match"
   },
   {
@@ -109,6 +197,22 @@
     "kind": "424B4",
     "detail": "Prospectus or registration filing; inspect underlying terms.",
     "source": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005817/0001185185-26-005817-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
+    "ticker": "ALH",
+    "date": "2026-12-07",
+    "kind": "Offering",
+    "detail": "bject to the applicable provisions of the DGCL and rules of the NYSE. These additional shares may be used for a variety of corporate purposes, including future public offerings to raise additional capital, corporate acquisitions and employee benefit plans. One of the effects of the existence of authorized but unissued common stock or preferred stock may be to enable our Board of Directors to issue shar",
+    "source": "https://www.sec.gov/Archives/edgar/data/1317685/000110465926135283/tm2631340d2_424b7.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "ALH",
+    "date": "2026-12-07",
+    "kind": "424B7",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1317685/000110465926135283/0001104659-26-135283-index.html",
     "evidence": "Filing metadata"
   },
   {
@@ -768,14 +872,6 @@
     "evidence": "Filing metadata"
   },
   {
-    "ticker": "WHLR",
-    "date": "2026-11-18",
-    "kind": "424B3",
-    "detail": "Prospectus or registration filing; inspect underlying terms.",
-    "source": "https://www.sec.gov/Archives/edgar/data/1527541/000121390026121755/0001213900-26-121755-index.html",
-    "evidence": "Filing metadata"
-  },
-  {
     "ticker": "TOVX",
     "date": "2026-11-18",
     "kind": "Offering",
@@ -1216,27 +1312,19 @@
     "evidence": "Unreviewed text match"
   },
   {
+    "ticker": "ALH",
+    "date": "2026-11-10",
+    "kind": "Offering",
+    "detail": "yments on the Term Loan of $ 710.0 million, consisting of a $ 525.0 million prepayment on October 17, 2025, funded with net proceeds from the Company's initial public offering and cash on hand, and $ 185.0 million of other voluntary prepayments made during the year. The repayments were first applied to and eliminated the future required quarterly installment principal repayments. The Credit Agreement r",
+    "source": "https://www.sec.gov/Archives/edgar/data/1317685/000162828026072698/all-20260930.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
     "ticker": "ADCT",
     "date": "2026-11-10",
     "kind": "S-3",
     "detail": "Prospectus or registration filing; inspect underlying terms.",
     "source": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326017177/0000950103-26-017177-index.html",
-    "evidence": "Filing metadata"
-  },
-  {
-    "ticker": "WHLR",
-    "date": "2026-11-09",
-    "kind": "424B3",
-    "detail": "Prospectus or registration filing; inspect underlying terms.",
-    "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000441/0001527541-26-000441-index.html",
-    "evidence": "Filing metadata"
-  },
-  {
-    "ticker": "WHLR",
-    "date": "2026-11-09",
-    "kind": "424B3",
-    "detail": "Prospectus or registration filing; inspect underlying terms.",
-    "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000439/0001527541-26-000439-index.html",
     "evidence": "Filing metadata"
   },
   {
@@ -2332,6 +2420,22 @@
     "evidence": "Unreviewed text match"
   },
   {
+    "ticker": "ALH",
+    "date": "2026-08-19",
+    "kind": "Offering",
+    "detail": "ctors in the documents incorporated by reference herein to read about factors you should consider before buying shares of our common stock. Per Share Total (1) Public offering price $ 23.50 $ 452,405,456.00 Underwriting discount (2) $ .7638 $ 14,704,139.88 Proceeds, before expenses, to our principal stockholder $ 22.7362 $ 437,701,316.12 (1) The shares of our common stock that we expect to repurchase f",
+    "source": "https://www.sec.gov/Archives/edgar/data/1317685/000110465926098828/tm2613541-7_424b4.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "ALH",
+    "date": "2026-08-19",
+    "kind": "424B4",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1317685/000110465926098828/0001104659-26-098828-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
     "ticker": "YXT",
     "date": "2026-08-17",
     "kind": "Offering",
@@ -2361,6 +2465,14 @@
     "kind": "424B5",
     "detail": "Prospectus or registration filing; inspect underlying terms.",
     "source": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226038646/0001493152-26-038646-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
+    "ticker": "ALH",
+    "date": "2026-08-17",
+    "kind": "S-1",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1317685/000110465926097534/0001104659-26-097534-index.html",
     "evidence": "Filing metadata"
   },
   {
@@ -2473,14 +2585,6 @@
     "kind": "424B5",
     "detail": "Prospectus or registration filing; inspect underlying terms.",
     "source": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026086731/0001213900-26-086731-index.html",
-    "evidence": "Filing metadata"
-  },
-  {
-    "ticker": "MEDS",
-    "date": "2026-08-07",
-    "kind": "S-1",
-    "detail": "Prospectus or registration filing; inspect underlying terms.",
-    "source": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226036665/0001493152-26-036665-index.html",
     "evidence": "Filing metadata"
   },
   {
@@ -3468,6 +3572,14 @@
     "evidence": "Filing metadata"
   },
   {
+    "ticker": "ALH",
+    "date": "2025-10-09",
+    "kind": "424B4",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1317685/000162828025044698/0001628280-25-044698-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
     "ticker": "WXM",
     "date": "2025-09-30",
     "kind": "F-1/A",
@@ -3481,6 +3593,30 @@
     "kind": "S-1",
     "detail": "Prospectus or registration filing; inspect underlying terms.",
     "source": "https://www.sec.gov/Archives/edgar/data/1066923/000121390025094039/0001213900-25-094039-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
+    "ticker": "ALH",
+    "date": "2025-09-29",
+    "kind": "S-1/A",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1317685/000162828025042998/0001628280-25-042998-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
+    "ticker": "ALH",
+    "date": "2025-09-19",
+    "kind": "S-1/A",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1317685/000162828025042181/0001628280-25-042181-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
+    "ticker": "ALH",
+    "date": "2025-09-12",
+    "kind": "S-1",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1317685/000131768525000013/0001317685-25-000013-index.html",
     "evidence": "Filing metadata"
   },
   {

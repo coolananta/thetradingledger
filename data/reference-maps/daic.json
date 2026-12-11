@@ -43,6 +43,14 @@
           "coverage": "primary",
           "excerpt": "outstanding obligations under the Loan Agreement and the Senior Note. Under the Settlement Agreement, LHT I converted $1,086,785.29 into 2,815,506 shares of common stock at a conversion price of $0.386 per share. That amount consisted of $924,615.88 of outstanding principal, $132,169.41 of default penalties and interest, and $30,000.0",
           "match": "conversion price of $0.386 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026100595/ea0305699-8k_cidhold.htm",
+          "filed": "2026-09-16",
+          "form": "8-K",
+          "coverage": "primary",
+          "excerpt": ".41 of accrued and unpaid interest and $30,000.00 of attorney’s fees and costs, totaling $1,086,785.29, into 2,815,506 shares of Common Stock (the “ Conversion Shares ”) at a Conversion Price of $0.386 per share, as set forth in the Notice of Conversion dated September 15, 2026. In full and complete discharge of all obligations of the",
+          "match": "Conversion Price of $0.386 per share"
         }
       ]
     },
@@ -187,6 +195,14 @@
           "coverage": "primary",
           "excerpt": "each exchange on which registered Common Stock, par value of $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share DAICW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in",
           "match": "exercise price of $287.50 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026100595/ea0305699-8k_cidhold.htm",
+          "filed": "2026-09-16",
+          "form": "8-K",
+          "coverage": "primary",
+          "excerpt": "each exchange on which registered Common Stock, par value of $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share* DAICW The Nasdaq Stock Market LLC * Reflects giving effect to the reverse stock split as of 4:01 p.m. Eastern Time on May 2",
+          "match": "exercise price of $287.50 per share"
         }
       ]
     }
@@ -204,6 +220,12 @@
       "form": "8-K",
       "source": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026109108/ea0308419-8k_cidhold.htm",
       "excerpt": "ules, (iv) the change of control and other stockholder approvals required under Nasdaq Listing Rules 5635(a), (b) and (d), and (v) any reverse stock split necessary to achieve a $4.00 initial listing bid price, and against any action that would reasonably be expected to impede, interfere with, frustrate, delay or postpone the Stockholder Appr"
+    },
+    {
+      "filed": "2026-09-16",
+      "form": "8-K",
+      "source": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026100595/ea0305699-8k_cidhold.htm",
+      "excerpt": "one share of Common Stock at an exercise price of $287.50 per share* DAICW The Nasdaq Stock Market LLC * Reflects giving effect to the reverse stock split as of 4:01 p.m. Eastern Time on May 29, 2026 as described in the 8-K filed by CID HoldCo, Inc. with the Securities and Exchange Commission on May 28, 2026. Indicate by check mark whether th"
     },
     {
       "filed": "2026-04-30",

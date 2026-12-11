@@ -3,11 +3,11 @@
   "ticker": "FTFT",
   "cik": 1066923,
   "company": "Future FinTech Group Inc.",
-  "snapshot_checked_at": "2026-12-08T14:17:37+00:00",
+  "snapshot_checked_at": "2026-12-11T05:54:48+00:00",
   "counts": {
-    "primary": 7,
+    "primary": 8,
     "excerpt": 3,
-    "metadata": 17
+    "metadata": 16
   },
   "term_count": 2,
   "topics": [
@@ -242,7 +242,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026068821/0001213900-26-068821-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026068821/ea0294703-8k_future.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

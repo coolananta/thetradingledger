@@ -3,11 +3,11 @@
   "ticker": "CLRO",
   "cik": 840715,
   "company": "CLEARONE INC",
-  "snapshot_checked_at": "2026-12-08T14:17:45+00:00",
+  "snapshot_checked_at": "2026-12-11T05:54:56+00:00",
   "counts": {
-    "primary": 7,
+    "primary": 8,
     "excerpt": 1,
-    "metadata": 17
+    "metadata": 16
   },
   "term_count": 8,
   "topics": [
@@ -341,9 +341,14 @@
       "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626001341/0001753926-26-001341-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/840715/000175392626001341/clro-20260731.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "Capital Market Item 1.01 Entry into a Material Definitive Agreement. On August 4, 2026, ClearOne, Inc. (the “Company”) entered into a warrant cancellation agreement (the “Warrant Cancellation Agreement”) with First Finance Ltd., whereby the Company and First Finance Ltd. agreed that warrants to purchase up to 437,500 shares of th"
+        }
+      ],
       "amounts": []
     },
     {

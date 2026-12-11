@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-10",
+  "asof": "2026-12-11",
   "issuers": {
     "ABEO": {
       "counts": {
@@ -77,7 +77,7 @@
     },
     "ADCT": {
       "counts": {
-        "30": 5,
+        "30": 4,
         "90": 5,
         "365": 9
       },
@@ -488,10 +488,124 @@
       },
       "records": 10
     },
+    "ALH": {
+      "counts": {
+        "30": 2,
+        "90": 2,
+        "365": 5
+      },
+      "months": [
+        {
+          "month": "2026-08",
+          "count": 3
+        },
+        {
+          "month": "2026-12",
+          "count": 2
+        }
+      ],
+      "recent": [
+        {
+          "id": "1317685:0001104659-26-135656:prospectus",
+          "cik": 1317685,
+          "ticker": "ALH",
+          "date": "2026-12-09",
+          "group": "prospectus",
+          "form": "424B7",
+          "detail": "Prospectus filing; not proof of a completed offering.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1317685/000110465926135656/0001104659-26-135656-index.html",
+          "accession": "0001104659-26-135656"
+        },
+        {
+          "id": "1317685:0001104659-26-135283:prospectus",
+          "cik": 1317685,
+          "ticker": "ALH",
+          "date": "2026-12-07",
+          "group": "prospectus",
+          "form": "424B7",
+          "detail": "Prospectus filing; not proof of a completed offering.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1317685/000110465926135283/0001104659-26-135283-index.html",
+          "accession": "0001104659-26-135283"
+        },
+        {
+          "id": "1317685:0001104659-26-098828:prospectus",
+          "cik": 1317685,
+          "ticker": "ALH",
+          "date": "2026-08-19",
+          "group": "prospectus",
+          "form": "424B4",
+          "detail": "Prospectus filing; not proof of a completed offering.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1317685/000110465926098828/0001104659-26-098828-index.html",
+          "accession": "0001104659-26-098828"
+        },
+        {
+          "id": "1317685:9999999995-26-002703:effect",
+          "cik": 1317685,
+          "ticker": "ALH",
+          "date": "2026-08-18",
+          "group": "effect",
+          "form": "EFFECT",
+          "detail": "Notice of effectiveness; not proof of issuance.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1317685/999999999526002703/9999999995-26-002703-index.html",
+          "accession": "9999999995-26-002703"
+        },
+        {
+          "id": "1317685:0001104659-26-097534:registration",
+          "cik": 1317685,
+          "ticker": "ALH",
+          "date": "2026-08-17",
+          "group": "registration",
+          "form": "S-1",
+          "detail": "Registration filing or amendment.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1317685/000110465926097534/0001104659-26-097534-index.html",
+          "accession": "0001104659-26-097534"
+        },
+        {
+          "id": "1317685:0001628280-25-044698:prospectus",
+          "cik": 1317685,
+          "ticker": "ALH",
+          "date": "2025-10-09",
+          "group": "prospectus",
+          "form": "424B4",
+          "detail": "Prospectus filing; not proof of a completed offering.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1317685/000162828025044698/0001628280-25-044698-index.html",
+          "accession": "0001628280-25-044698"
+        },
+        {
+          "id": "1317685:9999999995-25-003229:effect",
+          "cik": 1317685,
+          "ticker": "ALH",
+          "date": "2025-09-30",
+          "group": "effect",
+          "form": "EFFECT",
+          "detail": "Notice of effectiveness; not proof of issuance.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1317685/999999999525003229/9999999995-25-003229-index.html",
+          "accession": "9999999995-25-003229"
+        },
+        {
+          "id": "1317685:0001628280-25-042998:registration",
+          "cik": 1317685,
+          "ticker": "ALH",
+          "date": "2025-09-29",
+          "group": "registration",
+          "form": "S-1/A",
+          "detail": "Registration filing or amendment.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1317685/000162828025042998/0001628280-25-042998-index.html",
+          "accession": "0001628280-25-042998"
+        }
+      ],
+      "latest": "2026-12-09",
+      "groups": {
+        "registration": 4,
+        "effect": 2,
+        "prospectus": 4
+      },
+      "records": 10
+    },
     "AMIX": {
       "counts": {
         "30": 0,
-        "90": 3,
+        "90": 2,
         "365": 9
       },
       "months": [
@@ -1231,7 +1345,7 @@
     },
     "BOXL": {
       "counts": {
-        "30": 4,
+        "30": 3,
         "90": 6,
         "365": 6
       },
@@ -2613,7 +2727,7 @@
     },
     "IMCC": {
       "counts": {
-        "30": 2,
+        "30": 1,
         "90": 5,
         "365": 6
       },
@@ -3253,7 +3367,7 @@
     },
     "MEDS": {
       "counts": {
-        "30": 5,
+        "30": 4,
         "90": 6,
         "365": 7
       },
@@ -5021,9 +5135,9 @@
     },
     "WFF": {
       "counts": {
-        "30": 0,
-        "90": 2,
-        "365": 5
+        "30": 1,
+        "90": 3,
+        "365": 6
       },
       "months": [
         {
@@ -5037,9 +5151,24 @@
         {
           "month": "2026-10",
           "count": 2
+        },
+        {
+          "month": "2026-12",
+          "count": 1
         }
       ],
       "recent": [
+        {
+          "id": "1980210:0001213900-26-127865:prospectus",
+          "cik": 1980210,
+          "ticker": "WFF",
+          "date": "2026-12-09",
+          "group": "prospectus",
+          "form": "424B5",
+          "detail": "Prospectus filing; not proof of a completed offering.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026127865/0001213900-26-127865-index.html",
+          "accession": "0001213900-26-127865"
+        },
         {
           "id": "1980210:0001213900-26-113145:prospectus",
           "cik": 1980210,
@@ -5096,19 +5225,19 @@
           "accession": "0001213900-26-063548"
         }
       ],
-      "latest": "2026-10-28",
+      "latest": "2026-12-09",
       "groups": {
         "registration": 1,
         "effect": 1,
-        "prospectus": 3
+        "prospectus": 4
       },
-      "records": 5
+      "records": 6
     },
     "WHLR": {
       "counts": {
-        "30": 17,
-        "90": 23,
-        "365": 23
+        "30": 20,
+        "90": 26,
+        "365": 26
       },
       "months": [
         {
@@ -5117,10 +5246,43 @@
         },
         {
           "month": "2026-12",
-          "count": 3
+          "count": 6
         }
       ],
       "recent": [
+        {
+          "id": "1527541:0001527541-26-000491:prospectus",
+          "cik": 1527541,
+          "ticker": "WHLR",
+          "date": "2026-12-08",
+          "group": "prospectus",
+          "form": "424B3",
+          "detail": "Prospectus filing; not proof of a completed offering.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000491/0001527541-26-000491-index.html",
+          "accession": "0001527541-26-000491"
+        },
+        {
+          "id": "1527541:0001527541-26-000489:prospectus",
+          "cik": 1527541,
+          "ticker": "WHLR",
+          "date": "2026-12-08",
+          "group": "prospectus",
+          "form": "424B3",
+          "detail": "Prospectus filing; not proof of a completed offering.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000489/0001527541-26-000489-index.html",
+          "accession": "0001527541-26-000489"
+        },
+        {
+          "id": "1527541:0001527541-26-000487:prospectus",
+          "cik": 1527541,
+          "ticker": "WHLR",
+          "date": "2026-12-08",
+          "group": "prospectus",
+          "form": "424B3",
+          "detail": "Prospectus filing; not proof of a completed offering.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000487/0001527541-26-000487-index.html",
+          "accession": "0001527541-26-000487"
+        },
         {
           "id": "1527541:0001527541-26-000483:prospectus",
           "cik": 1527541,
@@ -5175,53 +5337,20 @@
           "detail": "Charter amendments filed November 24 specify a one-for-four common-stock reverse split effective November 27, 2026 at 5 p.m. ET. Completion not independently checked after the announcement.",
           "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000473/areversestocksplitnovember.htm",
           "accession": "0001527541-26-000473"
-        },
-        {
-          "id": "1527541:0001527541-26-000473:prospectus",
-          "cik": 1527541,
-          "ticker": "WHLR",
-          "date": "2026-11-24",
-          "group": "prospectus",
-          "form": "424B3",
-          "detail": "Prospectus filing; not proof of a completed offering.",
-          "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000473/0001527541-26-000473-index.html",
-          "accession": "0001527541-26-000473"
-        },
-        {
-          "id": "1527541:0001527541-26-000471:prospectus",
-          "cik": 1527541,
-          "ticker": "WHLR",
-          "date": "2026-11-24",
-          "group": "prospectus",
-          "form": "424B3",
-          "detail": "Prospectus filing; not proof of a completed offering.",
-          "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000471/0001527541-26-000471-index.html",
-          "accession": "0001527541-26-000471"
-        },
-        {
-          "id": "1527541:0001527541-26-000467:prospectus",
-          "cik": 1527541,
-          "ticker": "WHLR",
-          "date": "2026-11-20",
-          "group": "prospectus",
-          "form": "424B3",
-          "detail": "Prospectus filing; not proof of a completed offering.",
-          "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000467/0001527541-26-000467-index.html",
-          "accession": "0001527541-26-000467"
         }
       ],
-      "latest": "2026-12-07",
+      "latest": "2026-12-08",
       "groups": {
-        "prospectus": 22,
+        "prospectus": 25,
         "effect": 1,
         "reverse-split": 1
       },
-      "records": 24
+      "records": 27
     },
     "WXM": {
       "counts": {
         "30": 0,
-        "90": 1,
+        "90": 0,
         "365": 5
       },
       "months": [

@@ -7,7 +7,7 @@
     "ticker": "ADCT",
     "cik": 1771910,
     "company": "ADC Therapeutics SA",
-    "checked_at": "2026-12-08T23:35:50+00:00",
+    "checked_at": "2026-12-11T05:55:05+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001771910.json",
     "shares_history": [
       {
@@ -390,7 +390,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1771910,
-    "checked_at": "2026-12-08T23:35:50+00:00",
+    "checked_at": "2026-12-11T05:55:05+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

@@ -5,8 +5,8 @@
   "company": "Aptevo Therapeutics Inc.",
   "snapshot_checked_at": "2026-12-08T23:36:14+00:00",
   "counts": {
-    "primary": 6,
-    "excerpt": 3,
+    "primary": 7,
+    "excerpt": 2,
     "metadata": 16
   },
   "term_count": 25,
@@ -377,7 +377,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526452737/0001193125-26-452737-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526452737/apvo-20261109.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

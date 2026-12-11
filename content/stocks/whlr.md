@@ -7,7 +7,7 @@
     "ticker": "WHLR",
     "cik": 1527541,
     "company": "Wheeler Real Estate Investment Trust, Inc.",
-    "checked_at": "2026-12-08T14:17:41+00:00",
+    "checked_at": "2026-12-11T05:54:52+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001527541.json",
     "shares_history": [
       {
@@ -96,6 +96,30 @@
       }
     ],
     "filings": [
+      {
+        "form": "424B3",
+        "filed": "2026-12-08",
+        "accession": "0001527541-26-000491",
+        "file_number": "333-298634",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000491/0001527541-26-000491-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000491/aredemptionupdatedecember2.htm"
+      },
+      {
+        "form": "424B3",
+        "filed": "2026-12-08",
+        "accession": "0001527541-26-000489",
+        "file_number": "333-299965",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000489/0001527541-26-000489-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000489/aredemptionupdatedecember2.htm"
+      },
+      {
+        "form": "424B3",
+        "filed": "2026-12-08",
+        "accession": "0001527541-26-000487",
+        "file_number": "333-256699",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000487/0001527541-26-000487-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000487/aredemptionupdatedecember2.htm"
+      },
       {
         "form": "8-K",
         "filed": "2026-12-08",
@@ -271,30 +295,6 @@
         "file_number": "001-35713",
         "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000444/0001527541-26-000444-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000444/whlr-20261117.htm"
-      },
-      {
-        "form": "424B3",
-        "filed": "2026-11-18",
-        "accession": "0001213900-26-121755",
-        "file_number": "333-299965",
-        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000121390026121755/0001213900-26-121755-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1527541/000121390026121755/ea0312718-424b3_wheeler.htm"
-      },
-      {
-        "form": "424B3",
-        "filed": "2026-11-09",
-        "accession": "0001527541-26-000441",
-        "file_number": "333-298634",
-        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000441/0001527541-26-000441-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000441/a8-kexchangenovember32026.htm"
-      },
-      {
-        "form": "424B3",
-        "filed": "2026-11-09",
-        "accession": "0001527541-26-000439",
-        "file_number": "333-296944",
-        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000439/0001527541-26-000439-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000439/a8-kexchangenovember32026.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -317,14 +317,8 @@
     {
       "file_number": "333-299965",
       "status": "Effectiveness notice observed; current applicability unverified",
-      "latest_date": "2026-12-07",
+      "latest_date": "2026-12-08",
       "events": [
-        {
-          "form": "424B3",
-          "filed": "2026-11-18",
-          "accession": "0001213900-26-121755",
-          "url": "https://www.sec.gov/Archives/edgar/data/1527541/000121390026121755/0001213900-26-121755-index.html"
-        },
         {
           "form": "EFFECT",
           "filed": "2026-11-18",
@@ -354,20 +348,20 @@
           "filed": "2026-12-07",
           "accession": "0001527541-26-000481",
           "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000481/0001527541-26-000481-index.html"
+        },
+        {
+          "form": "424B3",
+          "filed": "2026-12-08",
+          "accession": "0001527541-26-000489",
+          "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000489/0001527541-26-000489-index.html"
         }
       ]
     },
     {
       "file_number": "333-298634",
       "status": "No registration or effectiveness notice in captured window",
-      "latest_date": "2026-12-07",
+      "latest_date": "2026-12-08",
       "events": [
-        {
-          "form": "424B3",
-          "filed": "2026-11-09",
-          "accession": "0001527541-26-000441",
-          "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000441/0001527541-26-000441-index.html"
-        },
         {
           "form": "424B3",
           "filed": "2026-11-18",
@@ -397,13 +391,19 @@
           "filed": "2026-12-07",
           "accession": "0001527541-26-000483",
           "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000483/0001527541-26-000483-index.html"
+        },
+        {
+          "form": "424B3",
+          "filed": "2026-12-08",
+          "accession": "0001527541-26-000491",
+          "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000491/0001527541-26-000491-index.html"
         }
       ]
     },
     {
       "file_number": "333-256699",
       "status": "No registration or effectiveness notice in captured window",
-      "latest_date": "2026-12-07",
+      "latest_date": "2026-12-08",
       "events": [
         {
           "form": "424B3",
@@ -434,6 +434,12 @@
           "filed": "2026-12-07",
           "accession": "0001527541-26-000479",
           "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000479/0001527541-26-000479-index.html"
+        },
+        {
+          "form": "424B3",
+          "filed": "2026-12-08",
+          "accession": "0001527541-26-000487",
+          "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000487/0001527541-26-000487-index.html"
         }
       ]
     },
@@ -442,12 +448,6 @@
       "status": "No registration or effectiveness notice in captured window",
       "latest_date": "2026-11-18",
       "events": [
-        {
-          "form": "424B3",
-          "filed": "2026-11-09",
-          "accession": "0001527541-26-000439",
-          "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000439/0001527541-26-000439-index.html"
-        },
         {
           "form": "424B3",
           "filed": "2026-11-18",
@@ -460,7 +460,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1527541,
-    "checked_at": "2026-12-08T14:17:41+00:00",
+    "checked_at": "2026-12-11T05:54:52+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -894,6 +894,78 @@
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-12-08",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000491/aredemptionupdatedecember2.htm",
+        "accession": "0001527541-26-000491",
+        "file_number": "333-298634",
+        "hits": [
+          {
+            "excerpt": "on which registered Common Stock, $0.01 par value per share WHLR Nasdaq Capital Market Series B Preferred Stock WHLRP Nasdaq Capital Market Series D Cumulative Convertible Preferred Stock WHLRD Nasdaq Capital Market 7.00% Subordinated Convertible Notes due 2031 WHLRL Nasdaq Capital Market Item 3.02 Unregistered Sales of Equity Securities On December 2, 2026, Wheeler Real Estate Investment Trust, Inc. (the “C",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ital Market Series B Preferred Stock WHLRP Nasdaq Capital Market Series D Cumulative Convertible Preferred Stock WHLRD Nasdaq Capital Market 7.00% Subordinated Convertible Notes due 2031 WHLRL Nasdaq Capital Market Item 3.02 Unregistered Sales of Equity Securities On December 2, 2026, Wheeler Real Estate Investment Trust, Inc. (the “Company”) agreed to issue an aggregate amount of 1,251,310 shares of its",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-12-08",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000491/aredemptionupdatedecember2.htm",
+        "accession": "0001527541-26-000491",
+        "file_number": "333-298634",
+        "hits": [
+          {
+            "excerpt": "of up to 710,466 shares of Series B Preferred Stock, without par value (the “ Series B Preferred Stock ”), of Wheeler Real Estate Investment Trust, Inc. by the selling stockholders identified in the Prospectus. Terms used but not defined in this Prospectus Supplement have the meanings ascribed to them in the Prospectus. We have attached to this Prospectus Supplement our Current Report on Form 8-K filed on D",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-12-08",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000489/aredemptionupdatedecember2.htm",
+        "accession": "0001527541-26-000489",
+        "file_number": "333-299965",
+        "hits": [
+          {
+            "excerpt": "on which registered Common Stock, $0.01 par value per share WHLR Nasdaq Capital Market Series B Preferred Stock WHLRP Nasdaq Capital Market Series D Cumulative Convertible Preferred Stock WHLRD Nasdaq Capital Market 7.00% Subordinated Convertible Notes due 2031 WHLRL Nasdaq Capital Market Item 3.02 Unregistered Sales of Equity Securities On December 2, 2026, Wheeler Real Estate Investment Trust, Inc. (the “C",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ital Market Series B Preferred Stock WHLRP Nasdaq Capital Market Series D Cumulative Convertible Preferred Stock WHLRD Nasdaq Capital Market 7.00% Subordinated Convertible Notes due 2031 WHLRL Nasdaq Capital Market Item 3.02 Unregistered Sales of Equity Securities On December 2, 2026, Wheeler Real Estate Investment Trust, Inc. (the “Company”) agreed to issue an aggregate amount of 1,251,310 shares of its",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-12-08",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000487/aredemptionupdatedecember2.htm",
+        "accession": "0001527541-26-000487",
+        "file_number": "333-256699",
+        "hits": [
+          {
+            "excerpt": "pectus ”), relating to the issuance from time to time by Wheeler Real Estate Investment Trust, Inc. of our Series B Preferred Stock and our Series D Cumulative Convertible Preferred Stock as interest payment on our 7.00% Subordinated Convertible Notes due 2031. Terms used but not defined in this Prospectus Supplement have the meanings ascribed to them in the Prospectus. We have attached to this Prospectus Su",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "te Investment Trust, Inc. of our Series B Preferred Stock and our Series D Cumulative Convertible Preferred Stock as interest payment on our 7.00% Subordinated Convertible Notes due 2031. Terms used but not defined in this Prospectus Supplement have the meanings ascribed to them in the Prospectus. We have attached to this Prospectus Supplement our Current Report on Form 8-K filed on December 8, 2026. The",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "Convertible securities",
@@ -1538,7 +1610,7 @@
         ]
       }
     ],
-    "document_count": 11
+    "document_count": 14
   },
   "reviewed_context": [
     {

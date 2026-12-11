@@ -5,9 +5,9 @@
   "company": "Ocean Power Technologies, Inc.",
   "snapshot_checked_at": "2026-12-08T23:36:21+00:00",
   "counts": {
-    "primary": 7,
+    "primary": 8,
     "excerpt": 1,
-    "metadata": 18
+    "metadata": 17
   },
   "term_count": 3,
   "topics": [
@@ -241,9 +241,14 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226048802/0001493152-26-048802-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226048802/form8-k.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "Convertible securities",
+          "excerpt": "ation, valuation and accounting for complex and/or non-routine transactions, including transactions related to revenue recognition and convertible debt agreements. Specifically, the Company did not design and maintain effective controls to ensure that complex and/or non-routine transactions were appropriately identified, evaluated, valued"
+        }
+      ],
       "amounts": []
     },
     {

@@ -5,11 +5,11 @@
   "company": "BIOVIE INC.",
   "snapshot_checked_at": "2026-12-10T03:08:10+00:00",
   "counts": {
-    "primary": 7,
-    "excerpt": 2,
+    "primary": 8,
+    "excerpt": 1,
     "metadata": 17
   },
-  "term_count": 12,
+  "term_count": 13,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -209,14 +209,21 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000460/0001520138-26-000460-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000460/bivi-20261105_8k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [
         {
-          "kind": "offering price",
-          "price": "1.60",
+          "kind": "exercise price",
+          "price": "0.0001",
           "unit": "share",
-          "match": "offering price of $1.60 per Share",
-          "excerpt": "ing (the “ Registered Direct Offering ”), (i) 960,000 shares (the “ Shares ”) of the Company’s Class A common stock, par value $0.0001 per share (the “ Common Stock ”), at an offering price of $1.60 per Share, and (ii) in lieu of Sha"
+          "match": "exercise price of $0.0001 per share",
+          "excerpt": "enses payable by the Company. The Company intends to use the net proceeds from the Offering for working capital and general corporate purposes. Each Pre-Funded Warrant has an exercise price of $0.0001 per share, is immediately exercisable and may be exercised at any time until all of the Pre-Funded Warrants are exercised in full. Eac"
+        },
+        {
+          "kind": "exercise price",
+          "price": "1.70",
+          "unit": "share",
+          "match": "exercise price of $1.70 per share",
+          "excerpt": "price of $0.0001 per share, is immediately exercisable and may be exercised at any time until all of the Pre-Funded Warrants are exercised in full. Each Common Warrant has an exercise price of $1.70 per share, will be exercisable beginning on the six-month anniversary of the date of issuance (the “ Initial Exercise Date ”) and will"
         }
       ],
       "topics": [
@@ -226,7 +233,7 @@
         },
         {
           "topic": "Offering",
-          "excerpt": "Purchase Agreement ”) with an institutional investor (the “ Purchaser ”), pursuant to which the Company agreed to issue and sell, in a registered direct offering (the “ Registered Direct Offering ”), (i) 960,000 shares (the “ Shares ”) of the Company’s Class A common stock, par value $0.0001 per share (the “ Common Stock ”), at an offering price of"
+          "excerpt": "Exchange Act. ☐ Item 1.01 Entry Into a Material Definitive Agreement On November 3, 2026, BioVie Inc. (the “ Company ”) entered into a securities purchase agreement (the “ Purchase Agreement ”) with an institutional investor (the “ Purchaser ”), pursuant to which the Company agreed to issue and sell, in a registered direct offering (the “ Registered Di"
         },
         {
           "topic": "Resale",

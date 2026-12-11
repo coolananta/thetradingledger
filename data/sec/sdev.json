@@ -2,7 +2,7 @@
   "ticker": "SDEV",
   "cik": 1389545,
   "company": "Stablecoin Development Corp",
-  "checked_at": "2026-12-08T23:36:08+00:00",
+  "checked_at": "2026-12-11T05:55:23+00:00",
   "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001389545.json",
   "shares_history": [
     {
@@ -91,6 +91,14 @@
     }
   ],
   "filings": [
+    {
+      "form": "8-K",
+      "filed": "2026-12-09",
+      "accession": "0001437749-26-039264",
+      "file_number": "001-33678",
+      "url": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926039264/0001437749-26-039264-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926039264/sdev20261207_8k.htm"
+    },
     {
       "form": "EFFECT",
       "filed": "2026-11-23",
@@ -287,14 +295,6 @@
       "file_number": "001-33678",
       "url": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926011312/0001437749-26-011312-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926011312/nby20260402_8k.htm"
-    },
-    {
-      "form": "8-K",
-      "filed": "2026-04-01",
-      "accession": "0001437749-26-010902",
-      "file_number": "001-33678",
-      "url": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926010902/0001437749-26-010902-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926010902/nby20260401_8k.htm"
     }
   ],
   "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."

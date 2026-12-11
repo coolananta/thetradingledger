@@ -1,7 +1,7 @@
 {
   "ticker": "DCOY",
   "cik": 1615219,
-  "snapshot": "2026-12-08T23:36:00+00:00",
+  "snapshot": "2026-12-11T05:55:15+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
@@ -18,6 +18,14 @@
           "form": "424B3",
           "coverage": "primary",
           "excerpt": "e Warrants, which we intend to use, for working capital and general corporate purposes. See “Use of Proceeds.” Terms of the Pre-Funded Warrants Each Pre-Funded Warrant has an exercise price of $0.0001 per share, is immediately exercisable and may be exercised at any time until exercised in full, subject to the beneficial ownership li",
+          "match": "exercise price of $0.0001 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526286737/dcoy-20260626.htm",
+          "filed": "2026-06-29",
+          "form": "8-K",
+          "coverage": "primary",
+          "excerpt": "d, from and after the Effectiveness Date, an “at-the-market” offering facility with the Placement Agent (as defined below). Pre-Funded Warrants Each Pre-Funded Warrant has an exercise price of $0.0001 per share, is exercisable at any time on or after its date of issuance and will not expire until exercised in full. A holder of Pre-Fu",
           "match": "exercise price of $0.0001 per share"
         }
       ]
@@ -82,6 +90,14 @@
           "form": "424B3",
           "coverage": "primary",
           "excerpt": "Securities Purchase Agreement with the Purchaser for the Private Placement, which closed on June 29, 2026. At the closing, we agreed to issue and sell to the Purchaser, at a purchase price of $5.91 per share, an aggregate of 592,217 shares of common stock or, at the Purchaser’s election to the extent its purchase would otherwise c",
+          "match": "purchase price of $5.91 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526286737/dcoy-20260626.htm",
+          "filed": "2026-06-29",
+          "form": "8-K",
+          "coverage": "primary",
+          "excerpt": "ate”), subject to the satisfaction of customary closing conditions. Pursuant to the Securities Purchase Agreement, the Company agreed to issue and sell to the Purchaser, at a purchase price of $5.91 per share (the “Per Share Purchase Price”), (i) an aggregate of 592,217 shares (the “Shares”) of the Company’s common stock, par value",
           "match": "purchase price of $5.91 per share"
         }
       ]

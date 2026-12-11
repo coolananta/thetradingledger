@@ -7,7 +7,7 @@
     "ticker": "GOVX",
     "cik": 832489,
     "company": "GeoVax Labs, Inc.",
-    "checked_at": "2026-12-08T14:17:50+00:00",
+    "checked_at": "2026-12-11T05:55:02+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000832489.json",
     "shares_history": [
       {
@@ -96,6 +96,14 @@
       }
     ],
     "filings": [
+      {
+        "form": "8-K",
+        "filed": "2026-12-10",
+        "accession": "0001185185-26-005942",
+        "file_number": "001-39563",
+        "url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005942/0001185185-26-005942-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005942/govx8k121026.htm"
+      },
       {
         "form": "424B4",
         "filed": "2026-12-07",
@@ -291,14 +299,6 @@
         "file_number": "001-39563",
         "url": "https://www.sec.gov/Archives/edgar/data/832489/000143774926017809/0001437749-26-017809-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/832489/000143774926017809/govx20260519_8k.htm"
-      },
-      {
-        "form": "8-K",
-        "filed": "2026-05-14",
-        "accession": "0001437749-26-017070",
-        "file_number": "001-39563",
-        "url": "https://www.sec.gov/Archives/edgar/data/832489/000143774926017070/0001437749-26-017070-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/832489/000143774926017070/govx20260513_8k.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -379,7 +379,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 832489,
-    "checked_at": "2026-12-08T14:17:50+00:00",
+    "checked_at": "2026-12-11T05:55:02+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -957,6 +957,30 @@
     },
     "events": [
       {
+        "filed": "2026-12-10",
+        "form": "8-K",
+        "accession": "0001185185-26-005942",
+        "url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005942/govx8k121026.htm",
+        "items": [
+          {
+            "code": "1.01",
+            "label": "Entry into a material definitive agreement"
+          },
+          {
+            "code": "7.01",
+            "label": "Regulation FD disclosure"
+          },
+          {
+            "code": "8.01",
+            "label": "Other events"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
         "filed": "2026-11-30",
         "form": "8-K",
         "accession": "0001185185-26-005675",
@@ -1207,25 +1231,47 @@
             "label": "Financial statements and exhibits"
           }
         ]
-      },
-      {
-        "filed": "2026-05-14",
-        "form": "8-K",
-        "accession": "0001437749-26-017070",
-        "url": "https://www.sec.gov/Archives/edgar/data/832489/000143774926017070/govx20260513_8k.htm",
-        "items": [
-          {
-            "code": "2.02",
-            "label": "Results of operations and financial condition"
-          },
-          {
-            "code": "9.01",
-            "label": "Financial statements and exhibits"
-          }
-        ]
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-12-10",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005942/govx8k121026.htm",
+        "accession": "0001185185-26-005942",
+        "file_number": "001-39563",
+        "hits": [
+          {
+            "excerpt": "ering (the “Offering”) of (i) 287,552 shares (the “Shares”) of the Company’s common stock, par value $0.001 per share (the “Common Stock”), and (ii) pre-funded warrants (the “Pre-Funded Warrants”) to purchase up to 1,448,653 shares of Common Stock (the “Pre-Funded Warrant Shares”). The public offering price was $3.408 per Share and $3.407 per Pre-Funded Warrant, which is equal to the public offe",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "(i) 287,552 shares (the “Shares”) of the Company’s common stock, par value $0.001 per share (the “Common Stock”), and (ii) pre-funded warrants (the “Pre-Funded Warrants”) to purchase up to 1,448,653 shares of Common Stock (the “Pre-Funded Warrant Shares”). The public offering price was $3.408 per Share and $3.407 per Pre-Funded Warrant, which is equal to the public offering price per Share less",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-12-10",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005942/govx8k121026.htm",
+        "accession": "0001185185-26-005942",
+        "file_number": "001-39563",
+        "hits": [
+          {
+            "excerpt": "reement (the “Underwriting Agreement”) with E.F. Hutton & Co. LLC (the “Underwriter”), as sole book-running manager, relating to a firm commitment underwritten public offering (the “Offering”) of (i) 287,552 shares (the “Shares”) of the Company’s common stock, par value $0.001 per share (the “Common Stock”), and (ii) pre-funded warrants (the “Pre-Funded Warrants”) to purchase up to 1,448,653 shares of",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "mon Stock”), and (ii) pre-funded warrants (the “Pre-Funded Warrants”) to purchase up to 1,448,653 shares of Common Stock (the “Pre-Funded Warrant Shares”). The public offering price was $3.408 per Share and $3.407 per Pre-Funded Warrant, which is equal to the public offering price per Share less the $0.001 per share exercise price of each Pre-Funded Warrant. Under the Underwriting Agreement, the Underw",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "Warrants",
@@ -1740,7 +1786,7 @@
         ]
       }
     ],
-    "document_count": 7
+    "document_count": 8
   },
   "reviewed_context": [],
   "seo_noindex": true

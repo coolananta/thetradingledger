@@ -1,5 +1,37 @@
 [
   {
+    "ticker": "GOVX",
+    "date": "2026-12-10",
+    "kind": "Warrants",
+    "detail": "ering (the “Offering”) of (i) 287,552 shares (the “Shares”) of the Company’s common stock, par value $0.001 per share (the “Common Stock”), and (ii) pre-funded warrants (the “Pre-Funded Warrants”) to purchase up to 1,448,653 shares of Common Stock (the “Pre-Funded Warrant Shares”). The public offering price was $3.408 per Share and $3.407 per Pre-Funded Warrant, which is equal to the public offe",
+    "source": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005942/govx8k121026.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "WFF",
+    "date": "2026-12-09",
+    "kind": "Warrants",
+    "detail": "Unit consisting of (i) one ordinary share of the Company with a par value of $0.00625 per share (each, an “Ordinary Share”) or in lieu thereof, one pre-funded warrant (each, a “Pre-Funded Warrant”) to purchase one Ordinary Share at an exercise price of $0.001 per share, and (ii) one warrant (each, a “Warrant” and, collectively with the Ordinary Shares, the Pre-Funded Warrants and the Ordinary",
+    "source": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026128052/ea0314947-6k_wfhold.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "WFF",
+    "date": "2026-12-09",
+    "kind": "Warrants",
+    "detail": "Up to 8,000,000 Units and 8,000,000 additional Units (for the Additional Allocation), each consisting of one Ordinary Share, or, in lieu thereof, a Pre-Funded Warrant, and one Warrant to purchase one Ordinary Share Up to 8,000,000 Ordinary Shares included in the Units, and additional 8,000,000 Ordinary Shares (for the Additional Allocation) Up to 8,000,000 Pre-Funded Warrants, and additional 8",
+    "source": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026127865/ea0314946-424b5_wfholding.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "ALH",
+    "date": "2026-12-09",
+    "kind": "Warrants",
+    "detail": "chase. In computing the number of shares beneficially owned by a selling stockholder and their percentage ownership, shares of common stock subject to options, warrants or other rights held by such selling stockholder that are currently exercisable or will become exercisable within 60 days of December 4, 2026 are considered outstanding. The selling stockholder listed below has sole voting and in",
+    "source": "https://www.sec.gov/Archives/edgar/data/1317685/000110465926135656/tm2631340d5_424b7.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
     "ticker": "VEEA",
     "date": "2026-12-08",
     "kind": "Warrants",
@@ -21,6 +53,14 @@
     "kind": "Warrants",
     "detail": "e Amount of Registration Fee Fees to Be Paid Equity Common Stock, par value $0.001 per share (2)(3) 457(o) - $ - $ 5,000,000 0.00008700 $ 435 Equity Pre-Funded Warrants to purchase shares of Common Stock (3)(4) Other - - - - Equity Common Stock issuable upon exercise of the Pre-Funded Warrants (2)(3) 457(o) - - - - Equity Common Warrants to purchase shares of Common Stock (4) Other - - Equity Co",
     "source": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013243/nexalintech_ex107.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "MEDS",
+    "date": "2026-12-08",
+    "kind": "Warrants",
+    "detail": "icable law. The Company must apply 100% of the first available proceeds of any Financing, as broadly defined in the Note to include debt and equity financings, warrant exercises, asset sales, and other transactions resulting in cash proceeds to the Company or a subsidiary, to repay the Note in full, subject to an exception for disclosed, reasonable and customary third-party closing costs necess",
+    "source": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226055851/form8-k.htm",
     "evidence": "Unreviewed text match"
   },
   {
@@ -77,6 +117,14 @@
     "kind": "Warrants",
     "detail": "4 Filed Pursuant to Rule 424(b)(4) Registration Nos. 333-299807 and 333-300445 PROSPECTUS GEOVAX LABS, INC. 287,552 Shares of Common Stock 1,448,653 Pre-Funded Warrants to Purchase up to 1,448,653 Shares of Common Stock 1,448,653 Shares of Common Stock Underlying the Pre-Funded Warrants We are offering 287,552 shares (the “Shares”) of common stock, par value $0.001 per share (the “Common Stock”)",
     "source": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005817/govx424b4120726.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "ALH",
+    "date": "2026-12-07",
+    "kind": "Warrants",
+    "detail": "chase. In computing the number of shares beneficially owned by a selling stockholder and their percentage ownership, shares of common stock subject to options, warrants or other rights held by such selling stockholder that are currently exercisable or will become exercisable within 60 days of December 4, 2026 are considered outstanding. The selling stockholder listed below has sole voting and in",
+    "source": "https://www.sec.gov/Archives/edgar/data/1317685/000110465926135283/tm2631340d2_424b7.htm",
     "evidence": "Unreviewed text match"
   },
   {
@@ -808,6 +856,14 @@
     "evidence": "Unreviewed text match"
   },
   {
+    "ticker": "ALH",
+    "date": "2026-11-10",
+    "kind": "Warrants",
+    "detail": "911 $ ( 498,910 ) $ 31,527 $ ( 1,752 ) $ ( 277,328 ) Net income — — — 81,159 — 81,159 Foreign currency translation adjustment — — — — 59,155 59,155 Exercise of warrants 453 ( 453 ) — — — — Exercise of stock options and taxes paid for net share settlement 17 ( 1,954 ) — — — ( 1,937 ) Exercise of stock options 10 5,662 — — — 5,672 Repurchase of common stock — — ( 6,205 ) — — ( 6,205 ) Issuance of",
+    "source": "https://www.sec.gov/Archives/edgar/data/1317685/000162828026072698/all-20260930.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
     "ticker": "SEAT",
     "date": "2026-11-09",
     "kind": "Warrants",
@@ -1485,6 +1541,14 @@
     "kind": "Warrants",
     "detail": "bol Name of each exchange on which registered Common Stock, par value $0.00001 per share BFRG The Nasdaq Stock Market LLC (The Nasdaq Capital Market) Tradeable Warrants BFRGW The Nasdaq Stock Market LLC (The Nasdaq Capital Market) Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 12b-2 of the Exchange Act. Emerging growth company x If an emerging grow",
     "source": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026058143/bfrg-20260818.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "ALH",
+    "date": "2026-08-19",
+    "kind": "Warrants",
+    "detail": "beneficial owner of all securities that such security holder has the right to acquire within 60 days after such date through (1) the exercise of any option or warrant, (2) the conversion of a security, (3) the power to revoke a trust, discretionary account or similar arrangement or (4) the automatic termination of a trust, discretionary account or similar arrangement. Except as otherwise indic",
+    "source": "https://www.sec.gov/Archives/edgar/data/1317685/000110465926098828/tm2613541-7_424b4.htm",
     "evidence": "Unreviewed text match"
   },
   {

@@ -2,7 +2,7 @@
   "ticker": "GOVX",
   "cik": 832489,
   "company": "GeoVax Labs, Inc.",
-  "checked_at": "2026-12-08T14:17:50+00:00",
+  "checked_at": "2026-12-11T05:55:02+00:00",
   "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000832489.json",
   "shares_history": [
     {
@@ -91,6 +91,14 @@
     }
   ],
   "filings": [
+    {
+      "form": "8-K",
+      "filed": "2026-12-10",
+      "accession": "0001185185-26-005942",
+      "file_number": "001-39563",
+      "url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005942/0001185185-26-005942-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005942/govx8k121026.htm"
+    },
     {
       "form": "424B4",
       "filed": "2026-12-07",
@@ -286,14 +294,6 @@
       "file_number": "001-39563",
       "url": "https://www.sec.gov/Archives/edgar/data/832489/000143774926017809/0001437749-26-017809-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/832489/000143774926017809/govx20260519_8k.htm"
-    },
-    {
-      "form": "8-K",
-      "filed": "2026-05-14",
-      "accession": "0001437749-26-017070",
-      "file_number": "001-39563",
-      "url": "https://www.sec.gov/Archives/edgar/data/832489/000143774926017070/0001437749-26-017070-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/832489/000143774926017070/govx20260513_8k.htm"
     }
   ],
   "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."

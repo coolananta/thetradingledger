@@ -3,13 +3,13 @@
   "ticker": "WFF",
   "cik": 1980210,
   "company": "WF Holding Ltd",
-  "snapshot_checked_at": "2026-12-08T23:36:04+00:00",
+  "snapshot_checked_at": "2026-12-11T05:55:19+00:00",
   "counts": {
-    "primary": 6,
+    "primary": 8,
     "excerpt": 1,
     "metadata": 18
   },
-  "term_count": 5,
+  "term_count": 8,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -19,9 +19,104 @@
     "Reverse split",
     "Warrants"
   ],
-  "latest_evidence": "2026-10-28",
+  "latest_evidence": "2026-12-09",
   "amount_count": 0,
   "records": [
+    {
+      "accession": "0001213900-26-128052",
+      "filed": "2026-12-09",
+      "form": "6-K",
+      "file_number": "001-42566",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026128052/0001213900-26-128052-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026128052/ea0314947-6k_wfhold.htm",
+      "stage": "Current report",
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.001",
+          "unit": "share",
+          "match": "exercise price of $0.001 per share",
+          "excerpt": "h a par value of $0.00625 per share (each, an “Ordinary Share”) or in lieu thereof, one pre-funded warrant (each, a “Pre-Funded Warrant”) to purchase one Ordinary Share at an exercise price of $0.001 per share, and (ii) one warrant (each, a “Warrant” and, collectively with the Ordinary Shares, the Pre-Funded Warrants and the Ordinar"
+        },
+        {
+          "kind": "exercise price",
+          "price": "1.00",
+          "unit": "share",
+          "match": "exercise price of $1.00 per Ordinary Share",
+          "excerpt": "at a purchase price of $1.00 per Unit (or $0.999 per Unit including a Pre-Funded Warrant) in a registered direct offering (such offering, the “Offering”). Each Warrant has an exercise price of $1.00 per Ordinary Share, is exercisable immediately upon issuance and will expire on December 8, 2027. The Warrants include provisions for cashless"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "stor until the date that is forty-five (45) calendar days following the initial closing date, and not to enter into or utilize any new at-the-market offering, equity line of credit or similar facility during such period without the consent of investors holding a majority in interest of the Securities. In addition, the Company’s directors, office"
+        },
+        {
+          "topic": "Equity line",
+          "excerpt": "y variable rate transaction. The Company has also agreed to suspend all additional advances, drawdowns and issuances under its standby equity purchase agreement, dated July 30, 2026, with an institutional investor until the date that is forty-five (45) calendar days following the initial closing date, and not to enter into or utilize any new at-the"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "ne ordinary share of the Company with a par value of $0.00625 per share (each, an “Ordinary Share”) or in lieu thereof, one pre-funded warrant (each, a “Pre-Funded Warrant”) to purchase one Ordinary Share at an exercise price of $0.001 per share, and (ii) one warrant (each, a “Warrant” and, collectively with the Ordinary Shares, t"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "F. Form 20-F ☒ Form 40-F ☐ Information contained in this report On December 8, 2026, WF Holding Limited (the “Company”) entered into a securities purchase agreement (the “Purchase Agreement”) with certain investors in connection with a registered direct offering for the offer and sale of 8,000,000 units (each, a “Unit”), with each Unit consisting of (i"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001213900-26-127865",
+      "filed": "2026-12-09",
+      "form": "424B5",
+      "file_number": "333-296397",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026127865/0001213900-26-127865-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026127865/ea0314946-424b5_wfholding.htm",
+      "stage": "Prospectus filing",
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.001",
+          "unit": "share",
+          "match": "exercise price of $0.001 per Ordinary Share",
+          "excerpt": "he Ordinary Shares underlying the Pre-Funded Warrants has been substantially prepaid. The purchase price of each Pre-Funded Warrant equals the offering price less the nominal exercise price of $0.001 per Ordinary Share. The Pre-Funded Warrants are intended to provide investors with an alternative means of investing in this offering while lim"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "nt). We have also agreed to suspend all additional advances, drawdowns and issuances under the SEPA, and not to effect sales under any at-the-market offering or similar financing facility, until forty-five (45) calendar days following the initial closing date of this Offering, without the prior written consent of purchasers holding a majority in"
+        },
+        {
+          "topic": "Equity line",
+          "excerpt": "al basis; and ● on a pro forma basis, to give effect to (i) the issuance of 128,047,152 Ordinary Shares in connection with the Standby Equity Purchase Agreement dated July 30, 2026; (ii) the issuance of 120,000,000 Ordinary Shares in connection with the Securities Purchase Agreement dated October 14, 2026 and (iii) the 1-for-25 share consolidation"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "d 8,000,000 additional Units (for the Additional Allocation), each consisting of one Ordinary Share, or, in lieu thereof, a Pre-Funded Warrant, and one Warrant to purchase one Ordinary Share Up to 8,000,000 Ordinary Shares included in the Units, and additional 8,000,000 Ordinary Shares (for the Additional Allocation) Up to 8,000,0"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "e applicable prospectus supplement, as trustee. Debt securities, whether senior, senior subordinated or subordinated, may be issued as convertible debt securities or exchangeable debt securities. We have summarized the general features of the debt securities to be governed by the indenture in this prospectus and the form of indenture has b"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "to certain investors pursuant to this prospectus supplement and the accompanying prospectus (the “Offering”). Pursuant to that certain securities purchase agreement (the “Securities Purchase Agreement”) dated December 8, 2026 by and between us and the investors named therein, the purchase price for each Unit is $1.00. Pursuant to the Securities Purchas"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "writer within the meaning of Section 2(a)(11) of the Securities Act, and any commissions received by it and any profit realized on the resale of the securities sold by it while acting as principal might be deemed to be underwriting discounts or commissions under the Securities Act. As an underwriter, the Placement Agent would be req"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "are. We previously received a notification from Nasdaq in October 2025 regarding a minimum bid price deficiency and effected a 1-for-5 reverse share split in April 2026. In addition, to maintain a listing on the Nasdaq Capital Market, we must satisfy minimum financial and other continued listing requirements and standards, including those reg"
+        }
+      ],
+      "amounts": []
+    },
     {
       "accession": "0001213900-26-113160",
       "filed": "2026-10-28",

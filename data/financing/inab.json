@@ -3,11 +3,11 @@
   "ticker": "INAB",
   "cik": 1740279,
   "company": "IN8BIO, INC.",
-  "snapshot_checked_at": "2026-12-08T23:35:58+00:00",
+  "snapshot_checked_at": "2026-12-11T05:55:13+00:00",
   "counts": {
-    "primary": 7,
+    "primary": 8,
     "excerpt": 0,
-    "metadata": 18
+    "metadata": 17
   },
   "term_count": 15,
   "topics": [
@@ -327,9 +327,14 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526212128/0001193125-26-212128-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526212128/inab-20260507.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "26 Plan; and • revise the Annual Share Increase to provide that common stock issuable upon settlement of any of outstanding pre-funded warrants be added to the total number of shares of common stock that are issued and outstanding as of each December 31st to which the formula will be applied for purposes of calculating the annual i"
+        }
+      ],
       "amounts": []
     },
     {

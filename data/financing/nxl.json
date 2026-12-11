@@ -5,8 +5,8 @@
   "company": "Nexalin Technology, Inc.",
   "snapshot_checked_at": "2026-12-10T03:08:16+00:00",
   "counts": {
-    "primary": 7,
-    "excerpt": 2,
+    "primary": 8,
+    "excerpt": 1,
     "metadata": 18
   },
   "term_count": 6,
@@ -258,7 +258,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626010495/0001829126-26-010495-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626010495/nexalintec_8k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

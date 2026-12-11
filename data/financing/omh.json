@@ -5,8 +5,8 @@
   "company": "Ohmyswift Ltd",
   "snapshot_checked_at": "2026-12-08T23:36:16+00:00",
   "counts": {
-    "primary": 7,
-    "excerpt": 2,
+    "primary": 8,
+    "excerpt": 1,
     "metadata": 16
   },
   "term_count": 2,
@@ -146,7 +146,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026112280/0001213900-26-112280-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026112280/ea0309627-6k_ohmyhome.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

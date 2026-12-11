@@ -5,8 +5,8 @@
   "company": "Autonomix Medical, Inc.",
   "snapshot_checked_at": "2026-12-08T23:36:32+00:00",
   "counts": {
-    "primary": 7,
-    "excerpt": 1,
+    "primary": 8,
+    "excerpt": 0,
     "metadata": 17
   },
   "term_count": 8,
@@ -170,7 +170,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926030505/0001437749-26-030505-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926030505/amix20260914_8k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

@@ -7,7 +7,7 @@
     "ticker": "IBRX",
     "cik": 1326110,
     "company": "ImmunityBio, Inc.",
-    "checked_at": "2026-12-08T14:17:35+00:00",
+    "checked_at": "2026-12-11T05:54:46+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326110.json",
     "shares_history": [
       {
@@ -325,7 +325,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1326110,
-    "checked_at": "2026-12-08T14:17:35+00:00",
+    "checked_at": "2026-12-11T05:54:46+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

@@ -5,8 +5,8 @@
   "company": "WF International Ltd.",
   "snapshot_checked_at": "2026-12-10T03:07:59+00:00",
   "counts": {
-    "primary": 6,
-    "excerpt": 2,
+    "primary": 7,
+    "excerpt": 1,
     "metadata": 17
   },
   "term_count": 8,
@@ -122,14 +122,14 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001112/0001731122-26-001112-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001112/e7877_6-k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [
         {
           "kind": "offering price",
           "price": "1.50",
           "unit": "share",
           "match": "offering price of $1.50 per share",
-          "excerpt": "and issue to the Purchasers, in a registered direct offering (the “ Offering ”), 111,333 ordinary shares, par value $0.00001 per share, of the Company (the “ Shares ”), at an offering price of $1.50 per share. The Offering is expected to close on August 21, 2026. The Shares are offered and"
+          "excerpt": "and issue to the Purchasers, in a registered direct offering (the “ Offering ”), 111,333 ordinary shares, par value $0.00001 per share, of the Company (the “ Shares ”), at an offering price of $1.50 per share. The Offering is expected to close on August 21, 2026. The Shares are offered and sold pursuant to the Company’s shelf regis"
         }
       ],
       "topics": [

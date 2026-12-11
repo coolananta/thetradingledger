@@ -5,11 +5,11 @@
   "company": "CID Holdco, Inc.",
   "snapshot_checked_at": "2026-12-10T03:07:39+00:00",
   "counts": {
-    "primary": 7,
+    "primary": 8,
     "excerpt": 1,
-    "metadata": 17
+    "metadata": 16
   },
-  "term_count": 15,
+  "term_count": 17,
   "topics": [
     "Convertible securities",
     "Equity line",
@@ -335,9 +335,45 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026100595/0001213900-26-100595-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026100595/ea0305699-8k_cidhold.htm",
       "stage": "Current report",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "287.50",
+          "unit": "share",
+          "match": "exercise price of $287.50 per share",
+          "excerpt": "each exchange on which registered Common Stock, par value of $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share* DAICW The Nasdaq Stock Market LLC * Reflects giving effect to the reverse stock split as of 4:01 p.m. Eastern Time on May 2"
+        },
+        {
+          "kind": "conversion price",
+          "price": "0.386",
+          "unit": "share",
+          "match": "Conversion Price of $0.386 per share",
+          "excerpt": ".41 of accrued and unpaid interest and $30,000.00 of attorney’s fees and costs, totaling $1,086,785.29, into 2,815,506 shares of Common Stock (the “ Conversion Shares ”) at a Conversion Price of $0.386 per share, as set forth in the Notice of Conversion dated September 15, 2026. In full and complete discharge of all obligations of the"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Equity line",
+          "excerpt": "nd prior to the issuance of shares of Common Stock upon conversion of the Series C Preferred or the H Capital Note, or pursuant to any equity line of credit entered into in connection with the Closing, in each case to the extent such issuances exceed applicable Nasdaq limitations. Stockholder approval is not a condition to Closing and is target"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "ding Symbol(s) Name of each exchange on which registered Common Stock, par value of $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share* DAICW The Nasdaq Stock Market LLC * Reflects giving effect to the reverse stock split as of 4:01 p"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "the “Acquisition” ). BladeRanger holds 100% of Envoy’s outstanding capital stock. Blink Charging Co. ( “Blink” ) holds a $12.5 million convertible note in Envoy that will convert into 20% of Envoy’s equity prior to closing. Valuation and Consideration . Under the terms of the Term Sheet, at the closing of the Acquisition (the “ Closing ”),"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "n 4(a)(2) of the Securities Act and/or Rule 506 of Regulation D promulgated thereunder, as transactions by an issuer not involving any public offering. Each recipient of such securities represented that it is an “accredited investor” as defined in Rule 501(a) of Regulation D and that the securities are being acquired for investment purpos"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "one share of Common Stock at an exercise price of $287.50 per share* DAICW The Nasdaq Stock Market LLC * Reflects giving effect to the reverse stock split as of 4:01 p.m. Eastern Time on May 29, 2026 as described in the 8-K filed by CID HoldCo, Inc. with the Securities and Exchange Commission on May 28, 2026. Indicate by check mark whether th"
+        }
+      ],
       "amounts": []
     },
     {

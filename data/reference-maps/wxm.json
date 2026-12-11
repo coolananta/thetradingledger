@@ -32,8 +32,8 @@
           "source": "https://www.sec.gov/Archives/edgar/data/1979610/000173112226001112/e7877_6-k.htm",
           "filed": "2026-08-20",
           "form": "6-K",
-          "coverage": "excerpt",
-          "excerpt": "and issue to the Purchasers, in a registered direct offering (the “ Offering ”), 111,333 ordinary shares, par value $0.00001 per share, of the Company (the “ Shares ”), at an offering price of $1.50 per share. The Offering is expected to close on August 21, 2026. The Shares are offered and",
+          "coverage": "primary",
+          "excerpt": "and issue to the Purchasers, in a registered direct offering (the “ Offering ”), 111,333 ordinary shares, par value $0.00001 per share, of the Company (the “ Shares ”), at an offering price of $1.50 per share. The Offering is expected to close on August 21, 2026. The Shares are offered and sold pursuant to the Company’s shelf regis",
           "match": "offering price of $1.50 per share"
         }
       ]

@@ -5,9 +5,9 @@
   "company": "Senti Biosciences Holdings, Inc.",
   "snapshot_checked_at": "2026-12-10T03:07:47+00:00",
   "counts": {
-    "primary": 6,
+    "primary": 7,
     "excerpt": 1,
-    "metadata": 18
+    "metadata": 17
   },
   "term_count": 4,
   "topics": [
@@ -184,9 +184,22 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1854270/000114036126040772/0001140361-26-040772-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1854270/000114036126040772/ef20084208_8k.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "ne CVR per share of Company Common Stock held as of such date. In addition, holders of Company Stock Options, Company RSUs and Company Warrants (each as defined below) are also entitled to receive CVRs, as described below. The CVRs and the possibility of receiving any payment pursuant to the CVRs are highly speculative and subject"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "em 1.02 Termination of a Material Definitive Agreement On the Closing Date, the Company notified all holders of Midco’s Senior Secured Convertible Notes (the “Notes”) that it requiring the exchange (the “Exchange”) of all outstanding Notes for shares of Company Common Stock pursuant to the terms of the Notes. In connection with the Equity C"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "he “Securities Act”), in reliance on the exemptions provided by Section 4(a)(2) of the Securities Act as a transaction not involving a public offering and Rule 506 promulgated under the Securities Act as a sale to one accredited investor, and in reliance on similar exemptions under applicable state laws. Pursuant to the terms of the Equit"
+        }
+      ],
       "amounts": []
     },
     {

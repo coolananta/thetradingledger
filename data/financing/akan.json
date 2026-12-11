@@ -3,9 +3,9 @@
   "ticker": "AKAN",
   "cik": 1888014,
   "company": "AKANDA CORP.",
-  "snapshot_checked_at": "2026-12-08T14:17:34+00:00",
+  "snapshot_checked_at": "2026-12-11T05:54:44+00:00",
   "counts": {
-    "primary": 7,
+    "primary": 8,
     "excerpt": 2,
     "metadata": 18
   },
@@ -20,6 +20,24 @@
   "latest_evidence": "2026-12-08",
   "amount_count": 15,
   "records": [
+    {
+      "accession": "0001213900-26-127720",
+      "filed": "2026-12-08",
+      "form": "6-K",
+      "file_number": "001-41324",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026127720/0001213900-26-127720-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026127720/ea0314874-6k_akanda.htm",
+      "stage": "Current report",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Offering",
+          "excerpt": "December 8, 2026, Akanda Corp. (the “Company”) issued a press release announcing the closing of its previously announced underwritten public offering (the “Offering”), a copy of which is furnished herewith as Exhibit 99.1 to this Report on Form 6-K. Univest Securities, LLC (“Univest”) acted as the underwriter in connection with the Offer"
+        }
+      ],
+      "amounts": []
+    },
     {
       "accession": "0001213900-26-127410",
       "filed": "2026-12-08",

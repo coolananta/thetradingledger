@@ -7,7 +7,7 @@
     "ticker": "SDEV",
     "cik": 1389545,
     "company": "Stablecoin Development Corp",
-    "checked_at": "2026-12-08T23:36:08+00:00",
+    "checked_at": "2026-12-11T05:55:23+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001389545.json",
     "shares_history": [
       {
@@ -96,6 +96,14 @@
       }
     ],
     "filings": [
+      {
+        "form": "8-K",
+        "filed": "2026-12-09",
+        "accession": "0001437749-26-039264",
+        "file_number": "001-33678",
+        "url": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926039264/0001437749-26-039264-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926039264/sdev20261207_8k.htm"
+      },
       {
         "form": "EFFECT",
         "filed": "2026-11-23",
@@ -292,14 +300,6 @@
         "file_number": "001-33678",
         "url": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926011312/0001437749-26-011312-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926011312/nby20260402_8k.htm"
-      },
-      {
-        "form": "8-K",
-        "filed": "2026-04-01",
-        "accession": "0001437749-26-010902",
-        "file_number": "001-33678",
-        "url": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926010902/0001437749-26-010902-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926010902/nby20260401_8k.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -380,7 +380,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1389545,
-    "checked_at": "2026-12-08T23:36:08+00:00",
+    "checked_at": "2026-12-11T05:55:23+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -967,6 +967,30 @@
     },
     "events": [
       {
+        "filed": "2026-12-09",
+        "form": "8-K",
+        "accession": "0001437749-26-039264",
+        "url": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926039264/sdev20261207_8k.htm",
+        "items": [
+          {
+            "code": "5.03",
+            "label": "Amendments to charter or bylaws"
+          },
+          {
+            "code": "7.01",
+            "label": "Regulation FD disclosure"
+          },
+          {
+            "code": "8.01",
+            "label": "Other events"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
         "filed": "2026-11-17",
         "form": "8-K",
         "accession": "0001437749-26-037420",
@@ -1175,26 +1199,6 @@
           {
             "code": "2.02",
             "label": "Results of operations and financial condition"
-          },
-          {
-            "code": "9.01",
-            "label": "Financial statements and exhibits"
-          }
-        ]
-      },
-      {
-        "filed": "2026-04-01",
-        "form": "8-K",
-        "accession": "0001437749-26-010902",
-        "url": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926010902/nby20260401_8k.htm",
-        "items": [
-          {
-            "code": "5.02",
-            "label": "Departure or appointment of directors/officers"
-          },
-          {
-            "code": "5.03",
-            "label": "Amendments to charter or bylaws"
           },
           {
             "code": "9.01",
@@ -1532,7 +1536,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "reviewed_context": [],
   "seo_noindex": true

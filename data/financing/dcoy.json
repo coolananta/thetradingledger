@@ -3,13 +3,13 @@
   "ticker": "DCOY",
   "cik": 1615219,
   "company": "Decoy Therapeutics Inc.",
-  "snapshot_checked_at": "2026-12-08T23:36:00+00:00",
+  "snapshot_checked_at": "2026-12-11T05:55:15+00:00",
   "counts": {
-    "primary": 7,
+    "primary": 8,
     "excerpt": 1,
-    "metadata": 17
+    "metadata": 16
   },
-  "term_count": 7,
+  "term_count": 9,
   "topics": [
     "ATM",
     "Convertible securities",
@@ -430,9 +430,41 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526286737/0001193125-26-286737-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526286737/dcoy-20260626.htm",
       "stage": "Current report",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "purchase price",
+          "price": "5.91",
+          "unit": "share",
+          "match": "purchase price of $5.91 per share",
+          "excerpt": "ate”), subject to the satisfaction of customary closing conditions. Pursuant to the Securities Purchase Agreement, the Company agreed to issue and sell to the Purchaser, at a purchase price of $5.91 per share (the “Per Share Purchase Price”), (i) an aggregate of 592,217 shares (the “Shares”) of the Company’s common stock, par value"
+        },
+        {
+          "kind": "exercise price",
+          "price": "0.0001",
+          "unit": "share",
+          "match": "exercise price of $0.0001 per share",
+          "excerpt": "d, from and after the Effectiveness Date, an “at-the-market” offering facility with the Placement Agent (as defined below). Pre-Funded Warrants Each Pre-Funded Warrant has an exercise price of $0.0001 per share, is exercisable at any time on or after its date of issuance and will not expire until exercised in full. A holder of Pre-Fu"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Equity line",
+          "excerpt": "ion (as defined in the Securities Purchase Agreement), subject to certain exceptions, including issuances under the Company’s existing equity line of credit and, from and after the Effectiveness Date, an “at-the-market” offering facility with the Placement Agent (as defined below). Pre-Funded Warrants Each Pre-Funded Warrant has an exercise pri"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "of the Purchaser whose purchase would otherwise cause it to exceed the Beneficial Ownership Limitation (as defined below), pre-funded warrants in lieu thereof (the “Pre-Funded Warrants”), and (ii) accompanying milestone-based Series A common warrants (the “Series A Warrants”), Series B common warrants (the “Series B Warrants”) and"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 1.01. Entry into a Material Definitive Agreement. Securities Purchase Agreement On June 26, 2026, Decoy Therapeutics Inc., a Delaware corporation (the “Company”), entered into a Securities Purchase Agreement (the “Securities Purchase Agreement”) with an institutional a"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "Company agreed to prepare and file with the U.S. Securities and Exchange Commission (the “SEC”) a registration statement covering the resale of the Shares and the shares of Common Stock issuable upon exercise of the Pre-Funded Warrants and the Milestone Warrants (the “Registrable Securities”). The Company is required to file the in"
+        }
+      ],
       "amounts": []
     },
     {

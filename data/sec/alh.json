@@ -1,0 +1,251 @@
+{
+  "ticker": "ALH",
+  "cik": 1317685,
+  "company": "Alliance Laundry Holdings Inc.",
+  "checked_at": "2026-12-11T05:54:39+00:00",
+  "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001317685.json",
+  "shares_history": [
+    {
+      "asof": "2025-11-11",
+      "filed": "2025-11-13",
+      "shares": 197400201,
+      "accession": "0001317685-25-000023",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000131768525000023/0001317685-25-000023-index.html"
+    },
+    {
+      "asof": "2026-03-06",
+      "filed": "2026-03-13",
+      "shares": 197944735,
+      "accession": "0001317685-26-000011",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000131768526000011/0001317685-26-000011-index.html"
+    },
+    {
+      "asof": "2026-05-07",
+      "filed": "2026-05-12",
+      "shares": 198608652,
+      "accession": "0001317685-26-000015",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000131768526000015/0001317685-26-000015-index.html"
+    },
+    {
+      "asof": "2026-08-06",
+      "filed": "2026-08-13",
+      "shares": 198769096,
+      "accession": "0001628280-26-056784",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000162828026056784/0001628280-26-056784-index.html"
+    },
+    {
+      "asof": "2026-11-05",
+      "filed": "2026-11-10",
+      "shares": 196450076,
+      "accession": "0001628280-26-072698",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000162828026072698/0001628280-26-072698-index.html"
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filed": "2026-12-09",
+      "accession": "0001628280-26-078200",
+      "file_number": "001-42897",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000162828026078200/0001628280-26-078200-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000162828026078200/all-20261207.htm"
+    },
+    {
+      "form": "424B7",
+      "filed": "2026-12-09",
+      "accession": "0001104659-26-135656",
+      "file_number": "333-300456",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000110465926135656/0001104659-26-135656-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000110465926135656/tm2631340d5_424b7.htm"
+    },
+    {
+      "form": "424B7",
+      "filed": "2026-12-07",
+      "accession": "0001104659-26-135283",
+      "file_number": "333-300456",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000110465926135283/0001104659-26-135283-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000110465926135283/tm2631340d2_424b7.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-11-10",
+      "accession": "0001628280-26-072698",
+      "file_number": "001-42897",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000162828026072698/0001628280-26-072698-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000162828026072698/all-20260930.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-11-10",
+      "accession": "0001628280-26-072509",
+      "file_number": "001-42897",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000162828026072509/0001628280-26-072509-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000162828026072509/all-20261110.htm"
+    },
+    {
+      "form": "424B4",
+      "filed": "2026-08-19",
+      "accession": "0001104659-26-098828",
+      "file_number": "333-298370",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000110465926098828/0001104659-26-098828-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000110465926098828/tm2613541-7_424b4.htm"
+    },
+    {
+      "form": "EFFECT",
+      "filed": "2026-08-18",
+      "accession": "9999999995-26-002703",
+      "file_number": "333-298370",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/999999999526002703/9999999995-26-002703-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/999999999526002703/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+      "form": "S-1",
+      "filed": "2026-08-17",
+      "accession": "0001104659-26-097534",
+      "file_number": "333-298370",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000110465926097534/0001104659-26-097534-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000110465926097534/tm2613541d3_ex-filingfees.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/1317685/999999999526002703/9999999995-26-002703-index.html"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-08-13",
+      "accession": "0001628280-26-056784",
+      "file_number": "001-42897",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000162828026056784/0001628280-26-056784-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000162828026056784/all-20260630.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-08-13",
+      "accession": "0001628280-26-056465",
+      "file_number": "001-42897",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000162828026056465/0001628280-26-056465-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000162828026056465/all-20260813.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-06-29",
+      "accession": "0001317685-26-000020",
+      "file_number": "001-42897",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000131768526000020/0001317685-26-000020-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000131768526000020/all-20260629.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-06-15",
+      "accession": "0001628280-26-043168",
+      "file_number": "001-42897",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000162828026043168/0001628280-26-043168-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000162828026043168/all-20260611.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-06-02",
+      "accession": "0001317685-26-000018",
+      "file_number": "001-42897",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000131768526000018/0001317685-26-000018-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000131768526000018/all-20260602.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-05-12",
+      "accession": "0001628280-26-033885",
+      "file_number": "001-42897",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000162828026033885/0001628280-26-033885-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000162828026033885/all-20260512.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-05-12",
+      "accession": "0001317685-26-000015",
+      "file_number": "001-42897",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000131768526000015/0001317685-26-000015-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000131768526000015/all-20260331.htm"
+    },
+    {
+      "form": "10-K",
+      "filed": "2026-03-13",
+      "accession": "0001317685-26-000011",
+      "file_number": "001-42897",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000131768526000011/0001317685-26-000011-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000131768526000011/all-20251231.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-03-12",
+      "accession": "0001317685-26-000006",
+      "file_number": "001-42897",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000131768526000006/0001317685-26-000006-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000131768526000006/all-20260312.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2025-11-13",
+      "accession": "0001317685-25-000023",
+      "file_number": "001-42897",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000131768525000023/0001317685-25-000023-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000131768525000023/all-20250930.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2025-11-13",
+      "accession": "0001317685-25-000020",
+      "file_number": "001-42897",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000131768525000020/0001317685-25-000020-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000131768525000020/all-20251113.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2025-10-10",
+      "accession": "0001628280-25-044802",
+      "file_number": "001-42897",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000162828025044802/0001628280-25-044802-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000162828025044802/all-20251008.htm"
+    },
+    {
+      "form": "424B4",
+      "filed": "2025-10-09",
+      "accession": "0001628280-25-044698",
+      "file_number": "333-290217",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000162828025044698/0001628280-25-044698-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000162828025044698/alliancelaundryholdingsinc.htm"
+    },
+    {
+      "form": "EFFECT",
+      "filed": "2025-09-30",
+      "accession": "9999999995-25-003229",
+      "file_number": "333-290217",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/999999999525003229/9999999995-25-003229-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/999999999525003229/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+      "form": "S-1/A",
+      "filed": "2025-09-29",
+      "accession": "0001628280-25-042998",
+      "file_number": "333-290217",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000162828025042998/0001628280-25-042998-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000162828025042998/alliancefilingfees.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/1317685/999999999525003229/9999999995-25-003229-index.html"
+    },
+    {
+      "form": "S-1/A",
+      "filed": "2025-09-19",
+      "accession": "0001628280-25-042181",
+      "file_number": "333-290217",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000162828025042181/0001628280-25-042181-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000162828025042181/alliancelaundryholdingsinc.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/1317685/999999999525003229/9999999995-25-003229-index.html"
+    },
+    {
+      "form": "S-1",
+      "filed": "2025-09-12",
+      "accession": "0001317685-25-000013",
+      "file_number": "333-290217",
+      "url": "https://www.sec.gov/Archives/edgar/data/1317685/000131768525000013/0001317685-25-000013-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1317685/000131768525000013/alliancefilingfees.htm",
+      "effect_notice": "https://www.sec.gov/Archives/edgar/data/1317685/999999999525003229/9999999995-25-003229-index.html"
+    }
+  ],
+  "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
+}

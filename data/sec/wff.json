@@ -2,7 +2,7 @@
   "ticker": "WFF",
   "cik": 1980210,
   "company": "WF Holding Ltd",
-  "checked_at": "2026-12-08T23:36:04+00:00",
+  "checked_at": "2026-12-11T05:55:19+00:00",
   "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001980210.json",
   "shares_history": [
     {
@@ -21,6 +21,22 @@
     }
   ],
   "filings": [
+    {
+      "form": "6-K",
+      "filed": "2026-12-09",
+      "accession": "0001213900-26-128052",
+      "file_number": "001-42566",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026128052/0001213900-26-128052-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026128052/ea0314947-6k_wfhold.htm"
+    },
+    {
+      "form": "424B5",
+      "filed": "2026-12-09",
+      "accession": "0001213900-26-127865",
+      "file_number": "333-296397",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026127865/0001213900-26-127865-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026127865/ea0314946-424b5_wfholding.htm"
+    },
     {
       "form": "6-K",
       "filed": "2026-10-28",
@@ -205,22 +221,6 @@
       "file_number": "001-42566",
       "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390025124599/0001213900-25-124599-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390025124599/ea0270351-6k_wfhold.htm"
-    },
-    {
-      "form": "6-K",
-      "filed": "2025-10-30",
-      "accession": "0001213900-25-104135",
-      "file_number": "001-42566",
-      "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390025104135/0001213900-25-104135-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390025104135/ea0263202-6k_wfhold.htm"
-    },
-    {
-      "form": "6-K",
-      "filed": "2025-05-07",
-      "accession": "0001213900-25-040644",
-      "file_number": "001-42566",
-      "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390025040644/0001213900-25-040644-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1980210/000121390025040644/ea0241267-6k_wfholding.htm"
     }
   ],
   "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."

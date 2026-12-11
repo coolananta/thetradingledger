@@ -3,10 +3,10 @@
   "ticker": "LASE",
   "cik": 1807887,
   "company": "LASE Corp.",
-  "snapshot_checked_at": "2026-12-08T23:36:10+00:00",
+  "snapshot_checked_at": "2026-12-11T05:55:25+00:00",
   "counts": {
-    "primary": 7,
-    "excerpt": 1,
+    "primary": 8,
+    "excerpt": 0,
     "metadata": 17
   },
   "term_count": 15,
@@ -197,7 +197,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226047691/0001493152-26-047691-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226047691/form8-k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

@@ -5,8 +5,8 @@
   "company": "Dare Bioscience, Inc.",
   "snapshot_checked_at": "2026-12-08T23:36:29+00:00",
   "counts": {
-    "primary": 7,
-    "excerpt": 1,
+    "primary": 8,
+    "excerpt": 0,
     "metadata": 17
   },
   "term_count": 10,
@@ -181,7 +181,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226045275/0001493152-26-045275-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226045275/form8-k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

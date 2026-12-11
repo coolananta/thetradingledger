@@ -2,7 +2,7 @@
   "ticker": "MEDS",
   "cik": 2030763,
   "company": "DataMeds AI, Inc.",
-  "checked_at": "2026-12-08T14:17:43+00:00",
+  "checked_at": "2026-12-11T05:54:54+00:00",
   "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002030763.json",
   "shares_history": [
     {
@@ -63,6 +63,14 @@
     }
   ],
   "filings": [
+    {
+      "form": "8-K",
+      "filed": "2026-12-08",
+      "accession": "0001493152-26-055851",
+      "file_number": "001-42530",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226055851/0001493152-26-055851-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226055851/form8-k.htm"
+    },
     {
       "form": "8-K",
       "filed": "2026-12-02",
@@ -257,15 +265,6 @@
       "file_number": "001-42530",
       "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226038475/0001493152-26-038475-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226038475/form8-k.htm"
-    },
-    {
-      "form": "S-1",
-      "filed": "2026-08-07",
-      "accession": "0001493152-26-036665",
-      "file_number": "333-298154",
-      "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226036665/0001493152-26-036665-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226036665/forms-1.htm",
-      "effect_notice": "https://www.sec.gov/Archives/edgar/data/2030763/999999999526003651/9999999995-26-003651-index.html"
     }
   ],
   "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."

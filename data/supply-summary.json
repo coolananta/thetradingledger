@@ -2,16 +2,16 @@
   "offerings": {
     "title": "Equity offering tracker",
     "description": "Reviewed equity offering terms and prospectus or registration filing records; a filing is not proof of completed issuance.",
-    "count": 440,
-    "issuers": 58,
-    "verified": 271,
-    "recent": 64,
+    "count": 457,
+    "issuers": 59,
+    "verified": 279,
+    "recent": 65,
     "indexable": true
   },
   "atm": {
     "title": "ATM and equity line tracker",
     "description": "Reviewed at-the-market and equity-line disclosures, plus explicitly unreviewed text matches for further research.",
-    "count": 98,
+    "count": 103,
     "issuers": 37,
     "verified": 2,
     "recent": 2,
@@ -20,8 +20,8 @@
   "warrants": {
     "title": "Warrant reference prices",
     "description": "Source-reviewed warrant terms and stated exercise prices; amounts are not necessarily outstanding today.",
-    "count": 210,
-    "issuers": 55,
+    "count": 218,
+    "issuers": 56,
     "verified": 4,
     "recent": 0,
     "indexable": false
@@ -29,16 +29,16 @@
   "effect": {
     "title": "SEC EFFECT tracker",
     "description": "SEC notices of effectiveness by exact filing number, not evidence that shares were sold.",
-    "count": 91,
-    "issuers": 51,
-    "verified": 91,
+    "count": 93,
+    "issuers": 52,
+    "verified": 93,
     "recent": 26,
     "indexable": true
   },
   "reverse-splits": {
     "title": "Reverse split tracker",
     "description": "Source-reviewed split announcements and completed events, plus unreviewed document matches.",
-    "count": 127,
+    "count": 128,
     "issuers": 47,
     "verified": 3,
     "recent": 1,
@@ -47,16 +47,16 @@
   "share-expansion": {
     "title": "Reported share-count changes",
     "description": "Compare the two latest dated outstanding-share observations; raw reporting bases may differ because of splits or restatements. Not float or actual issuance.",
-    "count": 58,
-    "issuers": 58,
-    "verified": 58,
-    "recent": 23,
+    "count": 59,
+    "issuers": 59,
+    "verified": 59,
+    "recent": 18,
     "indexable": true
   },
   "convertibles": {
     "title": "Convertible financing tracker",
     "description": "Reviewed conversion terms and unreviewed disclosure leads; proposed terms are not commitments.",
-    "count": 122,
+    "count": 126,
     "issuers": 51,
     "verified": 1,
     "recent": 1,

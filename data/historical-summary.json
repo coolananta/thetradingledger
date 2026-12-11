@@ -1,15 +1,15 @@
 {
   "counts": {
-    "effect": 97,
-    "prospectus": 143,
-    "registration": 134,
+    "effect": 99,
+    "prospectus": 151,
+    "registration": 138,
     "offering": 4,
     "reverse-split": 3,
     "warrant": 3,
     "convertible": 1,
     "atm": 1
   },
-  "total": 386,
+  "total": 400,
   "groups": {
     "effect": "Effectiveness notices",
     "prospectus": "Prospectus filings",
@@ -20,8 +20,30 @@
     "convertible": "Reviewed convertible disclosures",
     "atm": "Reviewed ATM/equity-line disclosures"
   },
-  "issuers": 56,
+  "issuers": 57,
   "latest": [
+    {
+      "id": "1980210:0001213900-26-127865:prospectus",
+      "cik": 1980210,
+      "ticker": "WFF",
+      "date": "2026-12-09",
+      "group": "prospectus",
+      "form": "424B5",
+      "detail": "Prospectus filing; not proof of a completed offering.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026127865/0001213900-26-127865-index.html",
+      "accession": "0001213900-26-127865"
+    },
+    {
+      "id": "1317685:0001104659-26-135656:prospectus",
+      "cik": 1317685,
+      "ticker": "ALH",
+      "date": "2026-12-09",
+      "group": "prospectus",
+      "form": "424B7",
+      "detail": "Prospectus filing; not proof of a completed offering.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1317685/000110465926135656/0001104659-26-135656-index.html",
+      "accession": "0001104659-26-135656"
+    },
     {
       "id": "318306:0001493152-26-055862:prospectus",
       "cik": 318306,
@@ -43,6 +65,39 @@
       "detail": "Prospectus filing; not proof of a completed offering.",
       "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026127410/0001213900-26-127410-index.html",
       "accession": "0001213900-26-127410"
+    },
+    {
+      "id": "1527541:0001527541-26-000491:prospectus",
+      "cik": 1527541,
+      "ticker": "WHLR",
+      "date": "2026-12-08",
+      "group": "prospectus",
+      "form": "424B3",
+      "detail": "Prospectus filing; not proof of a completed offering.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000491/0001527541-26-000491-index.html",
+      "accession": "0001527541-26-000491"
+    },
+    {
+      "id": "1527541:0001527541-26-000489:prospectus",
+      "cik": 1527541,
+      "ticker": "WHLR",
+      "date": "2026-12-08",
+      "group": "prospectus",
+      "form": "424B3",
+      "detail": "Prospectus filing; not proof of a completed offering.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000489/0001527541-26-000489-index.html",
+      "accession": "0001527541-26-000489"
+    },
+    {
+      "id": "1527541:0001527541-26-000487:prospectus",
+      "cik": 1527541,
+      "ticker": "WHLR",
+      "date": "2026-12-08",
+      "group": "prospectus",
+      "form": "424B3",
+      "detail": "Prospectus filing; not proof of a completed offering.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000487/0001527541-26-000487-index.html",
+      "accession": "0001527541-26-000487"
     },
     {
       "id": "1527352:0001829126-26-013243:registration",
@@ -131,64 +186,9 @@
       "detail": "Prospectus filing; not proof of a completed offering.",
       "source": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026127079/0001213900-26-127079-index.html",
       "accession": "0001213900-26-127079"
-    },
-    {
-      "id": "1527541:0001527541-26-000483:prospectus",
-      "cik": 1527541,
-      "ticker": "WHLR",
-      "date": "2026-12-07",
-      "group": "prospectus",
-      "form": "424B3",
-      "detail": "Prospectus filing; not proof of a completed offering.",
-      "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000483/0001527541-26-000483-index.html",
-      "accession": "0001527541-26-000483"
-    },
-    {
-      "id": "1527541:0001527541-26-000481:prospectus",
-      "cik": 1527541,
-      "ticker": "WHLR",
-      "date": "2026-12-07",
-      "group": "prospectus",
-      "form": "424B3",
-      "detail": "Prospectus filing; not proof of a completed offering.",
-      "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000481/0001527541-26-000481-index.html",
-      "accession": "0001527541-26-000481"
-    },
-    {
-      "id": "1527541:0001527541-26-000479:prospectus",
-      "cik": 1527541,
-      "ticker": "WHLR",
-      "date": "2026-12-07",
-      "group": "prospectus",
-      "form": "424B3",
-      "detail": "Prospectus filing; not proof of a completed offering.",
-      "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000479/0001527541-26-000479-index.html",
-      "accession": "0001527541-26-000479"
-    },
-    {
-      "id": "832489:9999999995-26-003714:effect",
-      "cik": 832489,
-      "ticker": "GOVX",
-      "date": "2026-12-04",
-      "group": "effect",
-      "form": "EFFECT",
-      "detail": "Notice of effectiveness; not proof of issuance.",
-      "source": "https://www.sec.gov/Archives/edgar/data/832489/999999999526003714/9999999995-26-003714-index.html",
-      "accession": "9999999995-26-003714"
-    },
-    {
-      "id": "1771910:9999999995-26-003713:effect",
-      "cik": 1771910,
-      "ticker": "ADCT",
-      "date": "2026-12-04",
-      "group": "effect",
-      "form": "EFFECT",
-      "detail": "Notice of effectiveness; not proof of issuance.",
-      "source": "https://www.sec.gov/Archives/edgar/data/1771910/999999999526003713/9999999995-26-003713-index.html",
-      "accession": "9999999995-26-003713"
     }
   ],
   "earliest": "2024-11-14",
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "results": {}
 }
