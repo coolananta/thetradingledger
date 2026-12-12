@@ -616,6 +616,17 @@
     "accession": "0001193125-26-031886"
   },
   {
+    "id": "1810182:0001193125-26-031754:prospectus",
+    "cik": 1810182,
+    "ticker": "ALXO",
+    "date": "2026-01-30",
+    "group": "prospectus",
+    "form": "424B5",
+    "detail": "Prospectus filing; not proof of a completed offering.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526031754/0001193125-26-031754-index.html",
+    "accession": "0001193125-26-031754"
+  },
+  {
     "id": "1855509:0001731122-26-000321:registration",
     "cik": 1855509,
     "ticker": "VEEE",
@@ -1738,6 +1749,17 @@
     "accession": "0001193125-26-305347"
   },
   {
+    "id": "1937891:9999999995-26-002327:effect",
+    "cik": 1937891,
+    "ticker": "AMCI",
+    "date": "2026-07-16",
+    "group": "effect",
+    "form": "EFFECT",
+    "detail": "Notice of effectiveness; not proof of issuance.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/999999999526002327/9999999995-26-002327-index.html",
+    "accession": "9999999995-26-002327"
+  },
+  {
     "id": "1580149:0001520138-26-000276:registration",
     "cik": 1580149,
     "ticker": "BIVI",
@@ -2068,6 +2090,17 @@
     "accession": "0001829126-26-009171"
   },
   {
+    "id": "1937891:0001493152-26-039468:prospectus",
+    "cik": 1937891,
+    "ticker": "AMCI",
+    "date": "2026-08-20",
+    "group": "prospectus",
+    "form": "424B3",
+    "detail": "Prospectus filing; not proof of a completed offering.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226039468/0001493152-26-039468-index.html",
+    "accession": "0001493152-26-039468"
+  },
+  {
     "id": "1979610:0001731122-26-001111:prospectus",
     "cik": 1979610,
     "ticker": "WXM",
@@ -2088,6 +2121,17 @@
     "detail": "Registration filing or amendment.",
     "source": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526361103/0001193125-26-361103-index.html",
     "accession": "0001193125-26-361103"
+  },
+  {
+    "id": "1937891:0001493152-26-039581:prospectus",
+    "cik": 1937891,
+    "ticker": "AMCI",
+    "date": "2026-08-21",
+    "group": "prospectus",
+    "form": "424B3",
+    "detail": "Prospectus filing; not proof of a completed offering.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226039581/0001493152-26-039581-index.html",
+    "accession": "0001493152-26-039581"
   },
   {
     "id": "1907223:0001213900-26-093106:prospectus",
@@ -2464,6 +2508,17 @@
     "accession": "0001213900-26-101201"
   },
   {
+    "id": "1937891:0001493152-26-043257:prospectus",
+    "cik": 1937891,
+    "ticker": "AMCI",
+    "date": "2026-09-18",
+    "group": "prospectus",
+    "form": "424B3",
+    "detail": "Prospectus filing; not proof of a completed offering.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226043257/0001493152-26-043257-index.html",
+    "accession": "0001493152-26-043257"
+  },
+  {
     "id": "1624512:0001213900-26-102276:registration",
     "cik": 1624512,
     "ticker": "BOXL",
@@ -2638,6 +2693,17 @@
     "detail": "Registration filing or amendment.",
     "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026105921/0001213900-26-105921-index.html",
     "accession": "0001213900-26-105921"
+  },
+  {
+    "id": "1937891:0001493152-26-045274:prospectus",
+    "cik": 1937891,
+    "ticker": "AMCI",
+    "date": "2026-10-01",
+    "group": "prospectus",
+    "form": "424B3",
+    "detail": "Prospectus filing; not proof of a completed offering.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226045274/0001493152-26-045274-index.html",
+    "accession": "0001493152-26-045274"
   },
   {
     "id": "1117057:0001213900-26-106502:prospectus",
@@ -2904,6 +2970,17 @@
     "accession": "0001213900-26-110849"
   },
   {
+    "id": "1937891:0001493152-26-047958:registration",
+    "cik": 1937891,
+    "ticker": "AMCI",
+    "date": "2026-10-22",
+    "group": "registration",
+    "form": "S-1",
+    "detail": "Registration filing or amendment.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226047958/0001493152-26-047958-index.html",
+    "accession": "0001493152-26-047958"
+  },
+  {
     "id": "1624512:0001213900-26-111803:registration",
     "cik": 1624512,
     "ticker": "BOXL",
@@ -3014,6 +3091,17 @@
     "accession": "0001493152-26-049637"
   },
   {
+    "id": "1937891:9999999995-26-003411:effect",
+    "cik": 1937891,
+    "ticker": "AMCI",
+    "date": "2026-11-02",
+    "group": "effect",
+    "form": "EFFECT",
+    "detail": "Notice of effectiveness; not proof of issuance.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/999999999526003411/9999999995-26-003411-index.html",
+    "accession": "9999999995-26-003411"
+  },
+  {
     "id": "1712762:0001493152-26-049806:prospectus",
     "cik": 1712762,
     "ticker": "BIAF",
@@ -3078,6 +3166,17 @@
     "detail": "Notice of effectiveness; not proof of issuance.",
     "source": "https://www.sec.gov/Archives/edgar/data/1671502/999999999526003443/9999999995-26-003443-index.html",
     "accession": "9999999995-26-003443"
+  },
+  {
+    "id": "1937891:0001493152-26-049834:prospectus",
+    "cik": 1937891,
+    "ticker": "AMCI",
+    "date": "2026-11-04",
+    "group": "prospectus",
+    "form": "424B3",
+    "detail": "Prospectus filing; not proof of a completed offering.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226049834/0001493152-26-049834-index.html",
+    "accession": "0001493152-26-049834"
   },
   {
     "id": "832489:0001437749-26-034729:registration",
@@ -3419,6 +3518,17 @@
     "detail": "Registration filing or amendment.",
     "source": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926037180/0001437749-26-037180-index.html",
     "accession": "0001437749-26-037180"
+  },
+  {
+    "id": "1937891:0001493152-26-052541:prospectus",
+    "cik": 1937891,
+    "ticker": "AMCI",
+    "date": "2026-11-16",
+    "group": "prospectus",
+    "form": "424B3",
+    "detail": "Prospectus filing; not proof of a completed offering.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226052541/0001493152-26-052541-index.html",
+    "accession": "0001493152-26-052541"
   },
   {
     "id": "1991592:9999999995-26-003547:effect",
@@ -3784,6 +3894,17 @@
     "accession": "0001213900-26-122719"
   },
   {
+    "id": "1937891:0001493152-26-053500:prospectus",
+    "cik": 1937891,
+    "ticker": "AMCI",
+    "date": "2026-11-20",
+    "group": "prospectus",
+    "form": "424B3",
+    "detail": "Prospectus filing; not proof of a completed offering.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226053500/0001493152-26-053500-index.html",
+    "accession": "0001493152-26-053500"
+  },
+  {
     "id": "1326110:0001193125-26-471020:prospectus",
     "cik": 1326110,
     "ticker": "IBRX",
@@ -4114,6 +4235,28 @@
     "accession": "0001213900-26-126046"
   },
   {
+    "id": "1937891:0001493152-26-055028:prospectus",
+    "cik": 1937891,
+    "ticker": "AMCI",
+    "date": "2026-12-02",
+    "group": "prospectus",
+    "form": "424B3",
+    "detail": "Prospectus filing; not proof of a completed offering.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055028/0001493152-26-055028-index.html",
+    "accession": "0001493152-26-055028"
+  },
+  {
+    "id": "1937891:0001493152-26-055029:prospectus",
+    "cik": 1937891,
+    "ticker": "AMCI",
+    "date": "2026-12-02",
+    "group": "prospectus",
+    "form": "424B3",
+    "detail": "Prospectus filing; not proof of a completed offering.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055029/0001493152-26-055029-index.html",
+    "accession": "0001493152-26-055029"
+  },
+  {
     "id": "1066923:9999999995-26-003693:effect",
     "cik": 1066923,
     "ticker": "FTFT",
@@ -4356,6 +4499,28 @@
     "accession": "0001527541-26-000491"
   },
   {
+    "id": "1810182:0001193125-26-491027:prospectus",
+    "cik": 1810182,
+    "ticker": "ALXO",
+    "date": "2026-12-08",
+    "group": "prospectus",
+    "form": "424B5",
+    "detail": "Prospectus filing; not proof of a completed offering.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526491027/0001193125-26-491027-index.html",
+    "accession": "0001193125-26-491027"
+  },
+  {
+    "id": "1875091:9999999995-26-003758:effect",
+    "cik": 1875091,
+    "ticker": "NRSN",
+    "date": "2026-12-08",
+    "group": "effect",
+    "form": "EFFECT",
+    "detail": "Notice of effectiveness; not proof of issuance.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1875091/999999999526003758/9999999995-26-003758-index.html",
+    "accession": "9999999995-26-003758"
+  },
+  {
     "id": "1888014:0001213900-26-127410:prospectus",
     "cik": 1888014,
     "ticker": "AKAN",
@@ -4365,6 +4530,28 @@
     "detail": "Prospectus filing; not proof of a completed offering.",
     "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026127410/0001213900-26-127410-index.html",
     "accession": "0001213900-26-127410"
+  },
+  {
+    "id": "1937891:0001493152-26-055866:prospectus",
+    "cik": 1937891,
+    "ticker": "AMCI",
+    "date": "2026-12-08",
+    "group": "prospectus",
+    "form": "424B3",
+    "detail": "Prospectus filing; not proof of a completed offering.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055866/0001493152-26-055866-index.html",
+    "accession": "0001493152-26-055866"
+  },
+  {
+    "id": "1937891:0001493152-26-055867:prospectus",
+    "cik": 1937891,
+    "ticker": "AMCI",
+    "date": "2026-12-08",
+    "group": "prospectus",
+    "form": "424B3",
+    "detail": "Prospectus filing; not proof of a completed offering.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055867/0001493152-26-055867-index.html",
+    "accession": "0001493152-26-055867"
   },
   {
     "id": "318306:0001493152-26-055862:prospectus",
@@ -4387,6 +4574,17 @@
     "detail": "Prospectus filing; not proof of a completed offering.",
     "source": "https://www.sec.gov/Archives/edgar/data/1317685/000110465926135656/0001104659-26-135656-index.html",
     "accession": "0001104659-26-135656"
+  },
+  {
+    "id": "1875091:9999999995-26-003782:effect",
+    "cik": 1875091,
+    "ticker": "NRSN",
+    "date": "2026-12-09",
+    "group": "effect",
+    "form": "EFFECT",
+    "detail": "Notice of effectiveness; not proof of issuance.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1875091/999999999526003782/9999999995-26-003782-index.html",
+    "accession": "9999999995-26-003782"
   },
   {
     "id": "1980210:0001213900-26-127865:prospectus",

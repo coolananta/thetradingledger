@@ -5,9 +5,9 @@
   "company": "Boxlight Corp",
   "snapshot_checked_at": "2026-12-10T03:08:14+00:00",
   "counts": {
-    "primary": 7,
+    "primary": 8,
     "excerpt": 2,
-    "metadata": 16
+    "metadata": 15
   },
   "term_count": 1,
   "topics": [
@@ -374,9 +374,18 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926030344/0001437749-26-030344-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926030344/boxl20260914_8k.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "Equity line",
+          "excerpt": "yielding approximately $6.6 million in net proceeds (the “Series D Convertible Preferred Stock Financing”), an anticipated $15 million equity line of credit, and a planned $2.9 million debt-to-equity swap. On August 5, 2026, the Company closed Tranche One of the Series D Convertible Preferred Stock Financing, raising $4.8 million, net of fees."
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "its compliance plan, including the completion of a PIPE transaction yielding approximately $6.6 million in net proceeds (the “Series D Convertible Preferred Stock Financing”), an anticipated $15 million equity line of credit, and a planned $2.9 million debt-to-equity swap. On August 5, 2026, the Company closed Tranche One of the Series D Conver"
+        }
+      ],
       "amounts": []
     },
     {

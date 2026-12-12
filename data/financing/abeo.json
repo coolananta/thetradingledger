@@ -5,9 +5,9 @@
   "company": "ABEONA THERAPEUTICS INC.",
   "snapshot_checked_at": "2026-12-10T03:07:54+00:00",
   "counts": {
-    "primary": 8,
+    "primary": 9,
     "excerpt": 0,
-    "metadata": 18
+    "metadata": 17
   },
   "term_count": 9,
   "topics": [
@@ -289,7 +289,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/318306/000149315226037575/0001493152-26-037575-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/318306/000149315226037575/form8-k.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

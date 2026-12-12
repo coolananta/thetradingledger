@@ -476,6 +476,14 @@
     "evidence": "Unreviewed text match"
   },
   {
+    "ticker": "ALXO",
+    "date": "2026-11-16",
+    "kind": "Convertible securities",
+    "detail": "n through September 30, 2026, we have raised an aggregate of $803.5 million to fund our operations, of which $175.1 million were net proceeds from sales of our convertible preferred stock, $5.8 million were net proceeds from borrowings under a term loan, $169.5 million were net proceeds from our initial public offering, $194.9 million were net proceeds from our registered offering in December 2020, $9.3 mill",
+    "source": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/alxo-20260930.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
     "ticker": "HCTI",
     "date": "2026-11-13",
     "kind": "Convertible securities",

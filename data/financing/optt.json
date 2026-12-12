@@ -3,9 +3,9 @@
   "ticker": "OPTT",
   "cik": 1378140,
   "company": "Ocean Power Technologies, Inc.",
-  "snapshot_checked_at": "2026-12-08T23:36:21+00:00",
+  "snapshot_checked_at": "2026-12-12T05:55:21+00:00",
   "counts": {
-    "primary": 8,
+    "primary": 9,
     "excerpt": 1,
     "metadata": 17
   },
@@ -17,9 +17,27 @@
     "Reverse split",
     "Warrants"
   ],
-  "latest_evidence": "2026-12-08",
+  "latest_evidence": "2026-12-09",
   "amount_count": 0,
   "records": [
+    {
+      "accession": "0001493152-26-056002",
+      "filed": "2026-12-09",
+      "form": "8-K/A",
+      "file_number": "001-33417",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226056002/0001493152-26-056002-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226056002/form8-ka.htm",
+      "stage": "Current report",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Reverse split",
+          "excerpt": "ormation in the Original Form 8-K remains unchanged. Item 3.03 Material Modification to Rights of Security Holders. As a result of the Reverse Stock Split, every 6.6 shares of the Company’s issued and outstanding Common Stock will be automatically combined and converted into one (1) share of Common Stock, reducing the number of issued and out"
+        }
+      ],
+      "amounts": []
+    },
     {
       "accession": "0001493152-26-055850",
       "filed": "2026-12-08",

@@ -25,7 +25,7 @@
     "ticker": "GRML",
     "cik": 1907223,
     "company": "Greenland Mines Ltd",
-    "checked_at": "2026-12-08T23:36:37+00:00",
+    "checked_at": "2026-12-12T05:55:33+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001907223.json",
     "shares_history": [
       {
@@ -116,6 +116,14 @@
     "filings": [
       {
         "form": "8-K",
+        "filed": "2026-12-11",
+        "accession": "0001213900-26-128964",
+        "file_number": "001-41340",
+        "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026128964/0001213900-26-128964-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026128964/ea0315281-8k_greenland.htm"
+      },
+      {
+        "form": "8-K",
         "filed": "2026-11-30",
         "accession": "0001213900-26-124956",
         "file_number": "001-41340",
@@ -160,7 +168,7 @@
         "accession": "0001213900-26-112563",
         "file_number": "333-299645",
         "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026112563/0001213900-26-112563-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026112563/ea0309329-s1_greenland.htm",
+        "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026112563/ea030932901ex-fee.htm",
         "effect_notice": "https://www.sec.gov/Archives/edgar/data/1907223/999999999526003424/9999999995-26-003424-index.html"
       },
       {
@@ -306,14 +314,6 @@
         "file_number": "001-41340",
         "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026080649/0001213900-26-080649-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026080649/ea0298948-8k_greenland.htm"
-      },
-      {
-        "form": "8-K",
-        "filed": "2026-07-21",
-        "accession": "0001213900-26-080040",
-        "file_number": "001-41340",
-        "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026080040/0001213900-26-080040-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026080040/ea0298725-8k_greenland.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -395,7 +395,7 @@
   ],
   "profile": {
     "cik": 1907223,
-    "checked_at": "2026-12-08T23:36:37+00:00",
+    "checked_at": "2026-12-12T05:55:33+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -812,6 +812,22 @@
     },
     "events": [
       {
+        "filed": "2026-12-11",
+        "form": "8-K",
+        "accession": "0001213900-26-128964",
+        "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026128964/ea0315281-8k_greenland.htm",
+        "items": [
+          {
+            "code": "1.01",
+            "label": "Entry into a material definitive agreement"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
         "filed": "2026-11-30",
         "form": "8-K",
         "accession": "0001213900-26-124956",
@@ -1042,25 +1058,39 @@
             "label": "Financial statements and exhibits"
           }
         ]
-      },
-      {
-        "filed": "2026-07-21",
-        "form": "8-K",
-        "accession": "0001213900-26-080040",
-        "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026080040/ea0298725-8k_greenland.htm",
-        "items": [
-          {
-            "code": "5.07",
-            "label": "Submission of matters to vote"
-          },
-          {
-            "code": "9.01",
-            "label": "Financial statements and exhibits"
-          }
-        ]
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-12-11",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026128964/ea0315281-8k_greenland.htm",
+        "accession": "0001213900-26-128964",
+        "file_number": "001-41340",
+        "hits": [
+          {
+            "excerpt": "uant to Section 12(b) of the Act: Title of Each Class Trading Symbol(s) Name of Each Exchange on Which Registered Common Stock GRML The Nasdaq Stock Market LLC Warrants GRMLW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchang",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-12-11",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026128964/ea0315281-8k_greenland.htm",
+        "accession": "0001213900-26-128964",
+        "file_number": "001-41340",
+        "hits": [
+          {
+            "excerpt": "addition, neither Mr. Jordan nor Mr. Hawkins has a direct financial interest in the SAFE transaction. Pursuant to the SAFE, upon the consummation of an initial public offering, direct listing, reverse takeover transaction by Tungsten (each, a “Going Public Transaction”) or change of control of Tungsten, the SAFE will automatically convert into common shares of Tungsten at a 50% discount to the per shar",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "Warrants",
@@ -1523,7 +1553,7 @@
         ]
       }
     ],
-    "document_count": 7
+    "document_count": 8
   },
   "reviewed_context": [
     {

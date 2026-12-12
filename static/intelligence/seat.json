@@ -2,7 +2,7 @@
   "ticker": "SEAT",
   "company": "Vivid Seats Inc.",
   "cik": 1856031,
-  "checked_at": "2026-12-08T23:36:24+00:00",
+  "checked_at": "2026-12-12T05:55:23+00:00",
   "shares_history": [
     {
       "asof": "2026-02-28",
@@ -34,6 +34,14 @@
     }
   ],
   "filings": [
+    {
+      "form": "8-K",
+      "filed": "2026-12-11",
+      "accession": "0001193125-26-494647",
+      "file_number": "001-40926",
+      "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526494647/0001193125-26-494647-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526494647/seat-20261208.htm"
+    },
     {
       "form": "8-K",
       "filed": "2026-11-19",
@@ -225,14 +233,6 @@
       "file_number": "001-40926",
       "url": "https://www.sec.gov/Archives/edgar/data/1856031/000095017025038228/0000950170-25-038228-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1856031/000095017025038228/seat-20250312.htm"
-    },
-    {
-      "form": "10-K",
-      "filed": "2025-03-12",
-      "accession": "0000950170-25-037612",
-      "file_number": "001-40926",
-      "url": "https://www.sec.gov/Archives/edgar/data/1856031/000095017025037612/0000950170-25-037612-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1856031/000095017025037612/seat-20241231.htm"
     }
   ],
   "financials": {
@@ -256,6 +256,12 @@
   },
   "registrations": [],
   "filing_items": {
+    "0001193125-26-494647": [
+      {
+        "code": "3.01",
+        "label": "Listing or transfer deficiency notice"
+      }
+    ],
     "0001140361-26-044808": [
       {
         "code": "1.01",
@@ -460,11 +466,37 @@
         "code": "9.01",
         "label": "Financial statements and exhibits"
       }
-    ],
-    "0000950170-25-037612": []
+    ]
   },
   "reviewed": [],
   "documents": [
+    {
+      "form": "8-K",
+      "filed": "2026-12-11",
+      "accession": "0001193125-26-494647",
+      "file_number": "001-40926",
+      "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526494647/0001193125-26-494647-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526494647/seat-20261208.htm",
+      "financing": [
+        {
+          "category": "Warrants",
+          "excerpt": "le of each class Trading Symbol(s) Name of each exchange on which registered Class A common stock, par value $0.0001 per share SEAT The Nasdaq Stock Market LLC Warrants to purchase Class A common stock SEATW The Nasdaq Stock Market LLC* * On October 16, 2026, The Nasdaq Stock Market LLC filed a Form 25 with the Securities and Exchange Commission (the “SEC”) to (i) delist these warrants from the",
+          "qualifiers": []
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "tock Market LLC* * On October 16, 2026, The Nasdaq Stock Market LLC filed a Form 25 with the Securities and Exchange Commission (the “SEC”) to (i) delist these warrants from the Nasdaq Global Select Market, which delisting became effective on October 26, 2026, and (ii) remove these warrants from registration under Section 12(b) of the Securities Exchange Act of 1934, which deregistration will be",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Listing / capital structure",
+          "excerpt": "nded transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. Notice of Non-Compliance On December 8, 2026, Vivid Seats Inc. (the “ Company ”) received a notice (the “ Notice ”) from the Listing Qualifications",
+          "qualifiers": []
+        }
+      ]
+    },
     {
       "form": "8-K",
       "filed": "2026-11-19",

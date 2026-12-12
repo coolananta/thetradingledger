@@ -7,7 +7,7 @@
     "ticker": "NRSN",
     "cik": 1875091,
     "company": "NeuroSense Therapeutics Ltd.",
-    "checked_at": "2026-12-08T23:36:19+00:00",
+    "checked_at": "2026-12-12T05:55:19+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001875091.json",
     "shares_history": [
       {
@@ -41,6 +41,30 @@
     ],
     "filings": [
       {
+        "form": "6-K",
+        "filed": "2026-12-11",
+        "accession": "0001213900-26-128669",
+        "file_number": "001-41084",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026128669/0001213900-26-128669-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026128669/ea0315088-6k_neurosense.htm"
+      },
+      {
+        "form": "EFFECT",
+        "filed": "2026-12-09",
+        "accession": "9999999995-26-003782",
+        "file_number": "333-300379",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/999999999526003782/9999999995-26-003782-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1875091/999999999526003782/xslEFFECTX01/primary_doc.xml"
+      },
+      {
+        "form": "EFFECT",
+        "filed": "2026-12-08",
+        "accession": "9999999995-26-003758",
+        "file_number": "333-273375",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/999999999526003758/9999999995-26-003758-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1875091/999999999526003758/xslEFFECTX01/primary_doc.xml"
+      },
+      {
         "form": "POS AM",
         "filed": "2026-12-02",
         "accession": "0001213900-26-126051",
@@ -54,7 +78,8 @@
         "accession": "0001213900-26-126046",
         "file_number": "333-300379",
         "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/0001213900-26-126046-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/ea0313828-f1_neuro.htm"
+        "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/ea031382801ex-fee.htm",
+        "effect_notice": "https://www.sec.gov/Archives/edgar/data/1875091/999999999526003782/9999999995-26-003782-index.html"
       },
       {
         "form": "6-K",
@@ -190,7 +215,7 @@
         "accession": "0001213900-26-083328",
         "file_number": "333-293060",
         "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026083328/0001213900-26-083328-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026083328/ea0299339-f3a1_neurosense.htm",
+        "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026083328/ea029933901ex-fee.htm",
         "effect_notice": "https://www.sec.gov/Archives/edgar/data/1875091/999999999526002505/9999999995-26-002505-index.html"
       },
       {
@@ -216,30 +241,6 @@
         "file_number": "001-41084",
         "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026071799/0001213900-26-071799-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026071799/ea0295909-6k_neurosense.htm"
-      },
-      {
-        "form": "6-K",
-        "filed": "2026-06-11",
-        "accession": "0001213900-26-067577",
-        "file_number": "001-41084",
-        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026067577/0001213900-26-067577-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026067577/ea0294275-6k_neurosense.htm"
-      },
-      {
-        "form": "6-K",
-        "filed": "2026-06-09",
-        "accession": "0001213900-26-066582",
-        "file_number": "001-41084",
-        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026066582/0001213900-26-066582-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026066582/ea0294098-6k_neurosense.htm"
-      },
-      {
-        "form": "6-K",
-        "filed": "2026-06-08",
-        "accession": "0001213900-26-066077",
-        "file_number": "001-41084",
-        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026066077/0001213900-26-066077-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026066077/ea0293928-6k_neurosense.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -249,27 +250,39 @@
   "registration_timelines": [
     {
       "file_number": "333-300379",
-      "status": "Registration filing observed; effectiveness not established",
-      "latest_date": "2026-12-02",
+      "status": "Effectiveness notice observed; current applicability unverified",
+      "latest_date": "2026-12-09",
       "events": [
         {
           "form": "F-1",
           "filed": "2026-12-02",
           "accession": "0001213900-26-126046",
           "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/0001213900-26-126046-index.html"
+        },
+        {
+          "form": "EFFECT",
+          "filed": "2026-12-09",
+          "accession": "9999999995-26-003782",
+          "url": "https://www.sec.gov/Archives/edgar/data/1875091/999999999526003782/9999999995-26-003782-index.html"
         }
       ]
     },
     {
       "file_number": "333-273375",
-      "status": "No registration or effectiveness notice in captured window",
-      "latest_date": "2026-12-02",
+      "status": "Effectiveness notice observed; current applicability unverified",
+      "latest_date": "2026-12-08",
       "events": [
         {
           "form": "POS AM",
           "filed": "2026-12-02",
           "accession": "0001213900-26-126051",
           "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126051/0001213900-26-126051-index.html"
+        },
+        {
+          "form": "EFFECT",
+          "filed": "2026-12-08",
+          "accession": "9999999995-26-003758",
+          "url": "https://www.sec.gov/Archives/edgar/data/1875091/999999999526003758/9999999995-26-003758-index.html"
         }
       ]
     },
@@ -296,7 +309,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1875091,
-    "checked_at": "2026-12-08T23:36:19+00:00",
+    "checked_at": "2026-12-12T05:55:19+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -589,6 +602,13 @@
     },
     "events": [
       {
+        "filed": "2026-12-11",
+        "form": "6-K",
+        "accession": "0001213900-26-128669",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026128669/ea0315088-6k_neurosense.htm",
+        "items": []
+      },
+      {
         "filed": "2026-12-01",
         "form": "6-K",
         "accession": "0001213900-26-125222",
@@ -713,30 +733,43 @@
         "accession": "0001213900-26-071799",
         "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026071799/ea0295909-6k_neurosense.htm",
         "items": []
-      },
-      {
-        "filed": "2026-06-11",
-        "form": "6-K",
-        "accession": "0001213900-26-067577",
-        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026067577/ea0294275-6k_neurosense.htm",
-        "items": []
-      },
-      {
-        "filed": "2026-06-09",
-        "form": "6-K",
-        "accession": "0001213900-26-066582",
-        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026066582/ea0294098-6k_neurosense.htm",
-        "items": []
-      },
-      {
-        "filed": "2026-06-08",
-        "form": "6-K",
-        "accession": "0001213900-26-066077",
-        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026066077/ea0293928-6k_neurosense.htm",
-        "items": []
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-12-11",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026128669/ea0315088-6k_neurosense.htm",
+        "accession": "0001213900-26-128669",
+        "file_number": "001-41084",
+        "hits": [
+          {
+            "excerpt": "Nasdaq Hearings Panel has confirmed, in response to Silexion’s request of December 4, 2026, that Silexion will be entitled through December 31, 2026 to close a private placement for net proceeds of at least $2.5 million and thereby demonstrate compliance with the stockholders’ equity requirement of Nasdaq Listing Rule 5550(b)(1). The Company received such notice from Silexion on December 10, 2026. The in",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ugh not all forward-looking statements contain these words. Those statements include, without limitation, those related to: the Company’s ability to complete a private placement or other equity financing resulting in gross proceeds of at least $3 million by December 31, 2026; the Company’s ability to demonstrate compliance with the stockholders’ equity requirement under Nasdaq Listing Rule 5550(b)(1) by",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-12-11",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026128669/ea0315088-6k_neurosense.htm",
+        "accession": "0001213900-26-128669",
+        "file_number": "001-41084",
+        "hits": [
+          {
+            "excerpt": "Nasdaq Hearings Panel has confirmed, in response to Silexion’s request of December 4, 2026, that Silexion will be entitled through December 31, 2026 to close a private placement for net proceeds of at least $2.5 million and thereby demonstrate compliance with the stockholders’ equity requirement of Nasdaq Listing Rule 5550(b)(1). The Company received such notice from Silexion on December 10, 2026. The in",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "ATM",
@@ -1033,7 +1066,7 @@
         ]
       }
     ],
-    "document_count": 7
+    "document_count": 8
   },
   "reviewed_context": [],
   "seo_noindex": true

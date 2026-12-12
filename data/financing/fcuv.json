@@ -5,9 +5,9 @@
   "company": "FOCUS UNIVERSAL INC.",
   "snapshot_checked_at": "2026-12-11T05:55:04+00:00",
   "counts": {
-    "primary": 8,
+    "primary": 9,
     "excerpt": 1,
-    "metadata": 16
+    "metadata": 15
   },
   "term_count": 2,
   "topics": [
@@ -312,7 +312,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1590418/000168316826003231/0001683168-26-003231-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1590418/000168316826003231/focus_8k.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

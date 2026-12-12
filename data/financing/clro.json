@@ -5,9 +5,9 @@
   "company": "CLEARONE INC",
   "snapshot_checked_at": "2026-12-11T05:54:56+00:00",
   "counts": {
-    "primary": 8,
+    "primary": 9,
     "excerpt": 1,
-    "metadata": 16
+    "metadata": 15
   },
   "term_count": 8,
   "topics": [
@@ -359,9 +359,14 @@
       "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626001137/0001753926-26-001137-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/840715/000175392626001137/clro-20260706.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "g stockholder approval of the Transaction. The Financing will be structured as units consisting of shares of ClearOne common stock and warrants. Board of Directors . At the Effective Time, the post-closing board of directors will consist of five members: Adam Mendelsohn (Chairman), Jonathan Adams, John Bowers, Linda Szyper, and Eri"
+        }
+      ],
       "amounts": []
     },
     {

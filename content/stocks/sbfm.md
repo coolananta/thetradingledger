@@ -7,7 +7,7 @@
     "ticker": "SBFM",
     "cik": 1402328,
     "company": "Sunshine Biopharma Inc.",
-    "checked_at": "2026-12-08T23:36:17+00:00",
+    "checked_at": "2026-12-12T05:55:18+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001402328.json",
     "shares_history": [
       {
@@ -416,7 +416,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1402328,
-    "checked_at": "2026-12-08T23:36:17+00:00",
+    "checked_at": "2026-12-12T05:55:18+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

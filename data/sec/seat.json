@@ -2,7 +2,7 @@
   "ticker": "SEAT",
   "cik": 1856031,
   "company": "Vivid Seats Inc.",
-  "checked_at": "2026-12-08T23:36:24+00:00",
+  "checked_at": "2026-12-12T05:55:23+00:00",
   "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001856031.json",
   "shares_history": [
     {
@@ -35,6 +35,14 @@
     }
   ],
   "filings": [
+    {
+      "form": "8-K",
+      "filed": "2026-12-11",
+      "accession": "0001193125-26-494647",
+      "file_number": "001-40926",
+      "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526494647/0001193125-26-494647-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526494647/seat-20261208.htm"
+    },
     {
       "form": "8-K",
       "filed": "2026-11-19",
@@ -226,14 +234,6 @@
       "file_number": "001-40926",
       "url": "https://www.sec.gov/Archives/edgar/data/1856031/000095017025038228/0000950170-25-038228-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1856031/000095017025038228/seat-20250312.htm"
-    },
-    {
-      "form": "10-K",
-      "filed": "2025-03-12",
-      "accession": "0000950170-25-037612",
-      "file_number": "001-40926",
-      "url": "https://www.sec.gov/Archives/edgar/data/1856031/000095017025037612/0000950170-25-037612-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1856031/000095017025037612/seat-20241231.htm"
     }
   ],
   "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."

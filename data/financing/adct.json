@@ -5,9 +5,9 @@
   "company": "ADC Therapeutics SA",
   "snapshot_checked_at": "2026-12-11T05:55:05+00:00",
   "counts": {
-    "primary": 8,
+    "primary": 9,
     "excerpt": 0,
-    "metadata": 17
+    "metadata": 16
   },
   "term_count": 1,
   "topics": [
@@ -185,9 +185,22 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326015465/0000950103-26-015465-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326015465/dp254756_8k.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "the sale of its equity securities to certain institutional investors in a $86.6 million (assuming the cash exercise of the pre-funded warrants) private placement (the “Private Placement”). In the private placement, the Company will sell 12,911,347 common shares at $1.4200 per share and pre-funded warrants to purchase 48,088,653 co"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 1.01. Entry into a Material Definitive Agreement. Private Placement On October 7, 2026, ADC Therapeutics SA (the “Company”) entered into securities purchase agreements for the sale of its equity securities to certain institutional investors in a $86.6 milli"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "registration rights, pursuant to which the Company has agreed to file a registration statement within 30 business days to register the resale of the common shares sold in the private placement and the common shares issuable upon exercise of the pre-funded warrants sold in the private placement. The private placement is exempt from t"
+        }
+      ],
       "amounts": []
     },
     {

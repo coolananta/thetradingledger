@@ -5,9 +5,9 @@
   "company": "Future FinTech Group Inc.",
   "snapshot_checked_at": "2026-12-11T05:54:48+00:00",
   "counts": {
-    "primary": 8,
+    "primary": 9,
     "excerpt": 3,
-    "metadata": 16
+    "metadata": 15
   },
   "term_count": 2,
   "topics": [
@@ -255,9 +255,14 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026061050/0001213900-26-061050-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026061050/ea0291948-8k_future.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "Offering",
+          "excerpt": "ent. Pre-Paid Purchase #3 As previously disclosed, on July 28, 2025, Future FinTech Group Inc. (the “Company”) entered into a Pre-Paid Securities Purchase Agreement (the “Pre-Paid SPA”) with Avondale Capital, LLC (the “Investor”) providing for potential funding of up to $10,000,000 through the issuance of pre-paid purchase instruments (each, a “Pre-Pai"
+        }
+      ],
       "amounts": []
     },
     {

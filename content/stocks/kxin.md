@@ -7,7 +7,7 @@
     "ticker": "KXIN",
     "cik": 1713539,
     "company": "Kaixin Holdings",
-    "checked_at": "2026-12-10T03:07:43+00:00",
+    "checked_at": "2026-12-12T05:55:49+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001713539.json",
     "shares_history": [
       {
@@ -96,6 +96,14 @@
       }
     ],
     "filings": [
+      {
+        "form": "6-K",
+        "filed": "2026-12-11",
+        "accession": "0001104659-26-136569",
+        "file_number": "001-38261",
+        "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465926136569/0001104659-26-136569-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1713539/000110465926136569/tm2631744d1_6k.htm"
+      },
       {
         "form": "6-K",
         "filed": "2026-09-16",
@@ -208,7 +216,7 @@
         "accession": "0001104659-25-115398",
         "file_number": "333-291748",
         "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465925115398/0001104659-25-115398-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1713539/000110465925115398/tm2532022d1_f3.htm",
+        "document": "https://www.sec.gov/Archives/edgar/data/1713539/000110465925115398/tm2532022d1_ex-filingfees.htm",
         "effect_notice": "https://www.sec.gov/Archives/edgar/data/1713539/999999999526002197/9999999995-26-002197-index.html"
       },
       {
@@ -290,14 +298,6 @@
         "file_number": "001-38261",
         "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465924099529/0001104659-24-099529-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/1713539/000110465924099529/tm2424004d1_6k.htm"
-      },
-      {
-        "form": "6-K/A",
-        "filed": "2024-09-03",
-        "accession": "0001104659-24-096027",
-        "file_number": "001-38261",
-        "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465924096027/0001104659-24-096027-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1713539/000110465924096027/tm2423208d1_6ka.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -353,7 +353,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1713539,
-    "checked_at": "2026-12-10T03:07:43+00:00",
+    "checked_at": "2026-12-12T05:55:49+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -790,6 +790,13 @@
     },
     "events": [
       {
+        "filed": "2026-12-11",
+        "form": "6-K",
+        "accession": "0001104659-26-136569",
+        "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465926136569/tm2631744d1_6k.htm",
+        "items": []
+      },
+      {
         "filed": "2026-09-16",
         "form": "6-K",
         "accession": "0001104659-26-108260",
@@ -906,13 +913,6 @@
         "form": "6-K",
         "accession": "0001104659-24-099529",
         "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465924099529/tm2424004d1_6k.htm",
-        "items": []
-      },
-      {
-        "filed": "2024-09-03",
-        "form": "6-K/A",
-        "accession": "0001104659-24-096027",
-        "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465924096027/tm2423208d1_6ka.htm",
         "items": []
       }
     ],
@@ -1291,7 +1291,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "reviewed_context": [],
   "journal_posts": [

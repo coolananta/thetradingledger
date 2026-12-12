@@ -3,13 +3,13 @@
   "ticker": "DAIC",
   "cik": 2033770,
   "company": "CID Holdco, Inc.",
-  "snapshot_checked_at": "2026-12-10T03:07:39+00:00",
+  "snapshot_checked_at": "2026-12-12T05:55:46+00:00",
   "counts": {
-    "primary": 8,
+    "primary": 9,
     "excerpt": 1,
-    "metadata": 16
+    "metadata": 15
   },
-  "term_count": 17,
+  "term_count": 18,
   "topics": [
     "Convertible securities",
     "Equity line",
@@ -384,9 +384,26 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026096294/0001213900-26-096294-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026096294/ea030431201-8k_cidholdco.htm",
       "stage": "Current report",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "287.50",
+          "unit": "share",
+          "match": "exercise price of $287.50 per share",
+          "excerpt": "each exchange on which registered Common Stock, par value of $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share* DAICW The Nasdaq Stock Market LLC * Reflects giving effect to the reverse stock split as of 4:01 p.m. Eastern Time on May 2"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "ding Symbol(s) Name of each exchange on which registered Common Stock, par value of $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share* DAICW The Nasdaq Stock Market LLC * Reflects giving effect to the reverse stock split as of 4:01 p"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "one share of Common Stock at an exercise price of $287.50 per share* DAICW The Nasdaq Stock Market LLC * Reflects giving effect to the reverse stock split as of 4:01 p.m. Eastern Time on May 29, 2026 as described in the 8-K filed by CID HoldCo, Inc. with the Securities and Exchange Commission on May 28, 2026. Indicate by check mark whether th"
+        }
+      ],
       "amounts": []
     },
     {

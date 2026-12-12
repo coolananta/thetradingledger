@@ -1,7 +1,7 @@
 {
   "ticker": "DKI",
   "cik": 2058584,
-  "snapshot": "2026-12-10T03:07:45+00:00",
+  "snapshot": "2026-12-12T05:55:51+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
@@ -12,6 +12,14 @@
       "kind": "exercise price",
       "qualifier": "Prefunded residual may be included",
       "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226046619/form6-k.htm",
+          "filed": "2026-10-09",
+          "form": "6-K",
+          "coverage": "primary",
+          "excerpt": "Class A Ordinary Shares outstanding immediately after giving effect to such exercise. Each Pre-Funded Warrant is immediately exercisable for one Class A Ordinary Share at an exercise price of $0.0001 per share and may be exercised at any time until exercised in full. Subject to limited exceptions, a holder may not exercise any porti",
+          "match": "exercise price of $0.0001 per share"
+        },
         {
           "source": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226046432/form424b4.htm",
           "filed": "2026-10-09",

@@ -5,8 +5,8 @@
   "company": "BullFrog AI Holdings, Inc.",
   "snapshot_checked_at": "2026-12-11T05:54:50+00:00",
   "counts": {
-    "primary": 8,
-    "excerpt": 3,
+    "primary": 9,
+    "excerpt": 2,
     "metadata": 15
   },
   "term_count": 0,
@@ -228,7 +228,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226028747/0001493152-26-028747-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1829247/000149315226028747/form8-k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {

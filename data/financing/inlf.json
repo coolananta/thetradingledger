@@ -5,8 +5,8 @@
   "company": "INLIF Ltd",
   "snapshot_checked_at": "2026-12-11T05:55:11+00:00",
   "counts": {
-    "primary": 8,
-    "excerpt": 1,
+    "primary": 9,
+    "excerpt": 0,
     "metadata": 17
   },
   "term_count": 9,
@@ -20,7 +20,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-12-07",
-  "amount_count": 6,
+  "amount_count": 7,
   "records": [
     {
       "accession": "0001213900-26-127288",
@@ -229,7 +229,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026111362/0001213900-26-111362-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026111362/ea0309124-6k_inlif.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {
@@ -237,11 +237,21 @@
           "excerpt": "i) 435,000 Class A ordinary shares, par value of $0.0001 per share, of the Company (each, a “Class A Ordinary Share”); (ii) pre-funded warrants to purchase up to 1,908,750 Class A Ordinary Shares (each, a “Pre-Funded Warrant”); (iii) Series A warrants to initially purchase up to 2,343,750 Class A Ordinary Shares (each, a “Series A"
         },
         {
+          "topic": "Offering",
+          "excerpt": "October 19, 2026, INLIF LIMITED, an exempted company incorporated under the laws of the Cayman Islands (the “Company”), entered into a securities purchase agreement (the “Securities Purchase Agreement”) with certain investors (the “Investors”) for a best-efforts offering (the “Offering”) of an aggregate of (i) 435,000 Class A ordinary shares, par value"
+        },
+        {
           "topic": "Reverse split",
           "excerpt": "going, if at any time while the Series A Warrants and Series B Warrants are outstanding, there occurs any share split, share dividend, reverse share split, or share combination, recapitalization or other similar transaction involving the Class A Ordinary Shares (each, a “Share Combination Event”, and the date of such Share Combination Event ("
         }
       ],
-      "amounts": []
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of $3.75 million",
+          "excerpt": "ies C Warrant, or $1.5999 for one Pre-Funded Warrant accompanied by one Series A Warrant, one Series B Warrant and one Series C Warrant. The Offering has total gross proceeds of $3.75 million, before deducting placement agent fees and other offering expenses. Each Pre-Funded Warrant represents the right to purchase one Class A Ordinary Sha"
+        }
+      ]
     },
     {
       "accession": "0001213900-26-110849",

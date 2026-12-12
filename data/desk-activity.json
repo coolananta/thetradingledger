@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-11",
+  "asof": "2026-12-12",
   "issuers": {
     "ABEO": {
       "counts": {
@@ -602,16 +602,192 @@
       },
       "records": 10
     },
+    "ALXO": {
+      "counts": {
+        "30": 1,
+        "90": 1,
+        "365": 2
+      },
+      "months": [
+        {
+          "month": "2026-01",
+          "count": 1
+        },
+        {
+          "month": "2026-12",
+          "count": 1
+        }
+      ],
+      "recent": [
+        {
+          "id": "1810182:0001193125-26-491027:prospectus",
+          "cik": 1810182,
+          "ticker": "ALXO",
+          "date": "2026-12-08",
+          "group": "prospectus",
+          "form": "424B5",
+          "detail": "Prospectus filing; not proof of a completed offering.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526491027/0001193125-26-491027-index.html",
+          "accession": "0001193125-26-491027"
+        },
+        {
+          "id": "1810182:0001193125-26-031754:prospectus",
+          "cik": 1810182,
+          "ticker": "ALXO",
+          "date": "2026-01-30",
+          "group": "prospectus",
+          "form": "424B5",
+          "detail": "Prospectus filing; not proof of a completed offering.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526031754/0001193125-26-031754-index.html",
+          "accession": "0001193125-26-031754"
+        }
+      ],
+      "latest": "2026-12-08",
+      "groups": {
+        "prospectus": 2
+      },
+      "records": 2
+    },
+    "AMCI": {
+      "counts": {
+        "30": 6,
+        "90": 11,
+        "365": 14
+      },
+      "months": [
+        {
+          "month": "2026-07",
+          "count": 1
+        },
+        {
+          "month": "2026-08",
+          "count": 2
+        },
+        {
+          "month": "2026-09",
+          "count": 1
+        },
+        {
+          "month": "2026-10",
+          "count": 2
+        },
+        {
+          "month": "2026-11",
+          "count": 4
+        },
+        {
+          "month": "2026-12",
+          "count": 4
+        }
+      ],
+      "recent": [
+        {
+          "id": "1937891:0001493152-26-055867:prospectus",
+          "cik": 1937891,
+          "ticker": "AMCI",
+          "date": "2026-12-08",
+          "group": "prospectus",
+          "form": "424B3",
+          "detail": "Prospectus filing; not proof of a completed offering.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055867/0001493152-26-055867-index.html",
+          "accession": "0001493152-26-055867"
+        },
+        {
+          "id": "1937891:0001493152-26-055866:prospectus",
+          "cik": 1937891,
+          "ticker": "AMCI",
+          "date": "2026-12-08",
+          "group": "prospectus",
+          "form": "424B3",
+          "detail": "Prospectus filing; not proof of a completed offering.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055866/0001493152-26-055866-index.html",
+          "accession": "0001493152-26-055866"
+        },
+        {
+          "id": "1937891:0001493152-26-055029:prospectus",
+          "cik": 1937891,
+          "ticker": "AMCI",
+          "date": "2026-12-02",
+          "group": "prospectus",
+          "form": "424B3",
+          "detail": "Prospectus filing; not proof of a completed offering.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055029/0001493152-26-055029-index.html",
+          "accession": "0001493152-26-055029"
+        },
+        {
+          "id": "1937891:0001493152-26-055028:prospectus",
+          "cik": 1937891,
+          "ticker": "AMCI",
+          "date": "2026-12-02",
+          "group": "prospectus",
+          "form": "424B3",
+          "detail": "Prospectus filing; not proof of a completed offering.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055028/0001493152-26-055028-index.html",
+          "accession": "0001493152-26-055028"
+        },
+        {
+          "id": "1937891:0001493152-26-053500:prospectus",
+          "cik": 1937891,
+          "ticker": "AMCI",
+          "date": "2026-11-20",
+          "group": "prospectus",
+          "form": "424B3",
+          "detail": "Prospectus filing; not proof of a completed offering.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226053500/0001493152-26-053500-index.html",
+          "accession": "0001493152-26-053500"
+        },
+        {
+          "id": "1937891:0001493152-26-052541:prospectus",
+          "cik": 1937891,
+          "ticker": "AMCI",
+          "date": "2026-11-16",
+          "group": "prospectus",
+          "form": "424B3",
+          "detail": "Prospectus filing; not proof of a completed offering.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226052541/0001493152-26-052541-index.html",
+          "accession": "0001493152-26-052541"
+        },
+        {
+          "id": "1937891:0001493152-26-049834:prospectus",
+          "cik": 1937891,
+          "ticker": "AMCI",
+          "date": "2026-11-04",
+          "group": "prospectus",
+          "form": "424B3",
+          "detail": "Prospectus filing; not proof of a completed offering.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226049834/0001493152-26-049834-index.html",
+          "accession": "0001493152-26-049834"
+        },
+        {
+          "id": "1937891:9999999995-26-003411:effect",
+          "cik": 1937891,
+          "ticker": "AMCI",
+          "date": "2026-11-02",
+          "group": "effect",
+          "form": "EFFECT",
+          "detail": "Notice of effectiveness; not proof of issuance.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1937891/999999999526003411/9999999995-26-003411-index.html",
+          "accession": "9999999995-26-003411"
+        }
+      ],
+      "latest": "2026-12-08",
+      "groups": {
+        "effect": 2,
+        "prospectus": 11,
+        "registration": 1
+      },
+      "records": 14
+    },
     "AMIX": {
       "counts": {
         "30": 0,
         "90": 2,
-        "365": 9
+        "365": 8
       },
       "months": [
         {
           "month": "2025-12",
-          "count": 2
+          "count": 1
         },
         {
           "month": "2026-07",
@@ -1443,12 +1619,12 @@
       "counts": {
         "30": 0,
         "90": 0,
-        "365": 4
+        "365": 3
       },
       "months": [
         {
           "month": "2025-12",
-          "count": 3
+          "count": 2
         },
         {
           "month": "2026-01",
@@ -3474,9 +3650,9 @@
     },
     "NRSN": {
       "counts": {
-        "30": 1,
-        "90": 1,
-        "365": 3
+        "30": 3,
+        "90": 3,
+        "365": 5
       },
       "months": [
         {
@@ -3485,10 +3661,32 @@
         },
         {
           "month": "2026-12",
-          "count": 1
+          "count": 3
         }
       ],
       "recent": [
+        {
+          "id": "1875091:9999999995-26-003782:effect",
+          "cik": 1875091,
+          "ticker": "NRSN",
+          "date": "2026-12-09",
+          "group": "effect",
+          "form": "EFFECT",
+          "detail": "Notice of effectiveness; not proof of issuance.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1875091/999999999526003782/9999999995-26-003782-index.html",
+          "accession": "9999999995-26-003782"
+        },
+        {
+          "id": "1875091:9999999995-26-003758:effect",
+          "cik": 1875091,
+          "ticker": "NRSN",
+          "date": "2026-12-08",
+          "group": "effect",
+          "form": "EFFECT",
+          "detail": "Notice of effectiveness; not proof of issuance.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1875091/999999999526003758/9999999995-26-003758-index.html",
+          "accession": "9999999995-26-003758"
+        },
         {
           "id": "1875091:0001213900-26-126046:registration",
           "cik": 1875091,
@@ -3523,12 +3721,12 @@
           "accession": "0001213900-26-083328"
         }
       ],
-      "latest": "2026-12-02",
+      "latest": "2026-12-09",
       "groups": {
         "registration": 2,
-        "effect": 1
+        "effect": 3
       },
-      "records": 3
+      "records": 5
     },
     "NXL": {
       "counts": {

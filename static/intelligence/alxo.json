@@ -1,0 +1,739 @@
+{
+  "ticker": "ALXO",
+  "company": "ALX ONCOLOGY HOLDINGS INC",
+  "cik": 1810182,
+  "checked_at": "2026-12-12T05:55:11+00:00",
+  "shares_history": [
+    {
+      "asof": "2024-02-29",
+      "filed": "2024-03-07",
+      "shares": 50152082,
+      "accession": "0000950170-24-027955",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000095017024027955/0000950170-24-027955-index.html"
+    },
+    {
+      "asof": "2024-05-02",
+      "filed": "2024-05-09",
+      "shares": 52100107,
+      "accession": "0000950170-24-056953",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000095017024056953/0000950170-24-056953-index.html"
+    },
+    {
+      "asof": "2024-08-01",
+      "filed": "2024-08-12",
+      "shares": 52671790,
+      "accession": "0000950170-24-095391",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000095017024095391/0000950170-24-095391-index.html"
+    },
+    {
+      "asof": "2024-10-31",
+      "filed": "2024-11-07",
+      "shares": 52743104,
+      "accession": "0000950170-24-123290",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000095017024123290/0000950170-24-123290-index.html"
+    },
+    {
+      "asof": "2025-02-27",
+      "filed": "2025-03-06",
+      "shares": 53384145,
+      "accession": "0000950170-25-034761",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000095017025034761/0000950170-25-034761-index.html"
+    },
+    {
+      "asof": "2025-05-01",
+      "filed": "2025-05-08",
+      "shares": 53444020,
+      "accession": "0000950170-25-066894",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000095017025066894/0000950170-25-066894-index.html"
+    },
+    {
+      "asof": "2025-08-05",
+      "filed": "2025-08-12",
+      "shares": 53551134,
+      "accession": "0000950170-25-107303",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000095017025107303/0000950170-25-107303-index.html"
+    },
+    {
+      "asof": "2025-10-31",
+      "filed": "2025-11-07",
+      "shares": 54218001,
+      "accession": "0001193125-25-272281",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312525272281/0001193125-25-272281-index.html"
+    },
+    {
+      "asof": "2026-03-02",
+      "filed": "2026-03-09",
+      "shares": 131608278,
+      "accession": "0001193125-26-098454",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526098454/0001193125-26-098454-index.html"
+    },
+    {
+      "asof": "2026-05-01",
+      "filed": "2026-05-08",
+      "shares": 134562917,
+      "accession": "0001193125-26-213399",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526213399/0001193125-26-213399-index.html"
+    },
+    {
+      "asof": "2026-07-30",
+      "filed": "2026-08-06",
+      "shares": 138276997,
+      "accession": "0001193125-26-337920",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526337920/0001193125-26-337920-index.html"
+    },
+    {
+      "asof": "2026-11-09",
+      "filed": "2026-11-16",
+      "shares": 129274568,
+      "accession": "0001193125-26-462197",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/0001193125-26-462197-index.html"
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filed": "2026-12-08",
+      "accession": "0001193125-26-491031",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526491031/0001193125-26-491031-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526491031/d696484d8k.htm"
+    },
+    {
+      "form": "424B5",
+      "filed": "2026-12-08",
+      "accession": "0001193125-26-491027",
+      "file_number": "333-285620",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526491027/0001193125-26-491027-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526491027/d77440d424b5.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-12-08",
+      "accession": "0001193125-26-490252",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526490252/0001193125-26-490252-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526490252/d182917d8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-11-23",
+      "accession": "0001193125-26-470977",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526470977/0001193125-26-470977-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526470977/alxo-20261119.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-11-16",
+      "accession": "0001193125-26-462197",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/0001193125-26-462197-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/alxo-20260930.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-11-16",
+      "accession": "0001193125-26-462188",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462188/0001193125-26-462188-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462188/alxo-20261116.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-10-15",
+      "accession": "0001193125-26-422992",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526422992/0001193125-26-422992-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526422992/alxo-20261014.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-08-06",
+      "accession": "0001193125-26-337920",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526337920/0001193125-26-337920-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526337920/alxo-20260630.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-08-06",
+      "accession": "0001193125-26-336843",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526336843/0001193125-26-336843-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526336843/alxo-20260806.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-06-30",
+      "accession": "0001193125-26-290447",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526290447/0001193125-26-290447-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526290447/alxo-20260629.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-06-26",
+      "accession": "0001193125-26-285425",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526285425/0001193125-26-285425-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526285425/alxo-20260625.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-06-11",
+      "accession": "0001193125-26-267472",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526267472/0001193125-26-267472-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526267472/alxo-20260610.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-05-08",
+      "accession": "0001193125-26-213399",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526213399/0001193125-26-213399-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526213399/alxo-20260331.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-05-08",
+      "accession": "0001193125-26-213380",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526213380/0001193125-26-213380-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526213380/alxo-20260508.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-04-13",
+      "accession": "0001193125-26-152050",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526152050/0001193125-26-152050-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526152050/alxo-20260413.htm"
+    },
+    {
+      "form": "10-K",
+      "filed": "2026-03-09",
+      "accession": "0001193125-26-098454",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526098454/0001193125-26-098454-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526098454/alxo-20251231.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-02-27",
+      "accession": "0001193125-26-079342",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526079342/0001193125-26-079342-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526079342/alxo-20260227.htm"
+    },
+    {
+      "form": "424B5",
+      "filed": "2026-01-30",
+      "accession": "0001193125-26-031754",
+      "file_number": "333-285620",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526031754/0001193125-26-031754-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526031754/d53311d424b5.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-01-30",
+      "accession": "0001193125-26-030579",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526030579/0001193125-26-030579-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526030579/d12882d8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-01-30",
+      "accession": "0001193125-26-030561",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526030561/0001193125-26-030561-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526030561/d68428d8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-01-21",
+      "accession": "0001193125-26-018094",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526018094/0001193125-26-018094-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526018094/alxo-20260121.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2025-11-07",
+      "accession": "0001193125-25-272281",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312525272281/0001193125-25-272281-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312525272281/alxo-20250930.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2025-11-07",
+      "accession": "0001193125-25-271112",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312525271112/0001193125-25-271112-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312525271112/alxo-20251107.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2025-09-12",
+      "accession": "0001810182-25-000006",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000181018225000006/0001810182-25-000006-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000181018225000006/alxo-20250911.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2025-08-12",
+      "accession": "0000950170-25-107303",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000095017025107303/0000950170-25-107303-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000095017025107303/alxo-20250630.htm"
+    }
+  ],
+  "financials": {
+    "cash": {
+      "value": 35452000,
+      "end": "2026-09-30",
+      "filed": "2026-11-16",
+      "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/0001193125-26-462197-index.html"
+    },
+    "operating_cash_flow": {
+      "value": -49445000,
+      "end": "2026-09-30",
+      "filed": "2026-11-16",
+      "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/0001193125-26-462197-index.html",
+      "start": "2026-01-01",
+      "days": 273
+    },
+    "runway_months": 6.4
+  },
+  "registrations": [
+    {
+      "file_number": "333-285620",
+      "status": "No registration or effectiveness notice in captured window",
+      "latest_date": "2026-12-08",
+      "events": [
+        {
+          "form": "424B5",
+          "filed": "2026-01-30",
+          "accession": "0001193125-26-031754",
+          "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526031754/0001193125-26-031754-index.html"
+        },
+        {
+          "form": "424B5",
+          "filed": "2026-12-08",
+          "accession": "0001193125-26-491027",
+          "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526491027/0001193125-26-491027-index.html"
+        }
+      ]
+    }
+  ],
+  "filing_items": {
+    "0001193125-26-491031": [
+      {
+        "code": "1.01",
+        "label": "Entry into a material definitive agreement"
+      },
+      {
+        "code": "8.01",
+        "label": "Other events"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001193125-26-491027": [],
+    "0001193125-26-490252": [
+      {
+        "code": "8.01",
+        "label": "Other events"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001193125-26-470977": [
+      {
+        "code": "5.02",
+        "label": "Departure or appointment of directors/officers"
+      },
+      {
+        "code": "7.01",
+        "label": "Regulation FD disclosure"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001193125-26-462197": [],
+    "0001193125-26-462188": [
+      {
+        "code": "2.02",
+        "label": "Results of operations and financial condition"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001193125-26-422992": [
+      {
+        "code": "1.01",
+        "label": "Entry into a material definitive agreement"
+      },
+      {
+        "code": "3.02",
+        "label": "Unregistered sales of equity securities"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001193125-26-337920": [],
+    "0001193125-26-336843": [
+      {
+        "code": "2.02",
+        "label": "Results of operations and financial condition"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001193125-26-290447": [
+      {
+        "code": "5.02",
+        "label": "Departure or appointment of directors/officers"
+      },
+      {
+        "code": "7.01",
+        "label": "Regulation FD disclosure"
+      },
+      {
+        "code": "8.01",
+        "label": "Other events"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001193125-26-285425": [
+      {
+        "code": "1.01",
+        "label": "Entry into a material definitive agreement"
+      },
+      {
+        "code": "1.02",
+        "label": "Termination of a material definitive agreement"
+      },
+      {
+        "code": "2.03",
+        "label": "Creation of direct financial obligation"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001193125-26-267472": [
+      {
+        "code": "5.07",
+        "label": "Submission of matters to vote"
+      }
+    ],
+    "0001193125-26-213399": [],
+    "0001193125-26-213380": [
+      {
+        "code": "2.02",
+        "label": "Results of operations and financial condition"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001193125-26-152050": [
+      {
+        "code": "5.02",
+        "label": "Departure or appointment of directors/officers"
+      },
+      {
+        "code": "7.01",
+        "label": "Regulation FD disclosure"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001193125-26-098454": [],
+    "0001193125-26-079342": [
+      {
+        "code": "2.02",
+        "label": "Results of operations and financial condition"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001193125-26-031754": [],
+    "0001193125-26-030579": [
+      {
+        "code": "1.01",
+        "label": "Entry into a material definitive agreement"
+      },
+      {
+        "code": "8.01",
+        "label": "Other events"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001193125-26-030561": [
+      {
+        "code": "8.01",
+        "label": "Other events"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001193125-26-018094": [
+      {
+        "code": "5.02",
+        "label": "Departure or appointment of directors/officers"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001193125-25-272281": [],
+    "0001193125-25-271112": [
+      {
+        "code": "2.02",
+        "label": "Results of operations and financial condition"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0001810182-25-000006": [
+      {
+        "code": "5.02",
+        "label": "Departure or appointment of directors/officers"
+      },
+      {
+        "code": "8.01",
+        "label": "Other events"
+      },
+      {
+        "code": "9.01",
+        "label": "Financial statements and exhibits"
+      }
+    ],
+    "0000950170-25-107303": []
+  },
+  "reviewed": [],
+  "documents": [
+    {
+      "form": "8-K",
+      "filed": "2026-12-08",
+      "accession": "0001193125-26-491031",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526491031/0001193125-26-491031-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526491031/d696484d8k.htm",
+      "financing": [
+        {
+          "category": "Warrants",
+          "excerpt": "75 shares (the “Shares”) of the Company’s common stock, par value $0.001 per share (the “Common Stock”), at an offering price of $1.43 per share and pre-funded warrants (the “Pre-Funded Warrants”) to purchase 32,254,722 shares of Common Stock at an offering price of $1.429 per Pre-Funded Warrant. All of the Shares and Pre-Funded Warrants in the Offering are being sold by the Company. The gross p",
+          "qualifiers": []
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "f the Company’s common stock, par value $0.001 per share (the “Common Stock”), at an offering price of $1.43 per share and pre-funded warrants (the “Pre-Funded Warrants”) to purchase 32,254,722 shares of Common Stock at an offering price of $1.429 per Pre-Funded Warrant. All of the Shares and Pre-Funded Warrants in the Offering are being sold by the Company. The gross proceeds from the Offering",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "projected or implied in these forward-looking statements. Factors that may cause such a difference include risks and uncertainties related to completion of the public offering on the anticipated terms or at all, market conditions and the satisfaction of customary closing conditions related to the Offering. More information about the risks and uncertainties faced by the Company is contained under the ca",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": []
+    },
+    {
+      "form": "424B5",
+      "filed": "2026-12-08",
+      "accession": "0001193125-26-491027",
+      "file_number": "333-285620",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526491027/0001193125-26-491027-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526491027/d77440d424b5.htm",
+      "financing": [
+        {
+          "category": "Warrants",
+          "excerpt": "Registration No. 333-285620 Prospectus Supplement (To Prospectus Dated April 24, 2025) ALX ONCOLOGY HOLDINGS INC. 13,222,375 Shares of Common Stock Pre-Funded Warrants to Purchase 32,254,722 Shares of Common Stock We are offering 13,222,375 shares of our common stock, par value $0.001 per share (common stock) and, in lieu of common stock to certain investors that so choose, pre-funded warrants",
+          "qualifiers": []
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "g 13,222,375 shares of our common stock, par value $0.001 per share (common stock) and, in lieu of common stock to certain investors that so choose, pre-funded warrants to purchase 32,254,722 shares of our common stock in this offering. The purchase price of each pre-funded warrant equals the price per share at which shares of our common stock are being sold in this offering, minus $0.001 multip",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "f the applicable series of securities offered by this prospectus supplement. No action is being taken in any jurisdiction outside the United States to permit a public offering of the securities or possession or distribution of this prospectus supplement or the accompanying prospectus in that jurisdiction. Persons who come into possession of this prospectus supplement or the accompanying prospectus in j",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "ty to the Sales Agreement. Selling Restrictions General Other than in the United States, no action has been taken by us or the underwriters that would permit a public offering of the securities offered by this prospectus supplement in any jurisdiction where action for that purpose is required. The securities offered by this prospectus supplement may not be offered or sold, directly or indirectly, nor m",
+          "qualifiers": []
+        },
+        {
+          "category": "Resale",
+          "excerpt": "ct (Ontario), and are permitted clients, as defined in National Instrument 31-103 Registration Requirements, Exemptions and Ongoing Registrant Obligations. Any resale of the shares of common stock and pre-funded warrants must be made in accordance with an exemption from, or in a transaction not subject to, the prospectus requirements of applicable securities laws. Securities legislation in certai",
+          "qualifiers": []
+        },
+        {
+          "category": "Reverse split",
+          "excerpt": "under the Securities Act in respect of any shares of common stock or Related Securities (other than as contemplated with respect to this offering); • effect a reverse stock split, recapitalization, share consolidation, reclassification or similar transaction affecting the outstanding shares of common stock; or • publicly announce the intention to do any of the foregoing. Provided, however, we may (i) effe",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Regulatory / clinical",
+          "excerpt": "of our clinical trials, including collaborations and investigator sponsored trials, to demonstrate the safety and efficacy of our product candidates, and other positive results; • the success of competing therapies that are or may become available; S-9 Table of Contents • developments relating to our competitors and our industry, including competing product candidates and therapies; • our plans relating",
+          "qualifiers": []
+        },
+        {
+          "category": "Listing / capital structure",
+          "excerpt": "under the Securities Act in respect of any shares of common stock or Related Securities (other than as contemplated with respect to this offering); • effect a reverse stock split, recapitalization, share consolidation, reclassification or similar transaction affecting the outstanding shares of common stock; or • publicly announce the intention to do any of the foregoing. Provided, however, we may (i) effe",
+          "qualifiers": []
+        }
+      ]
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-12-08",
+      "accession": "0001193125-26-490252",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526490252/0001193125-26-490252-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526490252/d182917d8k.htm",
+      "financing": [],
+      "catalysts": []
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-11-23",
+      "accession": "0001193125-26-470977",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526470977/0001193125-26-470977-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526470977/alxo-20261119.htm",
+      "financing": [],
+      "catalysts": []
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-11-16",
+      "accession": "0001193125-26-462197",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/0001193125-26-462197-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/alxo-20260930.htm",
+      "financing": [
+        {
+          "category": "ATM",
+          "excerpt": "e 2,823,177 Employee Stock Purchase Plan shares authorized for future issuance 1,952,030 Pre-funded warrants issued and outstanding 13,723,803 Total 34,109,465 At-the-Market Equity Offering In December 2021, the Company entered into a sales agreement (as amended, Sales Agreement) with Cantor Fitzgerald & Co. and Credit Suisse Securities (USA) LLC (Credit Suisse), under which it may offer and sell shares of",
+          "qualifiers": [
+            "Completed / executed wording"
+          ]
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "ital Income (Loss) Deficit Equity Balance as of December 31, 2025 54,388,022 $ 54 $ 748,716 $ 28 $ ( 722,817 ) $ 25,981 Issuance of common stock and pre-funded warrants in connection with equity offerings, net of underwriter discounts ($ 9,000 ) and issuance costs ($ 627 ) 76,979,112 77 140,296 — — 140,373 Issuance of common stock from exercise of pre-funded warrants 2,563,507 3 — — — 3 Issuance",
+          "qualifiers": []
+        },
+        {
+          "category": "Warrants",
+          "excerpt": "ngs, net of underwriter discounts ($ 9,000 ) and issuance costs ($ 627 ) 76,979,112 77 140,296 — — 140,373 Issuance of common stock from exercise of pre-funded warrants 2,563,507 3 — — — 3 Issuance of common stock under equity incentive plans 602,672 1 669 — — 670 Issuance of common stock through ATM offering, net of commissions 7,428 — 11 — — 11 Stock-based compensation — — 2,509 — — 2,509 Unre",
+          "qualifiers": []
+        },
+        {
+          "category": "Convertible securities",
+          "excerpt": "n through September 30, 2026, we have raised an aggregate of $803.5 million to fund our operations, of which $175.1 million were net proceeds from sales of our convertible preferred stock, $5.8 million were net proceeds from borrowings under a term loan, $169.5 million were net proceeds from our initial public offering, $194.9 million were net proceeds from our registered offering in December 2020, $9.3 mill",
+          "qualifiers": []
+        },
+        {
+          "category": "Convertible securities",
+          "excerpt": "and marketing approval of any of our product candidates. To date, we have funded our operations with proceeds from the sales of shares of our common stock and convertible preferred stock and borrowings under our term loan. As of September 30, 2026, we had cash, cash equivalents and investments of $147.2 million. 30 Funding Requirements We have incurred losses and negative cash flows from operations since in",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "or the Company, was formed as a Delaware corporation on April 1, 2020, or Inception. The Company was formed for the purpose of completing the Company’s initial public offering of its common stock and related transactions in order to carry on the business of ALX Oncology Limited. The Company is a clinical-stage biotechnology company advancing a pipeline of novel therapies designed to treat cancer and ex",
+          "qualifiers": []
+        },
+        {
+          "category": "Offering",
+          "excerpt": "m sales of our convertible preferred stock, $5.8 million were net proceeds from borrowings under a term loan, $169.5 million were net proceeds from our initial public offering, $194.9 million were net proceeds from our registered offering in December 2020, $9.3 million were net proceeds from borrowings under the Oxford-SVB Loan Agreement (as defined below), $58.9 million were net proceeds from our regi",
+          "qualifiers": []
+        },
+        {
+          "category": "Resale",
+          "excerpt": "shares underlying the pre-funded warrants had been exercised. Furthermore, we currently have an effective resale shelf registration statement which enables the selling stockholders thereunder, three of our largest stockholders, to sell shares in the public market which could cause our stock price to decline. In addition, any future sales of shares of common stock or other securities under our 2025 Shelf Reg",
+          "qualifiers": []
+        }
+      ],
+      "catalysts": [
+        {
+          "category": "Regulatory / clinical",
+          "excerpt": "of our clinical trials, including collaborations and investigator sponsored trials, to demonstrate the safety and efficacy of our product candidates, and other positive results; ▪ the success of competing therapies that are or may become available; ▪ developments relating to our competitors and our industry, including competing product candidates and therapies; ▪ our plans relating to the further develo",
+          "qualifiers": []
+        },
+        {
+          "category": "Financing",
+          "excerpt": "ny revenue from product sales, licenses or collaborations to date and have financed our operations principally through public offerings of our common stock and private placements of our convertible preferred stock. Our net losses were $21.8 million and $22.1 million for the three months ended September 30, 2026 and 2025, respectively, and $57.7 million and $78.8 million for the nine months ended Septembe",
+          "qualifiers": []
+        },
+        {
+          "category": "Listing / capital structure",
+          "excerpt": "o delisting from the Nasdaq Global Select Market. On April 23, 2025, we received a notice from Nasdaq notifying us that we have not been in compliance with the minimum bid price requirement for continued listing on the Nasdaq Global Select Market set forth in Nasdaq Listing Rule 5450(a)(1) for a period of 30 consecutive business days. In accordance with Nasdaq Listing Rule 5810(c)(3)(A), we have been provided a comp",
+          "qualifiers": []
+        }
+      ]
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-11-16",
+      "accession": "0001193125-26-462188",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462188/0001193125-26-462188-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462188/alxo-20261116.htm",
+      "financing": [],
+      "catalysts": [
+        {
+          "category": "Results / guidance",
+          "excerpt": "tem 2.02 Results of Operations and Financial Condition. On November 16, 2026, ALX Oncology Holdings Inc. (the “Company”), issued a press release announcing its financial results for the third quarter ended September 30, 2026. A copy of this press release is furnished as Exhibit 99.1 to this Current Report on Form 8-K and is incorporated herein by reference. The information contained in this Item 2.02 of this",
+          "qualifiers": []
+        }
+      ]
+    }
+  ],
+  "document_failures": [],
+  "eligible_documents": 25,
+  "coverage": "Primary documents only; no exhibit or live news coverage."
+}

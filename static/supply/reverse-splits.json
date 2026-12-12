@@ -9,10 +9,26 @@
   },
   {
     "ticker": "OPTT",
+    "date": "2026-12-09",
+    "kind": "Reverse split",
+    "detail": "this Form 8-K/A, all information in the Original Form 8-K remains unchanged. Item 3.03 Material Modification to Rights of Security Holders. As a result of the Reverse Stock Split, every 6.6 shares of the Company’s issued and outstanding Common Stock will be automatically combined and converted into one (1) share of Common Stock, reducing the number of issued and outstanding shares of Common Stock from app",
+    "source": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226056002/form8-ka.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "OPTT",
     "date": "2026-12-08",
     "kind": "Reverse split",
     "detail": "ies, Inc. (the “Company”) held on November 24, 2026, the Company’s stockholders approved an amendment to the Company’s Certificate of Incorporation to effect a reverse stock split of the Company’s common stock, par value $0.001 (the “Common Stock”), at 1-for-6.6 and authorized the Board of Directors (the “Board”) to, at their sole discretion, determine when to effect such split. The Board met, considered a",
     "source": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226055850/form8-k.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "ALXO",
+    "date": "2026-12-08",
+    "kind": "Reverse split",
+    "detail": "under the Securities Act in respect of any shares of common stock or Related Securities (other than as contemplated with respect to this offering); • effect a reverse stock split, recapitalization, share consolidation, reclassification or similar transaction affecting the outstanding shares of common stock; or • publicly announce the intention to do any of the foregoing. Provided, however, we may (i) effe",
+    "source": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526491027/d77440d424b5.htm",
     "evidence": "Unreviewed text match"
   },
   {

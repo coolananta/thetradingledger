@@ -7,7 +7,7 @@
     "ticker": "PCLA",
     "cik": 2018462,
     "company": "PicoCELA Inc.",
-    "checked_at": "2026-12-10T03:07:35+00:00",
+    "checked_at": "2026-12-12T05:55:42+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002018462.json",
     "shares_history": [
       {
@@ -26,6 +26,14 @@
       }
     ],
     "filings": [
+      {
+        "form": "6-K",
+        "filed": "2026-12-11",
+        "accession": "0001493152-26-056308",
+        "file_number": "001-42470",
+        "url": "https://www.sec.gov/Archives/edgar/data/2018462/000149315226056308/0001493152-26-056308-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/2018462/000149315226056308/form6-k.htm"
+      },
       {
         "form": "6-K",
         "filed": "2026-11-05",
@@ -218,14 +226,6 @@
         "url": "https://www.sec.gov/Archives/edgar/data/2018462/000164117225006283/0001641172-25-006283-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/2018462/000164117225006283/formf-1a.htm",
         "effect_notice": "https://www.sec.gov/Archives/edgar/data/2018462/999999999525001703/9999999995-25-001703-index.html"
-      },
-      {
-        "form": "6-K",
-        "filed": "2025-04-24",
-        "accession": "0001641172-25-006037",
-        "file_number": "001-42470",
-        "url": "https://www.sec.gov/Archives/edgar/data/2018462/000164117225006037/0001641172-25-006037-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/2018462/000164117225006037/form6-k.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -262,10 +262,17 @@
   "reference_prices": [],
   "profile": {
     "cik": 2018462,
-    "checked_at": "2026-12-10T03:07:35+00:00",
+    "checked_at": "2026-12-12T05:55:42+00:00",
     "financial": {},
     "metrics": {},
     "events": [
+      {
+        "filed": "2026-12-11",
+        "form": "6-K",
+        "accession": "0001493152-26-056308",
+        "url": "https://www.sec.gov/Archives/edgar/data/2018462/000149315226056308/form6-k.htm",
+        "items": []
+      },
       {
         "filed": "2026-11-05",
         "form": "6-K",
@@ -405,13 +412,6 @@
         "accession": "0001641172-25-008015",
         "url": "https://www.sec.gov/Archives/edgar/data/2018462/000164117225008015/form6-k.htm",
         "items": []
-      },
-      {
-        "filed": "2025-04-24",
-        "form": "6-K",
-        "accession": "0001641172-25-006037",
-        "url": "https://www.sec.gov/Archives/edgar/data/2018462/000164117225006037/form6-k.htm",
-        "items": []
       }
     ],
     "evidence": [
@@ -461,7 +461,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "reviewed_context": [],
   "seo_noindex": true

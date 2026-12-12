@@ -3,11 +3,11 @@
   "ticker": "DARE",
   "cik": 1401914,
   "company": "Dare Bioscience, Inc.",
-  "snapshot_checked_at": "2026-12-08T23:36:29+00:00",
+  "snapshot_checked_at": "2026-12-12T05:55:27+00:00",
   "counts": {
-    "primary": 8,
+    "primary": 9,
     "excerpt": 0,
-    "metadata": 17
+    "metadata": 16
   },
   "term_count": 10,
   "topics": [
@@ -194,7 +194,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000050/0001401914-26-000050-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000050/dare-20260910.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

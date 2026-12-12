@@ -2,7 +2,7 @@
   "ticker": "GRML",
   "cik": 1907223,
   "company": "Greenland Mines Ltd",
-  "checked_at": "2026-12-08T23:36:37+00:00",
+  "checked_at": "2026-12-12T05:55:33+00:00",
   "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001907223.json",
   "shares_history": [
     {
@@ -93,6 +93,14 @@
   "filings": [
     {
       "form": "8-K",
+      "filed": "2026-12-11",
+      "accession": "0001213900-26-128964",
+      "file_number": "001-41340",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026128964/0001213900-26-128964-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026128964/ea0315281-8k_greenland.htm"
+    },
+    {
+      "form": "8-K",
       "filed": "2026-11-30",
       "accession": "0001213900-26-124956",
       "file_number": "001-41340",
@@ -137,7 +145,7 @@
       "accession": "0001213900-26-112563",
       "file_number": "333-299645",
       "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026112563/0001213900-26-112563-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026112563/ea0309329-s1_greenland.htm",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026112563/ea030932901ex-fee.htm",
       "effect_notice": "https://www.sec.gov/Archives/edgar/data/1907223/999999999526003424/9999999995-26-003424-index.html"
     },
     {
@@ -283,14 +291,6 @@
       "file_number": "001-41340",
       "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026080649/0001213900-26-080649-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026080649/ea0298948-8k_greenland.htm"
-    },
-    {
-      "form": "8-K",
-      "filed": "2026-07-21",
-      "accession": "0001213900-26-080040",
-      "file_number": "001-41340",
-      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026080040/0001213900-26-080040-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026080040/ea0298725-8k_greenland.htm"
     }
   ],
   "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."

@@ -5,9 +5,9 @@
   "company": "EXICURE, INC.",
   "snapshot_checked_at": "2026-12-10T03:08:17+00:00",
   "counts": {
-    "primary": 7,
+    "primary": 8,
     "excerpt": 1,
-    "metadata": 18
+    "metadata": 17
   },
   "term_count": 1,
   "topics": [
@@ -167,7 +167,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1698530/000119312526290264/0001193125-26-290264-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1698530/000119312526290264/xcur-20260630.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

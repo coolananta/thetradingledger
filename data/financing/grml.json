@@ -3,9 +3,9 @@
   "ticker": "GRML",
   "cik": 1907223,
   "company": "Greenland Mines Ltd",
-  "snapshot_checked_at": "2026-12-08T23:36:37+00:00",
+  "snapshot_checked_at": "2026-12-12T05:55:33+00:00",
   "counts": {
-    "primary": 8,
+    "primary": 9,
     "excerpt": 3,
     "metadata": 14
   },
@@ -18,9 +18,31 @@
     "Reverse split",
     "Warrants"
   ],
-  "latest_evidence": "2026-11-30",
+  "latest_evidence": "2026-12-11",
   "amount_count": 5,
   "records": [
+    {
+      "accession": "0001213900-26-128964",
+      "filed": "2026-12-11",
+      "form": "8-K",
+      "file_number": "001-41340",
+      "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026128964/0001213900-26-128964-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026128964/ea0315281-8k_greenland.htm",
+      "stage": "Current report",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "the Act: Title of Each Class Trading Symbol(s) Name of Each Exchange on Which Registered Common Stock GRML The Nasdaq Stock Market LLC Warrants GRMLW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter)"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "dan nor Mr. Hawkins has a direct financial interest in the SAFE transaction. Pursuant to the SAFE, upon the consummation of an initial public offering, direct listing, reverse takeover transaction by Tungsten (each, a “Going Public Transaction”) or change of control of Tungsten, the SAFE will automatically convert into common shares of Tu"
+        }
+      ],
+      "amounts": []
+    },
     {
       "accession": "0001213900-26-124956",
       "filed": "2026-11-30",

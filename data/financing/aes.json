@@ -3,11 +3,11 @@
   "ticker": "AES",
   "cik": 874761,
   "company": "AES CORP",
-  "snapshot_checked_at": "2026-12-10T03:07:29+00:00",
+  "snapshot_checked_at": "2026-12-12T05:55:37+00:00",
   "counts": {
-    "primary": 8,
+    "primary": 9,
     "excerpt": 0,
-    "metadata": 17
+    "metadata": 16
   },
   "term_count": 0,
   "topics": [
@@ -268,7 +268,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/874761/000087476126000153/0000874761-26-000153-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/874761/000087476126000153/aes-20260914.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

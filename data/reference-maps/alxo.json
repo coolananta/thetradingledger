@@ -1,0 +1,61 @@
+{
+  "ticker": "ALXO",
+  "cik": 1810182,
+  "snapshot": "2026-12-12T05:55:11+00:00",
+  "chain": [],
+  "mapped": [],
+  "other": [],
+  "leads": [
+    {
+      "price": "0.001",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "Prefunded residual may be included",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/alxo-20260930.htm",
+          "filed": "2026-11-16",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "250,000 shares of common stock at an offering price of $ 6.379 per pre-funded warrant. Each pre-funded warrant entitles the holder to purchase one share of common stock at an exercise price of $ 0.001 per share. Additional information regarding the 2023 Pre-Funded Warrants is included in our notes to our consolidated financial statem",
+          "match": "exercise price of $ 0.001 per share"
+        }
+      ]
+    },
+    {
+      "price": "19",
+      "unit": "share",
+      "kind": "public offering price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/alxo-20260930.htm",
+          "filed": "2026-11-16",
+          "form": "10-Q",
+          "coverage": "primary",
+          "excerpt": "d and sold an aggregate of 9,775,000 shares of common stock, including the underwriters’ exercise in full of their overallotment option, under the registration statement at a public offering price of $19.00 per share. Net proceeds were approximately $169.5 million, after deducting underwriting discounts and commissions of $13.0 million and",
+          "match": "public offering price of $19.00 per share"
+        }
+      ]
+    }
+  ],
+  "scale": {},
+  "split_leads": [
+    {
+      "filed": "2026-12-08",
+      "form": "424B5",
+      "source": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526491027/d77440d424b5.htm",
+      "excerpt": "in respect of any shares of common stock or Related Securities (other than as contemplated with respect to this offering); • effect a reverse stock split, recapitalization, share consolidation, reclassification or similar transaction affecting the outstanding shares of common stock; or • publicly announce the intention to do any of the foreg"
+    },
+    {
+      "filed": "2026-01-30",
+      "form": "424B5",
+      "source": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526031754/d53311d424b5.htm",
+      "excerpt": "in respect of any shares of common stock or Related Securities (other than as contemplated with respect to this offering); • effect a reverse stock split, recapitalization, share consolidation, reclassification or similar transaction affecting the outstanding shares of common stock; or • publicly announce the intention to do any of the foreg"
+    }
+  ],
+  "variable": [],
+  "latest_known_split": "",
+  "reviewed_count": 0,
+  "lead_count": 2
+}

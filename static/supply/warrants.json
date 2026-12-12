@@ -1,5 +1,21 @@
 [
   {
+    "ticker": "SEAT",
+    "date": "2026-12-11",
+    "kind": "Warrants",
+    "detail": "le of each class Trading Symbol(s) Name of each exchange on which registered Class A common stock, par value $0.0001 per share SEAT The Nasdaq Stock Market LLC Warrants to purchase Class A common stock SEATW The Nasdaq Stock Market LLC* * On October 16, 2026, The Nasdaq Stock Market LLC filed a Form 25 with the Securities and Exchange Commission (the “SEC”) to (i) delist these warrants from the",
+    "source": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526494647/seat-20261208.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "GRML",
+    "date": "2026-12-11",
+    "kind": "Warrants",
+    "detail": "uant to Section 12(b) of the Act: Title of Each Class Trading Symbol(s) Name of Each Exchange on Which Registered Common Stock GRML The Nasdaq Stock Market LLC Warrants GRMLW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchang",
+    "source": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026128964/ea0315281-8k_greenland.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
     "ticker": "GOVX",
     "date": "2026-12-10",
     "kind": "Warrants",
@@ -77,6 +93,30 @@
     "kind": "Warrants",
     "detail": "ass Trading Symbols Name of each exchange on which registered Common Stock, par value $0.007 per share BIAF The Nasdaq Stock Market LLC (Nasdaq Capital Market) Warrants to purchase Common Stock BIAFW The Nasdaq Stock Market LLC (Nasdaq Capital Market) Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this",
     "source": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226055776/form8-k.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "AMCI",
+    "date": "2026-12-08",
+    "kind": "Warrants",
+    "detail": "us Supplement No. 7 (To Prospectus dated July 16, 2026) AMC ROBOTICS CORPORATION 800,000 SHARES OF COMMON STOCK AND 5,576,301 SHARES OF COMMON STOCK UNDERLYING WARRANTS 2,224,027 SHARES OF COMMON STOCK HELD BY FORMER AFFILIATES 16,000,000 SHARES OF COMMON STOCK HELD BY CURRENT AFFILIATES This Prospectus Supplement No. 7 amends and supplements the Prospectus dated July 16, 2026 relating to the of",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055867/form424b3.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "ALXO",
+    "date": "2026-12-08",
+    "kind": "Warrants",
+    "detail": "75 shares (the “Shares”) of the Company’s common stock, par value $0.001 per share (the “Common Stock”), at an offering price of $1.43 per share and pre-funded warrants (the “Pre-Funded Warrants”) to purchase 32,254,722 shares of Common Stock at an offering price of $1.429 per Pre-Funded Warrant. All of the Shares and Pre-Funded Warrants in the Offering are being sold by the Company. The gross p",
+    "source": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526491031/d696484d8k.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "ALXO",
+    "date": "2026-12-08",
+    "kind": "Warrants",
+    "detail": "Registration No. 333-285620 Prospectus Supplement (To Prospectus Dated April 24, 2025) ALX ONCOLOGY HOLDINGS INC. 13,222,375 Shares of Common Stock Pre-Funded Warrants to Purchase 32,254,722 Shares of Common Stock We are offering 13,222,375 shares of our common stock, par value $0.001 per share (common stock) and, in lieu of common stock to certain investors that so choose, pre-funded warrants",
+    "source": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526491027/d77440d424b5.htm",
     "evidence": "Unreviewed text match"
   },
   {
@@ -197,6 +237,14 @@
     "kind": "Warrants",
     "detail": "Purchase Price ”). The Purchase Price will be satisfied at closing through the issuance of Company common shares (the “ Consideration Shares ”), and pre-funded warrants issued in lieu of the Consideration Shares (the “ Pre-Funded Warrants ”, together with the Consideration Shares and the common shares issuable on exercise of the Pre-Funded Warrants, the “ Consideration Securities ”). The Conside",
     "source": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005464/zk2636528.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "AMCI",
+    "date": "2026-12-02",
+    "kind": "Warrants",
+    "detail": "us Supplement No. 6 (To Prospectus dated July 16, 2026) AMC ROBOTICS CORPORATION 800,000 SHARES OF COMMON STOCK AND 5,576,301 SHARES OF COMMON STOCK UNDERLYING WARRANTS 2,224,027 SHARES OF COMMON STOCK HELD BY FORMER AFFILIATES 16,000,000 SHARES OF COMMON STOCK HELD BY CURRENT AFFILIATES ___________________________ This Prospectus Supplement No. 6 amends and supplements the Prospectus dated July",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055028/form424b3.htm",
     "evidence": "Unreviewed text match"
   },
   {
@@ -653,6 +701,14 @@
     "kind": "Warrants",
     "detail": "hase of property, plant, and equipment $ ( 156 ) — Net cash from investing activities ( 156 ) — Financing Activities Proceeds from issuance of common stock and warrants exercise, net of issuance costs (1) 5,917 32,703 Payments in lieu of fractional shares ( 1 ) — Net cash provided by financing activities 5,916 32,703 Increase (decrease) in cash and cash equivalents ( 13,348 ) 12,347 Cash and cas",
     "source": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526462265/apvo-20260930.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "ALXO",
+    "date": "2026-11-16",
+    "kind": "Warrants",
+    "detail": "ital Income (Loss) Deficit Equity Balance as of December 31, 2025 54,388,022 $ 54 $ 748,716 $ 28 $ ( 722,817 ) $ 25,981 Issuance of common stock and pre-funded warrants in connection with equity offerings, net of underwriter discounts ($ 9,000 ) and issuance costs ($ 627 ) 76,979,112 77 140,296 — — 140,373 Issuance of common stock from exercise of pre-funded warrants 2,563,507 3 — — — 3 Issuance",
+    "source": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/alxo-20260930.htm",
     "evidence": "Unreviewed text match"
   },
   {

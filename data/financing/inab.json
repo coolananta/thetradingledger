@@ -5,9 +5,9 @@
   "company": "IN8BIO, INC.",
   "snapshot_checked_at": "2026-12-11T05:55:13+00:00",
   "counts": {
-    "primary": 8,
+    "primary": 9,
     "excerpt": 0,
-    "metadata": 17
+    "metadata": 16
   },
   "term_count": 15,
   "topics": [
@@ -358,7 +358,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526104144/0001193125-26-104144-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526104144/inab-20260312.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

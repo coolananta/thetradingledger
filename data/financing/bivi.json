@@ -5,9 +5,9 @@
   "company": "BIOVIE INC.",
   "snapshot_checked_at": "2026-12-10T03:08:10+00:00",
   "counts": {
-    "primary": 8,
+    "primary": 9,
     "excerpt": 1,
-    "metadata": 17
+    "metadata": 16
   },
   "term_count": 13,
   "topics": [
@@ -336,9 +336,18 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000391/0001520138-26-000391-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000391/bivi-20260911_8k.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "s supplement that was filed with the SEC on September 11, 2026. The Agent may sell the Placement Shares by any method deemed to be an “at-the-market offering” as defined in Rule 415 promulgated under the Securities Act of 1933, as amended (the “Securities Act”), including, without limitation, sales made directly on or through The Nasdaq Capital"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "ymbol(s) Name of each exchange on which registered Class A Common Stock, Par Value $0.0001 Per Share BIVI The Nasdaq Stock Market, LLC Warrants to purchase Class A Common Stock, $0.0001 par value per share BIVIW The Nasdaq Stock Market, LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Ru"
+        }
+      ],
       "amounts": []
     },
     {

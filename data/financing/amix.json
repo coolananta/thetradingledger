@@ -3,11 +3,11 @@
   "ticker": "AMIX",
   "cik": 1617867,
   "company": "Autonomix Medical, Inc.",
-  "snapshot_checked_at": "2026-12-08T23:36:32+00:00",
+  "snapshot_checked_at": "2026-12-12T05:55:30+00:00",
   "counts": {
-    "primary": 8,
+    "primary": 9,
     "excerpt": 0,
-    "metadata": 17
+    "metadata": 16
   },
   "term_count": 8,
   "topics": [
@@ -20,7 +20,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-11-10",
-  "amount_count": 10,
+  "amount_count": 11,
   "records": [
     {
       "accession": "0001437749-26-037802",
@@ -270,10 +270,25 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926029024/0001437749-26-029024-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926029024/amix20260826_8k.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
-      "amounts": []
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "ct. ☐ Item 1.01 Entry into a Material Definitive Agreement. On August 24, 2026, Autonomix Medical, Inc. (the “Company”) entered into a warrant inducement offer letter (the “Inducement Letter”) with the holder (the “Holder”) of certain existing Series D-1 warrants and Series D-2 warrants issued on July 15, 2026, to purchase up to 8"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "of the Securities Act of 1933, as amended (the “Securities Act”), with an exercise term of 5 years from the initial exercise date. The resale of the shares of Company common stock issuable upon exercise of the Existing Warrants (the “Warrant Shares”) has been registered for resale pursuant to an effective registration statement on F"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "gross proceeds of approximately $4.9 million",
+          "excerpt": ") has been registered for resale pursuant to an effective registration statement on Form S-3 (File No. 333-297760). The Company anticipates receiving aggregate gross proceeds of approximately $4.9 million from the exercise of the Existing Warrants, before deducting financial advisory fees and estimated offering expenses. The New Warrants are immediatel"
+        }
+      ]
     },
     {
       "accession": "0001437749-26-027429",

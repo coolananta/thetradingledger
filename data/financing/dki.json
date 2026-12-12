@@ -3,13 +3,13 @@
   "ticker": "DKI",
   "cik": 2058584,
   "company": "DarkIris Inc.",
-  "snapshot_checked_at": "2026-12-10T03:07:45+00:00",
+  "snapshot_checked_at": "2026-12-12T05:55:51+00:00",
   "counts": {
-    "primary": 8,
+    "primary": 9,
     "excerpt": 0,
-    "metadata": 17
+    "metadata": 16
   },
-  "term_count": 2,
+  "term_count": 3,
   "topics": [
     "Convertible securities",
     "Offering",
@@ -131,9 +131,30 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226046619/0001493152-26-046619-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226046619/form6-k.htm",
       "stage": "Current report",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.0001",
+          "unit": "share",
+          "match": "exercise price of $0.0001 per share",
+          "excerpt": "Class A Ordinary Shares outstanding immediately after giving effect to such exercise. Each Pre-Funded Warrant is immediately exercisable for one Class A Ordinary Share at an exercise price of $0.0001 per share and may be exercised at any time until exercised in full. Subject to limited exceptions, a holder may not exercise any porti"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "f $6 million, before deducting placement agent fees and other estimated expenses payable by the Company, excluding the exercise of any Warrants offered. The offering was comprised of (i) 898,965 units (each a “Unit”), each consisting of one Class A ordinary share, par value $0.0016 per share, of the Company (the “Class A Ordinary S"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "RM 6-K Pricing and Closing of $6 Million Best Efforts Offering On October 8, 2026, DarkIris Inc. (the “Company”) priced a best efforts public offering for the sale of Units and Pre-Funded Units, each as defined below, for aggregate gross proceeds to the Company of $6 million, before deducting placement agent fees and other estimated expen"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "ate of issuance. If, at the time of exercise, there is no effective registration statement or prospectus available for the issuance or resale of the Class A Ordinary Shares underlying the Warrants, the Warrants may be exercised on a cashless basis in accordance with their terms. The Warrants may also be exercised pursuant to a “zero"
+        }
+      ],
       "amounts": []
     },
     {

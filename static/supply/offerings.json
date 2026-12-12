@@ -1,5 +1,21 @@
 [
   {
+    "ticker": "NRSN",
+    "date": "2026-12-11",
+    "kind": "Offering",
+    "detail": "Nasdaq Hearings Panel has confirmed, in response to Silexion’s request of December 4, 2026, that Silexion will be entitled through December 31, 2026 to close a private placement for net proceeds of at least $2.5 million and thereby demonstrate compliance with the stockholders’ equity requirement of Nasdaq Listing Rule 5550(b)(1). The Company received such notice from Silexion on December 10, 2026. The in",
+    "source": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026128669/ea0315088-6k_neurosense.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "GRML",
+    "date": "2026-12-11",
+    "kind": "Offering",
+    "detail": "addition, neither Mr. Jordan nor Mr. Hawkins has a direct financial interest in the SAFE transaction. Pursuant to the SAFE, upon the consummation of an initial public offering, direct listing, reverse takeover transaction by Tungsten (each, a “Going Public Transaction”) or change of control of Tungsten, the SAFE will automatically convert into common shares of Tungsten at a 50% discount to the per shar",
+    "source": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026128964/ea0315281-8k_greenland.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
     "ticker": "GOVX",
     "date": "2026-12-10",
     "kind": "Offering",
@@ -102,6 +118,54 @@
     "detail": "d pursuant to Rule 457(g) under the Securities Act based on the exercise price of the common warrants of $1.39 per share, which is 100% of the assumed combined public offering price per share of common stock and accompanying common warrant. The common warrants are exercisable for up to 3,597,122 shares of common stock.",
     "source": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013243/nexalintech_ex107.htm",
     "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "AMCI",
+    "date": "2026-12-08",
+    "kind": "Offering",
+    "detail": "tively, the “PIPE Shares”), (B) 2,168,194 Founder Shares (as defined below) originally issued at a price of approximately $0.014 per share prior to the initial public offering of AlphaVest Acquisition Corp (“AlphaVest”), with which the Company consummated a business combination (the “Business Combination”), and 55,833 shares issued to certain of the Selling Securityholders at $10.00 per share upon conv",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055867/form424b3.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "AMCI",
+    "date": "2026-12-08",
+    "kind": "424B3",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055867/0001493152-26-055867-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
+    "ticker": "AMCI",
+    "date": "2026-12-08",
+    "kind": "424B3",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055866/0001493152-26-055866-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
+    "ticker": "ALXO",
+    "date": "2026-12-08",
+    "kind": "Offering",
+    "detail": "projected or implied in these forward-looking statements. Factors that may cause such a difference include risks and uncertainties related to completion of the public offering on the anticipated terms or at all, market conditions and the satisfaction of customary closing conditions related to the Offering. More information about the risks and uncertainties faced by the Company is contained under the ca",
+    "source": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526491031/d696484d8k.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "ALXO",
+    "date": "2026-12-08",
+    "kind": "Offering",
+    "detail": "f the applicable series of securities offered by this prospectus supplement. No action is being taken in any jurisdiction outside the United States to permit a public offering of the securities or possession or distribution of this prospectus supplement or the accompanying prospectus in that jurisdiction. Persons who come into possession of this prospectus supplement or the accompanying prospectus in j",
+    "source": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526491027/d77440d424b5.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "ALXO",
+    "date": "2026-12-08",
+    "kind": "424B5",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526491027/0001193125-26-491027-index.html",
+    "evidence": "Filing metadata"
   },
   {
     "ticker": "AKAN",
@@ -293,6 +357,30 @@
     "kind": "F-1",
     "detail": "Prospectus or registration filing; inspect underlying terms.",
     "source": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/0001213900-26-126046-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
+    "ticker": "AMCI",
+    "date": "2026-12-02",
+    "kind": "Offering",
+    "detail": "tively, the “PIPE Shares”), (B) 2,168,194 Founder Shares (as defined below) originally issued at a price of approximately $0.014 per share prior to the initial public offering of AlphaVest Acquisition Corp (“AlphaVest”), with which the Company consummated a business combination (the “Business Combination”), and 55,833 shares issued to certain of the Selling Securityholders at $10.00 per share upon conv",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055028/form424b3.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "AMCI",
+    "date": "2026-12-02",
+    "kind": "424B3",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055029/0001493152-26-055029-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
+    "ticker": "AMCI",
+    "date": "2026-12-02",
+    "kind": "424B3",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055028/0001493152-26-055028-index.html",
     "evidence": "Filing metadata"
   },
   {
@@ -740,6 +828,14 @@
     "evidence": "Unreviewed text match"
   },
   {
+    "ticker": "AMCI",
+    "date": "2026-11-20",
+    "kind": "424B3",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226053500/0001493152-26-053500-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
     "ticker": "AKAN",
     "date": "2026-11-20",
     "kind": "proposed convertible preferred offering",
@@ -1085,6 +1181,22 @@
     "kind": "Offering",
     "detail": "illion from the stock purchase agreement with Niowave, and $ 2.3 million from SEPAs, less $ 0.4 million of issuance costs related to the warrant inducement and private placement and $ 0.9 million of fees related to the SEPAs. The accompanying notes are an integral part of these unaudited condensed consolidated financial statements. 5 Aptevo Therapeutics Inc. CONDENSED CONSOLIDATED STATEMENTS OF CHANGES I",
     "source": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526462265/apvo-20260930.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "AMCI",
+    "date": "2026-11-16",
+    "kind": "424B3",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226052541/0001493152-26-052541-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
+    "ticker": "ALXO",
+    "date": "2026-11-16",
+    "kind": "Offering",
+    "detail": "or the Company, was formed as a Delaware corporation on April 1, 2020, or Inception. The Company was formed for the purpose of completing the Company’s initial public offering of its common stock and related transactions in order to carry on the business of ALX Oncology Limited. The Company is a clinical-stage biotechnology company advancing a pipeline of novel therapies designed to treat cancer and ex",
+    "source": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/alxo-20260930.htm",
     "evidence": "Unreviewed text match"
   },
   {
@@ -1544,6 +1656,14 @@
     "evidence": "Filing metadata"
   },
   {
+    "ticker": "AMCI",
+    "date": "2026-11-04",
+    "kind": "424B3",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226049834/0001493152-26-049834-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
     "ticker": "BIAF",
     "date": "2026-11-03",
     "kind": "424B5",
@@ -1669,6 +1789,14 @@
     "kind": "S-1/A",
     "detail": "Prospectus or registration filing; inspect underlying terms.",
     "source": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026111803/0001213900-26-111803-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
+    "ticker": "AMCI",
+    "date": "2026-10-22",
+    "kind": "S-1",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226047958/0001493152-26-047958-index.html",
     "evidence": "Filing metadata"
   },
   {
@@ -1936,6 +2064,14 @@
     "evidence": "Unreviewed text match"
   },
   {
+    "ticker": "AMCI",
+    "date": "2026-10-01",
+    "kind": "424B3",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226045274/0001493152-26-045274-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
     "ticker": "AKAN",
     "date": "2026-10-01",
     "kind": "Offering",
@@ -2101,6 +2237,14 @@
     "kind": "S-3",
     "detail": "Prospectus or registration filing; inspect underlying terms.",
     "source": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926108970/0001104659-26-108970-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
+    "ticker": "AMCI",
+    "date": "2026-09-18",
+    "kind": "424B3",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226043257/0001493152-26-043257-index.html",
     "evidence": "Filing metadata"
   },
   {
@@ -2368,6 +2512,14 @@
     "evidence": "Filing metadata"
   },
   {
+    "ticker": "AMCI",
+    "date": "2026-08-21",
+    "kind": "424B3",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226039581/0001493152-26-039581-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
     "ticker": "WXM",
     "date": "2026-08-20",
     "kind": "Offering",
@@ -2397,6 +2549,14 @@
     "kind": "424B5",
     "detail": "Prospectus or registration filing; inspect underlying terms.",
     "source": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626009171/0001829126-26-009171-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
+    "ticker": "AMCI",
+    "date": "2026-08-20",
+    "kind": "424B3",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226039468/0001493152-26-039468-index.html",
     "evidence": "Filing metadata"
   },
   {
@@ -3345,6 +3505,14 @@
     "kind": "424B3",
     "detail": "Prospectus or registration filing; inspect underlying terms.",
     "source": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526031886/0001193125-26-031886-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
+    "ticker": "ALXO",
+    "date": "2026-01-30",
+    "kind": "424B5",
+    "detail": "Prospectus or registration filing; inspect underlying terms.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526031754/0001193125-26-031754-index.html",
     "evidence": "Filing metadata"
   },
   {

@@ -5,11 +5,11 @@
   "company": "Brand Engagement Network Inc.",
   "snapshot_checked_at": "2026-12-10T03:07:53+00:00",
   "counts": {
-    "primary": 8,
+    "primary": 9,
     "excerpt": 1,
-    "metadata": 16
+    "metadata": 15
   },
-  "term_count": 16,
+  "term_count": 19,
   "topics": [
     "Convertible securities",
     "Equity line",
@@ -19,7 +19,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-12-01",
-  "amount_count": 4,
+  "amount_count": 5,
   "records": [
     {
       "accession": "0001493152-26-054790",
@@ -373,10 +373,43 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226040660/0001493152-26-040660-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226040660/form8-k.htm",
       "stage": "Current report",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
-      "amounts": []
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "115.00",
+          "unit": "share",
+          "match": "exercise price of $115.00 per share",
+          "excerpt": "registered Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in"
+        },
+        {
+          "kind": "exercise price",
+          "price": "17.10",
+          "unit": "share",
+          "match": "exercise price of $17.10 per share",
+          "excerpt": ", LLC upon the cash exercise of previously issued warrants. The Company received aggregate cash proceeds of $259,125.60. Of the shares issued, 15,126 shares were issued at an exercise price of $17.10 per share and 12 shares were issued at an exercise price of $39.25 per share. Following these issuances, none of the exercised warrant"
+        },
+        {
+          "kind": "exercise price",
+          "price": "39.25",
+          "unit": "share",
+          "match": "exercise price of $39.25 per share",
+          "excerpt": "pany received aggregate cash proceeds of $259,125.60. Of the shares issued, 15,126 shares were issued at an exercise price of $17.10 per share and 12 shares were issued at an exercise price of $39.25 per share. Following these issuances, none of the exercised warrants remain outstanding. The underlying warrants were issued in prior"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "bol(s) Name of each exchange on which registered Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Reported sale wording",
+          "match": "issued 15,138 shares of its common stock",
+          "excerpt": "g standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 8.01 Other Events. On August 27, 2026, Brand Engagement Network Inc. (the “Company”) issued 15,138 shares of its common stock, par value $0.0001 per share (the “Common Stock”), to BEN Capital Fund I, LLC upon the cash exercise of previously issued warrants. The Company recei"
+        }
+      ]
     },
     {
       "accession": "0001493152-26-038527",

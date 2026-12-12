@@ -3,9 +3,9 @@
   "ticker": "PCLA",
   "cik": 2018462,
   "company": "PicoCELA Inc.",
-  "snapshot_checked_at": "2026-12-10T03:07:35+00:00",
+  "snapshot_checked_at": "2026-12-12T05:55:42+00:00",
   "counts": {
-    "primary": 7,
+    "primary": 8,
     "excerpt": 0,
     "metadata": 18
   },
@@ -18,6 +18,19 @@
   "latest_evidence": "2026-07-27",
   "amount_count": 1,
   "records": [
+    {
+      "accession": "0001493152-26-056308",
+      "filed": "2026-12-11",
+      "form": "6-K",
+      "file_number": "001-42470",
+      "url": "https://www.sec.gov/Archives/edgar/data/2018462/000149315226056308/0001493152-26-056308-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/2018462/000149315226056308/form6-k.htm",
+      "stage": "Current report",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
     {
       "accession": "0001493152-26-050245",
       "filed": "2026-11-05",

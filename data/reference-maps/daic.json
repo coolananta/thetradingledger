@@ -1,7 +1,7 @@
 {
   "ticker": "DAIC",
   "cik": 2033770,
-  "snapshot": "2026-12-10T03:07:39+00:00",
+  "snapshot": "2026-12-12T05:55:46+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
@@ -203,6 +203,14 @@
           "coverage": "primary",
           "excerpt": "each exchange on which registered Common Stock, par value of $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share* DAICW The Nasdaq Stock Market LLC * Reflects giving effect to the reverse stock split as of 4:01 p.m. Eastern Time on May 2",
           "match": "exercise price of $287.50 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026096294/ea030431201-8k_cidholdco.htm",
+          "filed": "2026-09-01",
+          "form": "8-K",
+          "coverage": "primary",
+          "excerpt": "each exchange on which registered Common Stock, par value of $0.0001 per share DAIC The Nasdaq Stock Market LLC Warrants, each exercisable for one share of Common Stock at an exercise price of $287.50 per share* DAICW The Nasdaq Stock Market LLC * Reflects giving effect to the reverse stock split as of 4:01 p.m. Eastern Time on May 2",
+          "match": "exercise price of $287.50 per share"
         }
       ]
     }
@@ -225,6 +233,12 @@
       "filed": "2026-09-16",
       "form": "8-K",
       "source": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026100595/ea0305699-8k_cidhold.htm",
+      "excerpt": "one share of Common Stock at an exercise price of $287.50 per share* DAICW The Nasdaq Stock Market LLC * Reflects giving effect to the reverse stock split as of 4:01 p.m. Eastern Time on May 29, 2026 as described in the 8-K filed by CID HoldCo, Inc. with the Securities and Exchange Commission on May 28, 2026. Indicate by check mark whether th"
+    },
+    {
+      "filed": "2026-09-01",
+      "form": "8-K",
+      "source": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026096294/ea030431201-8k_cidholdco.htm",
       "excerpt": "one share of Common Stock at an exercise price of $287.50 per share* DAICW The Nasdaq Stock Market LLC * Reflects giving effect to the reverse stock split as of 4:01 p.m. Eastern Time on May 29, 2026 as described in the 8-K filed by CID HoldCo, Inc. with the Securities and Exchange Commission on May 28, 2026. Indicate by check mark whether th"
     },
     {

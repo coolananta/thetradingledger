@@ -5,9 +5,9 @@
   "company": "Xenetic Biosciences, Inc.",
   "snapshot_checked_at": "2026-12-11T05:55:09+00:00",
   "counts": {
-    "primary": 7,
+    "primary": 8,
     "excerpt": 1,
-    "metadata": 17
+    "metadata": 16
   },
   "term_count": 2,
   "topics": [
@@ -187,7 +187,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826003766/0001683168-26-003766-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826003766/xenetic_8k.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
       "topics": [],
       "amounts": []

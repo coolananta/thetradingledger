@@ -1,0 +1,296 @@
+{
+  "ticker": "ALXO",
+  "cik": 1810182,
+  "company": "ALX ONCOLOGY HOLDINGS INC",
+  "checked_at": "2026-12-12T05:55:11+00:00",
+  "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001810182.json",
+  "shares_history": [
+    {
+      "asof": "2024-02-29",
+      "filed": "2024-03-07",
+      "shares": 50152082,
+      "accession": "0000950170-24-027955",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000095017024027955/0000950170-24-027955-index.html"
+    },
+    {
+      "asof": "2024-05-02",
+      "filed": "2024-05-09",
+      "shares": 52100107,
+      "accession": "0000950170-24-056953",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000095017024056953/0000950170-24-056953-index.html"
+    },
+    {
+      "asof": "2024-08-01",
+      "filed": "2024-08-12",
+      "shares": 52671790,
+      "accession": "0000950170-24-095391",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000095017024095391/0000950170-24-095391-index.html"
+    },
+    {
+      "asof": "2024-10-31",
+      "filed": "2024-11-07",
+      "shares": 52743104,
+      "accession": "0000950170-24-123290",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000095017024123290/0000950170-24-123290-index.html"
+    },
+    {
+      "asof": "2025-02-27",
+      "filed": "2025-03-06",
+      "shares": 53384145,
+      "accession": "0000950170-25-034761",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000095017025034761/0000950170-25-034761-index.html"
+    },
+    {
+      "asof": "2025-05-01",
+      "filed": "2025-05-08",
+      "shares": 53444020,
+      "accession": "0000950170-25-066894",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000095017025066894/0000950170-25-066894-index.html"
+    },
+    {
+      "asof": "2025-08-05",
+      "filed": "2025-08-12",
+      "shares": 53551134,
+      "accession": "0000950170-25-107303",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000095017025107303/0000950170-25-107303-index.html"
+    },
+    {
+      "asof": "2025-10-31",
+      "filed": "2025-11-07",
+      "shares": 54218001,
+      "accession": "0001193125-25-272281",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312525272281/0001193125-25-272281-index.html"
+    },
+    {
+      "asof": "2026-03-02",
+      "filed": "2026-03-09",
+      "shares": 131608278,
+      "accession": "0001193125-26-098454",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526098454/0001193125-26-098454-index.html"
+    },
+    {
+      "asof": "2026-05-01",
+      "filed": "2026-05-08",
+      "shares": 134562917,
+      "accession": "0001193125-26-213399",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526213399/0001193125-26-213399-index.html"
+    },
+    {
+      "asof": "2026-07-30",
+      "filed": "2026-08-06",
+      "shares": 138276997,
+      "accession": "0001193125-26-337920",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526337920/0001193125-26-337920-index.html"
+    },
+    {
+      "asof": "2026-11-09",
+      "filed": "2026-11-16",
+      "shares": 129274568,
+      "accession": "0001193125-26-462197",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/0001193125-26-462197-index.html"
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filed": "2026-12-08",
+      "accession": "0001193125-26-491031",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526491031/0001193125-26-491031-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526491031/d696484d8k.htm"
+    },
+    {
+      "form": "424B5",
+      "filed": "2026-12-08",
+      "accession": "0001193125-26-491027",
+      "file_number": "333-285620",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526491027/0001193125-26-491027-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526491027/d77440d424b5.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-12-08",
+      "accession": "0001193125-26-490252",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526490252/0001193125-26-490252-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526490252/d182917d8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-11-23",
+      "accession": "0001193125-26-470977",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526470977/0001193125-26-470977-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526470977/alxo-20261119.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-11-16",
+      "accession": "0001193125-26-462197",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/0001193125-26-462197-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/alxo-20260930.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-11-16",
+      "accession": "0001193125-26-462188",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462188/0001193125-26-462188-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462188/alxo-20261116.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-10-15",
+      "accession": "0001193125-26-422992",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526422992/0001193125-26-422992-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526422992/alxo-20261014.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-08-06",
+      "accession": "0001193125-26-337920",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526337920/0001193125-26-337920-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526337920/alxo-20260630.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-08-06",
+      "accession": "0001193125-26-336843",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526336843/0001193125-26-336843-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526336843/alxo-20260806.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-06-30",
+      "accession": "0001193125-26-290447",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526290447/0001193125-26-290447-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526290447/alxo-20260629.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-06-26",
+      "accession": "0001193125-26-285425",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526285425/0001193125-26-285425-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526285425/alxo-20260625.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-06-11",
+      "accession": "0001193125-26-267472",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526267472/0001193125-26-267472-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526267472/alxo-20260610.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-05-08",
+      "accession": "0001193125-26-213399",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526213399/0001193125-26-213399-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526213399/alxo-20260331.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-05-08",
+      "accession": "0001193125-26-213380",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526213380/0001193125-26-213380-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526213380/alxo-20260508.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-04-13",
+      "accession": "0001193125-26-152050",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526152050/0001193125-26-152050-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526152050/alxo-20260413.htm"
+    },
+    {
+      "form": "10-K",
+      "filed": "2026-03-09",
+      "accession": "0001193125-26-098454",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526098454/0001193125-26-098454-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526098454/alxo-20251231.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-02-27",
+      "accession": "0001193125-26-079342",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526079342/0001193125-26-079342-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526079342/alxo-20260227.htm"
+    },
+    {
+      "form": "424B5",
+      "filed": "2026-01-30",
+      "accession": "0001193125-26-031754",
+      "file_number": "333-285620",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526031754/0001193125-26-031754-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526031754/d53311d424b5.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-01-30",
+      "accession": "0001193125-26-030579",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526030579/0001193125-26-030579-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526030579/d12882d8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-01-30",
+      "accession": "0001193125-26-030561",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526030561/0001193125-26-030561-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526030561/d68428d8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2026-01-21",
+      "accession": "0001193125-26-018094",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526018094/0001193125-26-018094-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526018094/alxo-20260121.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2025-11-07",
+      "accession": "0001193125-25-272281",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312525272281/0001193125-25-272281-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312525272281/alxo-20250930.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2025-11-07",
+      "accession": "0001193125-25-271112",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312525271112/0001193125-25-271112-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312525271112/alxo-20251107.htm"
+    },
+    {
+      "form": "8-K",
+      "filed": "2025-09-12",
+      "accession": "0001810182-25-000006",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000181018225000006/0001810182-25-000006-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000181018225000006/alxo-20250911.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2025-08-12",
+      "accession": "0000950170-25-107303",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000095017025107303/0000950170-25-107303-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000095017025107303/alxo-20250630.htm"
+    }
+  ],
+  "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
+}

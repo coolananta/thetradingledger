@@ -7,7 +7,7 @@
     "ticker": "AES",
     "cik": 874761,
     "company": "AES CORP",
-    "checked_at": "2026-12-10T03:07:29+00:00",
+    "checked_at": "2026-12-12T05:55:37+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000874761.json",
     "shares_history": [
       {
@@ -401,7 +401,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 874761,
-    "checked_at": "2026-12-10T03:07:29+00:00",
+    "checked_at": "2026-12-12T05:55:37+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

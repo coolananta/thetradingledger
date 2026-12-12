@@ -3,11 +3,11 @@
   "ticker": "IMCC",
   "cik": 1792030,
   "company": "IM Cannabis Corp.",
-  "snapshot_checked_at": "2026-12-10T03:07:37+00:00",
+  "snapshot_checked_at": "2026-12-12T05:55:44+00:00",
   "counts": {
-    "primary": 8,
+    "primary": 9,
     "excerpt": 2,
-    "metadata": 16
+    "metadata": 15
   },
   "term_count": 0,
   "topics": [
@@ -229,9 +229,14 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004610/0001178913-26-004610-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326004610/zk2636158.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "Offering",
+          "excerpt": "ptember 24, 2026, IM Cannabis Corp. (the “ Company ”) issued a press release titled: “IM Cannabis Announces Closing of US$1.31 Million Registered Direct Offering of Common Shares”. A copy of this press release is furnished herewith as Exhibit 99.1 This Report of Foreign Private Issuer on Form 6-K is incorporated by reference into the Company’s Regis"
+        }
+      ],
       "amounts": []
     },
     {

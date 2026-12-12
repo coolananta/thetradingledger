@@ -3,11 +3,11 @@
   "ticker": "SNTI",
   "cik": 1854270,
   "company": "Senti Biosciences Holdings, Inc.",
-  "snapshot_checked_at": "2026-12-10T03:07:47+00:00",
+  "snapshot_checked_at": "2026-12-12T05:55:53+00:00",
   "counts": {
-    "primary": 7,
+    "primary": 8,
     "excerpt": 1,
-    "metadata": 17
+    "metadata": 16
   },
   "term_count": 4,
   "topics": [
@@ -210,9 +210,18 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026065992/0001628280-26-065992-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026065992/snti-20261015.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "Convertible securities",
+          "excerpt": "e 5635(d) the issuance of more than 19.99% of the outstanding shares of the Company’s common stock upon exchange of the Senior Secured Convertible Notes of Senti Holdings, Inc. (“Midco”), (iv) approved the Agreement and Plan of Merger, dated as of July 14, 2026 (the “Merger Agreement”), by and among ST NewCo Limited (f/k/a Celadon Partners"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "ger Agreement Proposal”), and (v) approved an amendment to the Company’s Amended and Restated Certificate of Incorporation to effect a reverse stock split of the Company’s common stock at a ratio ranging from any whole number between 1-for-20 and 1-for-50, as determined by the Board in its discretion, subject to the Board’s authority to aband"
+        }
+      ],
       "amounts": []
     },
     {

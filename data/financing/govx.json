@@ -5,9 +5,9 @@
   "company": "GeoVax Labs, Inc.",
   "snapshot_checked_at": "2026-12-11T05:55:02+00:00",
   "counts": {
-    "primary": 8,
+    "primary": 9,
     "excerpt": 1,
-    "metadata": 19
+    "metadata": 18
   },
   "term_count": 6,
   "topics": [
@@ -310,9 +310,18 @@
       "url": "https://www.sec.gov/Archives/edgar/data/832489/000143774926033610/0001437749-26-033610-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/832489/000143774926033610/govx20261027_8k.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "2026. The stockholders voted on the following proposals and the results of the voting are presented below. Approval of the August 2026 Warrant Exercise Proposal Our stockholders approved a proposal to approve, pursuant to Nasdaq listing rules, the issuance of up to 11,395,256 shares of our common stock upon exercise of common stoc"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "nt which occurred on August 25, 2026. There were 2,330,820 broker non-votes on this item. For Against Abstain 1,492,403 458,659 44,131 Reverse Stock Split Our stockholders approved an amendment to our Certificate of Incorporation to effect a reverse stock split of our issued and outstanding common stock at a ratio of not less than 1-for-10 an"
+        }
+      ],
       "amounts": []
     },
     {

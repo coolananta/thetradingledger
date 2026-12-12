@@ -2177,7 +2177,7 @@
   },
   "AEMD": {
     "cik": 882291,
-    "checked_at": "2026-12-10T03:07:41+00:00",
+    "checked_at": "2026-12-12T05:55:48+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -3216,7 +3216,7 @@
   },
   "AES": {
     "cik": 874761,
-    "checked_at": "2026-12-10T03:07:29+00:00",
+    "checked_at": "2026-12-12T05:55:37+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -6152,9 +6152,1843 @@
     ],
     "document_count": 6
   },
+  "ALXO": {
+    "cik": 1810182,
+    "checked_at": "2026-12-12T05:55:11+00:00",
+    "financial": {
+      "cash": {
+        "label": "Cash and equivalents",
+        "flow": false,
+        "latest": {
+          "value": 35452000,
+          "end": "2026-09-30",
+          "filed": "2026-11-16",
+          "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+          "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/0001193125-26-462197-index.html"
+        },
+        "history": [
+          {
+            "value": 17567000,
+            "end": "2024-12-31",
+            "filed": "2026-03-09",
+            "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526098454/0001193125-26-098454-index.html"
+          },
+          {
+            "value": 20614000,
+            "end": "2025-03-31",
+            "filed": "2026-05-08",
+            "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526213399/0001193125-26-213399-index.html"
+          },
+          {
+            "value": 19302000,
+            "end": "2025-06-30",
+            "filed": "2026-08-06",
+            "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526337920/0001193125-26-337920-index.html"
+          },
+          {
+            "value": 23442000,
+            "end": "2025-09-30",
+            "filed": "2026-11-16",
+            "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/0001193125-26-462197-index.html"
+          },
+          {
+            "value": 16373000,
+            "end": "2025-12-31",
+            "filed": "2026-11-16",
+            "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/0001193125-26-462197-index.html"
+          },
+          {
+            "value": 32284000,
+            "end": "2026-03-31",
+            "filed": "2026-05-08",
+            "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526213399/0001193125-26-213399-index.html"
+          },
+          {
+            "value": 22687000,
+            "end": "2026-06-30",
+            "filed": "2026-08-06",
+            "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526337920/0001193125-26-337920-index.html"
+          },
+          {
+            "value": 35452000,
+            "end": "2026-09-30",
+            "filed": "2026-11-16",
+            "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/0001193125-26-462197-index.html"
+          }
+        ]
+      },
+      "assets": {
+        "label": "Current assets",
+        "flow": false,
+        "latest": {
+          "value": 152867000,
+          "end": "2026-09-30",
+          "filed": "2026-11-16",
+          "tag": "us-gaap:AssetsCurrent",
+          "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/0001193125-26-462197-index.html"
+        },
+        "history": [
+          {
+            "value": 134352000,
+            "end": "2024-12-31",
+            "filed": "2026-03-09",
+            "tag": "us-gaap:AssetsCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526098454/0001193125-26-098454-index.html"
+          },
+          {
+            "value": 102532000,
+            "end": "2025-03-31",
+            "filed": "2025-05-08",
+            "tag": "us-gaap:AssetsCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000095017025066894/0000950170-25-066894-index.html"
+          },
+          {
+            "value": 85257000,
+            "end": "2025-06-30",
+            "filed": "2025-08-12",
+            "tag": "us-gaap:AssetsCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000095017025107303/0000950170-25-107303-index.html"
+          },
+          {
+            "value": 66516000,
+            "end": "2025-09-30",
+            "filed": "2025-11-07",
+            "tag": "us-gaap:AssetsCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312525272281/0001193125-25-272281-index.html"
+          },
+          {
+            "value": 50727000,
+            "end": "2025-12-31",
+            "filed": "2026-11-16",
+            "tag": "us-gaap:AssetsCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/0001193125-26-462197-index.html"
+          },
+          {
+            "value": 145564000,
+            "end": "2026-03-31",
+            "filed": "2026-05-08",
+            "tag": "us-gaap:AssetsCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526213399/0001193125-26-213399-index.html"
+          },
+          {
+            "value": 143457000,
+            "end": "2026-06-30",
+            "filed": "2026-08-06",
+            "tag": "us-gaap:AssetsCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526337920/0001193125-26-337920-index.html"
+          },
+          {
+            "value": 152867000,
+            "end": "2026-09-30",
+            "filed": "2026-11-16",
+            "tag": "us-gaap:AssetsCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/0001193125-26-462197-index.html"
+          }
+        ]
+      },
+      "liabilities": {
+        "label": "Current liabilities",
+        "flow": false,
+        "latest": {
+          "value": 19016000,
+          "end": "2026-09-30",
+          "filed": "2026-11-16",
+          "tag": "us-gaap:LiabilitiesCurrent",
+          "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/0001193125-26-462197-index.html"
+        },
+        "history": [
+          {
+            "value": 18500000,
+            "end": "2024-12-31",
+            "filed": "2026-03-09",
+            "tag": "us-gaap:LiabilitiesCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526098454/0001193125-26-098454-index.html"
+          },
+          {
+            "value": 18742000,
+            "end": "2025-03-31",
+            "filed": "2025-05-08",
+            "tag": "us-gaap:LiabilitiesCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000095017025066894/0000950170-25-066894-index.html"
+          },
+          {
+            "value": 18848000,
+            "end": "2025-06-30",
+            "filed": "2025-08-12",
+            "tag": "us-gaap:LiabilitiesCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000095017025107303/0000950170-25-107303-index.html"
+          },
+          {
+            "value": 27722000,
+            "end": "2025-09-30",
+            "filed": "2025-11-07",
+            "tag": "us-gaap:LiabilitiesCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312525272281/0001193125-25-272281-index.html"
+          },
+          {
+            "value": 24553000,
+            "end": "2025-12-31",
+            "filed": "2026-11-16",
+            "tag": "us-gaap:LiabilitiesCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/0001193125-26-462197-index.html"
+          },
+          {
+            "value": 20178000,
+            "end": "2026-03-31",
+            "filed": "2026-05-08",
+            "tag": "us-gaap:LiabilitiesCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526213399/0001193125-26-213399-index.html"
+          },
+          {
+            "value": 14776000,
+            "end": "2026-06-30",
+            "filed": "2026-08-06",
+            "tag": "us-gaap:LiabilitiesCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526337920/0001193125-26-337920-index.html"
+          },
+          {
+            "value": 19016000,
+            "end": "2026-09-30",
+            "filed": "2026-11-16",
+            "tag": "us-gaap:LiabilitiesCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/0001193125-26-462197-index.html"
+          }
+        ]
+      },
+      "operating": {
+        "label": "Net operating cash flow",
+        "flow": true,
+        "latest": {
+          "value": -49445000,
+          "end": "2026-09-30",
+          "filed": "2026-11-16",
+          "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/0001193125-26-462197-index.html",
+          "start": "2026-01-01",
+          "days": 273
+        },
+        "history": [
+          {
+            "value": -11375000,
+            "end": "2019-09-30",
+            "filed": "2020-11-12",
+            "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000156459020053615/0001564590-20-053615-index.html",
+            "start": "2019-01-01",
+            "days": 273
+          },
+          {
+            "value": -24674000,
+            "end": "2020-09-30",
+            "filed": "2021-11-12",
+            "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000156459021056516/0001564590-21-056516-index.html",
+            "start": "2020-01-01",
+            "days": 274
+          },
+          {
+            "value": -50613000,
+            "end": "2021-09-30",
+            "filed": "2022-11-08",
+            "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000095017022023237/0000950170-22-023237-index.html",
+            "start": "2021-01-01",
+            "days": 273
+          },
+          {
+            "value": -68555000,
+            "end": "2022-09-30",
+            "filed": "2023-11-13",
+            "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000095017023062929/0000950170-23-062929-index.html",
+            "start": "2022-01-01",
+            "days": 273
+          },
+          {
+            "value": -90686000,
+            "end": "2023-09-30",
+            "filed": "2024-11-07",
+            "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000095017024123290/0000950170-24-123290-index.html",
+            "start": "2023-01-01",
+            "days": 273
+          },
+          {
+            "value": -89866000,
+            "end": "2024-09-30",
+            "filed": "2025-11-07",
+            "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312525272281/0001193125-25-272281-index.html",
+            "start": "2024-01-01",
+            "days": 274
+          },
+          {
+            "value": -65162000,
+            "end": "2025-09-30",
+            "filed": "2026-11-16",
+            "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/0001193125-26-462197-index.html",
+            "start": "2025-01-01",
+            "days": 273
+          },
+          {
+            "value": -49445000,
+            "end": "2026-09-30",
+            "filed": "2026-11-16",
+            "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/0001193125-26-462197-index.html",
+            "start": "2026-01-01",
+            "days": 273
+          }
+        ]
+      },
+      "financing": {
+        "label": "Net financing cash flow",
+        "flow": true,
+        "latest": {
+          "value": 147932000,
+          "end": "2026-09-30",
+          "filed": "2026-11-16",
+          "tag": "us-gaap:NetCashProvidedByUsedInFinancingActivities",
+          "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/0001193125-26-462197-index.html",
+          "start": "2026-01-01",
+          "days": 273
+        },
+        "history": [
+          {
+            "value": 9430000,
+            "end": "2019-09-30",
+            "filed": "2020-11-12",
+            "tag": "us-gaap:NetCashProvidedByUsedInFinancingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000156459020053615/0001564590-20-053615-index.html",
+            "start": "2019-01-01",
+            "days": 273
+          },
+          {
+            "value": 274520000,
+            "end": "2020-09-30",
+            "filed": "2021-11-12",
+            "tag": "us-gaap:NetCashProvidedByUsedInFinancingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000156459021056516/0001564590-21-056516-index.html",
+            "start": "2020-01-01",
+            "days": 274
+          },
+          {
+            "value": 1948000,
+            "end": "2021-09-30",
+            "filed": "2022-11-08",
+            "tag": "us-gaap:NetCashProvidedByUsedInFinancingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000095017022023237/0000950170-22-023237-index.html",
+            "start": "2021-01-01",
+            "days": 273
+          },
+          {
+            "value": 366000,
+            "end": "2022-09-30",
+            "filed": "2023-11-13",
+            "tag": "us-gaap:NetCashProvidedByUsedInFinancingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000095017023062929/0000950170-23-062929-index.html",
+            "start": "2022-01-01",
+            "days": 273
+          },
+          {
+            "value": 125000,
+            "end": "2023-09-30",
+            "filed": "2024-11-07",
+            "tag": "us-gaap:NetCashProvidedByUsedInFinancingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000095017024123290/0000950170-24-123290-index.html",
+            "start": "2023-01-01",
+            "days": 273
+          },
+          {
+            "value": 30489000,
+            "end": "2024-09-30",
+            "filed": "2025-11-07",
+            "tag": "us-gaap:NetCashProvidedByUsedInFinancingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312525272281/0001193125-25-272281-index.html",
+            "start": "2024-01-01",
+            "days": 274
+          },
+          {
+            "value": -316000,
+            "end": "2025-09-30",
+            "filed": "2026-11-16",
+            "tag": "us-gaap:NetCashProvidedByUsedInFinancingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/0001193125-26-462197-index.html",
+            "start": "2025-01-01",
+            "days": 273
+          },
+          {
+            "value": 147932000,
+            "end": "2026-09-30",
+            "filed": "2026-11-16",
+            "tag": "us-gaap:NetCashProvidedByUsedInFinancingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/0001193125-26-462197-index.html",
+            "start": "2026-01-01",
+            "days": 273
+          }
+        ]
+      },
+      "common_proceeds": {
+        "label": "Proceeds from common-stock issuance",
+        "flow": true,
+        "latest": {
+          "value": 8553000,
+          "end": "2026-09-30",
+          "filed": "2026-11-16",
+          "tag": "us-gaap:ProceedsFromIssuanceOfCommonStock",
+          "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/0001193125-26-462197-index.html",
+          "start": "2026-01-01",
+          "days": 273
+        },
+        "history": [
+          {
+            "value": 172724000,
+            "end": "2020-09-30",
+            "filed": "2021-11-12",
+            "tag": "us-gaap:ProceedsFromIssuanceOfCommonStock",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000156459021056516/0001564590-21-056516-index.html",
+            "start": "2020-01-01",
+            "days": 274
+          },
+          {
+            "value": 29302000,
+            "end": "2024-09-30",
+            "filed": "2025-11-07",
+            "tag": "us-gaap:ProceedsFromIssuanceOfCommonStock",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312525272281/0001193125-25-272281-index.html",
+            "start": "2024-01-01",
+            "days": 274
+          },
+          {
+            "value": 372000,
+            "end": "2025-09-30",
+            "filed": "2026-11-16",
+            "tag": "us-gaap:ProceedsFromIssuanceOfCommonStock",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/0001193125-26-462197-index.html",
+            "start": "2025-01-01",
+            "days": 273
+          },
+          {
+            "value": 8553000,
+            "end": "2026-09-30",
+            "filed": "2026-11-16",
+            "tag": "us-gaap:ProceedsFromIssuanceOfCommonStock",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/0001193125-26-462197-index.html",
+            "start": "2026-01-01",
+            "days": 273
+          }
+        ]
+      },
+      "warrant_proceeds": {
+        "label": "Proceeds from warrant exercise",
+        "flow": true,
+        "latest": {
+          "value": 6000,
+          "end": "2026-09-30",
+          "filed": "2026-11-16",
+          "tag": "us-gaap:ProceedsFromWarrantExercises",
+          "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/0001193125-26-462197-index.html",
+          "start": "2026-01-01",
+          "days": 273
+        },
+        "history": [
+          {
+            "value": 6000,
+            "end": "2026-09-30",
+            "filed": "2026-11-16",
+            "tag": "us-gaap:ProceedsFromWarrantExercises",
+            "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/0001193125-26-462197-index.html",
+            "start": "2026-01-01",
+            "days": 273
+          }
+        ]
+      }
+    },
+    "metrics": {
+      "runway": {
+        "value": 6.4,
+        "asof": "2026-09-30",
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/0001193125-26-462197-index.html",
+          "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/0001193125-26-462197-index.html"
+        ],
+        "days": 273
+      },
+      "cash_liability_ratio": {
+        "value": 1.86,
+        "asof": "2026-09-30",
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/0001193125-26-462197-index.html",
+          "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/0001193125-26-462197-index.html"
+        ]
+      },
+      "working_capital": {
+        "value": 133851000,
+        "asof": "2026-09-30",
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/0001193125-26-462197-index.html",
+          "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/0001193125-26-462197-index.html"
+        ]
+      }
+    },
+    "events": [
+      {
+        "filed": "2026-12-08",
+        "form": "8-K",
+        "accession": "0001193125-26-491031",
+        "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526491031/d696484d8k.htm",
+        "items": [
+          {
+            "code": "1.01",
+            "label": "Entry into a material definitive agreement"
+          },
+          {
+            "code": "8.01",
+            "label": "Other events"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
+        "filed": "2026-12-08",
+        "form": "8-K",
+        "accession": "0001193125-26-490252",
+        "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526490252/d182917d8k.htm",
+        "items": [
+          {
+            "code": "8.01",
+            "label": "Other events"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
+        "filed": "2026-11-23",
+        "form": "8-K",
+        "accession": "0001193125-26-470977",
+        "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526470977/alxo-20261119.htm",
+        "items": [
+          {
+            "code": "5.02",
+            "label": "Departure or appointment of directors/officers"
+          },
+          {
+            "code": "7.01",
+            "label": "Regulation FD disclosure"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
+        "filed": "2026-11-16",
+        "form": "8-K",
+        "accession": "0001193125-26-462188",
+        "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462188/alxo-20261116.htm",
+        "items": [
+          {
+            "code": "2.02",
+            "label": "Results of operations and financial condition"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
+        "filed": "2026-10-15",
+        "form": "8-K",
+        "accession": "0001193125-26-422992",
+        "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526422992/alxo-20261014.htm",
+        "items": [
+          {
+            "code": "1.01",
+            "label": "Entry into a material definitive agreement"
+          },
+          {
+            "code": "3.02",
+            "label": "Unregistered sales of equity securities"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
+        "filed": "2026-08-06",
+        "form": "8-K",
+        "accession": "0001193125-26-336843",
+        "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526336843/alxo-20260806.htm",
+        "items": [
+          {
+            "code": "2.02",
+            "label": "Results of operations and financial condition"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
+        "filed": "2026-06-30",
+        "form": "8-K",
+        "accession": "0001193125-26-290447",
+        "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526290447/alxo-20260629.htm",
+        "items": [
+          {
+            "code": "5.02",
+            "label": "Departure or appointment of directors/officers"
+          },
+          {
+            "code": "7.01",
+            "label": "Regulation FD disclosure"
+          },
+          {
+            "code": "8.01",
+            "label": "Other events"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
+        "filed": "2026-06-26",
+        "form": "8-K",
+        "accession": "0001193125-26-285425",
+        "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526285425/alxo-20260625.htm",
+        "items": [
+          {
+            "code": "1.01",
+            "label": "Entry into a material definitive agreement"
+          },
+          {
+            "code": "1.02",
+            "label": "Termination of a material definitive agreement"
+          },
+          {
+            "code": "2.03",
+            "label": "Creation of direct financial obligation"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
+        "filed": "2026-06-11",
+        "form": "8-K",
+        "accession": "0001193125-26-267472",
+        "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526267472/alxo-20260610.htm",
+        "items": [
+          {
+            "code": "5.07",
+            "label": "Submission of matters to vote"
+          }
+        ]
+      },
+      {
+        "filed": "2026-05-08",
+        "form": "8-K",
+        "accession": "0001193125-26-213380",
+        "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526213380/alxo-20260508.htm",
+        "items": [
+          {
+            "code": "2.02",
+            "label": "Results of operations and financial condition"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
+        "filed": "2026-04-13",
+        "form": "8-K",
+        "accession": "0001193125-26-152050",
+        "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526152050/alxo-20260413.htm",
+        "items": [
+          {
+            "code": "5.02",
+            "label": "Departure or appointment of directors/officers"
+          },
+          {
+            "code": "7.01",
+            "label": "Regulation FD disclosure"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
+        "filed": "2026-02-27",
+        "form": "8-K",
+        "accession": "0001193125-26-079342",
+        "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526079342/alxo-20260227.htm",
+        "items": [
+          {
+            "code": "2.02",
+            "label": "Results of operations and financial condition"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
+        "filed": "2026-01-30",
+        "form": "8-K",
+        "accession": "0001193125-26-030579",
+        "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526030579/d12882d8k.htm",
+        "items": [
+          {
+            "code": "1.01",
+            "label": "Entry into a material definitive agreement"
+          },
+          {
+            "code": "8.01",
+            "label": "Other events"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
+        "filed": "2026-01-30",
+        "form": "8-K",
+        "accession": "0001193125-26-030561",
+        "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526030561/d68428d8k.htm",
+        "items": [
+          {
+            "code": "8.01",
+            "label": "Other events"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
+        "filed": "2026-01-21",
+        "form": "8-K",
+        "accession": "0001193125-26-018094",
+        "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526018094/alxo-20260121.htm",
+        "items": [
+          {
+            "code": "5.02",
+            "label": "Departure or appointment of directors/officers"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
+        "filed": "2025-11-07",
+        "form": "8-K",
+        "accession": "0001193125-25-271112",
+        "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312525271112/alxo-20251107.htm",
+        "items": [
+          {
+            "code": "2.02",
+            "label": "Results of operations and financial condition"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
+        "filed": "2025-09-12",
+        "form": "8-K",
+        "accession": "0001810182-25-000006",
+        "url": "https://www.sec.gov/Archives/edgar/data/1810182/000181018225000006/alxo-20250911.htm",
+        "items": [
+          {
+            "code": "5.02",
+            "label": "Departure or appointment of directors/officers"
+          },
+          {
+            "code": "8.01",
+            "label": "Other events"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-12-08",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526491031/d696484d8k.htm",
+        "accession": "0001193125-26-491031",
+        "file_number": "001-39386",
+        "hits": [
+          {
+            "excerpt": "75 shares (the “Shares”) of the Company’s common stock, par value $0.001 per share (the “Common Stock”), at an offering price of $1.43 per share and pre-funded warrants (the “Pre-Funded Warrants”) to purchase 32,254,722 shares of Common Stock at an offering price of $1.429 per Pre-Funded Warrant. All of the Shares and Pre-Funded Warrants in the Offering are being sold by the Company. The gross p",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "f the Company’s common stock, par value $0.001 per share (the “Common Stock”), at an offering price of $1.43 per share and pre-funded warrants (the “Pre-Funded Warrants”) to purchase 32,254,722 shares of Common Stock at an offering price of $1.429 per Pre-Funded Warrant. All of the Shares and Pre-Funded Warrants in the Offering are being sold by the Company. The gross proceeds from the Offering",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-12-08",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526491031/d696484d8k.htm",
+        "accession": "0001193125-26-491031",
+        "file_number": "001-39386",
+        "hits": [
+          {
+            "excerpt": "projected or implied in these forward-looking statements. Factors that may cause such a difference include risks and uncertainties related to completion of the public offering on the anticipated terms or at all, market conditions and the satisfaction of customary closing conditions related to the Offering. More information about the risks and uncertainties faced by the Company is contained under the ca",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-12-08",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526491027/d77440d424b5.htm",
+        "accession": "0001193125-26-491027",
+        "file_number": "333-285620",
+        "hits": [
+          {
+            "excerpt": "Registration No. 333-285620 Prospectus Supplement (To Prospectus Dated April 24, 2025) ALX ONCOLOGY HOLDINGS INC. 13,222,375 Shares of Common Stock Pre-Funded Warrants to Purchase 32,254,722 Shares of Common Stock We are offering 13,222,375 shares of our common stock, par value $0.001 per share (common stock) and, in lieu of common stock to certain investors that so choose, pre-funded warrants",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "g 13,222,375 shares of our common stock, par value $0.001 per share (common stock) and, in lieu of common stock to certain investors that so choose, pre-funded warrants to purchase 32,254,722 shares of our common stock in this offering. The purchase price of each pre-funded warrant equals the price per share at which shares of our common stock are being sold in this offering, minus $0.001 multip",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-12-08",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526491027/d77440d424b5.htm",
+        "accession": "0001193125-26-491027",
+        "file_number": "333-285620",
+        "hits": [
+          {
+            "excerpt": "f the applicable series of securities offered by this prospectus supplement. No action is being taken in any jurisdiction outside the United States to permit a public offering of the securities or possession or distribution of this prospectus supplement or the accompanying prospectus in that jurisdiction. Persons who come into possession of this prospectus supplement or the accompanying prospectus in j",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ty to the Sales Agreement. Selling Restrictions General Other than in the United States, no action has been taken by us or the underwriters that would permit a public offering of the securities offered by this prospectus supplement in any jurisdiction where action for that purpose is required. The securities offered by this prospectus supplement may not be offered or sold, directly or indirectly, nor m",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-12-08",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526491027/d77440d424b5.htm",
+        "accession": "0001193125-26-491027",
+        "file_number": "333-285620",
+        "hits": [
+          {
+            "excerpt": "ct (Ontario), and are permitted clients, as defined in National Instrument 31-103 Registration Requirements, Exemptions and Ongoing Registrant Obligations. Any resale of the shares of common stock and pre-funded warrants must be made in accordance with an exemption from, or in a transaction not subject to, the prospectus requirements of applicable securities laws. Securities legislation in certai",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-12-08",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526491027/d77440d424b5.htm",
+        "accession": "0001193125-26-491027",
+        "file_number": "333-285620",
+        "hits": [
+          {
+            "excerpt": "under the Securities Act in respect of any shares of common stock or Related Securities (other than as contemplated with respect to this offering); • effect a reverse stock split, recapitalization, share consolidation, reclassification or similar transaction affecting the outstanding shares of common stock; or • publicly announce the intention to do any of the foregoing. Provided, however, we may (i) effe",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Regulatory / clinical",
+        "filed": "2026-12-08",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526491027/d77440d424b5.htm",
+        "accession": "0001193125-26-491027",
+        "file_number": "333-285620",
+        "hits": [
+          {
+            "excerpt": "of our clinical trials, including collaborations and investigator sponsored trials, to demonstrate the safety and efficacy of our product candidates, and other positive results; • the success of competing therapies that are or may become available; S-9 Table of Contents • developments relating to our competitors and our industry, including competing product candidates and therapies; • our plans relating",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-12-08",
+        "form": "424B5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526491027/d77440d424b5.htm",
+        "accession": "0001193125-26-491027",
+        "file_number": "333-285620",
+        "hits": [
+          {
+            "excerpt": "under the Securities Act in respect of any shares of common stock or Related Securities (other than as contemplated with respect to this offering); • effect a reverse stock split, recapitalization, share consolidation, reclassification or similar transaction affecting the outstanding shares of common stock; or • publicly announce the intention to do any of the foregoing. Provided, however, we may (i) effe",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "ATM",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/alxo-20260930.htm",
+        "accession": "0001193125-26-462197",
+        "file_number": "001-39386",
+        "hits": [
+          {
+            "excerpt": "e 2,823,177 Employee Stock Purchase Plan shares authorized for future issuance 1,952,030 Pre-funded warrants issued and outstanding 13,723,803 Total 34,109,465 At-the-Market Equity Offering In December 2021, the Company entered into a sales agreement (as amended, Sales Agreement) with Cantor Fitzgerald & Co. and Credit Suisse Securities (USA) LLC (Credit Suisse), under which it may offer and sell shares of",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/alxo-20260930.htm",
+        "accession": "0001193125-26-462197",
+        "file_number": "001-39386",
+        "hits": [
+          {
+            "excerpt": "ital Income (Loss) Deficit Equity Balance as of December 31, 2025 54,388,022 $ 54 $ 748,716 $ 28 $ ( 722,817 ) $ 25,981 Issuance of common stock and pre-funded warrants in connection with equity offerings, net of underwriter discounts ($ 9,000 ) and issuance costs ($ 627 ) 76,979,112 77 140,296 — — 140,373 Issuance of common stock from exercise of pre-funded warrants 2,563,507 3 — — — 3 Issuance",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ngs, net of underwriter discounts ($ 9,000 ) and issuance costs ($ 627 ) 76,979,112 77 140,296 — — 140,373 Issuance of common stock from exercise of pre-funded warrants 2,563,507 3 — — — 3 Issuance of common stock under equity incentive plans 602,672 1 669 — — 670 Issuance of common stock through ATM offering, net of commissions 7,428 — 11 — — 11 Stock-based compensation — — 2,509 — — 2,509 Unre",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Convertible securities",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/alxo-20260930.htm",
+        "accession": "0001193125-26-462197",
+        "file_number": "001-39386",
+        "hits": [
+          {
+            "excerpt": "n through September 30, 2026, we have raised an aggregate of $803.5 million to fund our operations, of which $175.1 million were net proceeds from sales of our convertible preferred stock, $5.8 million were net proceeds from borrowings under a term loan, $169.5 million were net proceeds from our initial public offering, $194.9 million were net proceeds from our registered offering in December 2020, $9.3 mill",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "and marketing approval of any of our product candidates. To date, we have funded our operations with proceeds from the sales of shares of our common stock and convertible preferred stock and borrowings under our term loan. As of September 30, 2026, we had cash, cash equivalents and investments of $147.2 million. 30 Funding Requirements We have incurred losses and negative cash flows from operations since in",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/alxo-20260930.htm",
+        "accession": "0001193125-26-462197",
+        "file_number": "001-39386",
+        "hits": [
+          {
+            "excerpt": "or the Company, was formed as a Delaware corporation on April 1, 2020, or Inception. The Company was formed for the purpose of completing the Company’s initial public offering of its common stock and related transactions in order to carry on the business of ALX Oncology Limited. The Company is a clinical-stage biotechnology company advancing a pipeline of novel therapies designed to treat cancer and ex",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "m sales of our convertible preferred stock, $5.8 million were net proceeds from borrowings under a term loan, $169.5 million were net proceeds from our initial public offering, $194.9 million were net proceeds from our registered offering in December 2020, $9.3 million were net proceeds from borrowings under the Oxford-SVB Loan Agreement (as defined below), $58.9 million were net proceeds from our regi",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/alxo-20260930.htm",
+        "accession": "0001193125-26-462197",
+        "file_number": "001-39386",
+        "hits": [
+          {
+            "excerpt": "shares underlying the pre-funded warrants had been exercised. Furthermore, we currently have an effective resale shelf registration statement which enables the selling stockholders thereunder, three of our largest stockholders, to sell shares in the public market which could cause our stock price to decline. In addition, any future sales of shares of common stock or other securities under our 2025 Shelf Reg",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Regulatory / clinical",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/alxo-20260930.htm",
+        "accession": "0001193125-26-462197",
+        "file_number": "001-39386",
+        "hits": [
+          {
+            "excerpt": "of our clinical trials, including collaborations and investigator sponsored trials, to demonstrate the safety and efficacy of our product candidates, and other positive results; ▪ the success of competing therapies that are or may become available; ▪ developments relating to our competitors and our industry, including competing product candidates and therapies; ▪ our plans relating to the further develo",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/alxo-20260930.htm",
+        "accession": "0001193125-26-462197",
+        "file_number": "001-39386",
+        "hits": [
+          {
+            "excerpt": "ny revenue from product sales, licenses or collaborations to date and have financed our operations principally through public offerings of our common stock and private placements of our convertible preferred stock. Our net losses were $21.8 million and $22.1 million for the three months ended September 30, 2026 and 2025, respectively, and $57.7 million and $78.8 million for the nine months ended Septembe",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-11-16",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/alxo-20260930.htm",
+        "accession": "0001193125-26-462197",
+        "file_number": "001-39386",
+        "hits": [
+          {
+            "excerpt": "o delisting from the Nasdaq Global Select Market. On April 23, 2025, we received a notice from Nasdaq notifying us that we have not been in compliance with the minimum bid price requirement for continued listing on the Nasdaq Global Select Market set forth in Nasdaq Listing Rule 5450(a)(1) for a period of 30 consecutive business days. In accordance with Nasdaq Listing Rule 5810(c)(3)(A), we have been provided a comp",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Results / guidance",
+        "filed": "2026-11-16",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462188/alxo-20261116.htm",
+        "accession": "0001193125-26-462188",
+        "file_number": "001-39386",
+        "hits": [
+          {
+            "excerpt": "tem 2.02 Results of Operations and Financial Condition. On November 16, 2026, ALX Oncology Holdings Inc. (the “Company”), issued a press release announcing its financial results for the third quarter ended September 30, 2026. A copy of this press release is furnished as Exhibit 99.1 to this Current Report on Form 8-K and is incorporated herein by reference. The information contained in this Item 2.02 of this",
+            "qualifiers": []
+          }
+        ]
+      }
+    ],
+    "document_count": 6
+  },
+  "AMCI": {
+    "cik": 1937891,
+    "checked_at": "2026-12-12T05:55:12+00:00",
+    "financial": {
+      "cash": {
+        "label": "Cash and equivalents",
+        "flow": false,
+        "latest": {
+          "value": 4754013,
+          "end": "2026-09-30",
+          "filed": "2026-11-16",
+          "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+          "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226052386/0001493152-26-052386-index.html"
+        },
+        "history": [
+          {
+            "value": 358887,
+            "end": "2024-12-31",
+            "filed": "2026-04-20",
+            "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+            "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226018144/0001493152-26-018144-index.html"
+          },
+          {
+            "value": 4216,
+            "end": "2025-03-31",
+            "filed": "2025-05-20",
+            "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+            "url": "https://www.sec.gov/Archives/edgar/data/1937891/000164117225011546/0001641172-25-011546-index.html"
+          },
+          {
+            "value": 4216,
+            "end": "2025-06-30",
+            "filed": "2025-08-14",
+            "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+            "url": "https://www.sec.gov/Archives/edgar/data/1937891/000164117225024039/0001641172-25-024039-index.html"
+          },
+          {
+            "value": 3713,
+            "end": "2025-09-30",
+            "filed": "2025-11-19",
+            "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+            "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315225024315/0001493152-25-024315-index.html"
+          },
+          {
+            "value": 7004601,
+            "end": "2025-12-31",
+            "filed": "2026-11-16",
+            "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+            "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226052386/0001493152-26-052386-index.html"
+          },
+          {
+            "value": 6632619,
+            "end": "2026-03-31",
+            "filed": "2026-05-19",
+            "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+            "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226024300/0001493152-26-024300-index.html"
+          },
+          {
+            "value": 4544353,
+            "end": "2026-06-30",
+            "filed": "2026-08-14",
+            "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+            "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226038443/0001493152-26-038443-index.html"
+          },
+          {
+            "value": 4754013,
+            "end": "2026-09-30",
+            "filed": "2026-11-16",
+            "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+            "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226052386/0001493152-26-052386-index.html"
+          }
+        ]
+      },
+      "assets": {
+        "label": "Current assets",
+        "flow": false,
+        "latest": {
+          "value": 10888986,
+          "end": "2026-09-30",
+          "filed": "2026-11-16",
+          "tag": "us-gaap:AssetsCurrent",
+          "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226052386/0001493152-26-052386-index.html"
+        },
+        "history": [
+          {
+            "value": 7222686,
+            "end": "2024-12-31",
+            "filed": "2026-04-20",
+            "tag": "us-gaap:AssetsCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226018144/0001493152-26-018144-index.html"
+          },
+          {
+            "value": 70741,
+            "end": "2025-03-31",
+            "filed": "2025-05-20",
+            "tag": "us-gaap:AssetsCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1937891/000164117225011546/0001641172-25-011546-index.html"
+          },
+          {
+            "value": 48566,
+            "end": "2025-06-30",
+            "filed": "2025-08-14",
+            "tag": "us-gaap:AssetsCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1937891/000164117225024039/0001641172-25-024039-index.html"
+          },
+          {
+            "value": 25888,
+            "end": "2025-09-30",
+            "filed": "2025-11-19",
+            "tag": "us-gaap:AssetsCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315225024315/0001493152-25-024315-index.html"
+          },
+          {
+            "value": 11056823,
+            "end": "2025-12-31",
+            "filed": "2026-11-16",
+            "tag": "us-gaap:AssetsCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226052386/0001493152-26-052386-index.html"
+          },
+          {
+            "value": 11203651,
+            "end": "2026-03-31",
+            "filed": "2026-05-19",
+            "tag": "us-gaap:AssetsCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226024300/0001493152-26-024300-index.html"
+          },
+          {
+            "value": 10144040,
+            "end": "2026-06-30",
+            "filed": "2026-08-14",
+            "tag": "us-gaap:AssetsCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226038443/0001493152-26-038443-index.html"
+          },
+          {
+            "value": 10888986,
+            "end": "2026-09-30",
+            "filed": "2026-11-16",
+            "tag": "us-gaap:AssetsCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226052386/0001493152-26-052386-index.html"
+          }
+        ]
+      },
+      "liabilities": {
+        "label": "Current liabilities",
+        "flow": false,
+        "latest": {
+          "value": 2720462,
+          "end": "2026-09-30",
+          "filed": "2026-11-16",
+          "tag": "us-gaap:LiabilitiesCurrent",
+          "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226052386/0001493152-26-052386-index.html"
+        },
+        "history": [
+          {
+            "value": 9666992,
+            "end": "2024-12-31",
+            "filed": "2026-04-20",
+            "tag": "us-gaap:LiabilitiesCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226018144/0001493152-26-018144-index.html"
+          },
+          {
+            "value": 2159859,
+            "end": "2025-03-31",
+            "filed": "2025-05-20",
+            "tag": "us-gaap:LiabilitiesCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1937891/000164117225011546/0001641172-25-011546-index.html"
+          },
+          {
+            "value": 2470957,
+            "end": "2025-06-30",
+            "filed": "2025-08-14",
+            "tag": "us-gaap:LiabilitiesCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1937891/000164117225024039/0001641172-25-024039-index.html"
+          },
+          {
+            "value": 5264797,
+            "end": "2025-09-30",
+            "filed": "2025-11-19",
+            "tag": "us-gaap:LiabilitiesCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315225024315/0001493152-25-024315-index.html"
+          },
+          {
+            "value": 795843,
+            "end": "2025-12-31",
+            "filed": "2026-11-16",
+            "tag": "us-gaap:LiabilitiesCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226052386/0001493152-26-052386-index.html"
+          },
+          {
+            "value": 772552,
+            "end": "2026-03-31",
+            "filed": "2026-05-19",
+            "tag": "us-gaap:LiabilitiesCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226024300/0001493152-26-024300-index.html"
+          },
+          {
+            "value": 890819,
+            "end": "2026-06-30",
+            "filed": "2026-08-14",
+            "tag": "us-gaap:LiabilitiesCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226038443/0001493152-26-038443-index.html"
+          },
+          {
+            "value": 2720462,
+            "end": "2026-09-30",
+            "filed": "2026-11-16",
+            "tag": "us-gaap:LiabilitiesCurrent",
+            "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226052386/0001493152-26-052386-index.html"
+          }
+        ]
+      },
+      "operating": {
+        "label": "Net operating cash flow",
+        "flow": true,
+        "latest": {
+          "value": -2657018,
+          "end": "2026-09-30",
+          "filed": "2026-11-16",
+          "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226052386/0001493152-26-052386-index.html",
+          "start": "2026-01-01",
+          "days": 273
+        },
+        "history": [
+          {
+            "value": -601192,
+            "end": "2023-09-30",
+            "filed": "2024-11-19",
+            "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315224046848/0001493152-24-046848-index.html",
+            "start": "2023-01-01",
+            "days": 273
+          },
+          {
+            "value": -21465,
+            "end": "2024-09-30",
+            "filed": "2025-11-19",
+            "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315225024315/0001493152-25-024315-index.html",
+            "start": "2024-01-01",
+            "days": 274
+          },
+          {
+            "value": -4943423,
+            "end": "2025-09-30",
+            "filed": "2026-11-16",
+            "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226052386/0001493152-26-052386-index.html",
+            "start": "2025-01-01",
+            "days": 273
+          },
+          {
+            "value": -2657018,
+            "end": "2026-09-30",
+            "filed": "2026-11-16",
+            "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226052386/0001493152-26-052386-index.html",
+            "start": "2026-01-01",
+            "days": 273
+          }
+        ]
+      },
+      "financing": {
+        "label": "Net financing cash flow",
+        "flow": true,
+        "latest": {
+          "value": 1711085,
+          "end": "2026-09-30",
+          "filed": "2026-11-16",
+          "tag": "us-gaap:NetCashProvidedByUsedInFinancingActivities",
+          "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226052386/0001493152-26-052386-index.html",
+          "start": "2026-01-01",
+          "days": 273
+        },
+        "history": [
+          {
+            "value": 385000,
+            "end": "2024-09-30",
+            "filed": "2025-11-19",
+            "tag": "us-gaap:NetCashProvidedByUsedInFinancingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315225024315/0001493152-25-024315-index.html",
+            "start": "2024-01-01",
+            "days": 274
+          },
+          {
+            "value": 8178018,
+            "end": "2025-09-30",
+            "filed": "2026-11-16",
+            "tag": "us-gaap:NetCashProvidedByUsedInFinancingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226052386/0001493152-26-052386-index.html",
+            "start": "2025-01-01",
+            "days": 273
+          },
+          {
+            "value": 1711085,
+            "end": "2026-09-30",
+            "filed": "2026-11-16",
+            "tag": "us-gaap:NetCashProvidedByUsedInFinancingActivities",
+            "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226052386/0001493152-26-052386-index.html",
+            "start": "2026-01-01",
+            "days": 273
+          }
+        ]
+      },
+      "common_proceeds": {
+        "label": "Proceeds from common-stock issuance",
+        "flow": true,
+        "latest": {
+          "value": 8000000,
+          "end": "2025-12-31",
+          "filed": "2026-04-20",
+          "tag": "us-gaap:ProceedsFromIssuanceOfCommonStock",
+          "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226018144/0001493152-26-018144-index.html",
+          "start": "2025-01-01",
+          "days": 365
+        },
+        "history": [
+          {
+            "value": 8000000,
+            "end": "2025-12-31",
+            "filed": "2026-04-20",
+            "tag": "us-gaap:ProceedsFromIssuanceOfCommonStock",
+            "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226018144/0001493152-26-018144-index.html",
+            "start": "2025-01-01",
+            "days": 365
+          }
+        ]
+      },
+      "warrant_proceeds": {
+        "label": "Proceeds from warrant exercise",
+        "flow": true,
+        "latest": {
+          "value": 20085,
+          "end": "2026-09-30",
+          "filed": "2026-11-16",
+          "tag": "us-gaap:ProceedsFromWarrantExercises",
+          "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226052386/0001493152-26-052386-index.html",
+          "start": "2026-01-01",
+          "days": 273
+        },
+        "history": [
+          {
+            "value": 20085,
+            "end": "2026-09-30",
+            "filed": "2026-11-16",
+            "tag": "us-gaap:ProceedsFromWarrantExercises",
+            "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226052386/0001493152-26-052386-index.html",
+            "start": "2026-01-01",
+            "days": 273
+          }
+        ]
+      }
+    },
+    "metrics": {
+      "runway": {
+        "value": 16.0,
+        "asof": "2026-09-30",
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1937891/000149315226052386/0001493152-26-052386-index.html",
+          "https://www.sec.gov/Archives/edgar/data/1937891/000149315226052386/0001493152-26-052386-index.html"
+        ],
+        "days": 273
+      },
+      "cash_liability_ratio": {
+        "value": 1.75,
+        "asof": "2026-09-30",
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1937891/000149315226052386/0001493152-26-052386-index.html",
+          "https://www.sec.gov/Archives/edgar/data/1937891/000149315226052386/0001493152-26-052386-index.html"
+        ]
+      },
+      "working_capital": {
+        "value": 8168524,
+        "asof": "2026-09-30",
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1937891/000149315226052386/0001493152-26-052386-index.html",
+          "https://www.sec.gov/Archives/edgar/data/1937891/000149315226052386/0001493152-26-052386-index.html"
+        ]
+      }
+    },
+    "events": [
+      {
+        "filed": "2026-12-09",
+        "form": "8-K",
+        "accession": "0001493152-26-055956",
+        "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055956/form8-k.htm",
+        "items": [
+          {
+            "code": "7.01",
+            "label": "Regulation FD disclosure"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
+        "filed": "2026-12-08",
+        "form": "8-K",
+        "accession": "0001493152-26-055863",
+        "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055863/form8-k.htm",
+        "items": [
+          {
+            "code": "1.01",
+            "label": "Entry into a material definitive agreement"
+          },
+          {
+            "code": "2.03",
+            "label": "Creation of direct financial obligation"
+          },
+          {
+            "code": "3.02",
+            "label": "Unregistered sales of equity securities"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
+        "filed": "2026-12-02",
+        "form": "8-K",
+        "accession": "0001493152-26-055022",
+        "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055022/form8-k.htm",
+        "items": [
+          {
+            "code": "5.07",
+            "label": "Submission of matters to vote"
+          }
+        ]
+      },
+      {
+        "filed": "2026-11-16",
+        "form": "8-K",
+        "accession": "0001493152-26-052461",
+        "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226052461/form8-k.htm",
+        "items": [
+          {
+            "code": "2.02",
+            "label": "Results of operations and financial condition"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
+        "filed": "2026-10-01",
+        "form": "8-K",
+        "accession": "0001493152-26-045266",
+        "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226045266/form8-k.htm",
+        "items": [
+          {
+            "code": "5.02",
+            "label": "Departure or appointment of directors/officers"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
+        "filed": "2026-09-21",
+        "form": "8-K",
+        "accession": "0001493152-26-043484",
+        "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226043484/form8-k.htm",
+        "items": [
+          {
+            "code": "7.01",
+            "label": "Regulation FD disclosure"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
+        "filed": "2026-09-18",
+        "form": "8-K",
+        "accession": "0001493152-26-043253",
+        "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226043253/form8-k.htm",
+        "items": [
+          {
+            "code": "1.01",
+            "label": "Entry into a material definitive agreement"
+          },
+          {
+            "code": "2.03",
+            "label": "Creation of direct financial obligation"
+          },
+          {
+            "code": "3.02",
+            "label": "Unregistered sales of equity securities"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
+        "filed": "2026-08-21",
+        "form": "8-K",
+        "accession": "0001493152-26-039579",
+        "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226039579/form8-k.htm",
+        "items": [
+          {
+            "code": "1.01",
+            "label": "Entry into a material definitive agreement"
+          },
+          {
+            "code": "3.02",
+            "label": "Unregistered sales of equity securities"
+          },
+          {
+            "code": "7.01",
+            "label": "Regulation FD disclosure"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
+        "filed": "2026-08-17",
+        "form": "8-K",
+        "accession": "0001493152-26-038656",
+        "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226038656/form8-k.htm",
+        "items": [
+          {
+            "code": "2.02",
+            "label": "Results of operations and financial condition"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-12-08",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055867/form424b3.htm",
+        "accession": "0001493152-26-055867",
+        "file_number": "333-292488",
+        "hits": [
+          {
+            "excerpt": "us Supplement No. 7 (To Prospectus dated July 16, 2026) AMC ROBOTICS CORPORATION 800,000 SHARES OF COMMON STOCK AND 5,576,301 SHARES OF COMMON STOCK UNDERLYING WARRANTS 2,224,027 SHARES OF COMMON STOCK HELD BY FORMER AFFILIATES 16,000,000 SHARES OF COMMON STOCK HELD BY CURRENT AFFILIATES This Prospectus Supplement No. 7 amends and supplements the Prospectus dated July 16, 2026 relating to the of",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ny in the PIPE Financing (as defined below) to the PIPE Investors (as defined below) and 5,576,301 shares of Common Stock issuable upon exercise of outstanding warrants issued to the PIPE Investors in the PIPE Financing (collectively, the “PIPE Shares”), (B) 2,168,194 Founder Shares (as defined below) originally issued at a price of approximately $0.014 per share prior to the initial public offe",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Equity line",
+        "filed": "2026-12-08",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055867/form424b3.htm",
+        "accession": "0001493152-26-055867",
+        "file_number": "333-292488",
+        "hits": [
+          {
+            "excerpt": "into a Material Definitive Agreement. As previously reported, on September 17, 2026, AMC Robotics Corporation (the “Company”) entered into that certain Standby Equity Purchase Agreement (the “SEPA”) with Ayame Asset Holdings LLC, a Delaware limited liability company (the “Investor”). Pursuant to the SEPA, the Company has the right, but not the obligation, subject to the satisfaction of the conditions set forth t",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-12-08",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055867/form424b3.htm",
+        "accession": "0001493152-26-055867",
+        "file_number": "333-292488",
+        "hits": [
+          {
+            "excerpt": "tively, the “PIPE Shares”), (B) 2,168,194 Founder Shares (as defined below) originally issued at a price of approximately $0.014 per share prior to the initial public offering of AlphaVest Acquisition Corp (“AlphaVest”), with which the Company consummated a business combination (the “Business Combination”), and 55,833 shares issued to certain of the Selling Securityholders at $10.00 per share upon conv",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Equity line",
+        "filed": "2026-12-08",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055866/form424b3.htm",
+        "accession": "0001493152-26-055866",
+        "file_number": "333-299580",
+        "hits": [
+          {
+            "excerpt": "otes issued or issuable to the Investor (the “Note Shares”) and (iii) up to 2,664,738 shares that we may issue and sell to the Investor pursuant to the standby equity purchase agreement described below (the “Advance Shares” and, together with the Commitment Shares and Note Shares, the “Resale Shares”). The Company is not selling any securities under the Prospectus, and will receive no proceeds from the resale of",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "owever, the Company may receive up to $50 million in aggregate gross proceeds from the sale of shares of Common Stock to the Investor under that certain Standy Equity Purchase Agreement (“SEPA”) with the Investor, subject to the conditions thereof and assuming we register the resale of all of the shares of Common Stock issuable under the SEPA. We received $1.998 million in cash from the first pre-paid advance, b",
+            "qualifiers": [
+              "Non-binding / conditional wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-12-08",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055866/form424b3.htm",
+        "accession": "0001493152-26-055866",
+        "file_number": "333-299580",
+        "hits": [
+          {
+            "excerpt": "Commitment Shares and Note Shares, the “Resale Shares”). The Company is not selling any securities under the Prospectus, and will receive no proceeds from the resale of Common Stock by the Selling Stockholder; however, the Company may receive up to $50 million in aggregate gross proceeds from the sale of shares of Common Stock to the Investor under that certain Standy Equity Purchase Agreement (",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "to the Investor under that certain Standy Equity Purchase Agreement (“SEPA”) with the Investor, subject to the conditions thereof and assuming we register the resale of all of the shares of Common Stock issuable under the SEPA. We received $1.998 million in cash from the first pre-paid advance, before accounting for transaction expenses, and an additional $1.494 million in cash from the second p",
+            "qualifiers": [
+              "Non-binding / conditional wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Equity line",
+        "filed": "2026-12-08",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055863/form8-k.htm",
+        "accession": "0001493152-26-055863",
+        "file_number": "001-41574",
+        "hits": [
+          {
+            "excerpt": "into a Material Definitive Agreement. As previously reported, on September 17, 2026, AMC Robotics Corporation (the “Company”) entered into that certain Standby Equity Purchase Agreement (the “SEPA”) with Ayame Asset Holdings LLC, a Delaware limited liability company (the “Investor”). Pursuant to the SEPA, the Company has the right, but not the obligation, subject to the satisfaction of the conditions set forth t",
+            "qualifiers": [
+              "Completed / executed wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Equity line",
+        "filed": "2026-12-02",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055029/form424b3.htm",
+        "accession": "0001493152-26-055029",
+        "file_number": "333-299580",
+        "hits": [
+          {
+            "excerpt": "otes issued or issuable to the Investor (the “Note Shares”) and (iii) up to 2,664,738 shares that we may issue and sell to the Investor pursuant to the standby equity purchase agreement described below (the “Advance Shares” and, together with the Commitment Shares and Note Shares, the “Resale Shares”). The Company is not selling any securities under the Prospectus, and will receive no proceeds from the resale of",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "owever, the Company may receive up to $50 million in aggregate gross proceeds from the sale of shares of Common Stock to the Investor under that certain Standy Equity Purchase Agreement (“SEPA”) with the Investor, subject to the conditions thereof and assuming we register the resale of all of the shares of Common Stock issuable under the SEPA. We received $1.998 million in cash from the first pre-paid advance, b",
+            "qualifiers": [
+              "Non-binding / conditional wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Resale",
+        "filed": "2026-12-02",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055029/form424b3.htm",
+        "accession": "0001493152-26-055029",
+        "file_number": "333-299580",
+        "hits": [
+          {
+            "excerpt": "Commitment Shares and Note Shares, the “Resale Shares”). The Company is not selling any securities under the Prospectus, and will receive no proceeds from the resale of Common Stock by the Selling Stockholder; however, the Company may receive up to $50 million in aggregate gross proceeds from the sale of shares of Common Stock to the Investor under that certain Standy Equity Purchase Agreement (",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "to the Investor under that certain Standy Equity Purchase Agreement (“SEPA”) with the Investor, subject to the conditions thereof and assuming we register the resale of all of the shares of Common Stock issuable under the SEPA. We received $1.998 million in cash from the first pre-paid advance, before accounting for transaction expenses. If funded, the second pre-paid advance would provide an ad",
+            "qualifiers": [
+              "Non-binding / conditional wording"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-12-02",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055028/form424b3.htm",
+        "accession": "0001493152-26-055028",
+        "file_number": "333-292488",
+        "hits": [
+          {
+            "excerpt": "us Supplement No. 6 (To Prospectus dated July 16, 2026) AMC ROBOTICS CORPORATION 800,000 SHARES OF COMMON STOCK AND 5,576,301 SHARES OF COMMON STOCK UNDERLYING WARRANTS 2,224,027 SHARES OF COMMON STOCK HELD BY FORMER AFFILIATES 16,000,000 SHARES OF COMMON STOCK HELD BY CURRENT AFFILIATES ___________________________ This Prospectus Supplement No. 6 amends and supplements the Prospectus dated July",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ny in the PIPE Financing (as defined below) to the PIPE Investors (as defined below) and 5,576,301 shares of Common Stock issuable upon exercise of outstanding warrants issued to the PIPE Investors in the PIPE Financing (collectively, the “PIPE Shares”), (B) 2,168,194 Founder Shares (as defined below) originally issued at a price of approximately $0.014 per share prior to the initial public offe",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Equity line",
+        "filed": "2026-12-02",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055028/form424b3.htm",
+        "accession": "0001493152-26-055028",
+        "file_number": "333-292488",
+        "hits": [
+          {
+            "excerpt": "“Director Election Proposal”); (ii) to approve , for purposes of Nasdaq Listing Rule 5635(b) and 5635(d) and the applicable provisions of that certain standby equity purchase agreement, dated September 17, 2026 with Ayame Asset Holdings LLC (the “SEPA”), the issuance of shares of common stock under such agreement and the related convertible promissory notes in excess of 19.99% of the Company’s outstanding share",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-12-02",
+        "form": "424B3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055028/form424b3.htm",
+        "accession": "0001493152-26-055028",
+        "file_number": "333-292488",
+        "hits": [
+          {
+            "excerpt": "tively, the “PIPE Shares”), (B) 2,168,194 Founder Shares (as defined below) originally issued at a price of approximately $0.014 per share prior to the initial public offering of AlphaVest Acquisition Corp (“AlphaVest”), with which the Company consummated a business combination (the “Business Combination”), and 55,833 shares issued to certain of the Selling Securityholders at $10.00 per share upon conv",
+            "qualifiers": []
+          }
+        ]
+      }
+    ],
+    "document_count": 6
+  },
   "AMIX": {
     "cik": 1617867,
-    "checked_at": "2026-12-08T23:36:32+00:00",
+    "checked_at": "2026-12-12T05:55:30+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -7239,7 +9073,7 @@
   },
   "APVO": {
     "cik": 1671584,
-    "checked_at": "2026-12-08T23:36:14+00:00",
+    "checked_at": "2026-12-12T05:55:14+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -10068,7 +11902,7 @@
   },
   "BIAF": {
     "cik": 1712762,
-    "checked_at": "2026-12-08T23:36:30+00:00",
+    "checked_at": "2026-12-12T05:55:28+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -13973,7 +15807,7 @@
   },
   "BNGO": {
     "cik": 1411690,
-    "checked_at": "2026-12-08T23:36:27+00:00",
+    "checked_at": "2026-12-12T05:55:25+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -19370,7 +21204,7 @@
   },
   "DAIC": {
     "cik": 2033770,
-    "checked_at": "2026-12-10T03:07:39+00:00",
+    "checked_at": "2026-12-12T05:55:46+00:00",
     "financial": {
       "assets": {
         "label": "Current assets",
@@ -20580,7 +22414,7 @@
   },
   "DARE": {
     "cik": 1401914,
-    "checked_at": "2026-12-08T23:36:29+00:00",
+    "checked_at": "2026-12-12T05:55:27+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -23037,7 +24871,7 @@
   },
   "DKI": {
     "cik": 2058584,
-    "checked_at": "2026-12-10T03:07:45+00:00",
+    "checked_at": "2026-12-12T05:55:51+00:00",
     "financial": {
       "assets": {
         "label": "Current assets",
@@ -28664,7 +30498,7 @@
   },
   "GRML": {
     "cik": 1907223,
-    "checked_at": "2026-12-08T23:36:37+00:00",
+    "checked_at": "2026-12-12T05:55:33+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -29081,6 +30915,22 @@
     },
     "events": [
       {
+        "filed": "2026-12-11",
+        "form": "8-K",
+        "accession": "0001213900-26-128964",
+        "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026128964/ea0315281-8k_greenland.htm",
+        "items": [
+          {
+            "code": "1.01",
+            "label": "Entry into a material definitive agreement"
+          },
+          {
+            "code": "9.01",
+            "label": "Financial statements and exhibits"
+          }
+        ]
+      },
+      {
         "filed": "2026-11-30",
         "form": "8-K",
         "accession": "0001213900-26-124956",
@@ -29311,25 +31161,39 @@
             "label": "Financial statements and exhibits"
           }
         ]
-      },
-      {
-        "filed": "2026-07-21",
-        "form": "8-K",
-        "accession": "0001213900-26-080040",
-        "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026080040/ea0298725-8k_greenland.htm",
-        "items": [
-          {
-            "code": "5.07",
-            "label": "Submission of matters to vote"
-          },
-          {
-            "code": "9.01",
-            "label": "Financial statements and exhibits"
-          }
-        ]
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "Warrants",
+        "filed": "2026-12-11",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026128964/ea0315281-8k_greenland.htm",
+        "accession": "0001213900-26-128964",
+        "file_number": "001-41340",
+        "hits": [
+          {
+            "excerpt": "uant to Section 12(b) of the Act: Title of Each Class Trading Symbol(s) Name of Each Exchange on Which Registered Common Stock GRML The Nasdaq Stock Market LLC Warrants GRMLW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchang",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-12-11",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026128964/ea0315281-8k_greenland.htm",
+        "accession": "0001213900-26-128964",
+        "file_number": "001-41340",
+        "hits": [
+          {
+            "excerpt": "addition, neither Mr. Jordan nor Mr. Hawkins has a direct financial interest in the SAFE transaction. Pursuant to the SAFE, upon the consummation of an initial public offering, direct listing, reverse takeover transaction by Tungsten (each, a “Going Public Transaction”) or change of control of Tungsten, the SAFE will automatically convert into common shares of Tungsten at a 50% discount to the per shar",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "Warrants",
@@ -29792,7 +31656,7 @@
         ]
       }
     ],
-    "document_count": 7
+    "document_count": 8
   },
   "HCTI": {
     "cik": 1839285,
@@ -31901,7 +33765,7 @@
   },
   "IMCC": {
     "cik": 1792030,
-    "checked_at": "2026-12-10T03:07:37+00:00",
+    "checked_at": "2026-12-12T05:55:44+00:00",
     "financial": {},
     "metrics": {},
     "events": [
@@ -34230,7 +36094,7 @@
   },
   "JWEL": {
     "cik": 1805594,
-    "checked_at": "2026-12-10T03:07:51+00:00",
+    "checked_at": "2026-12-12T05:55:55+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -35079,7 +36943,7 @@
   },
   "KXIN": {
     "cik": 1713539,
-    "checked_at": "2026-12-10T03:07:43+00:00",
+    "checked_at": "2026-12-12T05:55:49+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -35516,6 +37380,13 @@
     },
     "events": [
       {
+        "filed": "2026-12-11",
+        "form": "6-K",
+        "accession": "0001104659-26-136569",
+        "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465926136569/tm2631744d1_6k.htm",
+        "items": []
+      },
+      {
         "filed": "2026-09-16",
         "form": "6-K",
         "accession": "0001104659-26-108260",
@@ -35632,13 +37503,6 @@
         "form": "6-K",
         "accession": "0001104659-24-099529",
         "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465924099529/tm2424004d1_6k.htm",
-        "items": []
-      },
-      {
-        "filed": "2024-09-03",
-        "form": "6-K/A",
-        "accession": "0001104659-24-096027",
-        "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465924096027/tm2423208d1_6ka.htm",
         "items": []
       }
     ],
@@ -36017,7 +37881,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "LASE": {
     "cik": 1807887,
@@ -36910,7 +38774,7 @@
   },
   "LGHL": {
     "cik": 1806524,
-    "checked_at": "2026-12-10T03:07:31+00:00",
+    "checked_at": "2026-12-12T05:55:39+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -37544,7 +39408,7 @@
   },
   "LPCN": {
     "cik": 1535955,
-    "checked_at": "2026-12-10T03:07:33+00:00",
+    "checked_at": "2026-12-12T05:55:41+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -40702,7 +42566,7 @@
   },
   "NRSN": {
     "cik": 1875091,
-    "checked_at": "2026-12-08T23:36:19+00:00",
+    "checked_at": "2026-12-12T05:55:19+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -40995,6 +42859,13 @@
     },
     "events": [
       {
+        "filed": "2026-12-11",
+        "form": "6-K",
+        "accession": "0001213900-26-128669",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026128669/ea0315088-6k_neurosense.htm",
+        "items": []
+      },
+      {
         "filed": "2026-12-01",
         "form": "6-K",
         "accession": "0001213900-26-125222",
@@ -41119,30 +42990,43 @@
         "accession": "0001213900-26-071799",
         "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026071799/ea0295909-6k_neurosense.htm",
         "items": []
-      },
-      {
-        "filed": "2026-06-11",
-        "form": "6-K",
-        "accession": "0001213900-26-067577",
-        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026067577/ea0294275-6k_neurosense.htm",
-        "items": []
-      },
-      {
-        "filed": "2026-06-09",
-        "form": "6-K",
-        "accession": "0001213900-26-066582",
-        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026066582/ea0294098-6k_neurosense.htm",
-        "items": []
-      },
-      {
-        "filed": "2026-06-08",
-        "form": "6-K",
-        "accession": "0001213900-26-066077",
-        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026066077/ea0293928-6k_neurosense.htm",
-        "items": []
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "Offering",
+        "filed": "2026-12-11",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026128669/ea0315088-6k_neurosense.htm",
+        "accession": "0001213900-26-128669",
+        "file_number": "001-41084",
+        "hits": [
+          {
+            "excerpt": "Nasdaq Hearings Panel has confirmed, in response to Silexion’s request of December 4, 2026, that Silexion will be entitled through December 31, 2026 to close a private placement for net proceeds of at least $2.5 million and thereby demonstrate compliance with the stockholders’ equity requirement of Nasdaq Listing Rule 5550(b)(1). The Company received such notice from Silexion on December 10, 2026. The in",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "ugh not all forward-looking statements contain these words. Those statements include, without limitation, those related to: the Company’s ability to complete a private placement or other equity financing resulting in gross proceeds of at least $3 million by December 31, 2026; the Company’s ability to demonstrate compliance with the stockholders’ equity requirement under Nasdaq Listing Rule 5550(b)(1) by",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Financing",
+        "filed": "2026-12-11",
+        "form": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026128669/ea0315088-6k_neurosense.htm",
+        "accession": "0001213900-26-128669",
+        "file_number": "001-41084",
+        "hits": [
+          {
+            "excerpt": "Nasdaq Hearings Panel has confirmed, in response to Silexion’s request of December 4, 2026, that Silexion will be entitled through December 31, 2026 to close a private placement for net proceeds of at least $2.5 million and thereby demonstrate compliance with the stockholders’ equity requirement of Nasdaq Listing Rule 5550(b)(1). The Company received such notice from Silexion on December 10, 2026. The in",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "ATM",
@@ -41439,7 +43323,7 @@
         ]
       }
     ],
-    "document_count": 7
+    "document_count": 8
   },
   "NXL": {
     "cik": 1527352,
@@ -43590,7 +45474,7 @@
   },
   "OMH": {
     "cik": 1944902,
-    "checked_at": "2026-12-08T23:36:16+00:00",
+    "checked_at": "2026-12-12T05:55:16+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -44256,7 +46140,7 @@
   },
   "OPTT": {
     "cik": 1378140,
-    "checked_at": "2026-12-08T23:36:21+00:00",
+    "checked_at": "2026-12-12T05:55:21+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -44762,6 +46646,18 @@
     },
     "events": [
       {
+        "filed": "2026-12-09",
+        "form": "8-K/A",
+        "accession": "0001493152-26-056002",
+        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226056002/form8-ka.htm",
+        "items": [
+          {
+            "code": "3.03",
+            "label": "Material modification of security-holder rights"
+          }
+        ]
+      },
+      {
         "filed": "2026-12-08",
         "form": "8-K",
         "accession": "0001493152-26-055850",
@@ -45040,25 +46936,39 @@
             "label": "Financial statements and exhibits"
           }
         ]
-      },
-      {
-        "filed": "2026-08-17",
-        "form": "8-K",
-        "accession": "0001493152-26-038739",
-        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226038739/form8-k.htm",
-        "items": [
-          {
-            "code": "8.01",
-            "label": "Other events"
-          },
-          {
-            "code": "9.01",
-            "label": "Financial statements and exhibits"
-          }
-        ]
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-12-09",
+        "form": "8-K/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226056002/form8-ka.htm",
+        "accession": "0001493152-26-056002",
+        "file_number": "001-33417",
+        "hits": [
+          {
+            "excerpt": "this Form 8-K/A, all information in the Original Form 8-K remains unchanged. Item 3.03 Material Modification to Rights of Security Holders. As a result of the Reverse Stock Split, every 6.6 shares of the Company’s issued and outstanding Common Stock will be automatically combined and converted into one (1) share of Common Stock, reducing the number of issued and outstanding shares of Common Stock from app",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-12-09",
+        "form": "8-K/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226056002/form8-ka.htm",
+        "accession": "0001493152-26-056002",
+        "file_number": "001-33417",
+        "hits": [
+          {
+            "excerpt": "this Form 8-K/A, all information in the Original Form 8-K remains unchanged. Item 3.03 Material Modification to Rights of Security Holders. As a result of the Reverse Stock Split, every 6.6 shares of the Company’s issued and outstanding Common Stock will be automatically combined and converted into one (1) share of Common Stock, reducing the number of issued and outstanding shares of Common Stock from app",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "Warrants",
@@ -45523,7 +47433,7 @@
         ]
       }
     ],
-    "document_count": 7
+    "document_count": 8
   },
   "PAVS": {
     "cik": 1751876,
@@ -46585,10 +48495,17 @@
   },
   "PCLA": {
     "cik": 2018462,
-    "checked_at": "2026-12-10T03:07:35+00:00",
+    "checked_at": "2026-12-12T05:55:42+00:00",
     "financial": {},
     "metrics": {},
     "events": [
+      {
+        "filed": "2026-12-11",
+        "form": "6-K",
+        "accession": "0001493152-26-056308",
+        "url": "https://www.sec.gov/Archives/edgar/data/2018462/000149315226056308/form6-k.htm",
+        "items": []
+      },
       {
         "filed": "2026-11-05",
         "form": "6-K",
@@ -46728,13 +48645,6 @@
         "accession": "0001641172-25-008015",
         "url": "https://www.sec.gov/Archives/edgar/data/2018462/000164117225008015/form6-k.htm",
         "items": []
-      },
-      {
-        "filed": "2025-04-24",
-        "form": "6-K",
-        "accession": "0001641172-25-006037",
-        "url": "https://www.sec.gov/Archives/edgar/data/2018462/000164117225006037/form6-k.htm",
-        "items": []
       }
     ],
     "evidence": [
@@ -46784,7 +48694,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "PLAG": {
     "cik": 1117057,
@@ -50108,7 +52018,7 @@
   },
   "SBFM": {
     "cik": 1402328,
-    "checked_at": "2026-12-08T23:36:17+00:00",
+    "checked_at": "2026-12-12T05:55:18+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -52474,7 +54384,7 @@
   },
   "SEAT": {
     "cik": 1856031,
-    "checked_at": "2026-12-08T23:36:24+00:00",
+    "checked_at": "2026-12-12T05:55:23+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -52869,6 +54779,18 @@
     },
     "events": [
       {
+        "filed": "2026-12-11",
+        "form": "8-K",
+        "accession": "0001193125-26-494647",
+        "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526494647/seat-20261208.htm",
+        "items": [
+          {
+            "code": "3.01",
+            "label": "Listing or transfer deficiency notice"
+          }
+        ]
+      },
+      {
         "filed": "2026-11-19",
         "form": "8-K",
         "accession": "0001140361-26-044808",
@@ -53173,6 +55095,40 @@
       {
         "kind": "financing",
         "category": "Warrants",
+        "filed": "2026-12-11",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526494647/seat-20261208.htm",
+        "accession": "0001193125-26-494647",
+        "file_number": "001-40926",
+        "hits": [
+          {
+            "excerpt": "le of each class Trading Symbol(s) Name of each exchange on which registered Class A common stock, par value $0.0001 per share SEAT The Nasdaq Stock Market LLC Warrants to purchase Class A common stock SEATW The Nasdaq Stock Market LLC* * On October 16, 2026, The Nasdaq Stock Market LLC filed a Form 25 with the Securities and Exchange Commission (the “SEC”) to (i) delist these warrants from the",
+            "qualifiers": []
+          },
+          {
+            "excerpt": "tock Market LLC* * On October 16, 2026, The Nasdaq Stock Market LLC filed a Form 25 with the Securities and Exchange Commission (the “SEC”) to (i) delist these warrants from the Nasdaq Global Select Market, which delisting became effective on October 26, 2026, and (ii) remove these warrants from registration under Section 12(b) of the Securities Exchange Act of 1934, which deregistration will be",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-12-11",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526494647/seat-20261208.htm",
+        "accession": "0001193125-26-494647",
+        "file_number": "001-40926",
+        "hits": [
+          {
+            "excerpt": "nded transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. Notice of Non-Compliance On December 8, 2026, Vivid Seats Inc. (the “ Company ”) received a notice (the “ Notice ”) from the Listing Qualifications",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "financing",
+        "category": "Warrants",
         "filed": "2026-11-19",
         "form": "8-K",
         "url": "https://www.sec.gov/Archives/edgar/data/1856031/000114036126044808/ef20085996_8-k.htm",
@@ -53464,7 +55420,7 @@
         ]
       }
     ],
-    "document_count": 6
+    "document_count": 7
   },
   "SLS": {
     "cik": 1390478,
@@ -54778,7 +56734,7 @@
   },
   "SNTI": {
     "cik": 1854270,
-    "checked_at": "2026-12-10T03:07:47+00:00",
+    "checked_at": "2026-12-12T05:55:53+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -57134,7 +59090,7 @@
   },
   "VEEA": {
     "cik": 1840317,
-    "checked_at": "2026-12-08T23:36:34+00:00",
+    "checked_at": "2026-12-12T05:55:32+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -58204,7 +60160,7 @@
   },
   "VEEE": {
     "cik": 1855509,
-    "checked_at": "2026-12-08T23:36:38+00:00",
+    "checked_at": "2026-12-12T05:55:35+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

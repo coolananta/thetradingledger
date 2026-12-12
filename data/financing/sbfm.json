@@ -3,10 +3,10 @@
   "ticker": "SBFM",
   "cik": 1402328,
   "company": "Sunshine Biopharma Inc.",
-  "snapshot_checked_at": "2026-12-08T23:36:17+00:00",
+  "snapshot_checked_at": "2026-12-12T05:55:18+00:00",
   "counts": {
-    "primary": 7,
-    "excerpt": 2,
+    "primary": 8,
+    "excerpt": 1,
     "metadata": 16
   },
   "term_count": 8,
@@ -178,14 +178,14 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826007758/0001683168-26-007758-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826007758/sunshine_8k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [
         {
           "kind": "exercise price",
           "price": "0.66",
           "unit": "share",
           "match": "exercise price of $0.66 per share",
-          "excerpt": "closing of the Offering. The Series D Warrants are exercisable immediately upon issuance at an initial exercise price of $0.66 per share (equal to 120% of the public offering price per Common Unit) and will expire five years from the date of issuance. If the Co"
+          "excerpt": "ed in full. The Pre-Funded Warrants were exercised in full prior to the closing of the Offering. The Series D Warrants are exercisable immediately upon issuance at an initial exercise price of $0.66 per share (equal to 120% of the public offering price per Common Unit) and will expire five years from the date of issuance. If the Co"
         }
       ],
       "topics": [

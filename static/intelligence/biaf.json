@@ -2,7 +2,7 @@
   "ticker": "BIAF",
   "company": "bioAffinity Technologies, Inc.",
   "cik": 1712762,
-  "checked_at": "2026-12-08T23:36:30+00:00",
+  "checked_at": "2026-12-12T05:55:28+00:00",
   "shares_history": [
     {
       "asof": "2024-03-20",
@@ -145,7 +145,7 @@
       "accession": "0001493152-26-054052",
       "file_number": "333-300264",
       "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054052/0001493152-26-054052-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054052/forms-3.htm",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054052/ex107.htm",
       "effect_notice": "https://www.sec.gov/Archives/edgar/data/1712762/999999999526003696/9999999995-26-003696-index.html"
     },
     {
@@ -162,7 +162,7 @@
       "accession": "0001493152-26-053519",
       "file_number": "333-300194",
       "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226053519/0001493152-26-053519-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226053519/forms-1.htm",
+      "document": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226053519/ex107.htm",
       "effect_notice": "https://www.sec.gov/Archives/edgar/data/1712762/999999999526003646/9999999995-26-003646-index.html"
     },
     {

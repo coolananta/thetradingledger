@@ -1,7 +1,7 @@
 {
   "ticker": "OPTT",
   "cik": 1378140,
-  "snapshot": "2026-12-08T23:36:21+00:00",
+  "snapshot": "2026-12-12T05:55:21+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
@@ -57,6 +57,12 @@
   ],
   "scale": {},
   "split_leads": [
+    {
+      "filed": "2026-12-09",
+      "form": "8-K/A",
+      "source": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226056002/form8-ka.htm",
+      "excerpt": "ormation in the Original Form 8-K remains unchanged. Item 3.03 Material Modification to Rights of Security Holders. As a result of the Reverse Stock Split, every 6.6 shares of the Company’s issued and outstanding Common Stock will be automatically combined and converted into one (1) share of Common Stock, reducing the number of issued and out"
+    },
     {
       "filed": "2026-12-08",
       "form": "8-K",

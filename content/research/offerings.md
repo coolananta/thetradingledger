@@ -55,6 +55,30 @@
       "evidence": "Filing metadata"
     },
     {
+      "ticker": "AMCI",
+      "date": "2026-12-08",
+      "kind": "424B3",
+      "detail": "Prospectus or registration filing; inspect underlying terms.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055867/0001493152-26-055867-index.html",
+      "evidence": "Filing metadata"
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-12-08",
+      "kind": "424B3",
+      "detail": "Prospectus or registration filing; inspect underlying terms.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055866/0001493152-26-055866-index.html",
+      "evidence": "Filing metadata"
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-12-08",
+      "kind": "424B5",
+      "detail": "Prospectus or registration filing; inspect underlying terms.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526491027/0001193125-26-491027-index.html",
+      "evidence": "Filing metadata"
+    },
+    {
       "ticker": "AKAN",
       "date": "2026-12-08",
       "kind": "424B4",
@@ -100,30 +124,6 @@
       "kind": "424B5",
       "detail": "Prospectus or registration filing; inspect underlying terms.",
       "source": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026127079/0001213900-26-127079-index.html",
-      "evidence": "Filing metadata"
-    },
-    {
-      "ticker": "GOVX",
-      "date": "2026-12-07",
-      "kind": "424B4",
-      "detail": "Prospectus or registration filing; inspect underlying terms.",
-      "source": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005817/0001185185-26-005817-index.html",
-      "evidence": "Filing metadata"
-    },
-    {
-      "ticker": "ALH",
-      "date": "2026-12-07",
-      "kind": "424B7",
-      "detail": "Prospectus or registration filing; inspect underlying terms.",
-      "source": "https://www.sec.gov/Archives/edgar/data/1317685/000110465926135283/0001104659-26-135283-index.html",
-      "evidence": "Filing metadata"
-    },
-    {
-      "ticker": "ADCT",
-      "date": "2026-12-04",
-      "kind": "424B3",
-      "detail": "Prospectus or registration filing; inspect underlying terms.",
-      "source": "https://www.sec.gov/Archives/edgar/data/1771910/000095010326018871/0000950103-26-018871-index.html",
       "evidence": "Filing metadata"
     }
   ]

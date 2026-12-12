@@ -2,7 +2,7 @@
   "ticker": "VEEA",
   "cik": 1840317,
   "company": "VEEA INC.",
-  "checked_at": "2026-12-08T23:36:34+00:00",
+  "checked_at": "2026-12-12T05:55:32+00:00",
   "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001840317.json",
   "shares_history": [
     {
@@ -188,7 +188,7 @@
       "accession": "0001213900-26-072701",
       "file_number": "333-297083",
       "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026072701/0001213900-26-072701-index.html",
-      "document": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026072701/ea0295954-s3_veea.htm",
+      "document": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026072701/ea029595401ex-fee.htm",
       "effect_notice": "https://www.sec.gov/Archives/edgar/data/1840317/999999999526002184/9999999995-26-002184-index.html"
     },
     {

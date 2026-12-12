@@ -71,6 +71,22 @@
       ]
     },
     {
+      "price": "17.1",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226040660/form8-k.htm",
+          "filed": "2026-08-28",
+          "form": "8-K",
+          "coverage": "primary",
+          "excerpt": ", LLC upon the cash exercise of previously issued warrants. The Company received aggregate cash proceeds of $259,125.60. Of the shares issued, 15,126 shares were issued at an exercise price of $17.10 per share and 12 shares were issued at an exercise price of $39.25 per share. Following these issuances, none of the exercised warrant",
+          "match": "exercise price of $17.10 per share"
+        }
+      ]
+    },
+    {
       "price": "17.82",
       "unit": "share",
       "kind": "purchase price",
@@ -83,6 +99,22 @@
           "coverage": "primary",
           "excerpt": "on of Cataneo GmbH on June 30, 2026. On June 3, 2026, the Company entered into a Securities Purchase Agreement for the private placement of 56,150 shares of Common Stock at a purchase price of $ 17.82 per share, for aggregate gross proceeds of approximately $ 1.0 million. The investment is payable in installments through November 1,",
           "match": "purchase price of $ 17.82 per share"
+        }
+      ]
+    },
+    {
+      "price": "39.25",
+      "unit": "share",
+      "kind": "exercise price",
+      "qualifier": "",
+      "sources": [
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226040660/form8-k.htm",
+          "filed": "2026-08-28",
+          "form": "8-K",
+          "coverage": "primary",
+          "excerpt": "pany received aggregate cash proceeds of $259,125.60. Of the shares issued, 15,126 shares were issued at an exercise price of $17.10 per share and 12 shares were issued at an exercise price of $39.25 per share. Following these issuances, none of the exercised warrants remain outstanding. The underlying warrants were issued in prior",
+          "match": "exercise price of $39.25 per share"
         }
       ]
     },
@@ -179,6 +211,14 @@
           "coverage": "primary",
           "excerpt": "registered Common stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in",
           "match": "exercise price of $115.00 per share"
+        },
+        {
+          "source": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226040660/form8-k.htm",
+          "filed": "2026-08-28",
+          "form": "8-K",
+          "coverage": "primary",
+          "excerpt": "registered Common Stock, par value $0.0001 per share BNAI The Nasdaq Stock Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $115.00 per share BNAIW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in",
+          "match": "exercise price of $115.00 per share"
         }
       ]
     }
@@ -201,5 +241,5 @@
   "variable": [],
   "latest_known_split": "",
   "reviewed_count": 0,
-  "lead_count": 6
+  "lead_count": 8
 }

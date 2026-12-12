@@ -7,7 +7,7 @@
     "ticker": "DAIC",
     "cik": 2033770,
     "company": "CID Holdco, Inc.",
-    "checked_at": "2026-12-10T03:07:39+00:00",
+    "checked_at": "2026-12-12T05:55:46+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002033770.json",
     "shares_history": [
       {
@@ -296,7 +296,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 2033770,
-    "checked_at": "2026-12-10T03:07:39+00:00",
+    "checked_at": "2026-12-12T05:55:46+00:00",
     "financial": {
       "assets": {
         "label": "Current assets",

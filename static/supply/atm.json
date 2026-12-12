@@ -48,6 +48,30 @@
     "evidence": "Unreviewed text match"
   },
   {
+    "ticker": "AMCI",
+    "date": "2026-12-08",
+    "kind": "Equity line",
+    "detail": "into a Material Definitive Agreement. As previously reported, on September 17, 2026, AMC Robotics Corporation (the “Company”) entered into that certain Standby Equity Purchase Agreement (the “SEPA”) with Ayame Asset Holdings LLC, a Delaware limited liability company (the “Investor”). Pursuant to the SEPA, the Company has the right, but not the obligation, subject to the satisfaction of the conditions set forth t",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055867/form424b3.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "AMCI",
+    "date": "2026-12-08",
+    "kind": "Equity line",
+    "detail": "otes issued or issuable to the Investor (the “Note Shares”) and (iii) up to 2,664,738 shares that we may issue and sell to the Investor pursuant to the standby equity purchase agreement described below (the “Advance Shares” and, together with the Commitment Shares and Note Shares, the “Resale Shares”). The Company is not selling any securities under the Prospectus, and will receive no proceeds from the resale of",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055866/form424b3.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "AMCI",
+    "date": "2026-12-08",
+    "kind": "Equity line",
+    "detail": "into a Material Definitive Agreement. As previously reported, on September 17, 2026, AMC Robotics Corporation (the “Company”) entered into that certain Standby Equity Purchase Agreement (the “SEPA”) with Ayame Asset Holdings LLC, a Delaware limited liability company (the “Investor”). Pursuant to the SEPA, the Company has the right, but not the obligation, subject to the satisfaction of the conditions set forth t",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055863/form8-k.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
     "ticker": "BNGO",
     "date": "2026-12-03",
     "kind": "ATM",
@@ -85,6 +109,22 @@
     "kind": "Equity line",
     "detail": "t to risks and uncertainties that could cause actual results to differ materially, including the Company's ability to satisfy the conditions to sales under the equity line of credit; the market price and trading volume of the Class A common stock, which may limit the proceeds available under the equity line of credit; dilution resulting from conversions of the Series D Preferred Stock and issuances",
     "source": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926038618/boxl20261202c_8k.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "AMCI",
+    "date": "2026-12-02",
+    "kind": "Equity line",
+    "detail": "otes issued or issuable to the Investor (the “Note Shares”) and (iii) up to 2,664,738 shares that we may issue and sell to the Investor pursuant to the standby equity purchase agreement described below (the “Advance Shares” and, together with the Commitment Shares and Note Shares, the “Resale Shares”). The Company is not selling any securities under the Prospectus, and will receive no proceeds from the resale of",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055029/form424b3.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "AMCI",
+    "date": "2026-12-02",
+    "kind": "Equity line",
+    "detail": "“Director Election Proposal”); (ii) to approve , for purposes of Nasdaq Listing Rule 5635(b) and 5635(d) and the applicable provisions of that certain standby equity purchase agreement, dated September 17, 2026 with Ayame Asset Holdings LLC (the “SEPA”), the issuance of shares of common stock under such agreement and the related convertible promissory notes in excess of 19.99% of the Company’s outstanding share",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055028/form424b3.htm",
     "evidence": "Unreviewed text match"
   },
   {
@@ -333,6 +373,14 @@
     "kind": "ATM",
     "detail": "of commitment fees to Yorkville in connection with both the First SEPA and Second SEPA, compared to $ 0.4 million for the nine months ended September 30, 2025. At The Market Offering Agreement On April 28, 2025, we entered into an At The Market Offering Agreement (the “ATM Agreement”) with Roth Capital Partners, LLC, as sales agent (“Roth”), for an aggregate offering price of $ 50.0 million, pursuant to which",
     "source": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526462265/apvo-20260930.htm",
+    "evidence": "Unreviewed text match"
+  },
+  {
+    "ticker": "ALXO",
+    "date": "2026-11-16",
+    "kind": "ATM",
+    "detail": "e 2,823,177 Employee Stock Purchase Plan shares authorized for future issuance 1,952,030 Pre-funded warrants issued and outstanding 13,723,803 Total 34,109,465 At-the-Market Equity Offering In December 2021, the Company entered into a sales agreement (as amended, Sales Agreement) with Cantor Fitzgerald & Co. and Credit Suisse Securities (USA) LLC (Credit Suisse), under which it may offer and sell shares of",
+    "source": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/alxo-20260930.htm",
     "evidence": "Unreviewed text match"
   },
   {

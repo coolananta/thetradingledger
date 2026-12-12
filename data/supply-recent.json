@@ -9,6 +9,15 @@
     "hub": "offerings"
   },
   {
+    "ticker": "NRSN",
+    "date": "2026-12-09",
+    "kind": "EFFECT",
+    "detail": "Notice of effectiveness; file 333-300379",
+    "source": "https://www.sec.gov/Archives/edgar/data/1875091/999999999526003782/9999999995-26-003782-index.html",
+    "evidence": "Filing metadata",
+    "hub": "effect"
+  },
+  {
     "ticker": "ALH",
     "date": "2026-12-09",
     "kind": "424B7",
@@ -54,38 +63,29 @@
     "hub": "offerings"
   },
   {
-    "ticker": "AKAN",
+    "ticker": "NRSN",
     "date": "2026-12-08",
-    "kind": "424B4",
-    "detail": "Prospectus or registration filing; inspect underlying terms.",
-    "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026127410/0001213900-26-127410-index.html",
+    "kind": "EFFECT",
+    "detail": "Notice of effectiveness; file 333-273375",
+    "source": "https://www.sec.gov/Archives/edgar/data/1875091/999999999526003758/9999999995-26-003758-index.html",
     "evidence": "Filing metadata",
-    "hub": "offerings"
+    "hub": "effect"
   },
   {
-    "ticker": "ABEO",
+    "ticker": "AMCI",
     "date": "2026-12-08",
     "kind": "424B3",
     "detail": "Prospectus or registration filing; inspect underlying terms.",
-    "source": "https://www.sec.gov/Archives/edgar/data/318306/000149315226055862/0001493152-26-055862-index.html",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055867/0001493152-26-055867-index.html",
     "evidence": "Filing metadata",
     "hub": "offerings"
   },
   {
-    "ticker": "WHLR",
-    "date": "2026-12-07",
+    "ticker": "AMCI",
+    "date": "2026-12-08",
     "kind": "424B3",
     "detail": "Prospectus or registration filing; inspect underlying terms.",
-    "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000483/0001527541-26-000483-index.html",
-    "evidence": "Filing metadata",
-    "hub": "offerings"
-  },
-  {
-    "ticker": "WHLR",
-    "date": "2026-12-07",
-    "kind": "424B3",
-    "detail": "Prospectus or registration filing; inspect underlying terms.",
-    "source": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000481/0001527541-26-000481-index.html",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055866/0001493152-26-055866-index.html",
     "evidence": "Filing metadata",
     "hub": "offerings"
   }

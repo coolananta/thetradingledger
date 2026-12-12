@@ -5,11 +5,11 @@
   "company": "ReTo Eco-Solutions, Inc.",
   "snapshot_checked_at": "2026-12-11T05:54:58+00:00",
   "counts": {
-    "primary": 7,
+    "primary": 8,
     "excerpt": 2,
-    "metadata": 18
+    "metadata": 17
   },
-  "term_count": 6,
+  "term_count": 7,
   "topics": [
     "Convertible securities",
     "Offering",
@@ -17,7 +17,7 @@
     "Warrants"
   ],
   "latest_evidence": "2026-12-07",
-  "amount_count": 1,
+  "amount_count": 2,
   "records": [
     {
       "accession": "0001213900-26-127279",
@@ -298,10 +298,37 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026086731/0001213900-26-086731-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026086731/ea0300676-424b5_reto.htm",
       "stage": "Prospectus filing",
-      "coverage": "metadata",
-      "terms": [],
-      "topics": [],
-      "amounts": []
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "public offering price",
+          "price": "11000",
+          "unit": "share",
+          "match": "public offering price of $11,000 per share",
+          "excerpt": "na, including but not limited to Beijing REIT, REIT Ordos, and REIT Technology. In November 2017, ReTo completed its initial public offering (“IPO”) of 161 common shares at a public offering price of $11,000 per share. In connection with the IPO, the Company’s common shares began trading on the Nasdaq Capital Market beginning on November 29"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "USE OF PROCEEDS 22 CAPITALIZATION 23 DILUTION 23 DESCRIPTION OF EQUITY SECURITIES 23 DESCRIPTION OF DEBT SECURITIES 24 DESCRIPTION OF WARRANTS 26 DESCRIPTION OF RIGHTS 28 DESCRIPTION OF UNITS 29 ENFORCEABILITY OF CIVIL LIABILITIES 30 TAXATION 32 PLAN OF DISTRIBUTION 33 EXPENSES OF ISSUANCE AND DISTRIBUTION 36 LEGAL MATTERS 36 EXPE"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "ficient funds for our current or future operating plans. To the extent that additional capital is raised through the sale of equity or convertible debt securities, the issuance of these securities may result in further dilution to our stockholders. S- 7 PLAN OF DISTRIBUTION On August 7, 2026, we entered into the Securities Purchase Agreeme"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "e accompanying prospectus, directly to Mapie Wind Limited, a British Virgin Islands exempted company (“Mapie”), in connection with the Securities Purchase Agreement that we entered into with Mapie on August 7, 2026 (the “Securities Purchase Agreement”). In accordance with the terms of the Securities Purchase Agreement, we may request Pre-Paid Purchases"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Stated offering/program ceiling",
+          "match": "aggregate offering price of up to $38,160,000",
+          "excerpt": "th General Instruction I.B.5 of Form F-3). Under this prospectus supplement and accompanying prospectus, we may from time to time sell Class A Shares having an aggregate offering price of up to $38,160,000, at prices and on terms set forth in the Securities Purchase Agreement, between us and Mapie Wind Limited (“Mapie”) dated as of August 7, 2026 (the “"
+        }
+      ]
     },
     {
       "accession": "9999999995-26-002226",

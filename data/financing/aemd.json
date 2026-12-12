@@ -3,11 +3,11 @@
   "ticker": "AEMD",
   "cik": 882291,
   "company": "AETHLON MEDICAL INC",
-  "snapshot_checked_at": "2026-12-10T03:07:41+00:00",
+  "snapshot_checked_at": "2026-12-12T05:55:48+00:00",
   "counts": {
-    "primary": 8,
+    "primary": 9,
     "excerpt": 0,
-    "metadata": 17
+    "metadata": 16
   },
   "term_count": 7,
   "topics": [
@@ -172,9 +172,22 @@
       "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826007206/0001683168-26-007206-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/882291/000168316826007206/aethlon_8k.htm",
       "stage": "Current report",
-      "coverage": "metadata",
+      "coverage": "primary",
       "terms": [],
-      "topics": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "icial Ownership Limitation and (y) in lieu of any shares of Common Stock in excess of such Beneficial Ownership Limitation, pre-funded warrants (the “ Pre-Funded Warrants ”) to purchase a number of shares of Common Stock equal to such excess. Outstanding North Immunology options, restricted stock units and warrants will be assumed"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "each share of North Immunology capital stock outstanding immediately prior to the First Effective Time (including shares issued in the Private Placement described below, and excluding treasury shares and dissenting shares) will be converted into the right to receive a number of shares of the Company’s common stock, $0.001 par value per shar"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "control, and (b) amend its articles of incorporation to (i) change the name of the Company to “North Immunology, Inc.,” (ii) effect a reverse stock split of the Common Stock (to the extent necessary to satisfy the initial listing requirements of Nasdaq), (iii) increase the number of shares of Common Stock that the Company is authorized to is"
+        }
+      ],
       "amounts": []
     },
     {

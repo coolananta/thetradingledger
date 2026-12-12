@@ -7,7 +7,7 @@
     "ticker": "OPTT",
     "cik": 1378140,
     "company": "Ocean Power Technologies, Inc.",
-    "checked_at": "2026-12-08T23:36:21+00:00",
+    "checked_at": "2026-12-12T05:55:21+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001378140.json",
     "shares_history": [
       {
@@ -96,6 +96,14 @@
       }
     ],
     "filings": [
+      {
+        "form": "8-K/A",
+        "filed": "2026-12-09",
+        "accession": "0001493152-26-056002",
+        "file_number": "001-33417",
+        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226056002/0001493152-26-056002-index.html",
+        "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226056002/form8-ka.htm"
+      },
       {
         "form": "8-K",
         "filed": "2026-12-08",
@@ -257,7 +265,7 @@
         "accession": "0001493152-26-041658",
         "file_number": "333-298786",
         "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226041658/0001493152-26-041658-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226041658/forms-1.htm",
+        "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226041658/ex107.htm",
         "effect_notice": "https://www.sec.gov/Archives/edgar/data/1378140/999999999526003518/9999999995-26-003518-index.html"
       },
       {
@@ -266,7 +274,7 @@
         "accession": "0001493152-26-040052",
         "file_number": "333-298559",
         "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226040052/0001493152-26-040052-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226040052/forms-1.htm",
+        "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226040052/ex107.htm",
         "effect_notice": "https://www.sec.gov/Archives/edgar/data/1378140/999999999526003237/9999999995-26-003237-index.html"
       },
       {
@@ -292,14 +300,6 @@
         "file_number": "001-33417",
         "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226039261/0001493152-26-039261-index.html",
         "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226039261/form10-k.htm"
-      },
-      {
-        "form": "8-K",
-        "filed": "2026-08-17",
-        "accession": "0001493152-26-038739",
-        "file_number": "001-33417",
-        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226038739/0001493152-26-038739-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226038739/form8-k.htm"
       }
     ],
     "coverage": "Recent submissions, maximum 25 relevant filing records; not complete financing history."
@@ -379,7 +379,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1378140,
-    "checked_at": "2026-12-08T23:36:21+00:00",
+    "checked_at": "2026-12-12T05:55:21+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",
@@ -885,6 +885,18 @@
     },
     "events": [
       {
+        "filed": "2026-12-09",
+        "form": "8-K/A",
+        "accession": "0001493152-26-056002",
+        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226056002/form8-ka.htm",
+        "items": [
+          {
+            "code": "3.03",
+            "label": "Material modification of security-holder rights"
+          }
+        ]
+      },
+      {
         "filed": "2026-12-08",
         "form": "8-K",
         "accession": "0001493152-26-055850",
@@ -1163,25 +1175,39 @@
             "label": "Financial statements and exhibits"
           }
         ]
-      },
-      {
-        "filed": "2026-08-17",
-        "form": "8-K",
-        "accession": "0001493152-26-038739",
-        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226038739/form8-k.htm",
-        "items": [
-          {
-            "code": "8.01",
-            "label": "Other events"
-          },
-          {
-            "code": "9.01",
-            "label": "Financial statements and exhibits"
-          }
-        ]
       }
     ],
     "evidence": [
+      {
+        "kind": "financing",
+        "category": "Reverse split",
+        "filed": "2026-12-09",
+        "form": "8-K/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226056002/form8-ka.htm",
+        "accession": "0001493152-26-056002",
+        "file_number": "001-33417",
+        "hits": [
+          {
+            "excerpt": "this Form 8-K/A, all information in the Original Form 8-K remains unchanged. Item 3.03 Material Modification to Rights of Security Holders. As a result of the Reverse Stock Split, every 6.6 shares of the Company’s issued and outstanding Common Stock will be automatically combined and converted into one (1) share of Common Stock, reducing the number of issued and outstanding shares of Common Stock from app",
+            "qualifiers": []
+          }
+        ]
+      },
+      {
+        "kind": "catalysts",
+        "category": "Listing / capital structure",
+        "filed": "2026-12-09",
+        "form": "8-K/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226056002/form8-ka.htm",
+        "accession": "0001493152-26-056002",
+        "file_number": "001-33417",
+        "hits": [
+          {
+            "excerpt": "this Form 8-K/A, all information in the Original Form 8-K remains unchanged. Item 3.03 Material Modification to Rights of Security Holders. As a result of the Reverse Stock Split, every 6.6 shares of the Company’s issued and outstanding Common Stock will be automatically combined and converted into one (1) share of Common Stock, reducing the number of issued and outstanding shares of Common Stock from app",
+            "qualifiers": []
+          }
+        ]
+      },
       {
         "kind": "financing",
         "category": "Warrants",
@@ -1646,7 +1672,7 @@
         ]
       }
     ],
-    "document_count": 7
+    "document_count": 8
   },
   "reviewed_context": [],
   "seo_noindex": true

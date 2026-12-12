@@ -5,8 +5,8 @@
   "company": "Quoin Pharmaceuticals Ltd.",
   "snapshot_checked_at": "2026-12-10T03:07:58+00:00",
   "counts": {
-    "primary": 7,
-    "excerpt": 1,
+    "primary": 8,
+    "excerpt": 0,
     "metadata": 17
   },
   "term_count": 7,
@@ -123,7 +123,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926122790/0001104659-26-122790-index.html",
       "document": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926122790/tm2628971d1_8k.htm",
       "stage": "Current report",
-      "coverage": "excerpt",
+      "coverage": "primary",
       "terms": [],
       "topics": [
         {

@@ -117,6 +117,19 @@
     "basis": "Unadjusted reported observations; split or reporting-basis changes may dominate."
   },
   {
+    "ticker": "AMCI",
+    "date": "2026-11-13",
+    "kind": "Reported observations",
+    "detail": "22,600,363 (2026-08-11) → 23,889,661 (2026-11-13); raw change +5.7%.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226052386/0001493152-26-052386-index.html",
+    "evidence": "Reported share facts",
+    "previous_source": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226038443/0001493152-26-038443-index.html",
+    "previous": 22600363,
+    "latest": 23889661,
+    "change": 5.7,
+    "basis": "Unadjusted reported observations; split or reporting-basis changes may dominate."
+  },
+  {
     "ticker": "SBFM",
     "date": "2026-11-12",
     "kind": "Reported observations",
@@ -309,6 +322,19 @@
     "previous": 8609196,
     "latest": 8712263,
     "change": 1.2,
+    "basis": "Unadjusted reported observations; split or reporting-basis changes may dominate."
+  },
+  {
+    "ticker": "ALXO",
+    "date": "2026-11-09",
+    "kind": "Reported observations",
+    "detail": "138,276,997 (2026-07-30) → 129,274,568 (2026-11-09); raw change -6.51%.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/0001193125-26-462197-index.html",
+    "evidence": "Reported share facts",
+    "previous_source": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526337920/0001193125-26-337920-index.html",
+    "previous": 138276997,
+    "latest": 129274568,
+    "change": -6.51,
     "basis": "Unadjusted reported observations; split or reporting-basis changes may dominate."
   },
   {

@@ -7,7 +7,7 @@
     "ticker": "BNGO",
     "cik": 1411690,
     "company": "Bionano Genomics, Inc.",
-    "checked_at": "2026-12-08T23:36:27+00:00",
+    "checked_at": "2026-12-12T05:55:25+00:00",
     "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001411690.json",
     "shares_history": [
       {
@@ -158,7 +158,7 @@
         "accession": "0001193125-26-442017",
         "file_number": "333-295699",
         "url": "https://www.sec.gov/Archives/edgar/data/1411690/000119312526442017/0001193125-26-442017-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1411690/000119312526442017/bngo-20261030.htm",
+        "document": "https://www.sec.gov/Archives/edgar/data/1411690/000119312526442017/bngo-exfiling_fees.htm",
         "effect_notice": "https://www.sec.gov/Archives/edgar/data/1411690/999999999526003447/9999999995-26-003447-index.html"
       },
       {
@@ -167,7 +167,7 @@
         "accession": "0001193125-26-434439",
         "file_number": "333-299660",
         "url": "https://www.sec.gov/Archives/edgar/data/1411690/000119312526434439/0001193125-26-434439-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1411690/000119312526434439/bngo-20261027.htm",
+        "document": "https://www.sec.gov/Archives/edgar/data/1411690/000119312526434439/bngo-exfiling_fees.htm",
         "effect_notice": "https://www.sec.gov/Archives/edgar/data/1411690/999999999526003457/9999999995-26-003457-index.html"
       },
       {
@@ -248,7 +248,7 @@
         "accession": "0001411690-26-000021",
         "file_number": "333-295699",
         "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000021/0001411690-26-000021-index.html",
-        "document": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000021/bngo-20260508.htm",
+        "document": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000021/bngo-exfiling_fees.htm",
         "effect_notice": "https://www.sec.gov/Archives/edgar/data/1411690/999999999526003447/9999999995-26-003447-index.html"
       },
       {
@@ -365,7 +365,7 @@
   "reference_prices": [],
   "profile": {
     "cik": 1411690,
-    "checked_at": "2026-12-08T23:36:27+00:00",
+    "checked_at": "2026-12-12T05:55:25+00:00",
     "financial": {
       "cash": {
         "label": "Cash and equivalents",

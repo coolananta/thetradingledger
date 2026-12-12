@@ -1,7 +1,7 @@
 {
   "ticker": "AEMD",
   "cik": 882291,
-  "snapshot": "2026-12-10T03:07:41+00:00",
+  "snapshot": "2026-12-12T05:55:48+00:00",
   "chain": [],
   "mapped": [],
   "other": [],
@@ -126,6 +126,12 @@
       "form": "10-Q",
       "source": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008623/aethlon_i10q-093026.htm",
       "excerpt": "hanges to our significant accounting policies as described in our Annual Report on Form 10-K for the fiscal year ended March 31, 2026. Reverse Stock Split On July 31, 2026, the Company effected a 1-for-5 reverse stock split of its issued and outstanding shares of common stock. The Company’s common stock began trading on a split-adjusted basis"
+    },
+    {
+      "filed": "2026-09-17",
+      "form": "8-K",
+      "source": "https://www.sec.gov/Archives/edgar/data/882291/000168316826007206/aethlon_8k.htm",
+      "excerpt": "control, and (b) amend its articles of incorporation to (i) change the name of the Company to “North Immunology, Inc.,” (ii) effect a reverse stock split of the Common Stock (to the extent necessary to satisfy the initial listing requirements of Nasdaq), (iii) increase the number of shares of Common Stock that the Company is authorized to is"
     },
     {
       "filed": "2026-07-07",

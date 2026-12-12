@@ -1,0 +1,455 @@
+{
+  "version": 2,
+  "ticker": "ALXO",
+  "cik": 1810182,
+  "company": "ALX ONCOLOGY HOLDINGS INC",
+  "snapshot_checked_at": "2026-12-12T05:55:11+00:00",
+  "counts": {
+    "primary": 7,
+    "excerpt": 0,
+    "metadata": 18
+  },
+  "term_count": 2,
+  "topics": [
+    "ATM",
+    "Convertible securities",
+    "Offering",
+    "Resale",
+    "Reverse split",
+    "Warrants"
+  ],
+  "latest_evidence": "2026-12-08",
+  "amount_count": 5,
+  "records": [
+    {
+      "accession": "0001193125-26-491031",
+      "filed": "2026-12-08",
+      "form": "8-K",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526491031/0001193125-26-491031-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526491031/d696484d8k.htm",
+      "stage": "Current report",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "of the Company’s common stock, par value $0.001 per share (the “Common Stock”), at an offering price of $1.43 per share and pre-funded warrants (the “Pre-Funded Warrants”) to purchase 32,254,722 shares of Common Stock at an offering price of $1.429 per Pre-Funded Warrant. All of the Shares and Pre-Funded Warrants in the Offering ar"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "hese forward-looking statements. Factors that may cause such a difference include risks and uncertainties related to completion of the public offering on the anticipated terms or at all, market conditions and the satisfaction of customary closing conditions related to the Offering. More information about the risks and uncertainties faced"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-491027",
+      "filed": "2026-12-08",
+      "form": "424B5",
+      "file_number": "333-285620",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526491027/0001193125-26-491027-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526491027/d77440d424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "620 Prospectus Supplement (To Prospectus Dated April 24, 2025) ALX ONCOLOGY HOLDINGS INC. 13,222,375 Shares of Common Stock Pre-Funded Warrants to Purchase 32,254,722 Shares of Common Stock We are offering 13,222,375 shares of our common stock, par value $0.001 per share (common stock) and, in lieu of common stock to certain invest"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "f securities offered by this prospectus supplement. No action is being taken in any jurisdiction outside the United States to permit a public offering of the securities or possession or distribution of this prospectus supplement or the accompanying prospectus in that jurisdiction. Persons who come into possession of this prospectus supple"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "mitted clients, as defined in National Instrument 31-103 Registration Requirements, Exemptions and Ongoing Registrant Obligations. Any resale of the shares of common stock and pre-funded warrants must be made in accordance with an exemption from, or in a transaction not subject to, the prospectus requirements of applicable securitie"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "in respect of any shares of common stock or Related Securities (other than as contemplated with respect to this offering); • effect a reverse stock split, recapitalization, share consolidation, reclassification or similar transaction affecting the outstanding shares of common stock; or • publicly announce the intention to do any of the foreg"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-490252",
+      "filed": "2026-12-08",
+      "form": "8-K",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526490252/0001193125-26-490252-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526490252/d182917d8k.htm",
+      "stage": "Current report",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-470977",
+      "filed": "2026-11-23",
+      "form": "8-K",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526470977/0001193125-26-470977-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526470977/alxo-20261119.htm",
+      "stage": "Current report",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-462197",
+      "filed": "2026-11-16",
+      "form": "10-Q",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/0001193125-26-462197-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462197/alxo-20260930.htm",
+      "stage": "Periodic report",
+      "coverage": "primary",
+      "terms": [
+        {
+          "kind": "exercise price",
+          "price": "0.001",
+          "unit": "share",
+          "match": "exercise price of $ 0.001 per share",
+          "excerpt": "250,000 shares of common stock at an offering price of $ 6.379 per pre-funded warrant. Each pre-funded warrant entitles the holder to purchase one share of common stock at an exercise price of $ 0.001 per share. Additional information regarding the 2023 Pre-Funded Warrants is included in our notes to our consolidated financial statem"
+        },
+        {
+          "kind": "public offering price",
+          "price": "19.00",
+          "unit": "share",
+          "match": "public offering price of $19.00 per share",
+          "excerpt": "d and sold an aggregate of 9,775,000 shares of common stock, including the underwriters’ exercise in full of their overallotment option, under the registration statement at a public offering price of $19.00 per share. Net proceeds were approximately $169.5 million, after deducting underwriting discounts and commissions of $13.0 million and"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "ATM",
+          "excerpt": "k Purchase Plan shares authorized for future issuance 1,952,030 Pre-funded warrants issued and outstanding 13,723,803 Total 34,109,465 At-the-Market Equity Offering In December 2021, the Company entered into a sales agreement (as amended, Sales Agreement) with Cantor Fitzgerald & Co. and Credit Suisse Securities (USA) LLC (Credit Suisse), unde"
+        },
+        {
+          "topic": "Warrants",
+          "excerpt": "t Equity Balance as of December 31, 2025 54,388,022 $ 54 $ 748,716 $ 28 $ ( 722,817 ) $ 25,981 Issuance of common stock and pre-funded warrants in connection with equity offerings, net of underwriter discounts ($ 9,000 ) and issuance costs ($ 627 ) 76,979,112 77 140,296 — — 140,373 Issuance of common stock from exercise of pre-fund"
+        },
+        {
+          "topic": "Convertible securities",
+          "excerpt": "026, we have raised an aggregate of $803.5 million to fund our operations, of which $175.1 million were net proceeds from sales of our convertible preferred stock, $5.8 million were net proceeds from borrowings under a term loan, $169.5 million were net proceeds from our initial public offering, $194.9 million were net proceeds from our registe"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "d as a Delaware corporation on April 1, 2020, or Inception. The Company was formed for the purpose of completing the Company’s initial public offering of its common stock and related transactions in order to carry on the business of ALX Oncology Limited. The Company is a clinical-stage biotechnology company advancing a pipeline of novel t"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "-funded warrants had been exercised. Furthermore, we currently have an effective resale shelf registration statement which enables the selling stockholders thereunder, three of our largest stockholders, to sell shares in the public market which could cause our stock price to decline. In addition, any future sales of shares of common stock or o"
+        }
+      ],
+      "amounts": [
+        {
+          "kind": "Reported proceeds wording",
+          "match": "Net proceeds were approximately $ 140.4 million",
+          "excerpt": "f common stock to certain investors, pre-funded warrants to purchase 18,574,120 shares of common stock at an offering price of $ 1.569 p er pre-funded warrant. Net proceeds were approximately $ 140.4 million, after deducting underwriting discounts and commissions of $ 9.0 million and offering-related expenses of $ 0.6 million. Common stock reserved for fu"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "net proceeds of $ 39.9 million",
+          "excerpt": "it Suisse as a sales agent. As of September 30, 2026, the Company had issued approximately 7,506,955 shares of common stock pursuant to the Sales Agreement for net proceeds of $ 39.9 million . The Company may terminate this ATM program at any time, pursuant to its terms. Pre-Funded Warrants In October 2023, the Company completed a registe"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "Net proceeds were approximately $169.5 million",
+          "excerpt": "k, including the underwriters’ exercise in full of their overallotment option, under the registration statement at a public offering price of $19.00 per share. Net proceeds were approximately $169.5 million, after deducting underwriting discounts and commissions of $13.0 million and offering-related expenses of $3.2 million. 31 In December 2020, we compl"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "Net proceeds were approximately $58.9 million",
+          "excerpt": "certain investors, pre-funded warrants to purchase 1,250,000 shares of common stock at an offering price of $6.38 per share and $6.379 per pre-funded warrant. Net proceeds were approximately $58.9 million, after deducting underwriting discounts and commissions of $3.8 million and offering-related expenses of $0.6 million. As of September 30, 2026, no s"
+        },
+        {
+          "kind": "Reported proceeds wording",
+          "match": "net proceeds of approximately $140.4 million",
+          "excerpt": "ice of $1.57 per share and pre-funded warrants to purchase 18,574,120 shares of common stock at an offering price of $1.569 per pre-funded warrant. We received net proceeds of approximately $140.4 million, after deducting underwriting discounts and commissions of $9.0 million and other offering-related expenses of $0.6 million. As of September 30, 2026"
+        }
+      ]
+    },
+    {
+      "accession": "0001193125-26-462188",
+      "filed": "2026-11-16",
+      "form": "8-K",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462188/0001193125-26-462188-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462188/alxo-20261116.htm",
+      "stage": "Current report",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-422992",
+      "filed": "2026-10-15",
+      "form": "8-K",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526422992/0001193125-26-422992-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526422992/alxo-20261014.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-337920",
+      "filed": "2026-08-06",
+      "form": "10-Q",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526337920/0001193125-26-337920-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526337920/alxo-20260630.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-336843",
+      "filed": "2026-08-06",
+      "form": "8-K",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526336843/0001193125-26-336843-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526336843/alxo-20260806.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-290447",
+      "filed": "2026-06-30",
+      "form": "8-K",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526290447/0001193125-26-290447-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526290447/alxo-20260629.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-285425",
+      "filed": "2026-06-26",
+      "form": "8-K",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526285425/0001193125-26-285425-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526285425/alxo-20260625.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-267472",
+      "filed": "2026-06-11",
+      "form": "8-K",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526267472/0001193125-26-267472-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526267472/alxo-20260610.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-213399",
+      "filed": "2026-05-08",
+      "form": "10-Q",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526213399/0001193125-26-213399-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526213399/alxo-20260331.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-213380",
+      "filed": "2026-05-08",
+      "form": "8-K",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526213380/0001193125-26-213380-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526213380/alxo-20260508.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-152050",
+      "filed": "2026-04-13",
+      "form": "8-K",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526152050/0001193125-26-152050-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526152050/alxo-20260413.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-098454",
+      "filed": "2026-03-09",
+      "form": "10-K",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526098454/0001193125-26-098454-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526098454/alxo-20251231.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-079342",
+      "filed": "2026-02-27",
+      "form": "8-K",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526079342/0001193125-26-079342-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526079342/alxo-20260227.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-031754",
+      "filed": "2026-01-30",
+      "form": "424B5",
+      "file_number": "333-285620",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526031754/0001193125-26-031754-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526031754/d53311d424b5.htm",
+      "stage": "Prospectus filing",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "620 Prospectus Supplement (To Prospectus Dated April 24, 2025) ALX ONCOLOGY HOLDINGS INC. 76,979,112 Shares of Common Stock Pre-Funded Warrants to Purchase 18,574,120 Shares of Common Stock We are offering 76,979,112 shares of our common stock, par value $0.001 per share (common stock) and, in lieu of common stock to certain invest"
+        },
+        {
+          "topic": "Offering",
+          "excerpt": "f securities offered by this prospectus supplement. No action is being taken in any jurisdiction outside the United States to permit a public offering of the securities or possession or distribution of this prospectus supplement or the accompanying prospectus in that jurisdiction. Persons who come into possession of this prospectus supple"
+        },
+        {
+          "topic": "Resale",
+          "excerpt": "mitted clients, as defined in National Instrument 31-103 Registration Requirements, Exemptions and Ongoing Registrant Obligations. Any resale of the shares of common stock and pre-funded warrants must be made in accordance with an exemption from, or in a transaction not subject to, the prospectus requirements of applicable securitie"
+        },
+        {
+          "topic": "Reverse split",
+          "excerpt": "in respect of any shares of common stock or Related Securities (other than as contemplated with respect to this offering); • effect a reverse stock split, recapitalization, share consolidation, reclassification or similar transaction affecting the outstanding shares of common stock; or • publicly announce the intention to do any of the foreg"
+        }
+      ],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-030579",
+      "filed": "2026-01-30",
+      "form": "8-K",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526030579/0001193125-26-030579-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526030579/d12882d8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-030561",
+      "filed": "2026-01-30",
+      "form": "8-K",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526030561/0001193125-26-030561-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526030561/d68428d8k.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-26-018094",
+      "filed": "2026-01-21",
+      "form": "8-K",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526018094/0001193125-26-018094-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526018094/alxo-20260121.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-25-272281",
+      "filed": "2025-11-07",
+      "form": "10-Q",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312525272281/0001193125-25-272281-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312525272281/alxo-20250930.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001193125-25-271112",
+      "filed": "2025-11-07",
+      "form": "8-K",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312525271112/0001193125-25-271112-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000119312525271112/alxo-20251107.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0001810182-25-000006",
+      "filed": "2025-09-12",
+      "form": "8-K",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000181018225000006/0001810182-25-000006-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000181018225000006/alxo-20250911.htm",
+      "stage": "Current report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    },
+    {
+      "accession": "0000950170-25-107303",
+      "filed": "2025-08-12",
+      "form": "10-Q",
+      "file_number": "001-39386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810182/000095017025107303/0000950170-25-107303-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1810182/000095017025107303/alxo-20250630.htm",
+      "stage": "Periodic report",
+      "coverage": "metadata",
+      "terms": [],
+      "topics": [],
+      "amounts": []
+    }
+  ]
+}

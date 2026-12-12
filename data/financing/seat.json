@@ -3,9 +3,9 @@
   "ticker": "SEAT",
   "cik": 1856031,
   "company": "Vivid Seats Inc.",
-  "snapshot_checked_at": "2026-12-08T23:36:24+00:00",
+  "snapshot_checked_at": "2026-12-12T05:55:23+00:00",
   "counts": {
-    "primary": 7,
+    "primary": 8,
     "excerpt": 1,
     "metadata": 17
   },
@@ -16,9 +16,27 @@
     "Reverse split",
     "Warrants"
   ],
-  "latest_evidence": "2026-11-19",
+  "latest_evidence": "2026-12-11",
   "amount_count": 0,
   "records": [
+    {
+      "accession": "0001193125-26-494647",
+      "filed": "2026-12-11",
+      "form": "8-K",
+      "file_number": "001-40926",
+      "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526494647/0001193125-26-494647-index.html",
+      "document": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526494647/seat-20261208.htm",
+      "stage": "Current report",
+      "coverage": "primary",
+      "terms": [],
+      "topics": [
+        {
+          "topic": "Warrants",
+          "excerpt": "Symbol(s) Name of each exchange on which registered Class A common stock, par value $0.0001 per share SEAT The Nasdaq Stock Market LLC Warrants to purchase Class A common stock SEATW The Nasdaq Stock Market LLC* * On October 16, 2026, The Nasdaq Stock Market LLC filed a Form 25 with the Securities and Exchange Commission (the “SEC”"
+        }
+      ],
+      "amounts": []
+    },
     {
       "accession": "0001140361-26-044808",
       "filed": "2026-11-19",

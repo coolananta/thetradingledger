@@ -7,6 +7,22 @@
   "supply_slug": "effect",
   "preview": [
     {
+      "ticker": "NRSN",
+      "date": "2026-12-09",
+      "kind": "EFFECT",
+      "detail": "Notice of effectiveness; file 333-300379",
+      "source": "https://www.sec.gov/Archives/edgar/data/1875091/999999999526003782/9999999995-26-003782-index.html",
+      "evidence": "Filing metadata"
+    },
+    {
+      "ticker": "NRSN",
+      "date": "2026-12-08",
+      "kind": "EFFECT",
+      "detail": "Notice of effectiveness; file 333-273375",
+      "source": "https://www.sec.gov/Archives/edgar/data/1875091/999999999526003758/9999999995-26-003758-index.html",
+      "evidence": "Filing metadata"
+    },
+    {
       "ticker": "AES",
       "date": "2026-12-07",
       "kind": "EFFECT",
@@ -108,22 +124,6 @@
       "kind": "EFFECT",
       "detail": "Notice of effectiveness; file 333-299253",
       "source": "https://www.sec.gov/Archives/edgar/data/1888014/999999999526003669/9999999995-26-003669-index.html",
-      "evidence": "Filing metadata"
-    },
-    {
-      "ticker": "OMH",
-      "date": "2026-11-30",
-      "kind": "EFFECT",
-      "detail": "Notice of effectiveness; file 333-285637",
-      "source": "https://www.sec.gov/Archives/edgar/data/1944902/999999999526003649/9999999995-26-003649-index.html",
-      "evidence": "Filing metadata"
-    },
-    {
-      "ticker": "MEDS",
-      "date": "2026-11-30",
-      "kind": "EFFECT",
-      "detail": "Notice of effectiveness; file 333-298154",
-      "source": "https://www.sec.gov/Archives/edgar/data/2030763/999999999526003651/9999999995-26-003651-index.html",
       "evidence": "Filing metadata"
     }
   ]

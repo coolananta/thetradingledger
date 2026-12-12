@@ -1,5 +1,21 @@
 [
   {
+    "ticker": "NRSN",
+    "date": "2026-12-09",
+    "kind": "EFFECT",
+    "detail": "Notice of effectiveness; file 333-300379",
+    "source": "https://www.sec.gov/Archives/edgar/data/1875091/999999999526003782/9999999995-26-003782-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
+    "ticker": "NRSN",
+    "date": "2026-12-08",
+    "kind": "EFFECT",
+    "detail": "Notice of effectiveness; file 333-273375",
+    "source": "https://www.sec.gov/Archives/edgar/data/1875091/999999999526003758/9999999995-26-003758-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
     "ticker": "AES",
     "date": "2026-12-07",
     "kind": "EFFECT",
@@ -240,6 +256,14 @@
     "evidence": "Filing metadata"
   },
   {
+    "ticker": "AMCI",
+    "date": "2026-11-02",
+    "kind": "EFFECT",
+    "detail": "Notice of effectiveness; file 333-299580",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/999999999526003411/9999999995-26-003411-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
     "ticker": "IMCC",
     "date": "2026-10-20",
     "kind": "EFFECT",
@@ -413,6 +437,14 @@
     "kind": "EFFECT",
     "detail": "Notice of effectiveness; file 333-297400",
     "source": "https://www.sec.gov/Archives/edgar/data/1807887/999999999526002343/9999999995-26-002343-index.html",
+    "evidence": "Filing metadata"
+  },
+  {
+    "ticker": "AMCI",
+    "date": "2026-07-16",
+    "kind": "EFFECT",
+    "detail": "Notice of effectiveness; file 333-292488",
+    "source": "https://www.sec.gov/Archives/edgar/data/1937891/999999999526002327/9999999995-26-002327-index.html",
     "evidence": "Filing metadata"
   },
   {
